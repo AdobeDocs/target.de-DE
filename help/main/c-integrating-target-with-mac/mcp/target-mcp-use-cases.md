@@ -1,7 +1,7 @@
 ---
 solution: Target
 product: target
-title: Adobe Target MCP-Server - Anwendungsfälle und exemplarische Vorgehensweisen
+title: Anwendungsbeispiele und exemplarische Vorgehensweisen für den Adobe Target MCP-Server
 description: Erkunden Sie häufige Anwendungsfälle und schrittweise Anleitungen für den Adobe Target MCP-Server.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
@@ -23,18 +23,24 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '895'
-ht-degree: 0%
+source-wordcount: '925'
+ht-degree: 1%
 ---
-# [!DNL Adobe Target] MCP-Server - Anwendungsfälle und exemplarische Vorgehensweisen {#target-mcp-use-cases}
+# Anwendungsfälle und exemplarische Vorgehensweisen für den [!DNL Adobe Target] MCP-Server {#target-mcp-use-cases}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, welche Aufgaben der [!DNL Adobe Target] MCP-Server über Eingabeaufforderungen in natürlicher Sprache mit Beispielaufforderungen und den Tools ausführt, die der KI-Assistent verwendet.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >Der MCP-Server [!DNL Adobe Target] steht allen Kunden in **Public Beta** zur Verfügung. Es wird derzeit in **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** und **ChatGPT** unterstützt.
 
-Auf dieser Seite erfahren Sie, was Sie mit dem [!DNL Adobe Target] MCP-Server mithilfe von Eingabeaufforderungen in natürlicher Sprache erreichen können, von Schnellsuchen bis hin zu mehrstufigen Analyse- und Berichtsaufgaben.
+Der [!DNL Adobe Target] MCP-Server verarbeitet Aufgaben, die als Eingabeaufforderungen in natürlicher Sprache ausgedrückt werden, von Schnellsuchen bis hin zu mehrstufigen Analysen und Berichten.
 
 >[!IMPORTANT]
 >
@@ -46,7 +52,7 @@ Auf dieser Seite erfahren Sie, was Sie mit dem [!DNL Adobe Target] MCP-Server mi
 
 ## Anwendungsszenarien {#mcp-use-cases}
 
-Die folgenden Beispiele zeigen, wie Sie mit dem [!DNL Adobe Target] MCP-Server in natürlicher Sprache interagieren:
+Im folgenden Beispiel werden Eingabeaufforderungen für die Hauptaufgaben des [!DNL Adobe Target] MCP-Servers angezeigt:
 
 | Ziel | Beispiel-Eingabeaufforderung |
 |---|---|
@@ -57,37 +63,38 @@ Die folgenden Beispiele zeigen, wie Sie mit dem [!DNL Adobe Target] MCP-Server i
 | **Aktivitätserkenntnisse** | „Erhalten Sie Einblicke in meinen Test für „Summer Sale Banner“ - wie sieht die Leistung aus und gibt es Anomalien?“ |
 | **Zielgruppen-Management** | „Listen Sie alle Audiences auf, die mobile Benutzende ansprechen, und zeigen Sie mir, welchen Aktivitäten sie zugeordnet sind.“ |
 | **QS und Vorschau** | „Generieren Sie QA-Vorschau-URLs für die Aktivität 12345, damit ich vor der Aktivierung alle Varianten überprüfen kann.“ |
-<!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
 | **Implementierungsprüfung** | „Welche Version von at.js ist konfiguriert und welche Antwort-Token sind derzeit aktiv?“ |
-| **Änderungsprüfung** | „Zeigt mir alle Änderungen an, die in den letzten 30 Tagen an der Aktivität 98765 vorgenommen wurden, und wer sie vorgenommen hat.“ |
+| **Audit ändern** | „Zeigen Sie mir alle Änderungen, die in den letzten 30 Tagen an der Aktivität 98765 vorgenommen wurden, und wer sie vorgenommen hat.“ |
 | **Erstellen eines A/B-Tests** | „Erstellen Sie einen A/B-Test namens „Homepage Hero Image Test“ mit zwei Erlebnissen: „Kontrolle“ und „Variante“, die auf die homepage-hero mbox abzielen.“ |
-| **Angebot erstellen** | „Erstellen Sie ein HTML-Angebot mit dem Namen „Sommerverkaufsbanner“ mit einem „20 % Rabatt auf alle Sommerartikel“-Werbebanner.“ |
-| **Zielgruppe erstellen** | „Erstellen Sie eine Zielgruppe namens „Mobile Besucher aus Kalifornien“, die auf mobile Benutzer in Kalifornien abzielt.“ |
-| **XT-Aktivität erstellen** | „Erstellen Sie eine Experience Targeting-Aktivität namens „Geo Personalization&quot;, die Besuchern aus verschiedenen Regionen unterschiedliche Hero-Banner anzeigt.“ |
-| **Aktivität planen** | „Aktualisieren Sie den Plan, damit die Aktivität 12345 am 1. Juni beginnt und am 30. Juni endet.“ |
-| **Aktivieren oder Aussetzen** | „12345 aktivieren“ oder „Homepage-Heldentest aussetzen“. |
-| **Traffic-Aufteilung aktualisieren** | „Ändern Sie die Traffic-Aufteilung für die Aktivität 12345 in 70 % Kontrolle und 30 % Variante A.“ |
-| **Variante hinzufügen** | „Neue Variante mit dem Namen „Feiertagsthema“ zu A/B-Aktivitäten 12345 Verwendung von 67890 hinzufügen“. |
+| **Angebot erstellen** | „Erstellen Sie ein HTML-Angebot mit dem Namen „Banner für den Sommerverkauf“ und dem Werbebanner „20 % Rabatt auf alle Sommerartikel“.“ |
+| **Zielgruppe erstellen** | „Erstellen Sie eine Audience mit dem Namen &#39;Mobile Visitors from California&#39;, die auf mobile Benutzende in Kalifornien abzielt.“ |
+| **XT-Aktivität erstellen** | „Erstellen Sie eine Experience Targeting-Aktivität namens „Geo Personalization&quot;, die verschiedene Hero-Banner für Besuchende aus verschiedenen Regionen anzeigt.“ |
+| **Aktivität planen** | „Aktualisieren Sie den Zeitplan für die Aktivität 12345, die am 1. Juni beginnen und am 30. Juni enden soll.“ |
+| **Aktivieren oder Pausieren** | „Activity 12345 aktivieren“ oder „Startseiten-Hero-Test pausieren“. |
+| **Traffic-Aufteilung aktualisieren** | „Ändern Sie die Traffic-Aufteilung für Aktivität 12345 auf 70 % Kontrolle und 30 % Variante A.“ |
+| **Variante hinzufügen** | „Fügen Sie eine neue Variante mit dem Namen „Feiertagsthema“ mithilfe von 67890 zu A/B-12345 hinzu.“ |
+
+<!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
 
 ## exemplarische Vorgehensweisen für Anwendungsfälle {#mcp-use-case-walkthroughs}
 
-Die folgenden exemplarischen Vorgehensweisen zeigen, wie Sie mit dem [!DNL Adobe Target] MCP-Server häufige Aufgaben mithilfe von Eingabeaufforderungen in natürlicher Sprache ausführen.
+In jeder exemplarischen Vorgehensweise wird eine allgemeine Aufgabe sowie das Tool angezeigt, mit dem der KI-Assistent diese abschließt.
 
-+++Erstellen von A/B-Tests
++++Erstellen eines A/B-Tests
 
 **Eingabeaufforderung:**
 „Erstellen Sie einen A/B-Test namens „Homepage Hero Image Test“ mit zwei Erlebnissen: „Control“ zeigt den aktuellen Helden und „Variant“ zeigt ein neues Hero-Bild mit Sommerthema. Targeting der Homepage-Mbox.“
 
-Der KI-Assistent verwendet das Tool `create_ab_activity`, um die Aktivität mit der von Ihnen beschriebenen Konfiguration zu erstellen. Das Tool gibt die neue Aktivitäts-ID und eine Bestätigung der erstellten Erlebnisse zurück.
+Der KI-Assistent verwendet das Tool `create_ab_activity`, um die Aktivität mit der beschriebenen Konfiguration zu erstellen. Das Tool gibt die ID der neuen Aktivität und eine Bestätigung der erstellten Erlebnisse zurück.
 
 +++
 
-+++Überprüfen der Aktivitätsleistung
++++Überprüfen der Leistung einer Aktivität
 
 **Eingabeaufforderung:**
 „Zeigen Sie mir die Leistungsmetriken für meine Aktivität „Checkout-Flussoptimierung“ in den letzten 30 Tagen.“
 
-Der KI-Assistent verwendet `get_ab_performance_report` oder `get_xt_performance_report` (je nach Aktivitätstyp), um Konversionsraten, Besucherzahlen und andere Metriken für das angegebene Zeitfenster abzurufen.
+Der KI-Assistent verwendet `get_ab_performance_report` oder `get_xt_performance_report`, je nach Aktivitätstyp, um die Konversionsraten, Besucherzahlen und andere Metriken für das angegebene Zeitfenster abzurufen.
 
 +++
 
@@ -96,7 +103,7 @@ Der KI-Assistent verwendet `get_ab_performance_report` oder `get_xt_performance_
 **Eingabeaufforderung:**
 „Erstellen Sie ein HTML-Angebot mit dem Namen „Banner für den Sommerverkauf“ und einem Werbebanner, das „20 % Rabatt auf alle Sommerartikel“ enthält.“
 
-Der KI-Assistent verwendet das Tool `create_target_offer`, um das Angebot mit dem von Ihnen angegebenen HTML-Inhalt zu erstellen, und gibt eine Bestätigung mit der neuen Angebots-ID zurück.
+Der KI-Assistent verwendet das Tool `create_target_offer`, um das Angebot mit dem angegebenen HTML-Inhalt zu erstellen, und gibt eine Bestätigung mit der ID des neuen Angebots zurück.
 
 +++
 
@@ -105,7 +112,7 @@ Der KI-Assistent verwendet das Tool `create_target_offer`, um das Angebot mit de
 **Eingabeaufforderung:**
 „Erstellen Sie eine Zielgruppe namens „Mobile Besucher aus Kalifornien“, die Benutzende auf Mobilgeräten mit Standort in Kalifornien anspricht.“
 
-Der KI-Assistent verwendet das Tool `create_target_audience` mit den entsprechenden Zielgruppenbestimmungsregeln, die aus Ihrer Beschreibung abgeleitet wurden.
+Der KI-Assistent verwendet das Tool `create_target_audience` mit aus der Beschreibung abgeleiteten Zielgruppenbestimmungsregeln.
 
 +++
 
@@ -114,16 +121,16 @@ Der KI-Assistent verwendet das Tool `create_target_audience` mit den entsprechen
 **Eingabeaufforderung:**
 „Generieren Sie Vorschau-URLs für 12345, damit ich jedes Erlebnis testen kann.“
 
-Der KI-Assistent verwendet das Tool `preview_activity`, um anklickbare URLs zu generieren, die das Audience-Targeting umgehen, sodass Sie jedes Erlebnis direkt in Ihrem Browser anzeigen können.
+Der KI-Assistent verwendet das Tool `preview_activity`, um anklickbare URLs zu generieren, die das Audience-Targeting umgehen, sodass jedes Erlebnis direkt im Browser angezeigt werden kann.
 
 +++
 
-+++Experience Targeting-Aktivität erstellen
++++Erstellen einer Erlebnis-Targeting-Aktivität
 
 **Eingabeaufforderung:**
 „Erstellen Sie eine Experience Targeting-Aktivität namens „Geo Personalization&quot;, die verschiedene Hero-Banner für Besuchende aus verschiedenen Regionen anzeigt.“
 
-Der KI-Assistent verwendet `create_xt_activity`, um die Aktivität mit einer zielgruppenbasierten Erlebniszuordnung entsprechend den von Ihnen beschriebenen Regionen zu erstellen.
+Der KI-Assistent verwendet `create_xt_activity`, um die Aktivität mit einer zielgruppenbasierten Erlebniszuordnung zu erstellen, die den beschriebenen Regionen folgt.
 
 +++
 

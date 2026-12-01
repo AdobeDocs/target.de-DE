@@ -1,7 +1,7 @@
 ---
 keywords: JSON-Angebot;JSON-Angebot erstellen
-description: Erfahren Sie, wie Sie JSON-Angebote zur Verwendung im [!UICONTROL formularbasierten Experience Composer] erstellen.
-title: Wie erstelle ich JSON-Angebote?
+description: Erfahren Sie, wie Sie JSON-Angebote in [!DNL Adobe Target] erstellen und wie Sie deren Inhalt auf einer Seite oder in einem Programm abrufen können.
+title: Erstellen von JSON-Angeboten
 feature: Experiences and Offers
 role: User, Developer
 level: Experienced
@@ -29,47 +29,62 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '506'
-ht-degree: 23%
+source-wordcount: '540'
+ht-degree: 3%
 ---
-# Erstellen von JSON-Angeboten
+# Erstellen von JSON-Angeboten {#create-json-offers}
 
-Erstellen Sie JSON-Angebote in der [!UICONTROL Angebotsbibliothek] in [!DNL Adobe Target] zur Verwendung im [!UICONTROL formularbasierten Experience Composer].
+>[!BEGINSHADEBOX]
 
-JSON-Angebote können in formularbasierten Aktivitäten verwendet werden, um Anwendungsfälle zu ermöglichen, in denen [!DNL Target] Entscheidungsfindung erforderlich ist, um ein Angebot im JSON-Format zur Verwendung in SPA-Frameworks oder Server-seitigen Integrationen zu senden.
+**Auf dieser Seite:** Erfahren Sie, wie Sie JSON-Angebote in [!DNL Adobe Target] erstellen und ihren Inhalt auf einer Seite oder in einem Programm abrufen können.
+
+>[!ENDSHADEBOX]
+
+JSON-Angebote werden in der [!UICONTROL Angebotsbibliothek] von [!DNL Adobe Target] zur Verwendung im [!UICONTROL formularbasierten Experience Composer] erstellt. In formularbasierten Aktivitäten unterstützen sie Anwendungsfälle, in denen [!DNL Target] decisioning ein Angebot im JSON-Format senden muss, um es in einem SPA-Framework oder in Server-seitigen Integrationen zu verwenden.
 
 ## JSON-Überlegungen
 
-Beachten Sie Folgendes, wenn Sie mit JSON-Angeboten arbeiten:
+Die folgenden Informationen gelten für JSON-Angebote:
 
 * JSON-Angebote sind derzeit nur für die Aktivitäten [!UICONTROL A/B-Test], [!UICONTROL Automated Personalization] (AP) und [!UICONTROL Erlebnis-Targeting] (XT) verfügbar.
 * JSON-Angebote können nur in [formularbasierten Aktivitäten](/help/main/c-experiences/form-experience-composer.md) verwendet werden.
-* JSON-Angebote können direkt abgerufen werden, wenn Sie die [Server-seitigen APIs und die mobilen Node.js-, Java-, .NET- und Python-SDKs](https://experienceleague.adobe.com/de/docs/target-dev/developer/server-side/server-side-overview){target=_blank} verwenden.
-* Im Browser können JSON-Angebote nur über at.js 1.2.3 (oder höher) und mit [getOffer()](https://experienceleague.adobe.com/de/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank} abgerufen werden, indem Aktionen mit der Aktion `setJson` gefiltert werden.
-* JSON-Angebote werden als native JSON-Objekte und nicht als Zeichenfolgen ausgeliefert. Nutzende dieser Objekte müssen diese also nicht mehr als Zeichenfolgen behandeln und in JSON-Objekte konvertieren.
-* JSON-Angebote werden im Gegensatz zu anderen Angeboten (z. B. HTML-Angeboten) nicht automatisch eingesetzt, da es sich bei JSON-Angeboten um nicht visuelle Angebote handelt. Entwickler müssen Code schreiben, um das Angebot explizit mit [getOffer()](https://experienceleague.adobe.com/de/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank} abzurufen.
+* JSON-Angebote können direkt mit den [Server-seitigen APIs und den mobilen Node.js-, Java-, .NET- und Python-SDKs](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview){target=_blank} abgerufen werden.
+* Im Browser können JSON-Angebote nur mit at.js 1.2.3 oder höher über [getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank} abgerufen werden, indem die Aktionen für die Aktion `setJson` gefiltert werden.
+* JSON-Angebote werden als native JSON-Objekte und nicht als Zeichenfolgen ausgeliefert. Verbraucher dieser Objekte müssen sie nicht mehr als Zeichenfolgen behandeln und in JSON-Objekte konvertieren.
+* Im Gegensatz zu anderen Angeboten, z. B. HTML-Angeboten, werden JSON-Angebote nicht automatisch angewendet, da sie nicht visuell sind. Entwickler müssen Code schreiben, der das Angebot explizit mit [getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank} abruft.
 
 ## Erstellen eines JSON-Angebots {#section_BB9C72D59DEA4EFB97A906AE7569AD7A}
 
+Ein JSON-Angebot enthält den JSON-Inhalt, den [!DNL Target] decisioning an ein SPA-Framework oder eine Server-seitige Integration sendet.
+
 1. Klicken Sie auf **[!UICONTROL Angebote]** > **[!UICONTROL Angebote codieren]**.
+
 1. Klicken Sie auf **[!UICONTROL Angebot erstellen]** > **[!UICONTROL JSON-Angebot]**.
-1. Geben Sie einen Angebotsnamen ein.
-1. (Bedingt) Wenn Sie über ein [[!DNL Target] Premium-Konto](/help/main/c-intro/intro.md#premium) verfügen, wählen Sie den gewünschten [Arbeitsbereich](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#workspace).
-1. (Bedingt) Wählen Sie die gewünschten Profilattribute aus.
-1. Schreiben Sie Ihren JSON-Code in das Feld **[!UICONTROL Code]** oder kopieren Sie ihn dorthin.
+
+   ![Dialogfeld „Umleitungsangebot ändern“ mit einem ausgewählten Umleitungsangebot und der Schaltfläche Hinzufügen](assets/json_offer.png)
+
+1. Geben Sie einen Namen für das Angebot ein.
+
+1. (Bedingt) Wählen Sie für ein [[!DNL Target Premium] Konto](/help/main/c-intro/intro.md#premium) den [Arbeitsbereich](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#workspace) aus.
+1. (Bedingt) Auswählen der Profilattribute.
+
+   Real-Time CDP-Profilattribute können für [!DNL Target] freigegeben werden, um sie in HTML- und JSON-Angeboten zu verwenden. Siehe [Freigeben von Real-Time CDP-Profilattributen für [!DNL Target]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#rtcdp-profile-attributes).
+
+1. Geben Sie den JSON-Code in das Feld **[!UICONTROL Code]** ein oder fügen Sie ihn ein.
+
+   ![Dialogfeld „JSON-Angebot erstellen“ mit den Feldern „Name“ und &quot;Workspace&quot;, der Liste der Profilattribute mit den Ordnern &quot;Adobe Experience Platform&quot; und &quot;Adobe Target&quot; und dem Feld „Code“](/help/main/c-experiences/c-manage-content/assets/json-example.png)
+
 1. Klicken Sie auf **[!UICONTROL Erstellen]**.
 
-## JSON-Beispiel {#section_A54F7BB2B55D4B7ABCD5002E0C72D8C9}
+Um nur JSON-Angebote in der Bibliothek [!UICONTROL Angebote] anzuzeigen, klicken Sie auf das Symbol **[!UICONTROL Filter anzeigen]** (![Symbol „Filter anzeigen“](/help/main/assets/icons/Filter.svg) ) und aktivieren Sie dann das Kontrollkästchen **[!UICONTROL JSON-Angebote]**.
 
-JSON-Angebote werden nur in Aktivitäten unterstützt, die mit dem [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) erstellt wurden. Die einzige Möglichkeit, JSON-Angebote zu verwenden, besteht derzeit in direkten API-/SDK-Aufrufen.
+## Struktur des Aktions-Arrays {#section_A54F7BB2B55D4B7ABCD5002E0C72D8C9}
 
-Siehe folgendes Beispiel:
+JSON-Angebote werden nur in Aktivitäten unterstützt, die mit dem [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) erstellt wurden. Derzeit können JSON-Angebote nur über direkte API- oder SDK-Aufrufe verwendet werden.
 
-![Dialogfeld „JSON-Angebot erstellen“](/help/main/c-experiences/c-manage-content/assets/json-example.png)
-
-Die Aktionen, die an den Erfolgs-Callback übergeben werden, sind eine Reihe von Objekten. Wenn Sie über ein einzelnes JSON-Angebot mit diesem Inhalt verfügen:
+Die an den Erfolgs-Callback übergebenen Aktionen sind ein Array von Objekten. Beispielsweise kann ein einzelnes JSON-Angebot den folgenden Inhalt haben:
 
 ```json
 { 
@@ -77,9 +92,9 @@ Die Aktionen, die an den Erfolgs-Callback übergeben werden, sind eine Reihe von
 }
 ```
 
-Das Aktionen-Array weist die folgende Struktur auf:
+Das Aktionen-Array hat dann die folgende Struktur:
 
-```json
+```javascript
 [ 
  { 
    action: "setJson", 
@@ -90,11 +105,11 @@ Das Aktionen-Array weist die folgende Struktur auf:
 ]
 ```
 
-Um das JSON-Angebot zu extrahieren, durchlaufen Sie die Aktionen und suchen Sie die Aktion mit der Aktion `setJson`. Durchlaufen Sie dann das Inhalts-Array.
+Um das JSON-Angebot zu extrahieren, iterieren Sie durch die Aktionen, suchen Sie die Aktion mit der Aktion `setJson` und iterieren Sie dann durch das Inhalts-Array.
 
-## Anwendungsfall {#section_85B07907B51A43239C8E3498EF58B1E5}
+## Beispiel: Zugriff auf ein Attribut {#section_85B07907B51A43239C8E3498EF58B1E5}
 
-Angenommen, das folgende JSON-Angebot wird an Ihre Webseite geliefert:
+In diesem Beispiel wird das folgende JSON-Angebot auf einer Web-Seite bereitgestellt:
 
 ```json
 { 
@@ -125,9 +140,9 @@ Angenommen, das folgende JSON-Angebot wird an Ihre Webseite geliefert:
   
 ```
 
-Der folgende Code zeigt Ihnen, wie Sie auf das Attribut „Begrüßung“ zugreifen können:
+Der folgende Code greift auf das Attribut `greeting` zu:
 
-```json
+```javascript
 adobe.target.getOffer({   
   "mbox": "name_of_mbox", 
   "params": {}, 
@@ -139,15 +154,5 @@ adobe.target.getOffer({
   } 
 });
 ```
-
-## JSON-Angebotsbeispiel mit Real-Time CDP-Profilattributen
-
-Real-Time CDP-Profilattribute können für [!DNL Target] freigegeben werden, um sie in HTML- und JSON-Angeboten zu verwenden.
-
-Weitere Informationen finden Sie unter [Freigeben von Real-Time CDP-Profilattributen für [!DNL Target]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#rtcdp-profile-attributes).
-
-## Filtern von Angeboten nach dem JSON-Angebotstyp {#section_52533555BCE6420C8A95EB4EB8907BDE}
-
-Sie können die [!UICONTROL Angebotsbibliothek] nach dem JSON-Angebotstyp filtern, indem Sie auf das **[!UICONTROL Symbol „Filter anzeigen“]** (![Symbol „Filter anzeigen“](/help/main/assets/icons/Filter.svg) ) klicken und dann das Kontrollkästchen **[!UICONTROL JSON-Angebote]** aktivieren.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-create-json-offer.md}}

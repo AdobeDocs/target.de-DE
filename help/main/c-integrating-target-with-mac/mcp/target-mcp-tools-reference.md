@@ -23,18 +23,24 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '3804'
+source-wordcount: '3829'
 ht-degree: 14%
 ---
 # Referenz zu [!DNL Adobe Target] MCP-Server-Tools {#target-mcp-tools-reference}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, welche Tools der [!DNL Adobe Target] MCP-Server bereitstellt, einschließlich der Parameter, des Rückgabewerts und einer Beispielaufforderung für jedes Tool.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >Der MCP-Server [!DNL Adobe Target] steht allen Kunden in **Public Beta** zur Verfügung. Es wird derzeit in **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** und **ChatGPT** unterstützt.
 
-Diese Seite ist eine vollständige Referenz für alle Tools, die vom MCP-Server [!DNL Adobe Target] verfügbar gemacht werden. Für jedes Tool finden Sie eine Beschreibung, Parameterdetails, einen Rückgabewert und eine Beispielaufforderung in natürlicher Sprache. Einrichtungsanweisungen und Anwendungsfälle finden Sie unter [Erste Schritte](target-mcp-get-started.md) und [Anwendungsfälle und exemplarische Vorgehensweisen](target-mcp-use-cases.md).
+In dieser Referenz werden alle Tools beschrieben, die vom MCP-Server [!DNL Adobe Target] verfügbar gemacht werden. Jedes Tool verfügt über eine Beschreibung, seine Parameter, seinen Rückgabewert und eine Beispiel-Eingabeaufforderung in natürlicher Sprache. Einrichtungsanweisungen und Anwendungsfälle finden Sie unter [Erste Schritte](target-mcp-get-started.md) und [Anwendungsfälle und exemplarische Vorgehensweisen](target-mcp-use-cases.md).
 
 >[!IMPORTANT]
 >
@@ -46,10 +52,10 @@ Diese Seite ist eine vollständige Referenz für alle Tools, die vom MCP-Server 
 
 ## Voraussetzungen {#tools-prerequisites}
 
-Ihre Rolle [!DNL Adobe Target] bestimmt, welche Tools Ihnen zur Verfügung stehen:
+Die Rolle [!DNL Adobe Target] des Benutzers bestimmt, welche Tools verfügbar sind:
 
 * **Beobachterrolle** oder höher: Zugriff auf alle schreibgeschützten Tools
-* **Editor**-Rolle oder höher: Zugriff auf Lese- und Schreib-Tools (Erstellen, Aktualisieren)
+* **Editor**-Rolle oder höher: Zugriff auf die Lese- und Schreib-Tools (Erstellen, Aktualisieren)
 * Rolle **Genehmiger**: Zugriff auf alle Tools, einschließlich Aktivierung und Deaktivierung
 
 Vollständige Setup-Anweisungen finden Sie unter [Erste Schritte](target-mcp-get-started.md).
@@ -183,7 +189,7 @@ Erstellt eine XT-Aktivität, die basierend auf Targeting-Regeln verschiedene Erl
 
 Aktualisieren vorhandener A/B-Tests, Erlebnis-Targeting- oder Automated Personalization-Aktivitäten
 
-Verwendet ein Lese-/Schreibmuster: ruft den aktuellen Status ab, führt Ihre Änderungen zusammen, validiert und sendet die Aktualisierung. Unterstützt A/B-Test-, Erlebnis-Targeting- und Automated Personalization-Aktivitäten; Aktivitäten für automatische Zuordnung, Multivarianz-Tests und Recommendations sind schreibgeschützt. Die strukturierten Parameter `goal`, `audience_ids` und `additional_metrics` werden nur für A/B-Tests und Erlebnis-Targeting unterstützt. Automated Personalization-Aktivitäten akzeptieren Aktualisierungen für die reine Feldzusammenführung.
+Verwendet ein Lese-/Schreibmuster: ruft den aktuellen Status ab, führt die angeforderten Änderungen zusammen, validiert und sendet die Aktualisierung. Unterstützt A/B-Test-, Erlebnis-Targeting- und Automated Personalization-Aktivitäten; Aktivitäten für automatische Zuordnung, Multivarianz-Tests und Recommendations sind schreibgeschützt. Die strukturierten Parameter `goal`, `audience_ids` und `additional_metrics` werden nur für A/B-Tests und Erlebnis-Targeting unterstützt. Automated Personalization-Aktivitäten akzeptieren Aktualisierungen für die reine Feldzusammenführung.
 
 | Parameter | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
@@ -365,7 +371,7 @@ Entfernt das Erlebnis, bereinigt verwaiste Optionen und gleicht den Traffic glei
 
 **Tool:** `list_target_offers`
 
-Auflisten aller Angebote in Ihrem [!DNL Target]-Mandanten.
+Listet alle Angebote im Mandanten [!DNL Target] auf.
 
 Ruft eine paginierte Liste von Inhaltsangeboten mit optionaler Filterung ab.
 
@@ -458,7 +464,7 @@ Vorhandenes Angebot aktualisieren.
 
 **Tool:** `list_target_audiences`
 
-Auflisten aller Zielgruppen in Ihrem [!DNL Target]-Mandanten.
+Listet alle Zielgruppen im Mandanten [!DNL Target] auf.
 
 | Parameter | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
@@ -514,7 +520,7 @@ Erstellen Sie eine neue Audience mit Zielgruppenbestimmungsregeln.
 
 **Tool:** `list_target_mboxes`
 
-Auflisten aller Mboxes in Ihrem [!DNL Target]-Mandanten.
+Listet alle Mboxes im Mandanten [!DNL Target] auf.
 
 | Parameter | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
@@ -565,7 +571,7 @@ Keine Parameter erforderlich.
 
 **Tool:** `list_target_properties`
 
-Auflisten aller Eigenschaften in Ihrem [!DNL Target]-Mandanten.
+Listet alle Eigenschaften im Mandanten [!DNL Target] auf.
 
 Eigenschaften organisieren Aktivitäten und steuern den Zugriff.
 
@@ -623,7 +629,7 @@ Unterstützt A/B-Tests, Erlebnis-Targeting, Automated Personalization, automatis
 
 Suchen Sie nach einer Aktivität anhand des Namens und rufen Sie ihren Leistungsbericht ab.
 
-Nützlich, wenn Sie den Namen der Aktivität, aber nicht ihre ID kennen.
+Nützlich, wenn der Aktivitätsname bekannt ist, jedoch nicht die Kennung.
 
 | Parameter | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
@@ -683,7 +689,7 @@ Erstellt anklickbare Vorschau-Links, die die Anzeige bestimmter Erlebnisse erzwi
 
 **Tool:** `list_target_response_tokens`
 
-Auflisten aller Antwort-Token in Ihrem [!DNL Target]-Mandanten.
+Listet alle Antwort-Token im Mandanten [!DNL Target] auf.
 
 Ruft alle konfigurierten Antwort-Token ab, sowohl integrierte als auch benutzerdefinierte.
 
@@ -925,7 +931,7 @@ Schreibgeschützte Tools zur Überprüfung des Produkt-/Inhaltskatalogs für Rec
 
 ## Verwandte Ressourcen {#tools-related}
 
-* [Arbeiten mit MCP-Clients](target-mcp.md)
+* [Überblick](target-mcp.md)
 * [[!DNL Adobe Target] Admin-API-Referenz](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}

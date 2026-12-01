@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '257'
+source-wordcount: '266'
 ht-degree: 0%
 ---
 # Hochladen oder Löschen von Bildangeboten {#upload-image-offers}
@@ -43,7 +43,7 @@ Beim Hochladen eines Bildes wird es der Bibliothek als Bildangebot hinzugefügt.
 1. Navigieren Sie zum hinzuzufügenden Bild, wählen Sie es aus und klicken Sie dann auf **[!UICONTROL Öffnen]**.
 1. Bearbeiten Sie bei Bedarf den Dateinamen des Bildes und klicken Sie dann auf **[!UICONTROL Hochladen]**.
 
-## Löschen von Bildangeboten oder -ordnern
+## Löschen von Bildangeboten oder -ordnern {#delete-image-offers}
 
 Beim Löschen wird ein Bildangebot oder ein Ordner aus der Bibliothek entfernt. So löschen Sie ein Bildangebot oder einen Ordner:
 
@@ -54,5 +54,7 @@ Beim Löschen wird ein Bildangebot oder ein Ordner aus der Bibliothek entfernt. 
    * Klicken Sie in der [!UICONTROL Listenansicht] auf die Miniaturansicht links in der Liste.
 
 1. Klicken Sie auf das Symbol **[!UICONTROL Löschen]** ( Symbol ![Löschen](/help/main/assets/icons/DeleteOutline.svg) ).
+
+Bevor Sie einen Ordner löschen, lesen Sie [Überlegungen beim Löschen von Elementen](/help/main/c-experiences/c-manage-content/assets-working.md#delete).
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

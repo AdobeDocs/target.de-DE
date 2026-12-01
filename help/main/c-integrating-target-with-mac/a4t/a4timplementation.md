@@ -1,7 +1,7 @@
 ---
 keywords: A4T;Adobe Analytics;Analytics-basierte Aktivität;Analytics Report Suite;Report Suite;Analytics Target-Integration;Report Suite konfigurieren;at.js;atjs;Adobe Experience Platform Web SDK;aep web sdk;platform web sdk
-description: Führen Sie die erforderlichen Schritte aus, um Analytics for [!DNL Target] (A4T) in Ihren Adobe-[!DNL Target] und Adobe Analytics-Lösungen zu implementieren.
-title: Wie implementiere ich Analytics für [!DNL Target] (A4T)?
+description: Erfahren Sie, wie Sie Analytics für [!DNL Target] (A4T) in Adobe [!DNL Target] und Adobe Analytics implementieren.
+title: Implementierung von Analytics für [!DNL Target]
 feature: Analytics for Target (A4T)
 role: Admin, Developer
 level: Intermediate, Experienced
@@ -29,196 +29,167 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
-source-wordcount: '1195'
-ht-degree: 17%
+source-wordcount: '1048'
+ht-degree: 4%
 ---
-# Implementierung von Analytics für [!DNL Target]
+# Implementierung von Analytics für [!DNL Target] {#a4t-implementation}
 
-Bei der Implementierung von [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe Target] (A4T) sind mehrere Schritte erforderlich. Der Prozess variiert je nachdem, ob Sie A4T mit [[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html?lang=de) oder mit at.js implementieren.
+>[!BEGINSHADEBOX]
 
-## ![Adobe Experience Platform Web SDK Badge](/help/main/assets/platform.png) Implementierungsschritte für eine Adobe Experience Platform Web SDK-Implementierung {#platform}
+**Auf dieser Seite:** Erfahren Sie, wie Sie [!DNL Analytics for Target] (A4T) mit dem [!DNL Adobe Experience Platform Web SDK] oder mit at.js implementieren.
 
-In den folgenden Abschnitten werden die Schritte beschrieben, die zum Bereitstellen dieser Integration auf Ihrer Site erforderlich sind, wenn Sie die Platform Web SDK verwenden möchten:
+>[!ENDSHADEBOX]
 
-### Schritt 1: Bereitstellung für [!DNL Analytics] und [!DNL Target] anfordern
+Die Implementierung von [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe Target] (A4T) erfordert mehrere Schritte. Die Schritte hängen davon ab, ob A4T mit [[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html?lang=de) oder mit at.js implementiert ist.
 
-Bevor Sie A4T implementieren, müssen Sie für [!DNL Analytics] und [!DNL Target] bereitgestellt werden. [Verwenden Sie dieses Formular, um die Bereitstellung anzufordern](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y).
+## ![Adobe Experience Platform Web SDK Badge](/help/main/assets/platform.png) Implementierungsschritte für Adobe Experience Platform Web SDK {#platform}
 
-### Schritt 2: Einrichten der Benutzerberechtigungen
+Mit den folgenden Schritten wird die Integration auf einer Site bereitgestellt, die die Platform Web SDK verwendet.
 
-Die Anforderungen an Benutzerkonten müssen erfüllt sein, bevor Sie eine Aktivität erstellen können, die auf [!DNL Analytics] in [!DNL Target] basiert. Siehe [Anforderungen an Benutzerberechtigungen](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md).
+1. Bereitstellung für [!DNL Analytics] und [!DNL Target] anfordern. Das Konto muss bereitgestellt werden, bevor A4T implementiert wird. [Verwenden Sie dieses Formular, um die Bereitstellung anzufordern](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}.
 
-### Schritt 3: Erstellen einer Edge-Konfiguration
+1. Einrichten der Benutzerberechtigungen. Die Anforderungen an das Benutzerkonto müssen erfüllt sein, damit eine Aktivität, die auf [!DNL Analytics] basiert, in [!DNL Target] erstellt werden kann. Siehe [Anforderungen an Benutzerberechtigungen](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md).
 
-Erstellen Sie eine Edge-Konfiguration mit [!DNL Adobe Experience Platform] mithilfe des Edge-Konfigurations-Tools. Konfigurieren Sie die [Datenströme erstellen und konfigurieren](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=de).
+1. Erstellen Sie mithilfe des Edge-Konfigurations-Tools eine Edge-Konfiguration in [!DNL Adobe Experience Platform]. Informationen zur Konfiguration finden Sie unter [Erstellen und Konfigurieren von Datenströmen](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=de).
 
-### Schritt 4: Installieren und Konfigurieren von Platform Web SDK
+1. [Installieren](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html) und [Konfigurieren](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html) von Platform Web SDK auf den Seiten der Site. Die SDK stellt [!DNL Target] Erlebnisse bereit und wendet [!DNL Analytics] für Tracking- und Analysezwecke an.
 
-Um mit der Bereitstellung von [!DNL Target] Erlebnissen zu beginnen und [!DNL Analytics] für Tracking- und Analysezwecke anzuwenden, [installieren](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=de) und [konfigurieren](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html?lang=de) die Platform Web SDK auf Ihren Website-Seiten.
+1. Aktivieren der Reporting-Optionen. Klicken Sie in der Benutzeroberfläche von [!DNL Target] auf **[!UICONTROL Administration]** > **[!UICONTROL Berichterstellung]** und wählen Sie dann entweder **[!UICONTROL Pro Aktivität auswählen]** oder **[!UICONTROL Adobe Analytics]**.
 
-### Schritt 5: Aktivieren der Optionen für die Verwendung von A4T
+   * **[!UICONTROL Auswahl pro Aktivität]** ermöglicht die Auswahl zwischen [!DNL Target] und [!DNL Analytics], wenn jede Aktivität erstellt wird.
+   * **[!UICONTROL Adobe Analytics]** legt [!DNL Analytics] als Berichtsquelle für alle erstellten Aktivitäten fest.
 
-Klicken Sie in der Benutzeroberfläche von [!DNL Target] auf **[!UICONTROL Administration]** > **[!UICONTROL Visual Experience Composer]** und wählen Sie dann entweder **[!UICONTROL Pro Aktivität auswählen]** oder **[!UICONTROL Adobe Analytics]**.
+## ![at.js-Badge](/help/main/assets/atjs.png) Implementierungsschritte für at.js {#section_73961BAD5BB4430A95E073DE5C026277}
 
-* **[!UICONTROL Auswahl pro Aktivität]** ermöglicht die Auswahl zwischen [!DNL Target] und [!DNL Analytics] bei der Erstellung jeder Aktivität.
-* **[!UICONTROL Adobe Analytics]** legt [!DNL Analytics] als Berichtsquelle für alle Aktivitäten fest, die Sie erstellen.
+Mit den folgenden Schritten wird die Integration für eine Site bereitgestellt, die at.js verwendet. Die erforderlichen Bibliotheksversionen sind unter [Implementierungsanforderungen](/help/main/c-integrating-target-with-mac/a4t/before-implement.md#section_A0D2EF18033D4C3997B08A6EBB34C17A) aufgeführt.
 
-## ![at.js-Badge](/help/main/assets/atjs.png) Implementierungsschritte für eine at.js-Implementierung{#section_73961BAD5BB4430A95E073DE5C026277}
+1. Bereitstellung für [!DNL Analytics] und [!DNL Target] anfordern. Nachdem [!DNL Analytics] als Berichtsquelle für [!DNL Target] implementiert wurde, muss das Konto bereitgestellt werden. [Verwenden Sie dieses Formular, um die Bereitstellung anzufordern](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}.
 
-In den folgenden Abschnitten werden die Schritte beschrieben, die zum Bereitstellen dieser Integration auf Ihrer Site erforderlich sind, wenn Sie at.js verwenden möchten:
+1. Einrichten der Benutzerberechtigungen. Die Anforderungen an das Benutzerkonto müssen erfüllt sein, bevor eine [!DNL Analytics]-basierte Aktivität in [!DNL Target] erstellt werden kann. Siehe [Anforderungen an Benutzerberechtigungen](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md).
 
-### Schritt 1: Anfordern der Bereitstellung für Analytics und Target
+1. Implementieren Sie den Besucher-ID-Service von Experience Cloud, der Benutzer über [!DNL Adobe Experience Cloud] Lösungen hinweg identifiziert. Implementieren oder migrieren Sie zur erforderlichen Version der Experience Cloud-Besucher-ID.
 
-Nachdem Sie [!DNL Analytics] als Berichtsquelle für [!DNL Target] implementiert haben, müssen Sie für [!DNL Analytics] und [!DNL Target] bereitgestellt werden. [Verwenden Sie dieses Formular, um die Bereitstellung anzufordern](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}.
+   Einrichtungsanweisungen finden Sie unter [Implementieren des Experience Cloud ID-Service für Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html) in der Dokumentation *Experience Cloud-Besucher-ID-Service*.
 
-### Schritt 2: Einrichten der Benutzerberechtigungen
+1. Aktualisieren von AppMeasurement für JavaScript oder s_code. Implementieren oder migrieren Sie zur erforderlichen Version von appMeasurement.js.
 
-Die Anforderungen an Benutzerkonten müssen erfüllt sein, bevor Sie eine [!DNL Analytics]-basierte Aktivität in [!DNL Target] erstellen können. Siehe [Anforderungen an Benutzerberechtigungen](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md).
+   Eine neue Implementierung finden Sie unter [Übersicht über die JavaScript-Implementierung](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html) im *Analytics-Implementierungshandbuch*. Eine Migration finden Sie unter [Migrieren nach AppMeasurement für JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html) im selben Handbuch.
 
-### Schritt 3: Implementieren des Experience Cloud-Besucher-ID-Service
+1. Herunterladen und Aktualisieren von at.js. Implementieren oder migrieren Sie mithilfe des Produktionskontos zur erforderlichen Version von at.js. Der Code muss nicht geändert werden.
 
-Mit dem Besucher-ID-Dienst können Sie Benutzer in [!DNL Adobe Experience Cloud] Lösungen identifizieren. Implementieren oder migrieren Sie zur erforderlichen Version der Experience Cloud-Besucher-ID. Weitere Informationen finden Sie in den „Implementierungsanforderungen“ unter [Vor der Implementierung](/help/main/c-integrating-target-with-mac/a4t/before-implement.md).
+1. Host „at.js“. Wenn at.js zuvor bereitgestellt wurde, ersetzen Sie die vorhandene Datei durch die aktualisierte Version. Andernfalls hosten Sie die Datei zusammen mit dem Besucher-ID-Dienst und den AppMeasurement for JavaScript-Dateien. Diese Dateien müssen auf einem Webserver gehostet werden, auf den alle Seiten der Website zugreifen können. Der Pfad zu diesen Dateien wird im nächsten Schritt benötigt.
 
-Siehe [Implementieren des Experience Cloud ID-Service für Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=de) in der Dokumentation *Besucher-ID-Service für Experience Cloud*.
+1. Referenzieren Sie at.js auf allen Sites-Seiten. Fügen Sie at.js unter VisitorAPI.js ein, indem Sie die folgende Codezeile im -Tag auf jeder Seite hinzufügen:
 
-### Schritt 4: Aktualisierung von AppMeasurement für JavaScript oder s_code
+   ```javascript
+   <script language="JavaScript" type="text/javascript"
+   src="http://INSERT-DOMAIN-AND-PATH-TO-CODE-HERE/at.js"></script>
+   ```
 
-Implementieren oder migrieren Sie zur erforderlichen Version von appMeasurement.js. Weitere Informationen finden Sie in den „Implementierungsanforderungen“ unter [Vor der Implementierung](/help/main/c-integrating-target-with-mac/a4t/before-implement.md).
+   VisitorAPI.js muss vor at.js geladen werden. Wenn eine vorhandene at.js-Datei aktualisiert wird, überprüfen Sie die Ladereihenfolge.
 
-Informationen zu neuen Implementierungen finden Sie unter [Übersicht über die JavaScript-Implementierung](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=de) im *Analytics-Implementierungshandbuch*.
+   Standardmäßig verknüpft die von der Seite übergebene SDID die [!DNL Target]- und [!DNL Analytics]-Anfragen automatisch im Backend. Wie und wann Analysedaten, die sich auf [!DNL Target] beziehen, zur Berichterstellung an [!DNL Analytics] gesendet werden, können ebenfalls gesteuert werden. Um die Standardzuordnung zu deaktivieren, verwenden Sie einen der folgenden Ansätze. Versionen von at.js unter 2.1 unterstützen sie nicht.
 
-Eine Migration finden Sie unter [Migrieren nach AppMeasurement für JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=de) im *Analytics-Implementierungshandbuch*.
+   +++ Payload für jede Anfrage senden (globale Einstellung)
 
-### Schritt 5: at.js herunterladen und aktualisieren
+   **analyticsLogging = client_side** über **window.targetGlobalSettings** festlegen.
 
-Implementieren Sie at.js mit Ihrem Produktionskonto oder migrieren Sie dazu. Es müssen keine Änderungen am Code vorgenommen werden.
+   Beispiel:
 
-Weitere Informationen finden Sie in den „Implementierungsanforderungen“ unter [Vor der Implementierung](/help/main/c-integrating-target-with-mac/a4t/before-implement.md).
+   ```javascript
+   window.targetGlobalSettings = {
+     analyticsLogging: "client_side"
+   };
+   ```
 
-### Schritt 6: Hosten von at.js
+   Diese Einrichtung hat globale Auswirkungen: Jeder Aufruf von at.js sendet **analyticsLogging: „client_side“** innerhalb der [!DNL Target] Anfragen, und für jede Anfrage wird eine Analytics-Payload zurückgegeben. Die zurückgegebene Payload weist das folgende Format auf:
 
-Wenn Sie zuvor at.js bereitgestellt haben, können Sie Ihre vorhandene Datei durch die aktualisierte Version ersetzen. Weitere Informationen finden Sie in den „Implementierungsanforderungen“ unter [Vor der Implementierung](/help/main/c-integrating-target-with-mac/a4t/before-implement.md).
-
-Alternativ kann diese Datei zusammen mit dem Besucher-ID-Service und AppMeasurement for JavaScript-Dateien gehostet werden. Diese Dateien müssen auf einem Webserver gehostet werden, der für alle Seiten Ihrer Site zugänglich ist. Für den nächsten Schritt benötigen Sie den Pfad zu den Dateien.
-
-### Schritt 7: Referenzieren von at.js auf allen Seiten der Site {#step7}
-
-Fügen Sie at.js unter VisitorAPI.js ein, indem Sie die folgende Codezeile im -Tag auf jeder Seite hinzufügen:
-
-Für at.js:
-
-```javascript
-<script language="JavaScript" type="text/javascript"
-src="http://INSERT-DOMAIN-AND-PATH-TO-CODE-HERE/at.js"></script>
-```
-
-Die Datei VisitorAPI.js muss vor der Datei „at.js“ geladen werden. Wenn Sie eine vorhandene at.js-Datei aktualisieren, stellen Sie sicher, dass Sie die Ladereihenfolge überprüfen.
-
-Die Standardeinstellung für die Integration von [!DNL Target] und [!DNL Analytics] besteht aus Sicht der Implementierung darin, die von der Seite übergebene SDID zu verwenden, um die [!DNL Target]- und [!DNL Analytics]-Anfrage automatisch im Backend zusammenzufügen.
-
-Sie können steuern, wie und wann Analysedaten zu [!DNL Target] zu Berichtszwecken an [!DNL Analytics] gesendet werden. Wenn Sie sich nicht für die Standardeinstellungen anmelden möchten, bei denen [!DNL Target] und [!DNL Analytics] die Analysedaten automatisch über die SDID zuordnen, legen Sie **analyticsLogging = Client_side** über **window.targetGlobalSettings** fest. Hinweis: Keine Version unter 2.1 unterstützt diesen Ansatz.
-
-Beispiel:
-
-```javascript
-window.targetGlobalSettings = {
-  analyticsLogging: "client_side"
-};
-```
-
-Diese Einrichtung hat globale Auswirkungen, d. h. jeder Aufruf von at.js hat **analyticsLogging: „client_side“** wird innerhalb der [!DNL Target] Anfragen gesendet und für jede Anfrage wird eine Analytics-Payload zurückgegeben. Wenn diese Option eingerichtet ist, sieht das Format der zurückgegebenen Payload wie folgt aus:
-
-```javascript
-"analytics": {
-   "payload": {
-      "pe": "tnt",
-      "tnta": "167169:0:0|0|100,167169:0:0|2|100,167169:0:0|1|100"
+   ```javascript
+   "analytics": {
+     "payload": {
+         "pe": "tnt",
+         "tnta": "167169:0:0|0|100,167169:0:0|2|100,167169:0:0|1|100"
+     }
    }
-}
-```
+   ```
 
-Die Payload kann dann über die [Dateneinfüge-API](https://helpx.adobe.com/de/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) an Analytics weitergeleitet werden. Bei automatischen Zuordnungs - und automatischen Targeting -Aktivitäten müssen Sie auch die Sitzungs-ID weiterleiten. Weitere Informationen finden Sie unter [Berichterstellung von Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=de){target=_blank} im Handbuch *Adobe Target SDKs*.
+   Die Payload kann dann über die [Dateneinfüge-API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) an [!DNL Analytics] weitergeleitet werden. Bei Aktivitäten der automatischen Zuordnung und des automatischen Targetings muss die Sitzungs-ID ebenfalls weitergeleitet werden. Weitere Informationen finden Sie unter [Berichterstellung von Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank} im Handbuch *Adobe Target SDKs*.
 
-Wenn eine globale Einstellung nicht gewünscht ist und ein eher bedarfsorientierter Ansatz vorzuziehen ist, verwenden Sie die Funktion at.js [getOffers()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffers-atjs-2.html?lang=de){target=_blank}, indem Sie **analyticsLogging: „client_side“** übergeben. Die Analytics-Payload wird nur für diesen Aufruf zurückgegeben und das Backend [!DNL Target] leitet die Payload nicht an [!DNL Analytics] weiter. Bei diesem Ansatz gibt jede at.js-[!DNL Target]-Anfrage standardmäßig die Payload zurück, jedoch nur, wenn gewünscht und angegeben.
+   +++
 
-Beispiel:
+   +++ Payload für einen einzigen Aufruf senden (on demand)
 
-```javascript
-adobe.target.getOffers({
-      request: {
-        experienceCloud: {
-          analytics: {
-            logging: "client_side"
-          }
-        },
-        prefetch: {
-          mboxes: [{
-            index: 0,
-            name: "a1-serverside-xt"
-          }]
-        }
-      }
-    })
-    .then(console.log)
-```
+   Wenn eine globale Einstellung nicht gewünscht ist und ein eher bedarfsorientierter Ansatz vorzuziehen ist, verwenden Sie die Funktion at.js [getOffers()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffers-atjs-2.html){target=_blank} und übergeben Sie **analyticsLogging: „client_side“**. Die Analytics-Payload wird nur für diesen Aufruf zurückgegeben und das Backend [!DNL Target] leitet die Payload nicht an [!DNL Analytics] weiter. Bei diesem Ansatz wird die Payload nur zurückgegeben, wenn sie angegeben wird, und nicht standardmäßig für jede at.js-[!DNL Target]-Anfrage.
 
-Dieser Aufruf ruft eine Antwort auf, aus der Sie die Analyse-Nutzlast extrahieren können.
+   Beispiel:
 
-Die Antwort sieht wie folgt aus:
+   ```javascript
+   adobe.target.getOffers({
+     request: {
+       experienceCloud: {
+         analytics: {
+           logging: "client_side"
+         }
+       },
+       prefetch: {
+         mboxes: [{
+           index: 0,
+           name: "a1-serverside-xt"
+         }]
+       }
+     }
+   })
+   .then(console.log)
+   ```
 
-```javascript
-{
-  "prefetch": {
-    "mboxes": [{
-      "index": 0,
-      "name": "a1-serverside-xt",
-      "options": [{
-        "content": "<img src=\"http://s7d2.scene7.com/is/image/TargetAdobeTargetMobile/L4242-xt-usa?tm=1490025518668&fit=constrain&hei=491&wid=980&fmt=png-alpha\"/>",
-        "type": "html",
-        "eventToken": "n/K05qdH0MxsiyH4gX05/2qipfsIHvVzTQxHolz2IpSCnQ9Y9OaLL2gsdrWQTvE54PwSz67rmXWmSnkXpSSS2Q==",
-        "responseTokens": {
-          "profile.memberlevel": "0",
-          "geo.city": "bucharest",
-          "activity.id": "167169",
-          "experience.name": "USA Experience",
-          "geo.country": "romania"
-        }
-      }],
-      "analytics": {
-        "payload": {
-          "pe": "tnt",
-          "tnta": "167169:0:0|0|100,167169:0:0|2|100,167169:0:0|1|100"
-        }
-      }
-    }]
-  }
-}
-```
+   Dieser Aufruf ruft eine Antwort auf, aus der die Analytics-Payload extrahiert werden kann. Die Antwort sieht wie folgt aus:
 
-Die Payload kann dann über die [Dateneinfüge-API](https://helpx.adobe.com/de/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) an [!DNL Analytics] weitergeleitet werden.
+   ```javascript
+   {
+     "prefetch": {
+       "mboxes": [{
+         "index": 0,
+         "name": "a1-serverside-xt",
+         "options": [{
+           "content": "<img src=\"http://s7d2.scene7.com/is/image/TargetAdobeTargetMobile/L4242-xt-usa?tm=1490025518668&fit=constrain&hei=491&wid=980&fmt=png-alpha\"/>",
+           "type": "html",
+           "eventToken": "n/K05qdH0MxsiyH4gX05/2qipfsIHvVzTQxHolz2IpSCnQ9Y9OaLL2gsdrWQTvE54PwSz67rmXWmSnkXpSSS2Q==",
+           "responseTokens": {
+             "profile.memberlevel": "0",
+             "geo.city": "bucharest",
+             "activity.id": "167169",
+             "experience.name": "USA Experience",
+             "geo.country": "romania"
+           }
+         }],
+         "analytics": {
+           "payload": {
+             "pe": "tnt",
+             "tnta": "167169:0:0|0|100,167169:0:0|2|100,167169:0:0|1|100"
+           }
+         }
+       }]
+     }
+   }
+   ```
 
-### Schritt 8: Validieren der Implementierung {#step8}
+   Die Payload kann dann über die [Dateneinfüge-API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) an [!DNL Analytics] weitergeleitet werden.
 
-Laden Sie Ihre Seiten, nachdem Sie die JavaScript-Bibliotheken aktualisiert haben, um zu bestätigen, dass die `mboxMCSDID` Parameterwerte in [!DNL Target]-Aufrufen mit dem `sdid`-Parameterwert im [!DNL Analytics]-Seitenansichtsaufruf übereinstimmen.
+   +++
 
-Es ist besonders wichtig zu bestätigen, dass diese Werte in Single Page Applications (SPAs) übereinstimmen, in denen die Reihenfolge der Aufrufe nicht immer vorhersehbar ist.
+1. Validieren Sie die Implementierung. Nachdem die JavaScript-Bibliotheken aktualisiert wurden, laden Sie die Seiten, um zu bestätigen, dass die `mboxMCSDID` Parameterwerte in [!DNL Target]-Aufrufen mit dem `sdid`-Parameterwert im [!DNL Analytics]-Seitenansichtsaufruf übereinstimmen. Die Bestätigung der Übereinstimmung ist insbesondere bei Single Page Applications (SPAs) wichtig, bei denen die Reihenfolge der Aufrufe nicht immer vorhersehbar ist.
 
->[!NOTE]
->
->Die Übereinstimmung dieser Werte ist erforderlich, damit A4T ordnungsgemäß funktioniert.
+   >[!NOTE]
+   >
+   >Die Übereinstimmung dieser Werte ist erforderlich, damit A4T ordnungsgemäß funktioniert.
 
-### Schritt 9: (Optional) Entfernen des vorherigen Integrationscodes
+1. (Optional) Entfernen Sie den vorherigen Integrations-Code. Adobe empfiehlt, die vorherige Integration zu entfernen, um die Implementierung zu vereinfachen und die Notwendigkeit zu beseitigen, Diskrepanzen zwischen den Systemen zu beseitigen. Jeder Code, der für eine frühere SC/T-Integration bereitgestellt wurde, kann entfernt werden, einschließlich `mboxLoadSCPlugin`.
 
-Adobe empfiehlt, die vorherige Integration zu entfernen, um Ihre Implementierung zu vereinfachen und die Notwendigkeit zu beseitigen, Diskrepanzen zwischen den Systemen zu beseitigen. Sie können jeden Code entfernen, den Sie für eine frühere Integration von SC in T&amp;T bereitgestellt haben, einschließlich `mboxLoadSCPlugin`.
+1. Aktivieren der Reporting-Optionen. Klicken Sie in der Benutzeroberfläche von [!DNL Target] auf **[!UICONTROL Administration]** > **[!UICONTROL Berichterstellung]** und wählen Sie dann entweder **[!UICONTROL Pro Aktivität auswählen]** oder **[!UICONTROL Adobe Analytics]**.
 
-### Schritt 10: Aktivieren der Optionen für die Verwendung von Analytics als Berichtsquelle für Target
-
-Klicken Sie in [!DNL Target] auf **[!UICONTROL Administration > Berichterstellung]** und wählen Sie entweder **[!UICONTROL Pro Aktivität auswählen]** oder **[!UICONTROL Adobe Analytics]**, um die Optionen zu aktivieren.
-
-* **[!UICONTROL Auswahl pro Aktivität]** ermöglicht die Auswahl zwischen [!DNL Target] und [!DNL Analytics] bei der Erstellung jeder Aktivität.
-* **[!UICONTROL Adobe Analytics]** legt [!DNL Analytics] als Berichtsquelle für alle Aktivitäten fest, die Sie erstellen.
-
+   * **[!UICONTROL Auswahl pro Aktivität]** ermöglicht die Auswahl zwischen [!DNL Target] und [!DNL Analytics], wenn jede Aktivität erstellt wird.
+   * **[!UICONTROL Adobe Analytics]** legt [!DNL Analytics] als Berichtsquelle für alle erstellten Aktivitäten fest.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4timplementation.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: Inhaltsbibliothek;Assets;kommentieren;kopieren;Asset löschen;Asset herunterladen;Inhalt bearbeiten;Karte freigeben;Inhaltseigenschaften anzeigen
-description: Code- und Bildangebote in der Bibliothek [!UICONTROL Angebote] organisieren und optimieren.
-title: Erkunden des Content-Managements in der Bibliothek [!UICONTROL Angebote]
+description: Erfahren Sie, welche Aufgaben für Code-Angebote, Bildangebote und Ordner in der [!UICONTROL Angebotsbibliothek] von [!DNL Adobe Target] verfügbar sind.
+title: Arbeiten mit Inhalten in der Bibliothek
 feature: Experiences and Offers
 role: User
 level: Intermediate
@@ -21,64 +21,72 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '794'
-ht-degree: 11%
+source-wordcount: '756'
+ht-degree: 3%
 ---
-# Arbeiten mit Inhalten in der [!UICONTROL Asset]-Bibliothek
 
-Entdecken Sie die Aufgaben, die Sie mit Assets in der [!UICONTROL Adobe Target] [!UICONTROL Inhaltsbibliothek] durchführen können. Zu den Aufgaben gehören das Kommentieren, Kopieren, Löschen, Herunterladen, Bearbeiten, Freigeben und Anzeigen von Eigenschaften.
+# Arbeiten mit Inhalten in der Bibliothek {#work-with-offers}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, welche Aufgaben für Code-Angebote, Bildangebote und Ordner in der [!UICONTROL Angebotsbibliothek] von [!DNL Adobe Target] verfügbar sind.
+
+>[!ENDSHADEBOX]
+
+Code-Angebote, Bildangebote und ihre Ordner werden in der [!UICONTROL Angebotsbibliothek] von [!DNL Adobe Target] verwaltet. Zu den verfügbaren Aufgaben gehören das Kommentieren, Kopieren, Löschen, Herunterladen, Bearbeiten, Freigeben und Anzeigen von Eigenschaften.
 
 ## Zugriff auf die Angebotsbibliothek
 
+Die Bibliothek bietet Zugriff auf alle Code-Angebote und Bildangebote, sodass sie organisiert und gepflegt werden können.
+
 1. Klicken Sie auf **[!UICONTROL Angebote]** > **[!UICONTROL Code-Angebote]** oder **[!UICONTROL Bildangebote]**.
 
-   Weitere Informationen zum Durchsuchen der [!UICONTROL Angebotsbibliothek] und zum Erstellen von [!UICONTROL Smart-Sammlungen] finden Sie unter [Inhalt filtern und suchen](/help/main/c-experiences/c-manage-content/filter-and-search-content.md#concept_3B59B8F025BF4CEA82ECC5199D365276).
+   Informationen zum Durchsuchen der Bibliothek [!UICONTROL Angebote] finden Sie unter [Inhalt durchsuchen und filtern](/help/main/c-experiences/c-manage-content/filter-and-search-content.md).
 
-1. (Bedingt) Um für Bildangebote zwischen der [!UICONTROL Kartenansicht] und der [!UICONTROL Listenansicht] zu wechseln, klicken Sie auf das [!UICONTROL Kartenansicht]-Symbol ( ![Kartenansichtssymbol](/help/main/assets/icons/ViewCard.svg) ) oder das [!UICONTROL Listenansicht]-Symbol ( ![Listenansichtssymbol](/help/main/assets/icons/ViewList.svg) ) in der oberen rechten Ecke der [!UICONTROL Asset]-Bibliothek.
+1. (Bedingt) Um bei Bildangeboten zwischen der [!UICONTROL Kartenansicht] und der [!UICONTROL Listenansicht] umzuschalten, klicken Sie auf das [!UICONTROL Kartenansicht]-Symbol ( ![Kartenansichtssymbol](/help/main/assets/icons/ViewCard.svg) ) oder das [!UICONTROL Listenansicht]-Symbol ( ![Listenansichtssymbol](/help/main/assets/icons/ViewList.svg) ) in der oberen rechten Ecke der Bibliothek.
 
-1. Führen Sie die gewünschte Aktion aus, wie in den folgenden Abschnitten beschrieben:
+Die verfügbaren Aktionen werden in den [Optionen für Code-Angebote](#code-offers-options) und den [Optionen für Bild-Angebote](#image-offers-options) beschrieben.
 
-## [!UICONTROL Angebote codieren] Optionen
+## [!UICONTROL Angebote codieren] Optionen {#code-offers-options}
 
-Wenn Sie die Seite [!UICONTROL Code-Angebote] anzeigen, können Sie die folgenden Aktionen für ein Element ausführen, indem Sie auf das Symbol [!UICONTROL Quick Info] ( Symbol ![Quick Info](/help/main/assets/icons/InfoOutline.svg) ) oder das Symbol [!UICONTROL Weitere Aktionen] ( Symbol ![Weitere Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) neben einem Angebot oder Ordner klicken und dann das entsprechende Symbol auswählen.
+Auf der Seite **[!UICONTROL Angebote codieren]** sind die Aktionen für ein Angebot oder einen Ordner über das Symbol **[!UICONTROL Quick Info]** ( ![Quick Info-Symbol](/help/main/assets/icons/InfoOutline.svg) ) oder das Symbol **[!UICONTROL Weitere Aktionen]** ( ![More Actions-Symbol](/help/main/assets/icons/MoreSmallList.svg) ) neben dem Element verfügbar.
 
-* **Informationen**: Klicken Sie auf das Symbol **[!UICONTROL Quick Info]** ( ![Quick Info-Symbol](/help/main/assets/icons/InfoOutline.svg) ), um die Informationen des Angebots anzuzeigen, einschließlich [!UICONTROL Angebots-ID], [!UICONTROL Typ], [!UICONTROL Zuletzt geändert] (Datum, Uhrzeit und Name des Modifikators). Klicken Sie auf [!UICONTROL Vollständige Details anzeigen], um zusätzliche Informationen anzuzeigen, einschließlich der Angebotsattribute und der Aktivitätsnutzung (Aktivitätsname, Status, Arbeitsbereich sowie Datum und Uhrzeit der Änderung).
-* **[!UICONTROL Bearbeiten]**: Klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** (![Symbol für weitere Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) > **[!UICONTROL Bearbeiten]**, um den Ordner oder das Angebot zu bearbeiten.
-* **[!UICONTROL Kopieren]**: Klicken Sie auf das Symbol **[!UICONTROL Mehr Aktionen]** ( Symbol ![Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) > **[!UICONTROL Kopieren]**, um das Angebot zu kopieren. Durch Kopieren und anschließende Bearbeitung des Angebots können Sie ganz einfach ein ähnliches neues Angebot erstellen.
-* **[!UICONTROL Löschen]**: Klicken Sie auf das Symbol **[!UICONTROL Mehr Aktionen]** ( Symbol ![Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) > **[!UICONTROL Löschen]**, um das Angebot oder den Ordner zu löschen.
+* **Informationen**: Das Symbol **[!UICONTROL Quick Info]** zeigt die Informationen des Angebots an, und sein Link **[!UICONTROL Vollständige Details anzeigen]** zeigt die Angebotsattribute und die Aktivitätsnutzung an. Siehe [Schnellinfo](/help/main/c-experiences/c-manage-content/manage-content.md#section_6B059DD121434E6292CAB393507D010E).
+* **[!UICONTROL Bearbeiten]**: Klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** > **[!UICONTROL Bearbeiten]**, um den Ordner oder das Angebot zu bearbeiten.
+* **[!UICONTROL Kopieren]**: Klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** > **[!UICONTROL Kopieren]**, um das Angebot zu kopieren. Eine Kopie, die dann bearbeitet wird, wird zu einem ähnlichen neuen Angebot.
+* **[!UICONTROL Löschen]**: Klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** > **[!UICONTROL Löschen]**, um das Angebot oder den Ordner zu löschen. Siehe [Überlegungen beim Löschen von Elementen](#delete).
+* **[!UICONTROL Verschieben]**: Klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** > **[!UICONTROL Verschieben]**, navigieren Sie zum Ziel des Angebots oder Ordners und klicken Sie dann auf **[!UICONTROL Verschieben]**. Wenn Sie beispielsweise einen oder mehrere Ordner in einen anderen Ordner verschieben, werden Unterordner erstellt.
 
-  Weitere Informationen finden Sie unter [Überlegungen beim Löschen von Elementen](#delete).
+## [!UICONTROL Bildangebote] Optionen {#image-offers-options}
 
-* **[!UICONTROL Verschieben]**: Klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** (![Symbol für weitere Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) > **[!UICONTROL Verschieben]**, navigieren Sie zu der Position, an die Sie das Angebot oder den Ordner verschieben möchten, und klicken Sie dann auf **[!UICONTROL Verschieben]**. Sie können beispielsweise einen oder mehrere Ordner in einen anderen Ordner verschieben, um Unterordner zu erstellen.
+Auf der Seite **[!UICONTROL Bildangebote]** wird ein Angebot oder ein Ordner durch Klicken auf die entsprechende Miniaturansicht auf der linken Seite der Spalte **[!UICONTROL Titel]** ausgewählt. Die Aktion wird dann für dieses Element ausgewählt.
 
-## [!UICONTROL Bildangebote] Optionen
+* **Ordner**: Folgende Aktionen gelten für einen oder mehrere ausgewählte Ordner:
 
-Wenn Sie die Seite [!UICONTROL Bildangebote] anzeigen, können Sie die folgenden Aktionen für ein Element ausführen, indem Sie ein Angebot oder einen Ordner auswählen, auf dessen Miniaturansicht auf der linken Seite der Spalte [!UICONTROL Titel] klicken und dann die entsprechende Aktion auswählen.
+  * **[!UICONTROL Herunterladen]**: Lädt den Ordner und seinen Inhalt herunter.
+  * **[!UICONTROL Kopieren]**: Kopiert den Ordner und seinen Inhalt.
+  * **[!UICONTROL Verschieben]**: Klicken Sie auf das Symbol **[!UICONTROL Verschieben]**, behalten Sie den Namen des Ordners bei oder benennen Sie ihn um, klicken Sie auf **[!UICONTROL Ziel auswählen]**, um das Ziel des Ordners auszuwählen, und klicken Sie dann auf **[!UICONTROL Verschieben]**.
+  * **[!UICONTROL Löschen]**: Löscht den Ordner. Siehe [Überlegungen beim Löschen von Elementen](#delete).
 
-* **Ordner**: Wählen Sie einen oder mehrere Ordner aus, für die Sie die folgenden Aktionen ausführen möchten:
+* **Angebote**: Folgende Aktionen gelten für ein oder mehrere ausgewählte Bildangebote:
 
-  * Download: Laden Sie den Ordner und seinen Inhalt herunter.
-  * Kopieren: Kopieren Sie den Ordner und seinen Inhalt.
-  * Verschieben: Klicken Sie auf das Symbol **[!UICONTROL Verschieben]**. Behalten Sie den Namen für den Ordner bei oder benennen Sie ihn um. Klicken Sie auf **[!UICONTROL Ziel auswählen]**, um den Speicherort auszuwählen, an den Sie den Ordner verschieben möchten, und klicken Sie dann auf **[!UICONTROL Verschieben]**.
-  * Löschen (Siehe [Überlegungen beim Löschen von Elementen &#x200B;](#delete).)
-
-* **Angebote**: Wählen Sie ein oder mehrere Bildangebote aus, für die die folgenden Aktionen ausgeführt werden sollen:
-
-  * [!UICONTROL Freigeben]: Geben Sie das Bildangebot für Personen oder Gruppen in Ihrer Organisation frei.
-  * [!UICONTROL Herunterladen]: Laden Sie das Bildangebot für den Ordner und seinen Inhalt herunter.
-  * [!UICONTROL Eigenschaften anzeigen]: Die Eigenschaften des Elements anzeigen. Klicken Sie unbedingt auf die Registerkarte [!UICONTROL Allgemein] und auf die Registerkarte [!UICONTROL Erweitert], um alle verfügbaren Informationen anzuzeigen. Sie können die Eigenschaften bearbeiten und weitere Informationen hinzufügen. Sie können Metadateninformationen, Veröffentlichungsstatus und Lizenzdaten hinzufügen.
-  * [!UICONTROL Bearbeiten]: Bearbeiten Sie den Ordner oder das Angebot.
-  * [!UICONTROL Anmerken]: Fügen Sie dem Asset eine Anmerkung hinzu. Klicken Sie auf das Asset, wählen Sie den Bereich aus, in dem Sie die Anmerkung hinzufügen möchten, und geben Sie dann Ihren Text ein.
-  * [!UICONTROL Kopieren]: Kopieren Sie das Angebot. Durch Kopieren und anschließende Bearbeitung des Angebots können Sie ganz einfach ein ähnliches neues Angebot erstellen.
-  * [!UICONTROL Verschieben]: Klicken Sie auf das Symbol [!UICONTROL Verschieben], navigieren Sie zu der Position, an die Sie das Angebot oder den Ordner verschieben möchten, und klicken Sie dann auf **[!UICONTROL Verschieben]**. Sie können beispielsweise einen oder mehrere Ordner in einen anderen Ordner verschieben, um Unterordner zu erstellen.
-  * [!UICONTROL Löschen]: Löschen Sie das Angebot. Weitere Informationen finden Sie unter [Überlegungen beim Löschen von Elementen &#x200B;](#delete) unten.
+  * **[!UICONTROL Freigeben]**: Gibt das Bildangebot für Personen oder Gruppen in der Organisation frei.
+  * **[!UICONTROL Herunterladen]**: Lädt das Bildangebot oder den Ordner und seinen Inhalt herunter.
+  * **[!UICONTROL Eigenschaften anzeigen]**: Zeigt die Eigenschaften des Elements an. Die Registerkarte **[!UICONTROL Standard]** und die Registerkarte **[!UICONTROL Erweitert]** zeigen alle verfügbaren Informationen an. Sie können die Eigenschaften bearbeiten und mit Metadaten, Veröffentlichungsstatus und Lizenzdaten vervollständigen.
+  * **[!UICONTROL Bearbeiten]**: Bearbeitet den Ordner oder das Angebot.
+  * **[!UICONTROL Anmerken]**: Fügt dem Asset eine Anmerkung hinzu. Klicken Sie auf das Asset, wählen Sie den Bereich für die Anmerkung aus und geben Sie dann die Anmerkung ein.
+  * **[!UICONTROL Kopieren]**: Kopiert das Angebot. Eine Kopie, die dann bearbeitet wird, wird zu einem ähnlichen neuen Angebot.
+  * **[!UICONTROL Verschieben]**: Klicken Sie auf das Symbol **[!UICONTROL Verschieben]**, navigieren Sie zum Ziel des Angebots oder Ordners und klicken Sie dann auf **[!UICONTROL Verschieben]**. Wenn Sie beispielsweise einen oder mehrere Ordner in einen anderen Ordner verschieben, werden Unterordner erstellt.
+  * **[!UICONTROL Löschen]**: Löscht das Angebot. Siehe [Überlegungen beim Löschen von Elementen](#delete).
 
 ## Überlegungen beim Löschen von Elementen {#delete}
 
-* Sie können einen ganzen Ordner löschen, der eine beliebige Anzahl von Assets und Unterordnern enthält. Diese Funktion ist in der Benutzeroberfläche von [!DNL Target] sowie in der Benutzeroberfläche von [!DNL Adobe Experience Cloud Assets] verfügbar.
-* Wenn Sie einen Ordner mit einer großen Anzahl von Bildern löschen, kann es mehrere Minuten dauern, bis der im Hintergrund ablaufende Vorgang aktualisiert wird, um den endgültigen Status anzuzeigen. Die erforderliche Zeit hängt von der Anzahl der Bilder ab, nicht von der Bildgröße. Der Richtwert beträgt 10 Minuten für 2.000 Bilder. Sie können mit anderen Arbeiten fortfahren und den endgültigen Status später überprüfen, um den Löschvorgang zu überprüfen.
-* Nicht leere Ordner in der [!UICONTROL Bildangebotsbibliothek] können gelöscht werden. Wenn auf keines der Bilder im Ordner in irgendeiner Aktivität verwiesen wird, werden der gesamte Ordner und dessen Inhalte gelöscht. Wenn in einer Aktivität auf einige Bilder innerhalb des Ordners verwiesen wird, werden alle nicht referenzierten Bilder gelöscht. Referenzierte Bilder und Ordner, die diese Bilder enthalten, werden beibehalten.
+Die folgenden Punkte gelten für das Löschen von Angeboten und Ordnern. Anweisungen hierzu finden Sie unter [Löschen von Bildangeboten oder Ordnern](/help/main/c-experiences/c-manage-content/assets-upload.md#delete-image-offers).
+
+* Ein ganzer Ordner kann gelöscht werden, wobei sich eine beliebige Anzahl von Assets und Unterordnern darin befindet. Diese Funktion ist in der Benutzeroberfläche von [!DNL Target] und in der Benutzeroberfläche von [!DNL Adobe Experience Cloud Assets] verfügbar.
+* Wenn ein Ordner mit einer großen Anzahl von Bildern gelöscht wird, kann es mehrere Minuten dauern, bis der Hintergrundprozess aktualisiert wird und den endgültigen Status anzeigt. Die Zeit hängt von der Anzahl der Bilder ab, nicht von ihrer Größe: Eine gute Schätzung ist zehn Minuten für 2.000 Bilder. Andere Arbeiten können in der Zwischenzeit fortgesetzt werden. Der endgültige Status kann später überprüft werden, um die Löschung zu überprüfen.
+* Nicht leere Ordner in der Bibliothek [!UICONTROL Bildangebote] können gelöscht werden. Wenn in einer Aktivität nicht auf ein Bild im Ordner verwiesen wird, werden der gesamte Ordner und sein Inhalt gelöscht. Wenn in einer Aktivität auf einige Bilder im Ordner verwiesen wird, werden alle nicht referenzierten Bilder gelöscht und die referenzierten Bilder und die Ordner, die sie enthalten, bleiben erhalten.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

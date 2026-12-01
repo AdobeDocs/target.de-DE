@@ -1,7 +1,7 @@
 ---
 keywords: FAQ; häufig gestellte Fragen; Analytics für Target; a4t; Bereitstellung; Bereitstellen; Adobe Experience Cloud
-description: Hier finden Sie Antworten auf häufig gestellte Fragen zur Bereitstellung von Analytics für [!DNL Target] (A4T), mit der Sie Analytics-Berichte für [!DNL Target]-Aktivitäten verwenden können.
-title: Wo finde ich Informationen über die Erstbereitstellung von A4T?
+description: Hier finden Sie Antworten auf Fragen, die häufig zur Bereitstellung von Analytics für [!DNL Target] (A4T) gestellt werden, wodurch das Analytics-Reporting für [!DNL Target]-Aktivitäten aktiviert wird.
+title: Erste Bereitstellung – Häufig gestellte Fragen zu A4T
 feature: Analytics for Target (A4T)
 role: Admin, Developer
 level: Intermediate
@@ -22,66 +22,55 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '479'
-ht-degree: 57%
+source-wordcount: '410'
+ht-degree: 9%
 ---
-# Erste Bereitstellung – Häufig gestellte Fragen zu A4T
+# Erste Bereitstellung – Häufig gestellte Fragen zu A4T {#a4t-faq-initial-provisioning}
 
-Dieses Thema enthält Antworten auf Fragen, die häufig zur Bereitstellung von [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe Target] (A4T) gestellt werden.
+>[!BEGINSHADEBOX]
 
-## Wie kann ich eine mehrseitige A4T-Aktivität einrichten?
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine mehrseitige A4T-Aktivität einrichten, überprüfen, ob A4T aktiviert ist, und wie Sie Bereitstellungsprobleme beheben.
 
-+++Antwort
-So implementieren Sie einen einfachen mehrseitigen A4T-Anwendungsfall:
+>[!ENDSHADEBOX]
 
-* Implementieren Sie die JavaScript-Bibliotheken für Target und Analytics auf der Landingpage der Aktivität . Bei der Implementierung beider Lösungen werden die Target-Daten mit den Analytics-Daten für jeden Besucher zusammengeführt. Diese Daten bleiben in Analytics, bis sie ablaufen. Der standardmäßige Ablaufzeitraum beträgt 90 Tage.
+Auf dieser Seite werden häufig gestellte Fragen zur Bereitstellung von [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe Target] (A4T) beantwortet.
 
-* Für die verbleibenden Seiten der Website, auf denen nur die Analytics-Metriken verfolgt werden sollen, implementieren Sie Analytics. Es ist nicht erforderlich, Target auf diesen Seiten zu implementieren. Die Analytics-Metriken, die auf diesen Seiten erfasst werden, werden automatisch mit der Target-Aktivität zusammengeführt, für die sich der Benutzer ursprünglich qualifiziert hat, basierend auf den Target-Informationen über diesen Benutzer aus dem vorherigen Punkt.
++++ Einrichten einer mehrseitigen A4T-Aktivität
+
+Ein grundlegender mehrseitiger A4T-Anwendungsfall wird wie folgt implementiert:
+
+* Implementieren Sie die JavaScript-Bibliotheken für [!DNL Target] und [!DNL Analytics] in der Aktivitäts-Landingpage oder -URL. Durch die Implementierung beider Lösungen werden die Daten von [!DNL Target] mit den Daten von [!DNL Analytics] für jeden Besucher zusammengefügt. Diese Daten verbleiben in [!DNL Analytics], bis sie ablaufen, wobei die Standardgültigkeit auf 90 Tage festgelegt ist.
+
+* Implementieren Sie für die übrigen Seiten der Site, auf denen nur die [!DNL Analytics] Metriken verfolgt werden sollen, [!DNL Analytics]. Es ist nicht erforderlich, [!DNL Target] auf diesen Seiten zu implementieren. Die auf diesen Seiten erfassten [!DNL Analytics] Metriken werden automatisch mit der Aktivität [!DNL Target] verknüpft, für die sich der Besucher ursprünglich qualifiziert hat, basierend auf den [!DNL Target] Informationen, die von der Landingpage an diesen Besucher angehängt wurden.
 
 +++
 
-## Wie kann ich feststellen, ob A4T in meinem [!DNL Target]-Konto aktiviert ist? {#section_4437D284448F4313BF953D4B6EDBACA6}
++++ Überprüfen, ob A4T für ein Target-Konto aktiviert ist {#section_4437D284448F4313BF953D4B6EDBACA6}
 
-+++Antwort
-Zur Auswahl einer Report Suite bei der Definition einer Analytics-Aktivität brauchen Sie sowohl ein Analytics-Benutzerkonto als auch ein Target-Benutzerkonto. Ihre Benutzerkonten müssen wie in der Dokumentation beschrieben konfiguriert werden. Siehe [Anforderungen an Benutzerberechtigungen](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md#concept_4BC06CAB00BF46FF9362AFE98656B083).
+Bevor bei der Definition einer [!DNL Analytics]-Aktivität eine Report Suite ausgewählt werden kann, sind sowohl ein [!DNL Analytics]-Benutzerkonto als auch ein [!DNL Target]-Benutzerkonto erforderlich. Die Benutzerkonten müssen wie in [Berechtigungen für A4T](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md#a4t-permissions) beschrieben konfiguriert werden.
 
-Sobald Sie Mitglied einer oder mehrerer Experience Cloud-Gruppen sind, die Zugriff auf Analytics und Target haben, und Sie Zugriff auf alle Report Suites haben, sollte Ihnen unter **[!UICONTROL Aktivität erstellen]** die Option zum Erstellen eines A/B-Tests mit Analytics angezeigt werden.
+Nachdem der Benutzer Mitglied in einer oder mehreren [!DNL Experience Cloud] Gruppen ist, die Zugriff auf [!DNL Analytics] und [!DNL Target] haben, und Zugriff auf alle Report Suites hat, sollte die Option zum Erstellen eines A/B-Tests, der [!DNL Analytics] verwendet, unter **[!UICONTROL Aktivität erstellen]** angezeigt werden.
 
 Sollten Probleme bei der Bereitstellung auftreten, überprüfen Sie, ob A4T richtig bereitgestellt wird.
 
 +++
 
-## Warum werden meine Report Suites nicht geladen? {#section_6CC8B2B3568A46C499895EB9811FDC2E}
++++ Report Suites werden nicht geladen, Analytics-Optionen oder A4T-Berichte fehlen oder Target-Berichte sind leer
 
-+++Antwort
-Überprüfen Sie, ob eines der folgenden Probleme auftritt:
+Die folgenden Probleme haben dieselbe Grundursache:
 
-* Stellen Sie sicher, dass Ihre Analytics- und Target-Konten in Experience Cloud verknüpft sind.
-* Einige Kunden verwenden mehrere Unternehmensanmeldungen von Analytics im selben Experience Cloud-Unternehmen. Wenn Sie mehrere Anmeldungen verwenden, stellen Sie sicher, dass das letzte Analytics-Unternehmen, bei dem Sie sich angemeldet haben, mit dem Target-Konto für die Integration verknüpft ist.
-* Wenn Sie seit mehreren Stunden bei Experience Cloud angemeldet sind, kann in einigen Fällen die Sitzung abgelaufen sein. Melden Sie sich ab und dann wieder an und versuchen Sie es dann erneut.
+* Die Report Suites werden nicht geladen.
+* Die [!DNL Analytics] Optionen werden in [!DNL Target] nicht angezeigt.
+* Die A4T-Berichte werden nicht in [!DNL Analytics] angezeigt.
+* Die Berichte in [!DNL Target] sind leer.
 
-+++
+Überprüfen Sie Folgendes, wenn eines dieser Probleme auftritt:
 
-## Warum werden in Target keine Analytics-Optionen angezeigt? {#section_EDD996AFB08B4DB196DD934BE55BF48D}
-
-+++Antwort
-Siehe „Warum werden meine Report Suites nicht geladen?“ Oben. Dieses Problem hat im Wesentlichen dieselbe Ursache.
-
-+++
-
-## Warum sehe ich in Analytics keine A4T-Berichte? {#section_FEB41E7B7E4F4F78897E4D9F021DEA59}
-
-+++Antwort
-Siehe „Warum werden meine Report Suites nicht geladen?“ oben. Dieses Problem hat im Wesentlichen dieselbe Ursache.
-
-+++
-
-## Warum sind meine Berichte in [!DNL Target] leer? {#section_3837104757464CB488C5A83014A669A1}
-
-+++Antwort
-Siehe „Warum werden meine Report Suites nicht geladen?“ oben. Dieses Problem hat im Wesentlichen dieselbe Ursache.
+* Stellen Sie sicher, dass die Konten [!DNL Analytics] und [!DNL Target] in den Konten [!DNL Experience Cloud] verknüpft sind.
+* Einige Kunden verwenden mehrere [!DNL Analytics] Unternehmensanmeldungen in derselben [!DNL Experience Cloud] Firma. Stellen Sie bei mehreren Anmeldungen sicher, dass das letzte [!DNL Analytics] Unternehmen, das sich bei angemeldet hat, mit dem [!DNL Target]-Konto für die Integration verknüpft ist.
+* Nach mehreren Stunden Anmeldung bei der [!DNL Experience Cloud] kann die Sitzung [!DNL Analytics] manchmal ablaufen. Melden Sie sich ab und dann wieder an und versuchen Sie es dann erneut.
 
 +++
 

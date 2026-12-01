@@ -1,7 +1,7 @@
 ---
 keywords: FAQ;häufig gestellte Fragen;Analytics for Target;A4T;SiteCatalyst;Kampagne>Rezept;Test&Target;Integration
-description: Hier finden Sie Antworten auf häufig gestellte Fragen zur Integration von SiteCatalyst in Test&Target und zur Verwendung von Analytics for [!DNL Target] (A4T).
-title: Wo finde ich häufig gestellte Fragen zur Integration von SiteCatalyst in Test&Target?
+description: Hier finden Sie Antworten auf häufig gestellte Fragen zur Integration von SiteCatalyst in Test&Target und zur Verwendung von Analytics für [!DNL Target] (A4T).
+title: Legacy-Integration von SiteCatalyst in Test&Target – Häufig gestellte Fragen zu A4T
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate
@@ -20,22 +20,26 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '169'
-ht-degree: 39%
+source-wordcount: '155'
+ht-degree: 12%
 ---
-# Legacy-Integration von SiteCatalyst in Test&amp;Target – Häufig gestellte Fragen zu A4T
+# Legacy-Integration von SiteCatalyst in Test&amp;Target – Häufig gestellte Fragen zu A4T {#a4t-faq-old-integration}
 
-Dieses Thema enthält Antworten auf Fragen, die häufig zur älteren SiteCatalyst-zu-Test&amp;Target-Integration und zur Verwendung von [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe Target] (A4T) gestellt werden.
+>[!BEGINSHADEBOX]
 
-## Warum wird in Analytics ein Bericht „Aktivitäten“ und ein Bericht „Kampagne>Rezept“ angezeigt? {#section_ECF18A7E759A4E7F93553DB187A677E9}
+**Auf dieser Seite:** Erfahren Sie, warum sowohl ein Aktivitätsbericht als auch ein Kampagnen->Rezepte-Bericht in [!DNL Analytics] angezeigt werden können und wie Sie den alten Bericht deaktivieren.
 
-+++Antwort
-Die Integration von SiteCatalyst in Test&amp;Target (die alte Integration) und Analytics for Target (A4T) sind unterschiedlich.
+>[!ENDSHADEBOX]
 
-Der Bericht „Aktivitäten“ ist für die neuere A4T-Integration bestimmt.
+Die Integration von SiteCatalyst in Test&amp;Target (die alte Integration) und [!DNL Analytics for Target] (A4T) sind unterschiedliche Integrationen. Jeder hat seinen eigenen Bericht in [!DNL Adobe Analytics].
 
-Der Bericht Kampagne>Rezepte ist für die Integration des alten SiteCatalyst in Test&amp;Target bestimmt. Wenden Sie sich an den Kundendienst, wenn Sie diesen Bericht deaktivieren möchten. Dort kann der Bericht umgehend deaktiviert werden. Der Bericht ist ausgeblendet, aber die zugrunde liegenden Daten sind weiterhin verfügbar, wenn sie erneut aktiviert werden müssen.
+| Bericht | Integration |
+|---|---|
+| Aktivitäten | Die neuere A4T-Integration. |
+| Kampagne>Rezepte | Die alte Integration von SiteCatalyst in Test&amp;Target. |
 
-+++
+## Deaktivieren des Berichts „Kampagne > Rezepte“
+
+Wenden Sie sich an die Kundenunterstützung, um den Bericht Kampagnen > Rezepte zu deaktivieren. Der Kundendienst kann den Bericht sofort deaktivieren. Der Bericht ist ausgeblendet, aber die zugrunde liegenden Daten sind weiterhin verfügbar, wenn der Bericht erneut aktiviert werden muss.

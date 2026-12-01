@@ -1,7 +1,7 @@
 ---
 keywords: Übersicht und Referenz
 description: Erfahren Sie, wie Sie mit Adobe [!DNL Target] mit Adobe Campaign E-Mail-Inhalte optimieren können.
-title: Wie kann ich [!DNL Target] mit Adobe Campaign integrieren?
+title: Integration von Target in Adobe Campaign
 feature: Integrations
 role: User, Admin
 level: Intermediate
@@ -18,18 +18,24 @@ topic_v2:
     internal-label: Customer experience
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '381'
-ht-degree: 34%
+source-wordcount: '422'
+ht-degree: 29%
 ---
-# [!DNL Target] mit Adobe Campaign integrieren
+# [!DNL Target] mit Adobe Campaign integrieren {#campaign-target-integration}
 
-[!DNL Target] mit [!DNL Adobe Campaign] verwenden, um E-Mail-Inhalte zu optimieren.
+>[!BEGINSHADEBOX]
 
-Um Ihren E-Mail-Inhalt zu optimieren, können Sie ein Umleitungsangebot in [!DNL Target] erstellen und dann [!DNL Adobe Campaign] verwenden, um die E-Mail-Angebote zu verwalten. Beispielsweise können Sie für männliche und weibliche Empfänger unterschiedliche Angebote anzeigen.
+**Auf dieser Seite:** Erfahren Sie, wie [!DNL Target] und [!DNL Adobe Campaign] zusammenarbeiten, um den E-Mail-Inhalt zu optimieren, einschließlich der Einschränkungen und Schritte zum Einschließen eines [!DNL Target]-Angebots in eine E-Mail.
 
-Die Integration erfolgt, wenn die E-Mail geöffnet wird. Wenn der Kunde die E-Mail öffnet, wird [!DNL Target] aufgerufen und eine dynamische Version des Inhalts wird angezeigt. Der Inhalt besteht aus einem statischen Bild, das von allen Browsern unterstützt wird. [!DNL Target] verfolgt die Reaktion auf das Angebot auf Audience- oder Sitzungsebene und stellt fest, dass Daten in [!DNL Target] Berichten verfügbar sind.
+>[!ENDSHADEBOX]
+
+[!DNL Target] mit [!DNL Adobe Campaign] optimiert E-Mail-Inhalte. In [!DNL Target] wird ein Umleitungsangebot erstellt, und [!DNL Adobe Campaign] verwaltet die E-Mail-Angebote. Beispielsweise können für männliche und weibliche Empfänger unterschiedliche Angebote angezeigt werden.
+
+## So funktioniert die Integration {#how-it-works}
+
+Die Integration erfolgt, wenn die E-Mail geöffnet wird. Wenn der Kunde die E-Mail öffnet, wird [!DNL Target] aufgerufen und eine dynamische Version des Inhalts wird angezeigt. Der Inhalt besteht aus einem statischen Bild, das von allen Browsern unterstützt wird. [!DNL Target] verfolgt die Reaktion auf das Angebot auf Audience- oder Sitzungsebene, und diese Daten sind in [!DNL Target] Berichten verfügbar.
 
 [!DNL Target] kann die folgenden Daten verfolgen:
 
@@ -39,25 +45,28 @@ Die Integration erfolgt, wenn die E-Mail geöffnet wird. Wenn der Kunde die E-Ma
 * Segment, das mit der Besucher-ID in [!DNL Target] verknüpft ist (vorbehaltlich der gesetzlichen Genehmigung)
 * Daten vom Datamart [!DNL Campaign]
 
-Es gibt mehrere Einschränkungen:
+Beide Lösungen werden verwendet, um verschiedene Teile der Integration einzurichten:
 
-* Da nur ein Bild verwendet werden darf, können Inhalte nicht personalisiert werden.
-* Tracking ist in [!DNL Adobe Campaign] nicht konsolidiert.
-* Keine einheitliche Benutzererfahrung
-
-Verwenden Sie sowohl [!DNL Target] als auch [!DNL Campaign], um verschiedene Teile der Integration einzurichten:
-
-* Das Raw-Feld und das Erlebnis in [!DNL Target]
+| Lösung | Teil der Integration |
+|---|---|
+| [!DNL Target] | Die Raw Box und das Erlebnis |
+| [!DNL Campaign] | Der Versand |
 
 >[!NOTE]
 >
 >Wenn Sie eine Rawbox mit [!DNL Target] verwenden, lesen Sie den wichtigen Sicherheitshinweis unter [Erstellen von Zulassungslisten mit Hosts, die autorisiert sind, Mbox-Aufrufe an Target zu senden](/help/main/administrating-target/hosts.md#allowlist).
 
-* Der Versand in [!DNL Campaign]
+## Einschränkungen {#limitations}
+
+Die Integration weist die folgenden Einschränkungen auf:
+
+* Inhalte können nicht personalisiert werden, da nur ein Bild verwendet werden kann.
+* Tracking ist in [!DNL Adobe Campaign] nicht konsolidiert.
+* Es gibt kein einheitliches Benutzererlebnis.
 
 ## Bevor Sie beginnen {#section_FF19BF1BCA064260930BF6C141313B0E}
 
-Bevor Sie [!DNL Adobe Campaign] zum Einrichten Ihrer zielgerichteten E-Mail-Angebote verwenden, richten Sie Folgendes in [!DNL Target] ein:
+Bevor [!DNL Adobe Campaign] zum Einrichten der zielgerichteten E-Mail-Angebote verwendet wird, richten Sie Folgendes in [!DNL Target] ein:
 
 * Zwei oder mehr [!DNL Target] Umleitungsangebote
 
@@ -71,19 +80,28 @@ Starten Sie die Aktivität in [!DNL Target], bevor Sie den [!DNL Campaign]-Teil 
 
 ## [!DNL Target] Angebot in eine [!DNL Adobe Campaign]-E-Mail einschließen {#section_B201BBE27A704E18AF0D553F35695837}
 
+Ein [!DNL Target]-Angebot ist in einer E-Mail in [!DNL Adobe Campaign] als dynamisches Bild enthalten, das von [!DNL Adobe Target] bereitgestellt wird.
+
 1. E-Mail in [!DNL Adobe Campaign] erstellen.
+
 1. Klicken Sie in den E-Mail-Eigenschaften auf **[!UICONTROL Einschließen]** > **[!UICONTROL Dynamisches Bild bereitgestellt von Adobe Target]**.
+
 1. Wählen Sie aus den gemeinsamen Assets das Standardbild aus.
+
 1. Geben Sie den Speicherort an (Rawbox).
+
 1. Geben Sie andere entscheidende Parameter an, zum Beispiel das Geschlecht des Empfängers.
+
 1. Erstellen Sie eine Vorschau für die E-Mail und wählen Sie mindestens einen Empfänger für jedes Angebot aus (in diesem Fall einen männlichen und einen weiblichen Empfänger).
-1. Definieren Sie in [!DNL Campaign] den [!DNL Target] Edge-Server, den Sie verwenden, um die Aktivität und den Namen des Mandanten zu steuern.
-1. Geben Sie das für [!DNL Adobe Experience Cloud] verwendete externe Konto an, damit Sie auf die Ressourcen in der [!DNL Experience Cloud] zugreifen können.
+
+1. Definieren Sie in [!DNL Campaign] den Edge-Server [!DNL Target], der zur Steuerung der Aktivität und des Mandantennamens verwendet wird.
+
+1. Geben Sie das für [!DNL Adobe Experience Cloud] verwendete externe Konto an, damit auf die Ressourcen in der [!DNL Experience Cloud] zugegriffen werden kann.
 
 Weitere Informationen finden Sie in der Dokumentation zu [!DNL Adobe Campaign].
 
-## Video: Integrieren von [!DNL Target] mit [!DNL Campaign]
+## Video: Integrieren von [!DNL Target] mit [!DNL Campaign] {#video}
 
->[!VIDEO](https://video.tv.adobe.com/v/3508013?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/35149)
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-campaign-and-target.md}}
