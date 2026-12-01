@@ -1,8 +1,8 @@
 ---
 keywords: Traffic-Schätzung;Automated Personalization;App;Traffic schätzen
-description: Verwenden Sie die [!UICONTROL Traffic-Schätzung] um zu beurteilen, ob genügend Traffic für eine [!UICONTROL Automated Personalization]-Aktivität vorhanden ist.
+description: Verwenden Sie die [!UICONTROL Traffic-Schätzung], um zu beurteilen, ob ausreichend Traffic für eine [!UICONTROL Automated Personalization]-Aktivität vorhanden ist, um erfolgreich zu sein.
 title: Wie viel Traffic wird für eine erfolgreiche Aktivität vom Typ [!UICONTROL Automated Personalization] benötigt?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -37,11 +37,11 @@ ht-degree: 8%
 
 >[!ENDSHADEBOX]
 
-Die [!DNL Adobe Target]Traffic **[!UICONTROL Schätzung]** liefert Feedback, mit dem Sie wissen, ob Sie über ausreichend Traffic für eine erfolgreiche **[!UICONTROL Automated Personalization]** (AP)-Aktivität verfügen. AP-Aktivitäten verwenden mehrere Angebotskombinationen, daher ist es wichtig zu wissen, wie viel Traffic erforderlich ist, um aussagekräftige Ergebnisse zu liefern. Die **[!UICONTROL Traffic-Schätzung]** nutzt Statistiken zu Ihrer Seite und der Anzahl der getesteten Erlebnisse, um die Menge an Traffic und die Testdauer zu schätzen, die für den Erfolg der Aktivität erforderlich sind.
+Die [!DNL Adobe Target] **[!UICONTROL Traffic-Schätzung]** gibt Feedback, das Sie darüber informiert, ob Sie über ausreichend Traffic für Ihre **[!UICONTROL Automated Personalization]** (AP)-Aktivität verfügen, um erfolgreich zu sein. AP-Aktivitäten verwenden mehrere Angebotskombinationen, daher ist es wichtig zu wissen, wie viel Traffic erforderlich ist, um aussagekräftige Ergebnisse zu liefern. Die **[!UICONTROL Traffic-Schätzung]** verwendet Statistiken zu Ihrer Seite und der Anzahl der getesteten Erlebnisse, um die Menge an Traffic und die Testdauer zu schätzen, die für den Erfolg der Aktivität erforderlich sind.
 
-Die **[!UICONTROL Traffic-Schätzung]** bestimmt, ob ausreichend Traffic vorhanden ist, um personalisierte Modelle zu generieren, indem die geschätzten Seitenimpressionen und die typische Konversionsrate für die Seiten verglichen werden. Idealerweise gewährleistet die korrekte Stichprobengröße bei einer erfolgreichen Aktivität, dass personalisierter Inhalt innerhalb von 50 % der Dauer der Aktivität oder innerhalb von 14 Tagen bereit ist (je nachdem, welcher Fall zuerst eintritt). Dieser Prozess lässt ausreichend Zeit für den Erhalt personalisierter Inhalte und das Erlernen der bereitzustellenden Inhalte.
+Die **[!UICONTROL Traffic-Schätzung]** bestimmt, ob ausreichend Traffic vorhanden ist, um personalisierte Modelle zu generieren, indem die geschätzten Seitenimpressionen und die typische Konversionsrate für die Seiten verglichen werden. Idealerweise gewährleistet die korrekte Stichprobengröße bei einer erfolgreichen Aktivität, dass personalisierter Inhalt innerhalb von 50 % der Dauer der Aktivität oder innerhalb von 14 Tagen bereit ist (je nachdem, welcher Fall zuerst eintritt). Dieser Prozess lässt ausreichend Zeit, um personalisierte Inhalte zu erhalten und zu lernen, welche Inhalte bereitgestellt werden sollen.
 
-[!DNL Target] stellt Erlebnisse nach dem Zufallsprinzip bereit, bis die Personalisierungsalgorithmen erstellt wurden. Das Häkchensymbol neben jedem Angebot zeigt an, wenn das Modell für dieses Angebot bereit ist und [!DNL Target] mit der Bereitstellung personalisierter Inhalte beginnen kann. Die Steigerung wird erst erwartet, wenn die Modelle bereit sind. Daher können Sie mit der visuellen Anzeige die richtigen Erwartungen festlegen. Verwenden Sie die **[!UICONTROL Traffic-Schätzung]** im **[!UICONTROL Visual Experience Composer]** (VEC), um eine Richtlinie zu erhalten, wann die Modelle bereit sind.
+Erlebnisse werden von [!DNL Target] nach dem Zufallsprinzip bereitgestellt, bis die Personalisierungsalgorithmen erstellt wurden. Das Häkchensymbol neben jedem Angebot zeigt an, wenn das Modell für dieses Angebot bereit ist und [!DNL Target] mit der Bereitstellung personalisierter Inhalte beginnen kann. Die Steigerung wird erst erwartet, wenn die Modelle bereit sind. Daher können Sie mit der visuellen Anzeige die richtigen Erwartungen festlegen. Verwenden Sie die **[!UICONTROL Traffic-Schätzung]** im **[!UICONTROL Visual Experience Composer]** (VEC), um eine Richtlinie zu erhalten, wann die Modelle bereit sind.
 
 >[!NOTE]
 >
@@ -51,9 +51,9 @@ Die **[!UICONTROL Traffic-Schätzung]** bestimmt, ob ausreichend Traffic vorhand
 
 Beim Erstellen einer **[!UICONTROL Automated Personalization]**-Aktivität können Sie mit der **[!UICONTROL Traffic-Schätzung]** überprüfen, ob der Traffic auf Ihrer Seite ausreicht, damit die personalisierten Modelle rechtzeitig bereit sind. Wenn Sie diese Prüfung vor dem Start der Aktivität ausführen, wird ein Test vermieden, mit dem nicht genügend Besucher erreicht werden können, um personalisierte Inhalte bereitzustellen. Außerdem erfahren Sie, wie Sie die Anzahl der Angebotskombinationen oder die Dauer der Aktivität anpassen können, wenn der Traffic nicht ausreicht.
 
-1. Rufen Sie über die **-Aktivität von** die Seite **[!UICONTROL Erlebnisse]** des **[!UICONTROL Visual Experience Composer] auf.
+1. Greifen Sie über Ihre Aktivität **[!UICONTROL Automated Personalization]** auf die Seite **[!UICONTROL Erlebnisse]** des **[!UICONTROL Visual Experience Composer] zu.
 
-1. Klicken Sie auf **[!UICONTROL Traffic]**-Symbol (![Traffic-Schätzsymbol](/help/main/assets/icons/Gauge2.svg)).
+1. Klicken Sie auf das Symbol **[!UICONTROL Traffic]** (![Symbol für die Traffic-Schätzung](/help/main/assets/icons/Gauge2.svg)).
 
    Die **[!UICONTROL Traffic-Schätzung]** wird geöffnet. Um das Fenster zu verlassen, klicken Sie erneut auf das Symbol.
 
@@ -61,7 +61,7 @@ Beim Erstellen einer **[!UICONTROL Automated Personalization]**-Aktivität könn
 
 1. Geben Sie die typische Konversionsrate (oder die von dieser Aktivität erwartete Konversionsrate), die geschätzten Aktivitätsimpressionen pro Tag und die Testdauer an.
 
-   Die **[!UICONTROL Traffic-Schätzung]** verwendet diese Metriken, um zu bestimmen, welche Anpassungen erforderlich sind, um einen erfolgreichen Test auszuführen.
+   Die **[!UICONTROL Traffic-Schätzung]** verwendet diese Metriken, um zu bestimmen, welche Anpassungen erforderlich sind, um einen erfolgreichen Test durchzuführen.
 
    | Metrik | Beschreibung |
    | --- | --- |
@@ -74,18 +74,20 @@ Beim Erstellen einer **[!UICONTROL Automated Personalization]**-Aktivität könn
 
 1. Überprüfen Sie die Ergebnisse. Wenn Sie die Zahlen ändern, ändern sich auch die Schätzwerte.
 
-   Wenn Sie beispielsweise viele Kombinationen testen und Ihre Konversionsrate und Impressions zu niedrig sind, zeigt die **[!UICONTROL Traffic-Schätzung]** an, wie lange der Test ausgeführt werden muss, um erfolgreich zu sein. Wenn Ihr Traffic gering ist, kann die **[!UICONTROL Traffic-Schätzung]** eine niedrigere Anzahl von Angebotskombinationen vorschlagen, sodass Sie den Test über die gewünschte Anzahl von Tagen ausführen können.
+   Wenn Sie beispielsweise viele Kombinationen testen und Ihre Konversionsrate und Impressions zu niedrig sind, zeigt die **[!UICONTROL Traffic-Schätzung]** an, wie lange der Test ausgeführt werden muss, um erfolgreich zu sein. Wenn Ihr Traffic niedrig ist, kann die **[!UICONTROL Traffic-Schätzung]** eine niedrigere Anzahl von Angebotskombinationen vorschlagen, damit Sie den Test die gewünschte Anzahl von Tagen ausführen können.
 
    ![Traffic-Schätzung mit angezeigten Werten und Ergebnissen](assets/ap-est-no.png)
 
 1. Wenn Sie nicht über ausreichend Traffic verfügen, ziehen Sie die folgenden Optionen in Betracht:
 
-   * Verwenden Sie eine [**[!UICONTROL Automatisches Targeting]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md)-Aktivität anstelle von **[!UICONTROL Automated Personalization]** um Erlebnisse mit mehreren Angebotsänderungen in einer Erlebnisvariante zu erstellen.
+   * Verwenden Sie eine [**[!UICONTROL automatische Targeting]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md)-Aktivität anstelle von **[!UICONTROL Automated Personalization]**, um Erlebnisse mit mehreren Angebotsänderungen in einer Erlebnisvariante zu erstellen.
    * Verringern Sie die Anzahl der Angebotskombinationen innerhalb Ihrer **[!UICONTROL Automated Personalization]**-Aktivität.
    * Erhöhen Sie die Dauer der Aktivität.
 
-1. Passen Sie die Zahlen an, bis **[!UICONTROL Traffic-Schätzung]** anzeigt, dass Sie über ausreichend Traffic verfügen, und entwerfen Sie dann Ihren Test entsprechend.
+1. Passen Sie die Zahlen an, bis die **[!UICONTROL Traffic-Schätzung]** anzeigt, dass Sie über ausreichend Traffic verfügen, und entwerfen Sie dann Ihren Test entsprechend.
 
-   Wenn der Traffic ausreichend ist, wird **[!UICONTROL Symbol „Traffic]** ein grünes Häkchen angezeigt. Wenn der Traffic nicht ausreicht, wird als Symbol ein roter Warnhinweis angezeigt.
+   Wenn der Traffic ausreichend ist, wird unter dem Symbol **[!UICONTROL Traffic]** ein grünes Häkchen angezeigt. Wenn der Traffic nicht ausreicht, wird als Symbol ein roter Warnhinweis angezeigt.
 
-   ![Traffic-Schätzung zeigt eine ausreichende Traffic-Meldung an](assets/ap-est-yes.png)
+   ![Traffic-Schätzung, die eine ausreichende Traffic-Meldung anzeigt](assets/ap-est-yes.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-traffic-estimator.md}}

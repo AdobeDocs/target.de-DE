@@ -1,8 +1,8 @@
 ---
 keywords: Deduplizierung;Duplikate zulassen;doppelte Angebote ausschließen;Automated Personalization;doppelte Angebote nicht zulassen;ausschließen;Standardinhalt;
-description: Verwalten Sie Ausschlüsse in [!UICONTROL Automated Personalization]-Aktivitäten (AP).
+description: Verwalten von Ausschlüssen in [!UICONTROL Aktivitäten von Automated Personalization] (AP).
 title: Wie verwalte ich Ausschlüsse in [!UICONTROL Automated Personalization]-Aktivitäten?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate
@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '506'
 ht-degree: 4%
@@ -36,7 +36,7 @@ ht-degree: 4%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie in **[!UICONTROL Automated Personalization-Aktivitäten doppelte Angebote verhindern, bestimmte Erlebnisse ausschließen und Standardinhalte]**.
+**Auf dieser Seite:** Erfahren Sie, wie Sie doppelte Angebote verhindern, bestimmte Erlebnisse ausschließen und Standardinhalte in **[!UICONTROL Aktivitäten von Automated Personalization]** ausschließen können.
 
 >[!ENDSHADEBOX]
 
@@ -50,11 +50,11 @@ Verhindern Sie, dass Angebote aus der Angebotsbibliothek dupliziert werden, wenn
 
 Eine Aktivität kann beispielsweise sechs Orte auf einer Seite mit zwölf Angeboten umfassen, sodass dasselbe Angebot an mehr als einer Stelle platziert werden kann. Durch das Deaktivieren doppelter Angebote wird verhindert, dass dasselbe Angebot gleichzeitig an verschiedenen Stellen innerhalb derselben Aktivität angezeigt wird.
 
-1. Klicken [&#x200B; beim Erstellen oder Bearbeiten einer AP](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity)Aktivität auf das Symbol **[!UICONTROL Konfigurieren]** ( ![Symbol „Konfigurieren](/help/main/assets/icons/Setting.svg) ).
+1. Beim [Erstellen oder Bearbeiten einer AP-Aktivität](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity) klicken Sie auf das Symbol **[!UICONTROL Konfigurieren]** ( Symbol ![Konfigurieren](/help/main/assets/icons/Setting.svg) ).
 
-1. Klicken Sie **[!UICONTROL Duplizierte Angebote zulassen]**, um diese Funktion je nach Bedarf zu aktivieren oder zu deaktivieren.
+1. Klicken Sie auf **[!UICONTROL Doppelte Angebote zulassen]**, um diese Funktion je nach Bedarf ein- oder auszuschalten.
 
-   ![Symbol „Konfigurieren“](../assets/exclusion-1.png)
+   ![Symbol konfigurieren](../assets/exclusion-1.png)
 
 ## Ausschließen spezifischer Erlebnisse {#exclude-experiences}
 
@@ -62,13 +62,13 @@ Eine Aktivität kann beispielsweise sechs Orte auf einer Seite mit zwölf Angebo
 
 Schließen Sie bestimmte Erlebnisse aus, um bestimmte Angebotskombinationen aus Ihrer API-Aktivität zu entfernen. Einige Kombinationen funktionieren möglicherweise nicht zusammen oder die Anzahl der getesteten Erlebnisse kann begrenzt werden, um die Traffic-Anforderungen der Aktivität zu senken.
 
-1. Klicken [&#x200B; beim Erstellen oder Bearbeiten einer AP](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity)Aktivität auf das Symbol **[!UICONTROL Inhalt verwalten]** ( ![Symbol Inhalt verwalten](/help/main/assets/icons/Experience.svg) ).
+1. Beim [Erstellen oder Bearbeiten einer AP-Aktivität](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity) klicken Sie auf das Symbol **[!UICONTROL Inhalt verwalten]** ( Symbol ![Inhalt verwalten](/help/main/assets/icons/Experience.svg) ).
 
    Die Liste **[!UICONTROL Erlebnisse]** zeigt jedes Erlebnis an, das anhand der Permutationen sämtlicher Inhalts- und Positionsoptionen generiert wurde.
 
 1. Schließen Sie die Erlebnisse aus, die Sie nicht testen möchten.
 
-   * Um ein einzelnes Erlebnis auszuschließen, klicken Sie auf das Symbol **[!UICONTROL Mehr Aktionen]** ( ![Symbol Mehr Aktionen](/help/main/assets/icons/MoreSmall.svg) ) und dann auf **[!UICONTROL Ausschließen]**.
+   * Um ein einzelnes Erlebnis auszuschließen, klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** (![Symbol für weitere Aktionen](/help/main/assets/icons/MoreSmall.svg) ) und dann auf **[!UICONTROL Ausschließen]**.
    * Um mehrere Erlebnisse gleichzeitig auszuschließen, aktivieren Sie das Kontrollkästchen für jedes Erlebnis und klicken Sie dann auf **[!UICONTROL Ausschließen]**. Das Symbol **[!UICONTROL Ausschließen]** wird angezeigt, wenn ein oder mehrere Erlebnisse ausgewählt sind.
 
    ![Erlebnisse im Batch-Modus ausschließen](/help/main/c-activities/t-automated-personalization/assets/exclude1.png)
@@ -81,13 +81,13 @@ Schließen Sie bestimmte Erlebnisse aus, um bestimmte Angebotskombinationen aus 
 
 Schließen Sie Standardinhalte aus, wenn sie nicht Teil Ihrer API-Aktivität sein sollen, sodass ein Speicherort nur ein Angebot enthält, das sich von Ihrem Standardinhalt unterscheidet. Mit diesem Ansatz können Sie auch das Erscheinungsbild der restlichen Seite ändern, sodass sie zu den getesteten Angeboten passt. Um beispielsweise die Farbpalette der Angebote abzustimmen, können Sie die Hintergrundfarbe der Seite ändern und die standardmäßige Hintergrundfarbe ausschließen.
 
-1. Wählen [&#x200B; beim Erstellen oder Bearbeiten &#x200B;](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity) AP-Aktivität den zu ersetzenden Inhalt aus und klicken Sie dann auf **[!UICONTROL Text/HTML ändern]**, **[!UICONTROL Bildangebot ändern]** oder **[!UICONTROL Hintergrundfarbe ändern]**. Die verfügbaren Optionen variieren je nach Inhaltstyp.
+1. Beim [Erstellen oder Bearbeiten einer AP-Aktivität](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity) wählen Sie den zu ersetzenden Inhalt aus und klicken dann auf **[!UICONTROL Text ändern/HTML]**, **[!UICONTROL Bildangebot ändern]** oder **[!UICONTROL Hintergrundfarbe ändern]**. Die verfügbaren Optionen variieren je nach Inhaltstyp.
 
    ![Optionen ändern](../assets/exclusion-1.png)
 
 1. Erstellen neuer Inhalte.
 
-1. Klicken Sie auf das Symbol **[!UICONTROL Mehr Aktionen]** ( ![Symbol Mehr Aktionen](/help/main/assets/icons/Setting.svg) ) und klicken Sie dann auf den **Standardangebot ausschließen/Standardangebot einschließen** , um das Standardangebot auszuschließen oder einzuschließen.
+1. Klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** ( ![Symbol für weitere Aktionen](/help/main/assets/icons/Setting.svg) ) und klicken Sie dann auf den Umschalter **Standardangebot ausschließen/Standardangebot einschließen**, um das Standardangebot auszuschließen oder einzuschließen.
 
    <!--
    Depending on the content or offer type, the [!UICONTROL Include] checkbox is in a slightly different place. 
@@ -133,3 +133,5 @@ Schließen Sie Standardinhalte aus, wenn sie nicht Teil Ihrer API-Aktivität sei
 
    ![exclude_content_form_3 image](assets/exclude_content_form_3.png)
 -->
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-managing-exclusions.md}}

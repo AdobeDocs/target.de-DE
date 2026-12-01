@@ -1,6 +1,6 @@
 ---
 keywords: Profilskript;Profilskriptattribute;sich gegenseitig ausschließende Aktivitäten
-description: Erfahren Sie, wie Sie mit Profilattributen Tests in Adobe-[!DNL Target] einrichten können, bei denen mehrere Aktivitäten verglichen werden, aber nicht dieselben Besucher an jeder Aktivität teilnehmen können.
+description: Erfahren Sie, wie Sie mit Profilattributen Tests in Adobe [!DNL Target] einrichten können, bei denen mehrere Aktivitäten verglichen werden, aber nicht dieselben Besucher an jeder Aktivität teilnehmen können.
 title: Kann ich Profilskripte verwenden, um sich gegenseitig ausschließende Aktivitäten zu testen?
 feature: Audiences
 role: User, Developer
@@ -16,14 +16,14 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '709'
 ht-degree: 72%
 ---
 # Verwenden von Profilskripten zum Testen sich gegenseitig ausschließender Aktivitäten
 
-Sie können in [!DNL Adobe Target] Profilattribute verwenden, um Tests einzurichten, mit denen zwei oder mehr Aktivitäten verglichen werden, aber nicht dieselben Besucher an jeder Aktivität teilnehmen lassen.
+Sie können Profilattribute in [!DNL Adobe Target] verwenden, um Tests einzurichten, mit denen zwei oder mehr Aktivitäten verglichen werden, aber nicht dieselben Besucher an jeder Aktivität teilnehmen können.
 
 Hierdurch wird verhindert, dass ein Besucher einer Aktivität die Testergebnisse der anderen Aktivitäten beeinflusst. Wenn ein Besucher an mehreren Aktivitäten teilnimmt, ist es oft schwierig festzustellen, ob die positiven oder negativen Änderungen auf das Erlebnis des Besuchers in einer Aktivität zurückzuführen sind oder ob die Ergebnisse einer oder mehrerer Aktivitäten durch die Interaktionen zwischen den Aktivitäten beeinflusst wurden.
 
@@ -55,7 +55,7 @@ if (!user.get('twogroups')) {
 
 * `if (ran_number <= 49)` beginnt mit einer Routine, die bestimmt, zu welcher Gruppe der Besucher gehört. Wird eine Zahl zwischen 0 und 49 ausgegeben, wird der Besucher Gruppe A zugewiesen. Wenn die Zahl 50-100 ist, wird der Besucher der Gruppe B zugewiesen. Welche Aktivität der Besucher angezeigt bekommt, wird durch seine Gruppenzugehörigkeit bestimmt.
 
-Richten Sie nach der Erstellung des Profilattributs die erste Aktivität ein, um die gewünschte Population anzusprechen. Dazu muss der Benutzerprofilparameter `user.twogroups` mit dem für Gruppe A angegebenen Wert übereinstimmen.
+Richten Sie nach der Erstellung des Profilattributs die erste Aktivität ein, um die gewünschte Population anzusprechen. Dazu muss der Benutzerprofilparameter `user.twogroups` mit dem für GroupA angegebenen Wert übereinstimmen.
 
 >[!NOTE]
 >
@@ -108,3 +108,5 @@ if (!user.get('threegroups')) {
     } 
 }
 ```
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-use-profile-scripts-to-test-mutually-exclusive-activities.md}}

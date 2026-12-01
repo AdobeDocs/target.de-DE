@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 24%
@@ -32,19 +32,19 @@ ht-degree: 24%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie die Zielmetrik und zusätzliche Metriken einer A/B-, Experience Targeting (XT)- oder Multivarianz-Test (MVT)-Aktivität festlegen und welche Zeichen in Metriknamen nicht zulässig sind.
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Zielmetrik und zusätzliche Metriken einer A/B-, Erlebnis-Targeting- (XT) oder Multivarianz-Test(MVT)-Aktivität festlegen und welche Zeichen in Metriknamen nicht zulässig sind.
 
 >[!ENDSHADEBOX]
 
-Verwenden Sie Metriken in einer [!DNL Adobe Target] A/B-, [!UICONTROL Erlebnis-Targeting] (XT)- oder [!UICONTROL Multivarianz-Test]&#x200B;(MVT)-Aktivität, um zu bestimmen, wann ein Besuch erfolgreich war. Ausführliche Informationen zu Erfolgsmetriken finden Sie unter [Erfolgsmetriken](/help/main/c-activities/r-success-metrics/success-metrics.md#overview).
+Verwenden Sie Metriken in einer [!DNL Adobe Target] A/B-, [!UICONTROL Erlebnis-Targeting] (XT)- oder [!UICONTROL Multivarianz-Test] (MVT)-Aktivität, um zu bestimmen, wann ein Besuch erfolgreich ist. Detaillierte Informationen zu Erfolgsmetriken finden Sie unter [Erfolgsmetriken](/help/main/c-activities/r-success-metrics/success-metrics.md#overview).
 
 >[!NOTE]
 >
->Diese Seite gilt, wenn [!DNL Adobe Target] die Berichtsquelle ist. Informationen zu den anderen Berichtsquellen finden Sie unter [[!DNL Adobe Analytics] als Berichtsquelle für [!DNL Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) and [[!DNL Target] Reporting in [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md).
+>Diese Seite gilt, wenn [!DNL Adobe Target] die Berichtsquelle ist. Für die anderen Berichtsquellen siehe [[!DNL Adobe Analytics] als Berichtsquelle für [!DNL Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) and [[!DNL Target] Reporting in [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md).
 
 ## Festlegen einer Metrik {#set-a-metric}
 
-1. Wählen **[!UICONTROL Abschnitt &quot;]**&quot; auf der Seite **[!UICONTROL Ziele und Einstellungen]** eine [Erfolgsmetrik](/help/main/c-activities/r-success-metrics/success-metrics.md#overview).
+1. Wählen Sie im Abschnitt **[!UICONTROL Reporting-Einstellungen]** auf der Seite **[!UICONTROL Ziele und Einstellungen]** eine [Erfolgsmetrik](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) aus.
 
    Die Option **[!UICONTROL Metriken auswählen]** listet die Erfolgsmetriken auf, die Sie für Ihre Aktivität auswählen können. Die Erfolgsmetriken sind in folgende Kategorien unterteilt:
 
@@ -58,11 +58,11 @@ Verwenden Sie Metriken in einer [!DNL Adobe Target] A/B-, [!UICONTROL Erlebnis-T
 
 1. Geben Sie die Einstellungen für Ihre Metriken an. Die verfügbaren Einstellungen hängen von der verwendeten Erfolgsmetrik ab.
 
-1. Wenn diese Option aktiviert ist **[!UICONTROL liefert das Feld „Geschätzter Wert]** Konversion“ einen Wert für Ihr Ziel:
+1. Wenn diese Option aktiviert ist, liefert der **[!UICONTROL geschätzte Wert des Felds „Konversion]**&quot; einen Wert für Ihr Ziel:
 
    * Der Wert ermöglicht es [!DNL Target], eine geschätzte Steigerung des Umsatzes zu berechnen.
    * Das Feld ist optional. Der inkrementelle Umsatz für eine andere Metrik als Umsatz kann jedoch ohne dieses Feld nicht berechnet werden.
-   * Das Feld ist nicht für die Metriken **[!UICONTROL Seitenbewertung]** verfügbar.
+   * Das Feld ist für die Metriken **[!UICONTROL Seitenbewertung]** nicht verfügbar.
    * Der Datentyp ist eine Währung.
    * Das Feld wird nach und nach angezeigt, nachdem der/die Benutzende die Aktion angegeben hat, die zum Erreichen des Ziels durchgeführt wurde.
 
@@ -72,7 +72,7 @@ Verwenden Sie Metriken in einer [!DNL Adobe Target] A/B-, [!UICONTROL Erlebnis-T
 
 1. (Optional) Um mehr als die Zielmetrik zu verfolgen, klicken Sie auf **[!UICONTROL Neue Metrik hinzufügen]** und wählen Sie dann jede zusätzliche Metrik wie in den vorherigen Schritten beschrieben aus und konfigurieren Sie sie.
 
-1. Wenn Sie mit dem Festlegen Ihrer Metriken fertig sind, klicken Sie auf **[!UICONTROL Weiter]** in einer XT-Aktivität oder **[!UICONTROL Speichern und schließen]** in einer MVT-Aktivität.
+1. Wenn Sie mit dem Festlegen Ihrer Metriken fertig sind, klicken Sie auf **[!UICONTROL Weiter]** in einer XT-Aktivität oder auf **[!UICONTROL Speichern und schließen]** in einer MVT-Aktivität.
 
 ## In Metriknamen nicht zulässige Zeichen {#metric-name-rules}
 
@@ -91,3 +91,5 @@ Wenn Sie eine Metrik benennen oder umbenennen, sind die folgenden Zeichen nicht 
 | `+` | Plus |
 | `-` | Minus |
 | `@` | At-Zeichen |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-set-metrics.md}}

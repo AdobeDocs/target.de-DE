@@ -2,7 +2,7 @@
 keywords: Zielgruppenbestimmung;AP-Berichte;Automated Personalization-Berichte;Bericht auf Aktivitätsebene;Bericht auf Angebotsebene;Bericht mit Angebotsdetails;FAQ
 description: Erfahren Sie, wie der Automated Personalization-Zusammenfassungsbericht in Adobe Target interpretiert wird. Von diesem Bericht aus können Sie zu den Berichten Automatisierte Segmente und Wichtige Attribute wechseln.
 title: Wie verwende ich die Automated Personalization-Zusammenfassungsberichte?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Reports
 role: User
 level: Intermediate
@@ -23,22 +23,22 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '702'
 ht-degree: 21%
 ---
 # Automated Personalization-Zusammenfassungsberichte
 
-Benutzende von [!UICONTROL Automated Personalization-Aktivitäten] in [!DNL Adobe Target] können spezialisierte Zusammenfassungsberichte erhalten.
+Spezielle Zusammenfassungsberichte stehen Benutzern von [!UICONTROL Automated Personalization]-Aktivitäten in [!DNL Adobe Target] zur Verfügung.
 
 >[!NOTE]
 >
->[!UICONTROL Automated Personalization] ist als Teil der [!DNL Target Premium]-Lösung verfügbar. Es ist nicht in [!DNL Target Standard] ohne [Target Premium-Lizenz enthalten](/help/main/c-intro/intro.md#premium).
+>[!UICONTROL Automated Personalization] ist als Teil der [!DNL Target Premium]-Lösung verfügbar. Sie ist nicht in [!DNL Target Standard] ohne [Target Premium-Lizenz](/help/main/c-intro/intro.md#premium) enthalten.
 
 1. Klicken Sie auf **[!UICONTROL Aktivitäten]**, wählen Sie die gewünschte [!UICONTROL automatisierte Personalisierung] aus der Liste aus und klicken Sie auf die Registerkarte **[!UICONTROL Berichte]**.
 
-   Wenn Sie viele Aktivitäten haben, klicken Sie auf das Symbol Filtern ![Filtersymbol](/help/main/assets/icons/Filter.svg) ), um die Liste zu filtern, indem Sie Optionen aus den Dropdown-Listen [!UICONTROL Typ], [!UICONTROL Status], [!UICONTROL Reporting Source], [!UICONTROL Experience Composer], [!UICONTROL Metriktyp] und [!UICONTROL Activity Source] auswählen.
+   Wenn Sie viele Aktivitäten haben, klicken Sie auf das Symbol Filtern ( ![Filtersymbol](/help/main/assets/icons/Filter.svg) ), um die Liste zu filtern, indem Sie Optionen aus den Dropdownlisten [!UICONTROL Typ], [!UICONTROL Status], [!UICONTROL Reporting-Source], [!UICONTROL Experience Composer], [!UICONTROL Metriktyp] und [!UICONTROL Aktivitäts-Source] auswählen.
 
 1. (Optional) Klicken Sie auf das Symbol **[!UICONTROL Herunterladen]** ( ![Herunterladen-Symbol](/help/main/assets/icons/Download.svg) ), um die Zusammenfassungsansicht herunterzuladen (z. B. Vergleich von Kontroll- und Targeting-Traffic), aufgeschlüsselt nach allen verfügbaren Erfolgsmetriken.
 
@@ -65,28 +65,30 @@ Klicken Sie auf den Erlebnisalgorithmus (zufällige Gesamtstruktur oder Kontroll
 >
 >Ein Uhrensymbol zeigt an, dass das Algorithmusmodell noch im Aufbau begriffen ist. Ein Häkchensymbol zeigt an, dass der Basisalgorithmus eingerichtet wurde.
 
-Angebote können in [Berichtsgruppen“ angezeigt &#x200B;](/help/main/c-activities/t-automated-personalization/offer-reporting-groups-in-automated-personalization.md). Diese Berichtsgruppen können reduziert und erweitert werden. Klicken Sie **[!UICONTROL der Tabelle auf]** Kontrolle **[!UICONTROL oder Targeting]**, um aggregierte Informationen nach Berichtsgruppen und nicht nach Angeboten anzuzeigen.
+Angebote können in [Berichtsgruppen](/help/main/c-activities/t-automated-personalization/offer-reporting-groups-in-automated-personalization.md) angezeigt werden. Diese Berichtsgruppen können reduziert und erweitert werden. Klicken Sie auf **[!UICONTROL Kontrolle]** oder **[!UICONTROL Zielgruppe]** in der Tabelle, um aggregierte Informationen nach Berichtsgruppen und nicht nach Angeboten anzuzeigen.
 
 ## Automatisierte Segmente
 
-Klicken Sie auf [!UICONTROL &#x200B; Symbol &quot;] Segmente“. Dieser Bericht zeigt, wie verschiedene Besucher unterschiedlich auf die Angebote/Erlebnisse in Ihrer AP/AT-Aktivität reagieren. Dieser Bericht zeigt, wie unterschiedliche automatisierte Segmente, die von den Target-Personalisierungsmodellen definiert werden, auf die Angebote/Erlebnisse in der Aktivität reagiert haben.
+Klicken Sie auf das Symbol [!UICONTROL Automatisierte Segmente]. Dieser Bericht zeigt, wie verschiedene Besucher unterschiedlich auf die Angebote/Erlebnisse in Ihrer AP/AT-Aktivität reagieren. Dieser Bericht zeigt, wie unterschiedliche automatisierte Segmente, die von den Target-Personalisierungsmodellen definiert werden, auf die Angebote/Erlebnisse in der Aktivität reagiert haben.
 
-Weitere Informationen finden Sie unter [Bericht zu automatisierten Segmenten](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md).
+Weitere Informationen finden Sie im Bericht [Automatisierte Segmente](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md).
 
 ## Wichtige Attribute
 
-Klicken Sie auf [!UICONTROL &#x200B; Symbol „Wichtige &#x200B;]&quot;. Dieser Bericht zeigt, wie in verschiedenen Aktivitäten verschiedene Attribute für die Personalisierungsentscheidung des Modells mehr (oder weniger) wichtig sind. Dieser Bericht stellt die wichtigsten Attribute, die das Modell beeinflusst haben, und ihre relative Bedeutung dar.
+Klicken Sie auf das Symbol [!UICONTROL Wichtige Attribute]. Dieser Bericht zeigt, wie in verschiedenen Aktivitäten verschiedene Attribute für die Personalisierungsentscheidung des Modells mehr (oder weniger) wichtig sind. Dieser Bericht stellt die wichtigsten Attribute, die das Modell beeinflusst haben, und ihre relative Bedeutung dar.
 
-Weitere Informationen finden Sie unter [Bericht zu wichtigen Attributen](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md).
+Weitere Informationen finden Sie im Bericht [Wichtige Attribute](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md).
 
 ## Häufig gestellte Fragen
 
 ### Warum unterscheiden sich die Daten zwischen den Berichten Aktivitätsebene und Angebotsebene?
 
-**[!UICONTROL Aktivitätsebene] Bericht**: Besuche, die auf dem Bericht [!UICONTROL Aktivitätsebene] aufgezeichnet wurden, erfassen die Anzahl der Besuche des Kontrollerlebnisses/der Kontrollerlebnisse im Vergleich zu „zielgerichtetem“ Traffic. Der zielgerichtete Traffic umfasst eine Mischung aus Exploration-Traffic und personalisiertem Traffic.
+**[!UICONTROL Aktivitätsebene]-Bericht**: Besuche, die im Bericht [!UICONTROL Aktivitätsebene] erfasst wurden, erfassen die Anzahl der Besuche bei den Kontrollerlebnissen im Vergleich zu „zielgerichtetem“ Traffic. Der zielgerichtete Traffic umfasst eine Mischung aus Exploration-Traffic und personalisiertem Traffic.
 
-**Bericht auf Angebotsebene**: Die im Bericht [!UICONTROL Angebotsebene] erfassten Impressionen erfassen die Anzahl der Impressionen für jedes Angebot. Daher entspricht in einer Aktivität mit mehr als einem Standort die Gesamtzahl der Besuche, die im Bericht [!UICONTROL Angebotsebene] für alle Berichtsgruppen erfasst werden, dem Vielfachen der Anzahl der Besuche, die für Kontroll- oder Zieldatenverkehr im Bericht [!UICONTROL Aktivitätsebene] erfasst wurden, multipliziert mit der Gesamtzahl der Standorte in der Aktivität. Impressionen von Standardinhalten, die an Orten auftreten, an denen Standardinhalte als verfügbare Option verfügbar waren, werden in der Angebotsgruppe „Standardinhalt“ aufgezeichnet. Impressionen von Angeboten, deren Zuweisung zu einer Berichtsgruppe aufgehoben wurde, werden in der Angebotsgruppe „Ungruppiert“ erfasst.
+**Bericht auf Angebotsebene**: Impressionen, die im Bericht [!UICONTROL Angebotsebene] aufgezeichnet sind, erfassen die Anzahl der Impressionen für jedes Angebot. Daher entspricht in einer Aktivität mit mehr als einem Standort die Gesamtzahl der Besuche, die im Bericht [!UICONTROL Angebotsebene] für alle Berichtsgruppen aufgezeichnet werden, dem Vielfachen der Anzahl der Besuche, die für Kontroll- oder Zieldatenverkehr im Bericht [!UICONTROL Aktivitätsebene] aufgezeichnet wurden, multipliziert mit der Gesamtzahl der Standorte in der Aktivität. Impressionen von Standardinhalten, die an Orten auftreten, an denen Standardinhalte als verfügbare Option verfügbar waren, werden in der Angebotsgruppe „Standardinhalt“ aufgezeichnet. Impressionen von Angeboten, deren Zuweisung zu einer Berichtsgruppe aufgehoben wurde, werden in der Angebotsgruppe „Ungruppiert“ erfasst.
 
 >[!NOTE]
 >
->Die Anzahl der im Bericht [!UICONTROL Angebotsebene] aufgezeichneten Impressionen ist möglicherweise kein exaktes ganzzahliges Vielfaches der Anzahl der im Bericht [!UICONTROL Aktivitätsebene] aufgezeichneten Besuche. Dies liegt an geringfügigen Abweichungen, die bei der Erfassung des Berichtsdatenverkehrs über das Internet auftreten (die typische Diskrepanzrate liegt unter 5 %). Daher ist die Anzahl der Impressionen kein exaktes Vielfaches, wenn die Anzahl der in der Aktivität verfügbaren Standorte nach der Aktivierung der Aktivität geändert wurde.
+>Die Anzahl der im Bericht [!UICONTROL Angebotsebene] erfassten Impressionen ist möglicherweise kein exaktes ganzzahliges Vielfaches der Anzahl der Besuche, die im Bericht [!UICONTROL Aktivitätsebene] erfasst wurden. Dies liegt an geringfügigen Abweichungen, die bei der Erfassung des Berichtsdatenverkehrs über das Internet auftreten (die typische Diskrepanzrate liegt unter 5 %). Daher ist die Anzahl der Impressionen kein exaktes Vielfaches, wenn die Anzahl der in der Aktivität verfügbaren Standorte nach der Aktivierung der Aktivität geändert wurde.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-personalization-reports-reports-ap.md}}

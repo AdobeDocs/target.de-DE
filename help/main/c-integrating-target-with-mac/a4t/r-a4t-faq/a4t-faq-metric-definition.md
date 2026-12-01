@@ -1,6 +1,6 @@
 ---
 keywords: FAQ; häufig gestellte Fragen; Analytics für Target; a4T; Metrik; Metrikdefinitionen
-description: Hier finden Sie Antworten auf Fragen zu Metrikdefinitionen und zur Verwendung von Analytics for [!DNL Target] (A4T). Mit A4T können Sie Analytics-Berichte mit Adobe-[!DNL Target]-Aktivitäten verwenden.
+description: Hier finden Sie Antworten auf Fragen zu Metrikdefinitionen und zur Verwendung von Analytics für [!DNL Target] (A4T). Mit A4T können Sie Analytics-Berichte mit Adobe-[!DNL Target]-Aktivitäten verwenden.
 title: Wo finde ich Informationen zu Metrikdefinitionen mit A4T?
 feature: Analytics for Target (A4T)
 role: User
@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '369'
 ht-degree: 34%
@@ -37,11 +37,11 @@ Die Standardgültigkeit für die Aktivität beträgt 90 Tage nach der letzten I
 ## Warum kann ich bei der Konfiguration meiner Zielmetriken nicht auf die erweiterten Einstellungen zugreifen? {#adv-settings}
 
 +++Antwort
-Die [!UICONTROL Erweiterte Einstellungen] sind nicht für Aktivitäten verfügbar, die [!DNL Analytics] als Berichtsquelle (A4T) verwenden.
+Die [!UICONTROL erweiterten Einstellungen] sind nicht für Aktivitäten verfügbar, die [!DNL Analytics] als Berichtsquelle (A4T) verwenden.
 
-Bei Aktivitäten, die A4T verwenden, verwendet die Zielmetrik immer die Einstellungen &quot;[!UICONTROL Anzahl erhöhen und Benutzer in Aktivität behalten] und &quot;[!UICONTROL Bei jeder Impression]&quot;. Diese Einstellungen *nicht*.
+Für Aktivitäten, die A4T verwenden, verwendet die Zielmetrik immer die Einstellungen &quot;[!UICONTROL Anzahl erhöhen und Benutzer in Aktivität behalten]&quot; und &quot;[!UICONTROL Bei jeder Impression]&quot;. Diese Einstellungen sind *nicht* konfigurierbar.
 
-Für Nicht-A4T-Aktivitäten können Sie die [erweiterten Einstellungsoptionen](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B) verwenden, um zu verwalten, wie Sie den Erfolg messen. Zu den Optionen gehören das Hinzufügen von Abhängigkeiten, die Auswahl, ob der Benutzer in der Aktivität bleiben oder entfernt werden soll, und die Auswahl, ob die Metrik einmal pro Eintritt oder bei jeder Impression gezählt werden soll. Sie können auf die [!UICONTROL Erweiterte Einstellungen] in einer Nicht-A4T-Aktivität zugreifen, indem Sie auf die vertikalen Auslassungszeichen > [!UICONTROL Erweiterte Einstellungen] klicken, wie unten dargestellt:
+Für Nicht-A4T-Aktivitäten können Sie die [erweiterten Einstellungsoptionen](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B) verwenden, um zu verwalten, wie Sie den Erfolg messen. Zu den Optionen gehören das Hinzufügen von Abhängigkeiten, die Auswahl, ob der Benutzer in der Aktivität bleiben oder entfernt werden soll, und die Auswahl, ob die Metrik einmal pro Eintritt oder bei jeder Impression gezählt werden soll. Sie können auf die [!UICONTROL erweiterten Einstellungen] in einer Nicht-A4T-Aktivität zugreifen, indem Sie auf die vertikalen Auslassungszeichen > [!UICONTROL Erweiterte Einstellungen] klicken, wie unten dargestellt:
 
 ![Erweiterte Einstellungen](/help/main/c-activities/r-success-metrics/assets/advanced-settings.png)
 
@@ -60,3 +60,5 @@ Mit errechneten Metriken können Sie benutzerdefinierte Metriken erstellen, die 
 Ja, mithilfe der Einstellung „Vollständige Zuordnung“.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-metric-definition.md}}

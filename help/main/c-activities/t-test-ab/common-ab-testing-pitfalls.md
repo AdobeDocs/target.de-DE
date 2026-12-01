@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '4341'
 ht-degree: 75%
@@ -32,7 +32,7 @@ ht-degree: 75%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie mehr über die zehn wichtigsten Fehler bei A/B-Tests, z. B. das Ignorieren des Signifikanzniveaus, das Überwachen von Tests oder das frühzeitige Beenden dieser Tests und wie Sie dies vermeiden können.
+**Auf dieser Seite:** Lernen Sie die zehn wichtigsten Fehler von A/B-Tests kennen, z. B. das Ignorieren des Signifikanzniveaus, das Überwachen von Tests oder das frühzeitige Beenden dieser Tests und wie man jede vermeiden kann.
 
 >[!ENDSHADEBOX]
 
@@ -55,7 +55,7 @@ Die Fallstricke sind:
 
 ### Signifikanzniveau und Konfidenzniveau
 
-Wie wahrscheinlich ist es, dass Ihr Test einen signifikanten Unterschied der Konversionsrate zweier Angebote ergibt, wenn dieser tatsächlich nicht vorhanden ist? Das ist es *was der* eines Tests bestimmt. Solche irreführenden Ergebnisse werden oft als „falsch positiv“ bezeichnet und in der Welt der Statistik „Fehler 1. Art“ genannt (wenn Sie die in der Tat korrekte Nullhypothese fälschlicherweise zurückweisen).
+Wie wahrscheinlich ist es, dass Ihr Test einen signifikanten Unterschied der Konversionsrate zweier Angebote ergibt, wenn dieser tatsächlich nicht vorhanden ist? Hierfür dient die *Signifikanzstufe* eines Tests zur Bestimmung. Solche irreführenden Ergebnisse werden oft als „falsch positiv“ bezeichnet und in der Welt der Statistik „Fehler 1. Art“ genannt (wenn Sie die in der Tat korrekte Nullhypothese fälschlicherweise zurückweisen).
 
 Wenn Sie das Signifikanzniveau eines A/B-Tests angeben, wägen Sie ab zwischen Ihrer Annahme, dass ein Erlebnis besser ist als das andere, obwohl das nicht wirklich der Fall ist (Fehler 1. Art oder „falsch positiv„), und der Tatsache, dass Sie keinen statistischen Unterschied zwischen den Erlebnissen sehen, obwohl es tatsächlich einen echten Unterschied gibt (Fehler 2. Art oder „falsch negativ„). Das *Konfidenzniveau* wird ermittelt, bevor ein Test durchgeführt wird.
 
@@ -77,7 +77,7 @@ Marketingexperten verwenden in A/B-Tests häufig ein Konfidenzniveau von 95 %. G
 
 Die folgende Abbildung zeigt, dass mit der Anzahl der durchgeführten Tests die Wahrscheinlichkeit steigt, dass einer der Tests ein falsch-positives Ergebnis liefert. Wenn Sie z. B. 10 Tests mit einem Konfidenzniveau von 95 % durchführen, besteht eine Chance von rund 40 %, dass eines oder mehrere falsch-positive Ergebnisse gefunden werden (angenommen es gibt keine reale Steigerung: Pr(mindestens ein falsch-positives Ergebnis) = 1 - Pr(keine falsch-positiven Ergebnisse) = 1 - 0,95^10 = 40 %).
 
-![Balkendiagramm zur Wahrscheinlichkeit von mindestens einem falsch positiven Ergebnis: 5 % für 1 Test, etwa 40 % für 10 Tests und etwa 64 % für 20 Tests bei einem Konfidenzniveau von 95 %](assets/pitfalls1.png)
+![Balkendiagramm mit der Wahrscheinlichkeit mindestens eines falsch positiven Ergebnisses: 5 % für 1 Test, etwa 40 % für 10 Tests und etwa 64 % für 20 Tests bei einem Konfidenzniveau von 95 %](assets/pitfalls1.png)
 
 Im Fall einer Marketing-Organisation sind 95 % in der Regel ein vernünftiger Kompromiss zwischen dem Risiko einer falsch-positiven und einer falsch-negativen Entscheidung.
 
@@ -99,7 +99,7 @@ Sollten Sie daher keine Segmentierung nach dem Test durchführen? Nein, nach dem
 
 Marketing-Experten testen häufig mehr als zwei Angebote (oder Erlebnisse) gegeneinander. Deshalb werden manchmal A/B-Tests namens A/B/N-Tests angezeigt, wobei n für die Anzahl der Angebote steht, die Sie gleichzeitig testen.
 
-Es ist wichtig zu beachten, *jedes getestete* eine Falsch-Positiv-Rate aufweist, die dem Signifikanzniveau entspricht, wie oben beschrieben. Auch hierbei werden im Grunde mehrere Tests durchgeführt, wenn mehrere Angebote in einer einzigen Testumgebung miteinander verglichen werden. Wenn Sie z. B. fünf Angebote in einem A/B/C/D/E-Test vergleichen, bilden Sie damit vier Vergleiche: Kontrolle mit B, Kontrolle mit C, Kontrolle mit D, Kontrolle mit E. Mit einem Konfidenzniveau von 95 % ergibt sich anstelle einer 5-prozentigen Wahrscheinlichkeit für ein falsch-positives Ergebnis tatsächlich eine Wahrscheinlichkeit von 18,5 %.
+Beachten Sie, dass *jedes getestete* Angebot eine Falsch-Positiv-Rate aufweist, die dem Signifikanzniveau entspricht, wie oben beschrieben. Auch hierbei werden im Grunde mehrere Tests durchgeführt, wenn mehrere Angebote in einer einzigen Testumgebung miteinander verglichen werden. Wenn Sie z. B. fünf Angebote in einem A/B/C/D/E-Test vergleichen, bilden Sie damit vier Vergleiche: Kontrolle mit B, Kontrolle mit C, Kontrolle mit D, Kontrolle mit E. Mit einem Konfidenzniveau von 95 % ergibt sich anstelle einer 5-prozentigen Wahrscheinlichkeit für ein falsch-positives Ergebnis tatsächlich eine Wahrscheinlichkeit von 18,5 %.
 
 Um Ihr Konfidenzniveau insgesamt bei 95 % zu halten und dieses Problem zu vermeiden, können Sie die Bonferroni-Korrektur anwenden. Mit dieser Korrektur teilen Sie das Signifikanzniveau durch die Anzahl der Vergleiche, um das Signifikanzniveau zu erhalten, bei dem Sie ein Konfidenzniveau von 95 % erreichen müssen.
 
@@ -109,7 +109,7 @@ Wenn die Bonferroni-Korrektur auf das obige Beispiel angewendet wird, verwenden 
 
 Beim Testen mehrerer Angebote erklären Marketingexperten häufig das Angebot mit der höchsten Steigerung zum Gewinner des Tests, obwohl es keinen statistisch signifikanten Unterschied zwischen dem Gewinner und dem Zweitplatzierten gibt. Diese Situation tritt auf, wenn der Unterschied zwischen den Alternativen kleiner ist als der Unterschied zwischen den Alternativen und dem Kontrollelement. Die folgende Abbildung zeigt dieses Konzept, wobei die schwarzen Fehlerbalken Konfidenzintervalle mit 95 % Steigerung darstellen. Die tatsächliche Steigerung der einzelnen Angebote relativ zum Kontrollangebot liegt mit einer Wahrscheinlichkeit von 95 % innerhalb des Konfidenzintervalls - dem durch die Fehlerbalken angezeigten Bereich.
 
-![Balkendiagramm der Steigerung der Angebote A, B und C mit Konfidenzintervallen: Die Intervalle von A und B überschneiden sich, das Intervall von C dagegen nicht](assets/pitfalls2.png)
+![Balkendiagramm für die Steigerung der Angebote A, B und C mit Konfidenzintervallen: Die Intervalle von A und B überschneiden sich, das Intervall von C nicht](assets/pitfalls2.png)
 
 Bei den Angeboten A und B wurde im Test die höchste Steigerung beobachtet, und es wäre unwahrscheinlich, dass Angebot C diese Angebote in einem zukünftigen Test übertreffen könnte, da das Konfidenzintervall von C sich nicht mit den Konfidenzintervallen von A oder B überschneidet. Aber auch wenn Angebot A im Test die höchste Steigerung aufweist, ist es dennoch möglich, dass Angebot B in einem zukünftigen Test eine bessere Leistung zeigt, weil sich hier die Konfidenzintervalle überschneiden.
 
@@ -127,7 +127,7 @@ Es gibt zwei Schlüsselfaktoren, die die Leistungsfähigkeit eines Tests festleg
 
 Die Marketingexperten von heute erzielen aus einer beachtlichen Anzahl an Tests keine optimale Leistung. Sie verwenden nämlich zu kleine Stichproben. Das führt dazu, dass sie eine kleine Chance haben, richtig-positive Ergebnisse zu erkennen, selbst wenn tatsächlich ein substanzieller Unterschied der Konversionsrate vorhanden ist. Wenn Sie ständig zu schwache Tests ausführen, kann die Anzahl der falsch-positiven Ergebnisse im Bereich oder sogar über der Anzahl der richtig-positiven Ergebnisse liegen. Dies führt häufig zur Implementierung neutraler Änderungen an einer Site (Zeitverschwendung) oder zu Änderungen, die die Konversionsraten sogar verringern.
 
-![Tabelle der vier möglichen Ergebnisse eines Tests: wahr-positiv, falsch-positiv (gesteuert durch das Signifikanzniveau), falsch-negativ (gesteuert durch das Potenzniveau) und wahr-negativ](assets/pitfalls3.png)
+![Tabelle mit den vier möglichen Ergebnissen eines Tests: wahr-positiv, falsch-positiv (gesteuert durch das Signifikanzniveau), falsch-negativ (gesteuert durch das Potenzniveau) und wahr-negativ](assets/pitfalls3.png)
 
 Damit Ihre Tests die gewünschte Leistung bringen, beachten Sie, dass zu einem gängigen Standard für einen leistungsstarken Test ein Konfidenzniveau von 95 % und eine Teststärke von 80 % gehören. Ein solcher Test bietet eine Wahrscheinlichkeit von 95 %, dass es nicht zu falsch-positiven Ergebnissen kommt, und eine Wahrscheinlichkeit von 80 %, dass falsch-negative Ergebnisse ausbleiben.
 
@@ -197,7 +197,7 @@ Solche Angebote verleiten Besucher dazu, früher zu konvertieren und werden favo
 
 Die folgende Abbildung zeigt zwei Angebote, die zwei unterschiedliche Besucher an einem Sonntag zur selben Zeit sehen. Der Betrachtungszeitraum für Angebot A ist kurz und der Besucher konvertiert zu einem späteren Zeitpunkt desselben Tages. Angebot B besitzt jedoch einen längeren Betrachtungszeitraum und der Besucher, der Angebot B gesehen hat, lässt sich das Angebot ein wenig durch den Kopf gehen und konvertiert dann am darauffolgenden Montag. Wenn Sie den Test Sonntagnacht beenden, wird die zu Angebot A gehörende Konversion in der Konversionsmetrik von Angebot A berücksichtigt, wohingegen die zu Angebot B gehörende Konversion in der Konversionsmetrik von Angebot B nicht berücksichtigt wird. Dies stellt für Angebot B einen signifikanten Nachteil dar.
 
-![Zeitleiste von Sonntag bis Montag: Angebot A hat einen kurzen Bedenkzeitraum und der Besucher konvertiert am Sonntag, Angebot B hat einen längeren Bedenkzeitraum und der Besucher konvertiert am Montag](assets/pitfalls5.png)
+![Zeitlicher Ablauf von Sonntag bis Montag: Angebot A hat einen kurzen Bedenkzeitraum und der Besucher konvertiert am Sonntag, Angebot B hat einen längeren Bedenkzeitraum und der Besucher konvertiert am Montag](assets/pitfalls5.png)
 
 Um dieses Problem zu vermeiden, müssen Sie Besuchern, die das Angebot gesehen haben, ausreichend Zeit für die Konversion lassen, bevor Sie den Test beenden. So erhalten Sie einen fairen Vergleich der Angebote.
 
@@ -205,11 +205,11 @@ Um dieses Problem zu vermeiden, müssen Sie Besuchern, die das Angebot gesehen h
 
 Marketingexperten sind möglicherweise versucht, im oberen Trichter Konversionsmetriken mit hohem Traffic und geringer Varianz zu verwenden, wie die Clickthrough-Rate (CTR), um schneller eine passende Anzahl von Testkonversionen zu erzielen. Sie müssen sich jedoch sorgfältig überlegen, ob die CTR eine angemessene Vertreterin für dass Geschäftsziel ist, das Sie erreichen möchten. Angebote mit höheren CTRs können zu niedrigeren Umsätzen führen. Dies kann vorkommen, wenn Angebote Besucher mit geringerer Kaufneigung anziehen oder wenn das Angebot selbst, z. B. ein Rabattangebot, zu einem geringeren Umsatz führt.
 
-![Funnel und Metriken von CTR (oben) bis zu Lifetime Profit (unten): höherer Traffic und weniger Abweichungen (oben), unten näher an den Geschäftszielen](assets/pitfalls6.png)
+![Funnel und Metriken von CTR (oben) bis Lebenszeitgewinn (unten): höherer Traffic und weniger Abweichungen (oben), unten näher an den Geschäftszielen](assets/pitfalls6.png)
 
 Sehen Sie sich das folgende Beispiel an. Das Skiangebot generiert eine höhere CTR als das Radsportangebot. Da die Besucherinnen und Besucher jedoch durchschnittlich für das Radsportangebot mehr Geld ausgeben, ist der erwartete Umsatz höher, wenn einer Person das Radsportangebot präsentiert wird. Ein A/B-Test mit der CTR als Metrik würde daher ein Angebot auswählen, das den Umsatz nicht maximiert, was das grundlegende Geschäftsziel sein könnte.
 
-![Skiangebot mit einer CTR von 20 % und einem durchschnittlichen Umsatz von 50 $, also ein erwarteter Umsatz von 10 $ im Vergleich zu einem Radangebot mit einer CTR von 10 % und einem durchschnittlichen Umsatz von 250 $, also ein erwarteter Umsatz von 25 $](assets/pitfalls7.png)
+![Skiangebot mit einem CTR von 20 % und einem durchschnittlichen Umsatz von 50 $, sodass ein erwarteter Umsatz von 10 $ im Vergleich zu einem Radangebot mit einem CTR von 10 % und einem durchschnittlichen Umsatz von 250 $ erwartet wird, sodass ein erwarteter Umsatz von 25 $](assets/pitfalls7.png) ist
 
 Um dieses Problem zu vermeiden, müssen Sie Ihre Geschäftsmetriken sorgfältig überwachen und die Auswirkungen von Angeboten erkennen – oder besser noch möglichst eine Metrik verwenden, die Ihren Geschäftszielen näher kommt.
 
@@ -224,3 +224,5 @@ Anhand der folgenden Schritte können Sie diese Fallen vermeiden und bessere Erg
 * Berechnen Sie die Stichprobengröße (Anzahl der Besucher), bevor der Test gestartet wird.
 * Warten Sie bis die berechnete Stichprobengröße erreicht wurde, bevor Sie den Test stoppen.
 * Passen Sie das Konfidenzniveau an, wenn Sie nach dem Test segmentieren oder mehr als eine Alternative bewerten, indem Sie z. B. die Bonferroni-Korrektur verwenden.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-common-ab-testing-pitfalls.md}}

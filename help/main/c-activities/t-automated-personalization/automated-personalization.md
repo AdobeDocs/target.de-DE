@@ -1,8 +1,8 @@
 ---
 keywords: Automated Personalization;App;Zielgruppen;Ensemble;Random Forest;Multi-Armed Bandit;Thompson-Stichprobenverfahren;ml;maschinelles Lernen
-description: Erfahren Sie, wie Sie [!UICONTROL Automated Personalization]-Aktivitäten (AP) in [!DNL Adobe Target] verwenden, die mithilfe des erweiterten maschinellen Lernens verschiedene Angebotsvarianten für jede Besucherin und jeden Besucher abgleichen.
-title: Was ist eine [!UICONTROL Automated Personalization]-Aktivität (AP)?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+description: Erfahren Sie, wie Sie [!UICONTROL Automated Personalization](AP)-Aktivitäten in [!DNL Adobe Target] verwenden, die erweitertes maschinelles Lernen verwenden, um für jeden Besucher unterschiedliche Angebotsvarianten abzugleichen.
+title: Was ist eine Aktivität vom Typ [!UICONTROL Automated Personalization] (AP)?
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization
 role: User
 level: Beginner, Intermediate
@@ -40,7 +40,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '908'
 ht-degree: 15%
@@ -49,7 +49,7 @@ ht-degree: 15%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie eine **[!UICONTROL Automated Personalization]**-Aktivität den Angebotsvarianten jedes Besuchers entspricht und was bei der Verwendung zu beachten ist.
+**Auf dieser Seite:** Erfahren Sie, wie eine **[!UICONTROL Automated Personalization]**-Aktivität den Angebotsvarianten jedes Besuchers entspricht und was bei ihrer Verwendung zu beachten ist.
 
 >[!ENDSHADEBOX]
 
@@ -57,13 +57,13 @@ ht-degree: 15%
 >
 >**[!UICONTROL Automated Personalization]** ist als Teil der [!DNL Target Premium]-Lösung verfügbar. Diese Funktion ist in [!DNL Target Standard] nicht ohne eine [!DNL Target Premium]-Lizenz verfügbar. Weitere Informationen zu den erweiterten Funktionen dieser Lizenz finden Sie unter [Target Premium](/help/main/c-intro/intro.md#premium).
 
-**[!UICONTROL Automated Personalization]** (AP)-Aktivitäten in [!DNL Adobe Target] kombinieren Angebote oder Nachrichten und passen mithilfe des erweiterten maschinellen Lernens basierend auf ihrem individuellen Kundenprofil verschiedene Angebotsvarianten an einzelne Besuchende an, um Inhalte zu personalisieren und die Steigerung zu fördern.
+**[!UICONTROL Automated Personalization]** (AP)-Aktivitäten in [!DNL Adobe Target] kombinieren Angebote oder Nachrichten und ordnen den einzelnen Besuchern basierend auf ihrem individuellen Kundenprofil durch fortschrittliche Machine Learning-Algorithmen verschiedene Angebotsvarianten zu, um Inhalte zu personalisieren und die Steigerung zu fördern.
 
 Marketing-Experten implementieren eine Datei auf ihrer Site, damit sie auf beliebige Inhalte zeigen und klicken können, und erstellen dann mit dem **[!UICONTROL Visual Experience Composer]** (VEC) visuell zusätzliche Inhaltsoptionen für diesen Bereich. Der Algorithmus bestimmt dann automatisch, welcher Inhalt für jeden Besucher bereitgestellt werden soll, basierend auf allen Verhaltensdaten, die das System über diesen Besucher hat.
 
-**[!UICONTROL Automated Personalization]** passt sich an Änderungen im Besucherverhalten an, sodass es ohne festgelegtes Enddatum ausgeführt werden kann, um eine fortlaufende Steigerung und Personalisierung bereitzustellen. Dieser Modus wird manchmal als „Always-on“ bezeichnet. Der Marketer muss keinen Test durchführen, die Ergebnisse analysieren und dann einen Gewinner liefern, bevor er die Steigerung realisiert. **[!UICONTROL Automated Personalization]** ist auch in der Discovery-Phase von Tests und bei der Auswahl verschiedener Besucher hilfreich. Weitere Informationen zu den Unterschieden zwischen automatischem **[!UICONTROL und]** finden Sie [Automatisches Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md#section_BA4D83BE40F14A96BE7CBC7C7CF2A8FB).
+**[!UICONTROL Automated Personalization]** passt sich an Änderungen im Besucherverhalten an, sodass es ohne festgelegtes Enddatum ausgeführt werden kann, um eine fortlaufende Steigerung und Personalisierung bereitzustellen. Dieser Modus wird manchmal als „Always-on“ bezeichnet. Der Marketer muss keinen Test durchführen, die Ergebnisse analysieren und dann einen Gewinner liefern, bevor er die Steigerung realisiert. **[!UICONTROL Automated Personalization]** ist auch in der Discovery-Phase von Tests und bei der Auswahl verschiedener Besucher hilfreich. Weitere Informationen zu den Unterschieden zwischen automatischem Targeting **[!UICONTROL und]** finden Sie unter [Automatisches Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md#section_BA4D83BE40F14A96BE7CBC7C7CF2A8FB).
 
-Die folgenden Begriffe sind bei der Diskussion von **[!UICONTROL Automated Personalization hilfreich]**:
+Die folgenden Begriffe sind bei der Diskussion von **[!UICONTROL Automated Personalization]** hilfreich:
 
 | Begriff | Definition |
 |---|---|
@@ -73,19 +73,19 @@ Die folgenden Begriffe sind bei der Diskussion von **[!UICONTROL Automated Perso
 
 ## Funktionsweise des Personalisierungsmodells {#how-ap-works}
 
-**[!UICONTROL Automated Personalization]** verwendet zur Personalisierung einen Algorithmus der zufälligen Gesamtstruktur. Random Forest ist ein führender Ansatz für maschinelles Lernen. In datenwissenschaftlicher Hinsicht handelt es sich um eine Ensemble-Klassifizierungs- oder Regressionsmethode, bei der viele Entscheidungsbäume basierend auf Besucher- und Besuchsattributen erstellt werden. In [!DNL Target] wird mithilfe der Zufallsstruktur bestimmt, welches Erlebnis für jeden einzelnen Besucher die höchste Konversionswahrscheinlichkeit (oder den höchsten Umsatz pro Besuch) aufweist.
+**[!UICONTROL Automated Personalization]** verwendet einen Algorithmus der zufälligen Gesamtstruktur zur Personalisierung. Random Forest ist ein führender Ansatz für maschinelles Lernen. In datenwissenschaftlicher Hinsicht handelt es sich um eine Ensemble-Klassifizierungs- oder Regressionsmethode, bei der viele Entscheidungsbäume basierend auf Besucher- und Besuchsattributen erstellt werden. In [!DNL Target] wird die zufällige Gesamtstruktur verwendet, um zu bestimmen, welches Erlebnis für jeden einzelnen Besucher die höchste Konversionswahrscheinlichkeit (oder den höchsten Umsatz pro Besuch) hat.
 
 Besucherinnen und Besucher, die beispielsweise Chrome verwenden, Mitglieder des Treueprogramms Gold sind und dienstags auf Ihre Website zugreifen, konvertieren möglicherweise eher mit Erlebnis A. Besucherinnen und Besucher aus New York konvertieren möglicherweise eher mit Erlebnis B.
 
-Weitere Informationen zu Random Forest in [!DNL Target] finden Sie unter [Random Forest Algorithm](/help/main/c-activities/t-automated-personalization/algo-random-forest.md).
+Weitere Informationen zur zufälligen Gesamtstruktur in [!DNL Target] finden Sie unter [Algorithmus für zufällige Gesamtstruktur](/help/main/c-activities/t-automated-personalization/algo-random-forest.md).
 
 | Aspekt | Funktionsweise |
 |---|---|
 | **Optimierung für jeden Besuch** | Der Algorithmus sagt die Wahrscheinlichkeit voraus, mit der ein Besucher konvertiert wird (oder den geschätzten Umsatz aus der Konversion), um das beste Erlebnis zu bieten. Ein Besucher hat Anspruch auf ein neues Erlebnis am Ende einer vorhandenen Sitzung, es sei denn, er gehört zur Kontrollgruppe. Ein Besucher in der Kontrollgruppe sieht dasselbe Erlebnis wie beim ersten Besuch. Das Erlebnis ändert sich innerhalb einer Sitzung nicht, um die visuelle Konsistenz zu wahren. |
-| **Anpassung an Änderungen im Besucherverhalten** | Der mehrarmige Bandit gibt immer einen kleinen Teil des Traffics aus, um während des ganzen Aktivitätslebens weiter zu lernen und eine Übernutzung der bereits erlernten Trends zu verhindern. Die zugrunde liegenden Modelle werden alle 24 Stunden mit den neuesten Daten zum Besucherverhalten neu erstellt. Wenn der Algorithmus keine Gewinnererlebnisse für einzelne Besucher ermitteln kann, zeigt er das insgesamt beste Erlebnis an, das mithilfe des [Thompson-Stichprobenverfahrens](https://en.wikipedia.org/wiki/Thompson_sampling) ermittelt wurde, während er weiterhin nach personalisierten Gewinnern sucht. |
-| **Zielmetrik** | Das Modell optimiert kontinuierlich eine einzelne Zielmetrik, die konversionsbasiert oder umsatzbasiert sein kann (genauer gesagt, &quot;**[!UICONTROL pro Besuch]**). |
-| **Daten und Audiences** | [!DNL Target] erfasst automatisch Informationen über Besucher, um die Personalisierungsmodelle zu erstellen. Weitere Informationen zu den in {**[!UICONTROL }Automatisches Targeting]** und **[!UICONTROL Automated Personalization]** verwendeten Attributen finden Sie unter [Automated Personalization-Datenerfassung](/help/main/c-activities/t-automated-personalization/ap-data.md). [!DNL Target] verwendet auch automatisch alle [!DNL Adobe Experience Cloud] freigegebenen Zielgruppen. Daher müssen Sie nichts Bestimmtes tun, um Zielgruppen zum Modell hinzuzufügen. Weitere Informationen finden Sie unter [Experience Cloud-Zielgruppen](/help/main/c-integrating-target-with-mac/mmp.md). |
-| **Benutzerdefinierte Daten** | Marketing-Experten können Offline-Daten wie CRM-Informationen oder Tendenzwerte zur Kundenabwanderung oder andere benutzerdefinierte Daten hochladen, um Personalisierungsmodelle zu erstellen. Die Daten können mit [Mbox-Parametern](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank}, [Profilparametern](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank} oder [Server-seitigen APIs für die Profilaktualisierung) &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank}. |
+| **Anpassung an Änderungen im Besucherverhalten** | Der mehrarmige Bandit gibt immer einen kleinen Teil des Traffics aus, um während des ganzen Aktivitätslebens weiter zu lernen und eine Übernutzung der bereits erlernten Trends zu verhindern. Die zugrunde liegenden Modelle werden alle 24 Stunden mit den neuesten Daten zum Besucherverhalten neu erstellt. Wenn der Algorithmus keine Gewinnererlebnisse für einzelne Besucher ermitteln kann, wird das insgesamt beste Erlebnis angezeigt, das mithilfe des [Thompson-Stichprobenverfahrens](https://en.wikipedia.org/wiki/Thompson_sampling) ermittelt wurde, während weiterhin nach personalisierten Gewinnern gesucht wird. |
+| **Zielmetrik** | Das Modell optimiert kontinuierlich eine einzelne Zielmetrik, die konversionsbasiert oder umsatzbasiert sein kann (genauer gesagt, **[!UICONTROL Umsatz pro Besuch]**). |
+| **Daten und Zielgruppen** | [!DNL Target] erfasst automatisch Informationen über Besucher, um die Personalisierungsmodelle zu erstellen. Weitere Informationen zu den in **[!UICONTROL automatischem Targeting]** und **[!UICONTROL Automated Personalization]** verwendeten Attributen finden Sie unter [Datenerfassung in Automated Personalization](/help/main/c-activities/t-automated-personalization/ap-data.md). [!DNL Target] verwendet auch automatisch alle [!DNL Adobe Experience Cloud] freigegebenen Zielgruppen, sodass Sie nichts Bestimmtes tun müssen, um Zielgruppen zum Modell hinzuzufügen. Weitere Informationen finden Sie unter [Experience Cloud-Zielgruppen](/help/main/c-integrating-target-with-mac/mmp.md). |
+| **Benutzerdefinierte Daten** | Marketing-Experten können Offline-Daten wie CRM-Informationen oder Tendenzwerte zur Kundenabwanderung oder andere benutzerdefinierte Daten hochladen, um Personalisierungsmodelle zu erstellen. Die Daten können mit [Mbox-Parametern](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank}, [Profilparametern](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank} oder [Server-seitigen APIs für die Profil-Aktualisierung](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank} eingegeben werden. |
 
 ## Schulungsvideo: Aktivitätstypen {#training-video}
 
@@ -95,4 +95,6 @@ In diesem Video werden die in [!DNL Target] verfügbaren Aktivitätstypen erläu
 * Auswählen des für Ihre Ziele geeigneten Aktivitätstyps
 * Beschreibung des für alle Aktivitätstypen gültigen Arbeitsablaufs mit drei Schritten
 
->[!VIDEO](https://video.tv.adobe.com/v/29397?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17386)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization.md}}

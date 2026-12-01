@@ -1,8 +1,8 @@
 ---
 keywords: Empfehlung; Backup; Sicherung
-description: Erfahren Sie, wie Sie Backup-Empfehlungen in Adobe [!DNL Target Recommendations] verwenden.
+description: Erfahren Sie, wie Sie Sicherungsempfehlungen in Adobe verwenden [!DNL Target Recommendations].
 title: Verwenden einer Reserveempfehlung
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 18%
@@ -33,15 +33,15 @@ ht-degree: 18%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Backup-Empfehlungen die verbleibenden Steckplätze eines Designs in [!DNL Adobe Target Recommendations] füllen.
+**Auf dieser Seite:** Erfahren Sie, wie Backup-Empfehlungen die verbleibenden Slots eines Designs in [!DNL Adobe Target Recommendations] füllen.
 
 >[!ENDSHADEBOX]
 
-Wenn eine Empfehlung nicht genügend empfohlene Elemente zum Ausfüllen des Designs enthält, zeigt die Backup-Empfehlungsfunktion in [!DNL Adobe Target] die Ergebnisse des Backup-Algorithmus anstelle des Standardinhalts an. Ohne eine Sicherungsempfehlung zeigt das System dem Benutzer Standardinhalte an.
+Wenn eine Empfehlung nicht genügend empfohlene Elemente zum Ausfüllen des Designs enthält, zeigt die Sicherungsempfehlungsfunktion in [!DNL Adobe Target] die Ergebnisse des Sicherungsalgorithmus anstelle des Standardinhalts an. Ohne eine Sicherungsempfehlung zeigt das System dem Benutzer Standardinhalte an.
 
 >[!NOTE]
 >
->Weitere Informationen, einschließlich einer Matrix, in der die Ergebnisse der Verwendung der Optionen **[!UICONTROL Teilweises Design-Rendering]** und **[!UICONTROL Sicherungsinhalt anzeigen]** zusammen oder separat erläutert werden, finden Sie im Abschnitt [Sicherungsinhalt von Kriterien erstellen](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content).
+>Weitere Informationen, einschließlich einer Matrix, in der die Ergebnisse der Verwendung der Optionen **[!UICONTROL Teilweises Design-Rendering]** und **[!UICONTROL Sicherungsinhalt anzeigen]** gemeinsam oder separat dargestellt werden, finden Sie im Abschnitt [Sicherungsinhalt unter Erstellen von Kriterien](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content).
 
 Die Funktion für Sicherungsempfehlungen verwendet immer die am häufigsten angezeigten Elemente auf der Website, um alle verbleibenden Slots zu füllen, nachdem die Daten des Algorithmus verwendet wurden. Beispielsweise ist ein Design so konfiguriert, dass fünf empfohlene Elemente angezeigt werden, der Algorithmus verfügt jedoch über genügend Daten, um nur zwei der fünf Slots zu füllen. Die Backup-Empfehlungsfunktion füllt dann die anderen drei Slots mit den am häufigsten angezeigten Elementen.
 
@@ -63,4 +63,6 @@ Sicherungsempfehlungen sind standardmäßig aktiviert und füllen die zusätzlic
 
 Die Verwendung von Recommendations für Backups ist in der Regel Teil der Erörterung mit dem Implementierungs-Team während der Ersteinrichtung. Wenden Sie sich an den Account Manager, um die Einstellung für die Sicherungsempfehlung nach der Implementierung zu ändern.
 
-Wenn **[!UICONTROL Partielles Design-Rendering]** (siehe [Backup-Inhalt](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)) nicht aktiviert ist und das Design nicht ausgefüllt werden kann, werden stattdessen Backup-Empfehlungen (wenn aktiviert) oder Standardinhalte angezeigt.
+Wenn das **[!UICONTROL teilweise Design-Rendering]** (siehe [Backup-Inhalt](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)) nicht aktiviert ist und das Design nicht ausgefüllt werden kann, werden stattdessen Backup-Empfehlungen (falls aktiviert) oder Standardinhalte angezeigt.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-backup-recs.md}}

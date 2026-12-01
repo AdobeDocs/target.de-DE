@@ -1,6 +1,6 @@
 ---
 keywords: Multivariater Tests; MVT; Experience Performance-Bericht
-description: Erfahren Sie, wie Sie den Experience Performance-Bericht für Adobe [!DNL Target] Experience Targeting-Aktivitäten verwenden, die zeigen, wie die einzelnen Erlebnisse in der Aktivität funktionieren.
+description: Erfahren Sie, wie Sie den Erlebnis-Leistungsbericht für Adobe-[!DNL Target] Erlebnis-Targeting-Aktivitäten verwenden, die zeigen, wie die einzelnen Erlebnisse in der Aktivität funktionieren.
 title: Wie verwende ich den Experience Performance-Bericht für Multivarianz-Tests?
 feature: Reports
 role: User
@@ -20,14 +20,14 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '333'
 ht-degree: 74%
 ---
-# [!UICONTROL Experience Performance]-Bericht (MVT)
+# [!UICONTROL Bericht zur Erlebnisleistung] (MVT)
 
-Der [!UICONTROL Erlebnisleistung] Bericht zeigt die Leistung der einzelnen Erlebnisse in der Aktivität. Dieser Bericht enthält Informationen über die Anzahl der Teilnehmer, die Konversionsrate, die Steigerung und die Konfidenz.
+Der Bericht [!UICONTROL Erlebnisleistung] zeigt, wie jedes Erlebnis in der Aktivität funktioniert. Dieser Bericht enthält Informationen über die Anzahl der Teilnehmer, die Konversionsrate, die Steigerung und die Konfidenz.
 
 Sie können ein Erlebnis oder mehrere Erlebnisse zum Vergleich auswählen. Klicken Sie auf ein Erlebnis und wählen Sie **[!UICONTROL Vorschau]** aus, um das Erlebnis in einer Browser-Registerkarte zu öffnen.
 
@@ -51,4 +51,6 @@ Unter dem Diagramm zeigt eine Tabelle an, wie viele Teilnehmer die einzelnen Erl
 
 In diesem Video wird gezeigt, wie mithilfe des geleiteten Target-Arbeitsablaufs mit drei Schritten ein Multivarianz-Test erstellt wird. Der Experience Performance-Bericht wird ab 8:20 beschrieben.
 
->[!VIDEO](https://video.tv.adobe.com/v/30168?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-experience-performance-report.md}}

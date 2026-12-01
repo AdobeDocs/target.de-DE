@@ -1,7 +1,7 @@
 ---
 keywords: Entität Entitätsattribute; Weiterleiten von Informationen an Recommendations; Verhaltensdaten; Datenzähler; relative URL definieren; Lagerbestandsebene anzeigen; Preis festlegen; Festlegen der Gewinnspanne; benutzerdefinierte Attribute
 description: Erfahren Sie, wie Sie Entitätsattribute verwenden, um Produkt- oder Inhaltsinformationen an [!DNL Target] Recommendations zu übergeben.
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 title: Wie verwende ich Entitätsattribute?
 feature: Recommendations
 role: Developer
@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1173'
 ht-degree: 28%
@@ -37,7 +37,7 @@ ht-degree: 28%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, welche Entitätsattribute Produkt- oder Inhaltsinformationen an [!DNL Adobe Target Recommendations] übergeben und wie Sie die einzelnen Attribute definieren.
+**Auf dieser Seite:** Erfahren Sie, welche Entitätsattribute Produkt- oder Inhaltsinformationen an [!DNL Adobe Target Recommendations] übergeben und wie Sie die einzelnen Attribute definieren.
 
 >[!ENDSHADEBOX]
 
@@ -45,14 +45,14 @@ Verwenden Sie Entitätsattribute, um Produkt- oder Inhaltsinformationen an [!DNL
 
 Beachten Sie Folgendes:
 
-* `entity.id` muss mit den `productPurchasedId` übereinstimmen, die an die Bestellbestätigungsseite gesendet wurden, sowie mit den in [!DNL Adobe Analytics] Produktberichten verwendeten `productId`.
-* Entitätsattributwerte, die Sie an übergeben, laufen [!DNL Recommendations] nach 61 Tagen ab. Adobe empfiehlt, für jedes Element im Katalog den neuesten Wert jedes Entitätsattributs mindestens einmal pro Monat an [!DNL Recommendations] zu übergeben.
+* `entity.id` muss mit dem `productPurchasedId` übereinstimmen, der an die Bestellbestätigungsseite gesendet wurde, und mit dem `productId`, der in [!DNL Adobe Analytics] Produktberichten verwendet wird.
+* Entitätsattributwerte, die Sie an [!DNL Recommendations] übergeben, laufen nach 61 Tagen ab. Adobe empfiehlt, für jedes Element im Katalog mindestens einmal monatlich den neuesten Wert jedes Entitätsattributs an [!DNL Recommendations] zu übergeben.
 
-Die meisten vordefinierten Parameter akzeptieren nur einen einzigen Wert, wobei neue Werte alte Werte überschreiben. Der `categoryId` ist die Ausnahme (siehe [entity.categoryId](#entity-category-id)).
+Die meisten vordefinierten Parameter akzeptieren nur einen einzigen Wert, wobei neue Werte alte Werte überschreiben. Der Parameter `categoryId` ist die Ausnahme (siehe [entity.categoryId](#entity-category-id)).
 
-Im Allgemeinen sieht die mBox „Display Information“ wie im folgenden Beispiel aus, wenn Sie at.js 1.*x* mit `mboxCreate` verwenden. Bei allen Entitätsparameterattributen wird zwischen Groß- und Kleinschreibung unterschieden.
+Im Allgemeinen sieht die Mbox mit Anzeigeninformationen wie das folgende Beispiel aus, wenn Sie at.js 1.*x* mit `mboxCreate` verwenden. Bei allen Entitätsparameterattributen wird zwischen Groß- und Kleinschreibung unterschieden.
 
-Wenn Sie at.js 2.*x* verwenden, wird `mboxCreate` (wie im folgenden Beispiel verwendet) nicht mehr unterstützt. Um Produkt- oder Inhaltsinformationen mithilfe von at.js 2.x *an [!DNL Recommendations] zu*, verwenden Sie [targetPageParams](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html?lang=de){target=_blank}. Ein Beispiel finden Sie unter [Recommendations planen und implementieren](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=de){target=_blank}.
+Wenn Sie at.js 2.*x* verwenden, wird `mboxCreate` (wie im folgenden Beispiel verwendet) nicht mehr unterstützt. Um Produkt- oder Inhaltsinformationen mithilfe von at.js 2.*x* an [!DNL Recommendations] zu übergeben, verwenden Sie [targetPageParams](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html){target=_blank}. Ein Beispiel finden Sie unter [Planen und Implementieren von Recommendations](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.
 
 +++ Beispiel einer Mbox, die Entitätsattribute übergibt
 
@@ -106,7 +106,7 @@ In der folgenden Tabelle sind die verfügbaren Variablen aufgeführt. Unterabsch
 | `entity.brand` | Nur ein Wert. | Zeigt den Markennamen eines Artikels an. | `'entity.brand=brandxyz'` |
 | `entity.pageUrl` | Nur ein Wert. | Definiert die relative URL der Seite, auf der der Artikel zum Kauf angeboten wird. | `'entity.pageUrl=baseball/giants-tix/giantsvrockies5.12.2000-67833'` |
 | `entity.thumbnailUrl` | Nur ein Wert. | Definiert die relative URL zum Miniaturbild, das mit dem Artikel angezeigt wird. | `'entity.thumbnailUrl=baseball/giants-tix/giants-136px.gif'` |
-| `entity.message` | Nur ein Wert. | Eine Botschaft zu dem in der Empfehlung angezeigten Produkt, wie zum Beispiel „Im Angebot“ oder „Ausverkauf“. Die Botschaft ist in der Regel ausführlicher als der Produktname. Verwenden Sie `entity.message`, um zusätzliche Informationen zu definieren, die mit dem Produkt in der Vorlage angezeigt werden sollen. | `'entity.message=Family&nbsp;special'` |
+| `entity.message` | Nur ein Wert. | Eine Botschaft zu dem in der Empfehlung angezeigten Produkt, wie zum Beispiel „Im Angebot“ oder „Ausverkauf“. Die Botschaft ist in der Regel ausführlicher als der Produktname. Mit `entity.message` können Sie zusätzliche Informationen definieren, die mit dem Produkt in der Vorlage angezeigt werden sollen. | `'entity.message=Family&nbsp;special'` |
 | `entity.inventory` | Nur ein Wert. Erfordert eine Ganzzahl oder einen langen Wert. | Zeigt den Lagerbestand des Artikels. Siehe [entity.inventory](#entity-inventory). | `'entity.inventory=1'` |
 | `entity.value` | Nur ein Wert. | Definiert den Preis oder Wert des Artikels. Es wird nur das Dezimalformat unterstützt (z. B. 15.99). Das Kommaformat (15,99) wird nicht unterstützt. | `'entity.value=15.99'` |
 | `entity.margin` | Nur ein Wert. | Die Gewinnspanne oder ein anderer Wert des Artikels. | `'entity.margin=1.00'` |
@@ -115,23 +115,23 @@ In der folgenden Tabelle sind die verfügbaren Variablen aufgeführt. Unterabsch
 
 ### entity.id {#entity-id}
 
-Die alphanumerische ID muss für alle [!DNL Adobe Experience Cloud] Produkte gleich sein, die für die Erkennung des Elements und die Freigabe von Daten durch die verschiedenen Produkte verwendet werden, einschließlich [!DNL Analytics].
+Die alphanumerische ID muss für alle [!DNL Adobe Experience Cloud] Produkte, die verwendet werden, einschließlich [!DNL Analytics], identisch sein, damit die verschiedenen Produkte das Element erkennen und Daten darüber freigeben können.
 
-Die `entity.id` dürfen *keine* Leerzeichen, Schrägstriche, kaufmännische Und-Zeichen, Fragezeichen, Prozentzeichen, Kommas oder andere Satzzeichen enthalten, für die eine URL-Codierung erforderlich ist, wenn sie in einem REST-API-Aufruf übergeben wird. Bindestriche und Unterstriche sind zulässig. Wenn in einem `entity.id`[!DNL Recommendations]-Wert ungültige Satzzeichen enthalten sind, schlagen manche fehl.
+Die `entity.id`-Werte dürfen *keine* Leerzeichen, Schrägstriche, Ampersands, Fragezeichen, Prozentzeichen, Kommas oder andere Interpunktionszeichen enthalten, für die beim Übergeben in einem REST-API-Aufruf eine URL-Codierung erforderlich ist. Bindestriche und Unterstriche sind zulässig. Wenn in einem `entity.id`[!DNL Recommendations]-Wert ungültige Satzzeichen enthalten sind, schlagen manche fehl.
 
 ### entity.categoryId {#entity-category-id}
 
-Der `entity.categoryId` kann mehrere Kategorien enthalten, z. B. einen Unterabschnitt „Cardigans“ (z. B. `womens`, `womens:sweaters`, `womens:sweaters:cardigans`). Mehrere Kategorien müssen durch Kommas getrennt werden. Neue `categoryId` überschreiben keine vorhandenen Werte, sondern werden bei der Aktualisierung der Entität angehängt. Der `categoryId` ist auf 250 Zeichen begrenzt.
+Der Wert `entity.categoryId` kann mehrere Kategorien enthalten, z. B. einen Unterabschnitt „Cardigans“ (z. B. `womens`, `womens:sweaters`, `womens:sweaters:cardigans`). Mehrere Kategorien müssen durch Kommas getrennt werden. Neue `categoryId`-Werte überschreiben keine vorhandenen Werte, sondern werden bei der Aktualisierung der Entität angehängt. Der Wert `categoryId` ist auf 250 Zeichen begrenzt.
 
 >[!NOTE]
 >
->Um eine Empfehlung basierend auf einer Kategorie auf einer **[!UICONTROL Kategorie]**-Seite anzuzeigen, kann nur ein `categoryId` an die Mbox übergeben werden, die zur Anzeige dieser bestimmten Empfehlung verwendet wird. Der Wert des `categoryId` muss genau mit dem Wert des `entity.categoryId` übereinstimmen, der auf der Seite **[!UICONTROL Produktdetails“]** wurde.
+>Um eine Empfehlung basierend auf einer Kategorie auf einer **[!UICONTROL Kategorie]**-Seite anzuzeigen, kann nur eine `categoryId` an die Mbox übergeben werden, die zur Anzeige dieser bestimmten Empfehlung verwendet wird. Der Wert von `categoryId` muss genau mit dem Wert von `entity.categoryId` übereinstimmen, der auf der Seite **[!UICONTROL Produktdetails]** übergeben wird.
 
 Beispiele:
 
-* Beispiel für eine Produktdetailseite: `womens`, `womens:sweaters`, `womens:sweaters:cardigans`
-* Beispiel Kategorie Seite Pullover: `womens:sweaters`
-* Beispiel für Kategorieseiten-Strickjacken: `womens:sweaters:cardigans`
+* Beispiel-Produktdetailseite: `womens`, `womens:sweaters`, `womens:sweaters:cardigans`
+* Beispiel für Kategorieseiten-Pullover: `womens:sweaters`
+* Beispiel für Kategorieseiten-Cardigans: `womens:sweaters:cardigans`
 
 Bei kategoriebasierten Empfehlungen wird der Kategoriewert durch ein Komma getrennt. Alle durch Kommas getrennten Werte sind dann Kategorien. Sie können auch Unterkategorien mit einem anderen Trennzeichen, beispielsweise einem Doppelpunkt (:), definieren, um Unterkategorien innerhalb des Kategoriewerts zu trennen.
 
@@ -141,26 +141,26 @@ Im folgenden Code ist die Kategorie „Damen“ beispielsweise in mehrere Unterk
 mboxCreate('mboxName', 'entity.id=343942-32', 'entity.categoryId= Womens, Womens:Outerwear, Womens:Outerwear:Jackets, Womens:Outerwear:Jackets:Parka, Womens:Outerwear:Jackets:Caban', 'entity.thumbnailUrl=...', 'entity.message=...');
 ```
 
-Für die MBox-Bereitstellung wird der längste Attributname für den Schlüssel verwendet. Wenn eine Bindung vorhanden ist, wird das letzte Attribut verwendet. Im obigen Beispiel wird der Kategorieschlüssel `Womens:Outerwear:Jackets:Caban`.
+Für die MBox-Bereitstellung wird der längste Attributname für den Schlüssel verwendet. Wenn eine Bindung vorhanden ist, wird das letzte Attribut verwendet. Im obigen Beispiel ist der Kategorieschlüssel `Womens:Outerwear:Jackets:Caban`.
 
 ### entity.inventory {#entity-inventory}
 
-**Leere Handhabung von Lagerattributen:** Wenn Sie für den Versand eine Einschlussregel, eine Erfassungsregel oder eine Kriterieneinstellung mit `entity.inventory` > 0 oder `entity.inventory` = 0 haben und das Produkt keinen Bestand hat, bewertet [!DNL Target] diesen Wert als „TRUE“ und schließt Produkte ein, für die der Bestand nicht festgelegt ist. Daher werden Produkte mit einem nicht festgelegten Inventar in den Empfehlungsergebnissen angezeigt.
+**Leere Handhabung von Inventarattributen:** Wenn Sie für einen Versand eine Einschlussregel, Sammlungsregel oder Kriterieneinstellung mit `entity.inventory` > 0 oder `entity.inventory` = 0 haben und das Produkt keinen Bestand hat, bewertet [!DNL Target] diesen Wert als „TRUE“ und schließt Produkte ein, für die der Bestand nicht festgelegt ist. Daher werden Produkte mit einem nicht festgelegten Inventar in den Empfehlungsergebnissen angezeigt.
 
 Wenn Sie eine globale Ausschlussregel mit `entity.inventory` = 0 und `entity.inventory` nicht festgelegt haben, wird diese Regel von [!DNL Target] auf TRUE gesetzt und das Produkt ausgeschlossen.
 
 >[!NOTE]
 >
->**Bekanntes Problem** Die Produktsuche stimmt nicht mit dem Versand überein, wenn keine Inventarwertattribute festgelegt sind. Beispiel: Für eine Regel mit `entity.inventory` = 0 zeigt die Produktsuche keine Produkte an, für die der Inventarwert nicht festgelegt ist.
+>**Bekanntes Problem:** Die Produktsuche stimmt nicht mit dem Versand überein, wenn keine Inventarwertattribute festgelegt sind. Für eine Regel mit `entity.inventory` = 0 zeigt die Produktsuche beispielsweise keine Produkte an, für die der Inventarwert nicht festgelegt ist.
 
-### entity.*custom* {#entity-custom}
+### Entität.*Benutzerdefiniert* {#entity-custom}
 
 Sie können bis zu 100 benutzerdefinierte Variablen definieren. Sie können jeden nicht bereits in Gebrauch befindlichen Attributnamen für die benutzerspezifischen Attribute verwenden. Sie können beispielsweise ein benutzerdefiniertes Attribut mit dem Namen `entity.genre` erstellen, um ein Buch oder einen Film zu definieren. Ein Ticketverkäufer kann Attribute für einen Veranstaltungsort für einen sekundären Darsteller erstellen, z. B. ein Gastteam bei einem Sportereignis oder einen Eröffnungsakt in einem Konzert.
 
 Einschränkungen:
 
 * Sie können keine voreingestellten Entitätsattributnamen für benutzerdefinierte Entitätsattribute verwenden.
-* Das Attribut `entity.environment` ist vom System reserviert und kann nicht für benutzerdefinierte Entitätsattribute verwendet werden. Versuche, `entity.environment` mit `targetPageParams`, Feed oder API zu übergeben, werden ignoriert.
+* Das Attribut `entity.environment` ist vom System reserviert und kann nicht für benutzerdefinierte Entitätsattribute verwendet werden. Versuche, `entity.environment` mit `targetPageParams`, Feed oder API zu bestehen, werden ignoriert.
 
 Beispiele:
 
@@ -184,3 +184,5 @@ In den folgenden Beispielen werden mit dem ersten Mbox-Aufruf die Katalog- und V
 mboxCreate('myMbox', 'profile.geo.city = new york', 'profile.geo.state = new york', 'entity.id = 123', 'entity.inventory = 4' )
 mboxCreate('myMbox', 'profile.geo.city = new york', 'profile.geo.state = new york', 'entity.id = 123', 'entity.inventory = 4', 'entity.event.detailsOnly=true' )
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-entity-attributes.md}}

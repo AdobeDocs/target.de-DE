@@ -1,8 +1,8 @@
 ---
 keywords: Empfehlungsentwurf; Entwurf erstellen; Entwurf kopieren
-description: Erfahren Sie, wie Sie einen [!DNL Target Recommendations] Entwurf mit einem Standarddesign oder durch Erstellen eines benutzerdefinierten Designs erstellen, das am besten zum Layout einer Seite passt.
+description: Erfahren Sie, wie Sie einen [!DNL Target Recommendations]-Entwurf mit einem Standarddesign oder durch Erstellen eines benutzerdefinierten Designs erstellen, das am besten zum Layout einer Seite passt.
 title: Erstellen eines Designs
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate
@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '912'
 ht-degree: 11%
@@ -29,7 +29,7 @@ ht-degree: 11%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie in [!DNL Adobe Target Recommendations] Designs erstellen, bearbeiten, kopieren und löschen und Empfehlungen als JSON zurückgeben.
+**Auf dieser Seite:** Erfahren Sie, wie Sie in [!DNL Adobe Target Recommendations] Designs erstellen, bearbeiten, kopieren und löschen und Empfehlungen als JSON zurückgeben können.
 
 >[!ENDSHADEBOX]
 
@@ -43,32 +43,32 @@ Ein Design kann während des Aktivitätserstellungsprozesses aus dem **[!UICONTR
 
 ## Erstellen eines Designs aus der Bibliothek {#steps}
 
-1. Klicken Sie auf **[!UICONTROL Recommendations]** > **[!UICONTROL Designs]**, um die **[!UICONTROL Designs]**-Bibliothek anzuzeigen.
+1. Klicken Sie auf **[!UICONTROL Recommendations]** > **[!UICONTROL Designs]**, um die Bibliothek **[!UICONTROL Designs]** anzuzeigen.
 
 1. Starten Sie den Entwurf auf eine der folgenden Arten:
 
-   * Um das Design auf einem Standarddesign oder auf einem vorhandenen Design zu basieren, klicken Sie auf das Symbol Mehr Aktionen ( ![Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) für dieses Design und klicken Sie dann auf **[!UICONTROL Kopieren]**. Das **[!UICONTROL Design erstellen]** wird angezeigt. Die bearbeitete Kopie wird zu einem neuen benutzerdefinierten Design.
-   * Um einen benutzerdefinierten Entwurf von Grund auf neu zu erstellen, klicken Sie auf **[!UICONTROL Design erstellen]**.
+   * Um das Design auf einem Standarddesign oder auf einem vorhandenen Design zu basieren, klicken Sie auf das Symbol Mehr Aktionen ( ![Symbol Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) für dieses Design und dann auf **[!UICONTROL Kopieren]**. Das Dialogfeld **[!UICONTROL Design erstellen]** wird angezeigt. Die bearbeitete Kopie wird zu einem neuen benutzerdefinierten Design.
+   * Um einen benutzerdefinierten Entwurf von Grund auf neu zu erstellen, klicken Sie auf **[!UICONTROL Entwurf erstellen]**.
 
      ![Designs-Bibliothek mit hervorgehobener Schaltfläche „Design erstellen“](../assets/design_1.png)
 
-1. Geben Sie **[!UICONTROL Name]** ein und wählen Sie ein optionales Vorschaubild aus, das auf der Designkarte angezeigt werden soll.
+1. Geben Sie einen **[!UICONTROL Namen]** ein und wählen Sie ein optionales Vorschaubild aus, das auf der Designkarte angezeigt werden soll.
 
    Wenn ein Standarddesign verwendet wird, wird der Designname gefolgt von „Kopieren“ im Feld **[!UICONTROL Inhaltsname]** angezeigt. Der Name kann bearbeitet werden.
 
 1. (Bedingt) Bearbeiten Sie den Entwurf **[!UICONTROL Code]** nach Bedarf.
 
-   Empfehlungsentwürfe verwenden die Open Source-Entwurfssprache Velocity. Weitere Informationen zu Velocity finden Sie unter [https://velocity.apache.org](https://velocity.apache.org) und [Anpassen eines Designs mithilfe von Velocity](/help/main/c-recommendations/c-design-overview/customizing-a-template.md).
+   Empfehlungsentwürfe verwenden die Open Source-Entwurfssprache Velocity. Informationen zu Velocity finden Sie unter [https://velocity.apache.org](https://velocity.apache.org) und [Anpassen eines Designs mithilfe von Velocity](/help/main/c-recommendations/c-design-overview/customizing-a-template.md).
 
-   Der Entwurf kann ein HTML- oder ein Nicht-HTML-Entwurf sein. Standardmäßig sind HTML-Designs mit einem `<div>`-Tag umschlossen, um Klick-Tracking in einer Web-Umgebung zu ermöglichen. Nicht-HTML-Entwürfe eignen sich für Nicht-Webumgebungen, in denen ein Klick-Tracking nicht möglich ist. Schieben Sie den Umschalter **[!UICONTROL HTML Design]** in die Position „off“, um Nicht-HTML-Code zu verwenden.
+   Der Entwurf kann ein HTML- oder ein Nicht-HTML-Entwurf sein. Standardmäßig sind HTML-Designs mit einem `<div>`-Tag umschlossen, um Klick-Tracking in einer Web-Umgebung zu ermöglichen. Nicht-HTML-Entwürfe eignen sich für Nicht-Webumgebungen, in denen ein Klick-Tracking nicht möglich ist. Schieben Sie den Umschalter **[!UICONTROL HTML-Design]** in die Position „Aus“, um Nicht-HTML-Code zu verwenden.
 
    >[!NOTE]
    >
    >Die maximale Anzahl von Entitäten, auf die in einem Entwurf verwiesen werden kann, egal ob hartcodiert oder in Schleife, beträgt 99.
 
-1. Klicken Sie **[!UICONTROL Erstellen]**.
+1. Klicken Sie auf **[!UICONTROL Erstellen]**.
 
-1. Klicken Sie auf das Symbol Mehr Aktionen ![Symbol Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) für das Design, um es zu bearbeiten, zu kopieren oder zu löschen, und klicken Sie dann auf die entsprechende Option: **[!UICONTROL Bearbeiten]**, **[!UICONTROL Kopieren]** oder **[!UICONTROL Löschen]**.
+1. Klicken Sie auf das Symbol Mehr Aktionen ( ![Symbol Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) für das Design, um es zu bearbeiten, zu kopieren oder zu löschen, und dann auf die entsprechende Option: **[!UICONTROL Bearbeiten]**, **[!UICONTROL Kopieren]** oder **[!UICONTROL Löschen]**.
 
    ![Designs-Bibliothek mit geöffnetem Menü „Mehr Aktionen“ mit den Optionen Bearbeiten, Kopieren und Löschen](../assets/design_2.png)
 
@@ -76,11 +76,11 @@ Designs sind im gesamten Konto verfügbar. Die kontenübergreifende Verwendung m
 
 ## JSON-Beispiel {#json-example}
 
-Das folgende Beispiel zeigt, wie JSON-Antworten zurückgegeben werden können, wenn eine Aktivität mit dem [formularbasierten Editor“ konfiguriert &#x200B;](/help/main/c-experiences/form-experience-composer.md).
+Das folgende Beispiel zeigt, wie JSON-Antworten zurückgegeben werden können, wenn eine Aktivität mit dem [formularbasierten Editor](/help/main/c-experiences/form-experience-composer.md) konfiguriert ist.
 
-1. Erstellen Sie einen Entwurf aus der **[!UICONTROL Design-]**) oder dem formularbasierten Workflow. Ein Design, das im Workflow **[!UICONTROL Visual Experience Composer]** (VEC) erstellt wird, kann nur ein HTML-Design sein, das zu Klick-Tracking-Zwecken in eine `<div>` eingeschlossen wird.
+1. Erstellen Sie einen Entwurf aus der **[!UICONTROL Design-Bibliothek]** oder dem formularbasierten Workflow. Ein Design, das innerhalb des Workflows **[!UICONTROL Visual Experience Composer]** (VEC) erstellt wird, kann nur ein HTML-Design sein, das zu Klick-Tracking-Zwecken in ein `<div>` eingeschlossen ist.
 
-1. Stellen Sie sicher, dass die Option **[!UICONTROL HTML Design]** deaktiviert ist:
+1. Stellen Sie sicher, dass die Option **[!UICONTROL HTML-Design]** deaktiviert ist:
 
    ![Umschalter für HTML-Design in der Aus-Position](/help/main/c-recommendations/c-design-overview/assets/html_design_toggle.png)
 
@@ -117,13 +117,13 @@ Das folgende Beispiel zeigt, wie JSON-Antworten zurückgegeben werden können, w
 
    +++
 
-1. Richten Sie eine formularbasierte [!DNL Recommendations]-Aktivität ein, die dieses Design verwendet.
+1. Richten Sie eine formularbasierte Aktivität vom Typ [!DNL Recommendations] ein, die dieses Design verwendet.
 
-   +++ Erfahren Sie, wie Sie eine formularbasierte [!DNL Recommendations] einrichten 
+   +++ Erfahren Sie, wie Sie eine formularbasierte [!DNL Recommendations]-Aktivität einrichten 
 
    1. Navigieren Sie zur Seite **[!UICONTROL Aktivitäten]**.
-   1. Klicken Sie **[!UICONTROL Aktivität erstellen]** > **[!UICONTROL Recommendations]**.
-   1. Wählen **[!UICONTROL unter „Experience Composer auswählen]** die Option **[!UICONTROL Formular]** und klicken Sie dann auf **[!UICONTROL Weiter]**.
+   1. Klicken Sie auf **[!UICONTROL Aktivität erstellen]** > **[!UICONTROL Recommendations]**.
+   1. Wählen Sie unter **[!UICONTROL Experience Composer auswählen]**, wählen Sie **[!UICONTROL Formular]** und klicken Sie dann auf **[!UICONTROL Weiter]**.
    1. Geben Sie unter Standort den Text „Sample_Recs_Response“ ein.
    1. Klicken Sie unter **[!UICONTROL Standard-Content]** auf den Pfeil nach unten und dann auf **[!UICONTROL Empfehlung hinzufügen]**.
    1. Wählen Sie einen Seitentyp aus. Das legt fest, welches Bild Sie als nächstes sehen.
@@ -148,7 +148,7 @@ Das folgende Beispiel zeigt, wie JSON-Antworten zurückgegeben werden können, w
 
    | Parameter | Wert |
    |--- |--- |
-   | `[YOUR_CLIENT_CODE]` | Der [!DNL Target] Client-Code (verfügbar unter /help/target/products.html#recsSettings > Recommendations API Token > Client Code). |
+   | `[YOUR_CLIENT_CODE]` | Der [!DNL Target]-Client-Code (verfügbar unter /help/target/products.html#recsSettings > Recommendations API Token > Client Code). |
    | `[YOUR_MBOX_NAME]` | Der Name, der im Abschnitt „Standorte“ der formularbasierten Recommendations-Aktivität ausgewählt wurde, in diesem Fall Sample_Recs_Response. |
    | `[ENTITY_ID]` | Die `entity.id` eines Elements im Katalog. |
    | `[AT_PROPERTY_TOKEN]` | (Optional) Wird hinzugefügt, wenn eine Eigenschaft (Teil der Enterprise-Berechtigungen) während der Einrichtung der Aktivität ausgewählt wurde. |
@@ -165,7 +165,7 @@ Eine einfache kommagetrennte Liste von Elementen kann auch zurückgesendet werde
 $entity1.id, $entity2.id, $entity3.id, $entity4.id, $entity5.id, 
 ```
 
-In der Antwort können auch zusätzliche Informationen gesendet werden. Der folgende Code ist ein komplexeres Beispiel, das viel mehr zurückgibt als die Entitäts-IDs mit ihren zugehörigen Slots (Reihenfolge). Dieses Design-Beispiel gibt auch Aktivitätsdetails, **[!UICONTROL Zielprofil]** Details (falls zutreffend) und andere `entity.attributes` zurück, die mit den zurückgegebenen Elementen verknüpft sind.
+In der Antwort können auch zusätzliche Informationen gesendet werden. Der folgende Code ist ein komplexeres Beispiel, das viel mehr zurückgibt als die Entitäts-IDs mit ihren zugehörigen Slots (Reihenfolge). Dieses Design-Beispiel gibt auch Aktivitätsdetails, **[!UICONTROL Details zum Zielprofil]** (falls zutreffend) und andere `entity.attributes` zurück, die mit den zurückgegebenen Elementen verknüpft sind.
 
 +++ Beispiel-Design-Code, der Aktivitäts-, Profil- und Entitätsdetails zurückgibt
 
@@ -309,3 +309,4 @@ In der Antwort können auch zusätzliche Informationen gesendet werden. Der folg
 
 +++
 
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-create-design.md}}

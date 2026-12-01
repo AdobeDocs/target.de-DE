@@ -16,23 +16,23 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 51%
 ---
 # Traffic-Quelle
 
-Erstellen Sie Zielgruppen in [!DNL Adobe Target], um Besucher basierend auf der Suchmaschine oder Landingpage anzusprechen, die sie auf Ihre Site verweist.
+Erstellen Sie Zielgruppen in [!DNL Adobe Target], um Besucher basierend auf der Suchmaschine oder Landingpage anzusprechen, die sie auf Ihre Website verweist.
 
 Sie können z. B. das Ziel nach dem Browser des Benutzers, der Suchmaschine oder der verweisenden Landingpage bestimmen. Die verweisende Landingpage ist die Seite, von der der Besucher in dieser Sitzung zur aktuellen Site gelangte. (Wenn der Besucher z. B. auf eine Anzeige in Google geklickt hat und diese Sie ihn zur Homepage `adobe.com` führte, ist die verweisende Landingpage `google.com`.)
 
 Sie können mehrere Traffic-Quellen kombinieren, um eine komplexe Targeting-Regel zu erstellen.
 
-1. Klicken Sie in der [!DNL Target] auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
-1. &#x200B;
+1. Klicken Sie in der [!DNL Target]-Benutzeroberfläche auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
+1. 
    1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
-1. Ziehen Sie „Traffic **[!UICONTROL Quellen]** per Drag-and-Drop in den Audience Builder-Bereich.
+1. Ziehen Sie **[!UICONTROL Traffic-Quellen]** per Drag-and-Drop in den Audience Builder-Bereich.
 
    ![target_traffic_source Bild](assets/target_traffic_source.png)
 
@@ -40,7 +40,7 @@ Sie können mehrere Traffic-Quellen kombinieren, um eine komplexe Targeting-Rege
 
    * **[!UICONTROL Von Baidu]**
    * **[!UICONTROL Von Bing]**
-   * **[!UICONTROL Aus Google]**
+   * **[!UICONTROL Von Google]**
    * **[!UICONTROL Von Yahoo]**
    * **[!UICONTROL Verweisende Landingpage: URL]**
    * **[!UICONTROL Verweisende Landingpage: Domain]**
@@ -60,4 +60,6 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-traffic-sources.md}}

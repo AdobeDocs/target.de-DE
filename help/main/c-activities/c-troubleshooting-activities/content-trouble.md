@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1677'
 ht-degree: 55%
@@ -40,13 +40,13 @@ ht-degree: 55%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie die Inhaltsbereitstellung in [!DNL Adobe Target] debuggen, wenn Ihre Seite nicht den erwarteten Inhalt anzeigt.
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Inhaltsbereitstellung in [!DNL Adobe Target] debuggen, wenn Ihre Seite nicht den erwarteten Inhalt anzeigt.
 
 >[!ENDSHADEBOX]
 
-Wenn auf einer Seite der erwartete Inhalt nicht angezeigt wird, kann die Ursache ein Fehler im Aktivitäts-Code, eine fehlende oder falsch platzierte [!DNL Target] oder ein Konflikt mit einer anderen Aktivität sein. Überprüfen Sie Ihre Aktivität oder Ihren Kampagnen-Code sorgfältig, da ein Tippfehler oder ein anderer Fehler die Anzeige des erwarteten Inhalts verhindern kann. Verwenden Sie dann mboxTrace, mboxDebug oder Adobe Experience Cloud Debugger, um die [!DNL Target]-Anfrage zu überprüfen.
+Wenn auf einer Seite der erwartete Inhalt nicht angezeigt wird, kann die Ursache ein Fehler im Aktivitäts-Code, eine fehlende oder falsch platzierte [!DNL Target]-Anfrage oder ein Konflikt mit einer anderen Aktivität sein. Überprüfen Sie Ihre Aktivität oder Ihren Kampagnen-Code sorgfältig, da ein Tippfehler oder ein anderer Fehler die Anzeige des erwarteten Inhalts verhindern kann. Verwenden Sie dann mboxTrace, mboxDebug oder Adobe Experience Cloud Debugger, um die [!DNL Target]-Anfrage zu überprüfen.
 
-**mboxDebug** ist insbesondere bei der Einrichtung von [!DNL Target] auf Ihrer Seite hilfreich. Es stellt sicher, dass die [!DNL Target]-Anforderung ausgelöst und das Cookie gesetzt wird. Es geht jedoch nicht auf Details ein, die beim Debuggen der Inhaltsbereitstellung nützlich sind. Wenn Ihre Aktivität nicht auf Ihrer Seite erscheint oder unerwünschter Inhalt eingeblendet wird, verwenden Sie mboxTrace, um die Seite ausführlich zu untersuchen und Fehler zu diagnostizieren.
+**mboxDebug** ist besonders hilfreich, wenn Sie [!DNL Target] auf Ihrer Seite einrichten, um sicherzustellen, dass die [!DNL Target]-Anfrage ausgelöst und das Cookie gesetzt wird. Es geht jedoch nicht auf Details ein, die beim Debuggen der Inhaltsbereitstellung nützlich sind. Wenn Ihre Aktivität nicht auf Ihrer Seite erscheint oder unerwünschter Inhalt eingeblendet wird, verwenden Sie mboxTrace, um die Seite ausführlich zu untersuchen und Fehler zu diagnostizieren.
 
 ## Debugging-Tools {#debugging-tools}
 
@@ -56,7 +56,7 @@ mboxTrace und mboxDebug können Kampagnendaten und Profildaten für externe Part
 
 Für die Generierung eines Authentifizierungstokens benötigen Sie eine der folgenden Benutzerberechtigungen:
 
-* Mindestens **[!UICONTROL Bearbeiter]** Berechtigung (oder **[!UICONTROL Genehmiger]**)
+* Mindestens **[!UICONTROL Editor]**-Berechtigung (oder **[!UICONTROL Genehmiger]**)
 
   Weitere Informationen für [!DNL Target Standard]-Kunden finden Sie unter [Festlegen von Rollen und Berechtigungen](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions) für *Benutzer*. Weitere Informationen für [!DNL Target Premium]-Kunden finden Sie unter [Konfigurieren von Enterprise-Berechtigungen](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md).
 
@@ -68,7 +68,7 @@ Für die Generierung eines Authentifizierungstokens benötigen Sie eine der folg
 
 So wird das Autorisierungstoken abgerufen:
 
-1. Rufen Sie **[!UICONTROL Administration]** > **[!UICONTROL Implementierung]** auf.
+1. Zugriff auf **[!UICONTROL Administration]** > **[!UICONTROL Implementierung]**.
 1. Klicken Sie im Abschnitt mit den Debuggingwerkzeugen auf **[!UICONTROL Neues Authentifizierungstoken erstellen]**.
 
    ![Neues Authentifizierungstoken erstellen](/help/main/c-implementing-target/c-considerations-before-you-implement-target/c-methods-to-get-data-into-target/assets/debugger-auth-token.png)
@@ -112,7 +112,7 @@ Ein Teil der Informationen umfasst übereinstimmende und nicht übereinstimmende
 * Angewendete Aus- und Einschlüsse
 * Auflistungsregeln
 
-Sie müssen `=console`, `=json` oder `=window` nicht in den Abfrageparameter einbeziehen. Wenn Sie mit den mboxTrace-Details fertig sind, fügen Sie `=disable` hinzu und drücken Sie **[!UICONTROL Eingabetaste]**, um zum normalen Anzeigemodus zurückzukehren.
+`=console`, `=json` oder `=window` müssen nicht in den Abfrageparameter aufgenommen werden. Wenn Sie mit den mboxTrace-Details fertig sind, fügen Sie `=disable` hinzu und drücken Sie die **[!UICONTROL Eingabetaste]**, um zum normalen Anzeigemodus zurückzukehren.
 
 Die normale Funktionsweise und Erscheinung Ihrer Website wird durch mboxTrace nicht beeinträchtigt. Besucher sehen Ihr normales Recommendations-Design.
 
@@ -126,7 +126,7 @@ Beachten Sie, dass einige mboxDebug-Parameter mit oder ohne Authentifizierung ve
 |--- |--- |
 | `mboxDebug=1` | Debugger<br>Wenn Sie diesen Parameter zu einer URL mit definierten Target-Anforderungen hinzufügen, wird ein Pop-up-Fenster mit hilfreichen Details zur Fehlerbehebung geöffnet. Cookie-Informationen, die PCid und Sitzungs-ID-Werte sind ausgeschrieben und alle URLs sind sichtbar. Klicken Sie auf eine Target-Anforderungs-URL, um die Antwort für diese [!DNL Target]-Anforderung einzublenden. Weitere Details finden Sie unter [mbox_debug.pdf](/help/main/assets/mbox_debug.pdf). |
 | `mboxDisable=1` | Deaktivieren von Mboxes auf der Seite |
-| `mboxOverride.browserIp=<Insert IP address>` | Geotargeting-Test<br>Mit diesem URL-Parameter wird das Geotargeting getestet. Geben Sie als Wert für dieses Attribut eine IP-Adresse ein; das [!DNL Target]-Geotargeting wertet diese IP-Adresse aus, damit sie mit einem in einer Kampagne festgelegten Geotargeting oder Segmentierungssatz abgeglichen wird. |
+| `mboxOverride.browserIp=<Insert IP address>` | Geotargeting-Test<br>Mit diesem URL-Parameter wird das Geotargeting getestet. Geben Sie eine IP-Adresse als Wert für dieses Attribut ein, und das Geotargeting [!DNL Target] bewertet diese IP-Adresse als mit einem in einer Kampagne festgelegten Geotargeting oder einer festgelegten Segmentierung abgeglichen. |
 
 >[!NOTE]
 >
@@ -134,15 +134,15 @@ Beachten Sie, dass einige mboxDebug-Parameter mit oder ohne Authentifizierung ve
 
 ### Adobe Experience Cloud-Debugger {#section_A2798ED3A431409690A4BE08A1BFCF17}
 
-Der Adobe Experience Cloud-Debugger hilft Ihnen, Ihre [!DNL Target] zu verstehen. Sie können die Bibliothekskonfiguration anzeigen, sicherstellen, dass Ihre benutzerdefinierten Parameter korrekt weitergeleitet werden, die Konsolenprotokollierung aktivieren und alle [!DNL Target] deaktivieren. Nachdem Sie sich bei Experience Cloud authentifiziert haben, können Sie mboxTrace verwenden, um Ihre Aktivität und Zielgruppenqualifikationen sowie Ihr Besucherprofil zu überprüfen.
+Der Adobe Experience Cloud-Debugger hilft Ihnen, Ihre [!DNL Target]-Implementierung zu verstehen. Sie können die Bibliothekskonfiguration anzeigen, sicherstellen, dass Ihre benutzerdefinierten Parameter korrekt weitergeleitet werden, die Konsolenprotokollierung aktivieren und alle [!DNL Target] Anfragen deaktivieren. Nachdem Sie sich bei Experience Cloud authentifiziert haben, können Sie mboxTrace verwenden, um Ihre Aktivität und Zielgruppenqualifikationen sowie Ihr Besucherprofil zu überprüfen.
 
-Weitere Informationen finden Sie in den [Schulungsvideos](#training-videos) am Ende dieser Seite und unter &quot;[.js mit Adobe Experience Cloud Debugger &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html?lang=de){target=_blank}.
+Weitere Informationen finden Sie in den [Schulungsvideos](#training-videos) am Ende dieser Seite und [Debugging von at.js mit Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html){target=_blank}.
 
 ## Häufige Probleme {#common-problems}
 
 +++ Topverkäufe werden nicht in Recommendations angezeigt.
 
-Der *`SiteCatalyst: purchase`* kann nicht für Traffic-Daten des Einkaufsalgorithmus verwendet werden. Verwenden Sie stattdessen den Aufruf *`orderConfirmPage`*.
+Der Aufruf *`SiteCatalyst: purchase`* kann nicht für Traffic-Daten des Einkaufsalgorithmus verwendet werden. Verwenden Sie stattdessen den Aufruf *`orderConfirmPage`*.
 
 +++
 
@@ -156,9 +156,9 @@ Formularbasierte Aktivitäten, die mit [!DNL Target Standard/Premium] erstellt w
 
 </br>
 
-+++ Das [!DNL Target]-Cookie wird nicht gesetzt
++++ Das Cookie [!DNL Target] wird nicht gesetzt
 
-Wenn Ihre Site über eine Subdomain verfügt, z. B. [!DNL us.domain.com], Sie jedoch das [!DNL Target] Cookie auf [!DNL domain.com] setzen müssen (anstelle von [!DNL us.domain.com]), müssen Sie die `cookieDomain` überschreiben. Weitere Informationen finden Sie unter [targetGlobalSettings()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetglobalsettings.html?lang=de){target=_blank}.
+Wenn Ihre Website eine Subdomain hat, z. B. [!DNL us.domain.com], Sie jedoch das Cookie [!DNL Target] auf [!DNL domain.com] (anstelle von [!DNL us.domain.com]) setzen müssen, müssen Sie die Einstellung von `cookieDomain` überschreiben. Weitere Informationen finden Sie unter [targetGlobalSettings()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetglobalsettings.html?lang=de){target=_blank}.
 
 +++
 
@@ -166,7 +166,7 @@ Wenn Ihre Site über eine Subdomain verfügt, z. B. [!DNL us.domain.com], Sie je
 
 +++ Inhalte flackern oder werden nicht angezeigt, wenn ein Element auch Teil der Adobe Experience Manager-Personalisierung ist
 
-Wenn ein DOM-Element zum Adobe Experience Manager (AEM)-Personalisierungstargeting und zu einer [!DNL Target]-Aktivität gehört, flackert [!DNL Target] Inhalt möglicherweise, oder er wird nicht angezeigt.
+Wenn ein DOM-Element zum Personalisierungs-Targeting von Adobe Experience Manager (AEM) und zu einer [!DNL Target]-Aktivität gehört, flackert der Inhalt von [!DNL Target] möglicherweise, oder er wird nicht angezeigt.
 
 Um dies zu beheben, können Sie die AEM-Personalisierung für Seiten deaktivieren, auf denen [!DNL Target] ausgeführt wird.
 
@@ -178,18 +178,18 @@ Um dies zu beheben, können Sie die AEM-Personalisierung für Seiten deaktiviere
 
 Wenn das Umleitungs- oder Remote-Angebot eine ungültige URL verwendet, kann es möglicherweise nicht bereitgestellt werden.
 
-* Bei Umleitungsangeboten kann die [!DNL Target]-Antwort `/* invalid redirect offer URL */` enthalten.
-* Bei Remote-Angeboten kann die [!DNL Target]-Antwort `/* invalid remote offer URL */` enthalten.
+* Bei Umleitungsangeboten kann die Antwort [!DNL Target] `/* invalid redirect offer URL */` enthalten.
+* Bei Remote-Angeboten kann die Antwort [!DNL Target] `/* invalid remote offer URL */` enthalten.
 
-Sie können die [!DNL Target] im Browser oder mit mboxTrace überprüfen. Weitere Informationen zu gültigen URLs finden Sie unter [https://tools.ietf.org/html/std66](https://tools.ietf.org/html/std66).
+Sie können die [!DNL Target]-Antwort im Browser oder mit mboxTrace überprüfen. Weitere Informationen zu gültigen URLs finden Sie unter [https://tools.ietf.org/html/std66](https://tools.ietf.org/html/std66).
 
 +++
 
 </br>
 
-+++ [!DNL Target] werden auf meiner Site nicht ausgelöst
++++ [!DNL Target] Anfragen werden auf meiner Site nicht ausgelöst
 
-at.js löst keine [!DNL Target] aus, wenn Sie einen ungültigen Doctype verwenden. at.js erfordert den Doctype HTML 5.
+at.js löst [!DNL Target] Anfragen nicht aus, wenn Sie einen ungültigen Doctype verwenden. at.js erfordert den Doctype HTML 5.
 
 +++
 
@@ -197,9 +197,9 @@ at.js löst keine [!DNL Target] aus, wenn Sie einen ungültigen Doctype verwende
 
 Die **[!UICONTROL Aktivitäts-URL]** bestimmt die Seite, die Besucher für die Aktivität qualifiziert, und rendert die Aktivitätserlebnisse für Benutzer. Wenn Sie bei der Aktivitätserstellung dazu aufgefordert werden, stellt das Eingeben der vollständigen URL nicht immer sicher, dass der Inhalt auf dieser Website auch bereitgestellt wird, insbesondere bei URLs, die Abfragezeichenfolgen-Parameter enthalten.
 
-Standardmäßig öffnet der [!UICONTROL Visual Experience Composer] (VEC) die Seite, die in Ihren [Visual Experience Composer-Einstellungen) &#x200B;](/help/main/administrating-target/visual-experience-composer-set-up.md) ist. Sie können während der Erstellung der Aktivität eine andere Seite angeben.
+Standardmäßig öffnet [!UICONTROL Visual Experience Composer] (VEC) die Seite, die in Ihren [Visual Experience Composer-Einstellungen](/help/main/administrating-target/visual-experience-composer-set-up.md) angegeben ist. Sie können während der Erstellung der Aktivität eine andere Seite angeben.
 
-Um nach dem Öffnen von VEC eine andere Seite anzuzeigen, klicken Sie auf **[!UICONTROL Zahnradsymbol konfigurieren]** wählen Sie **[!UICONTROL Seitenbereitstellung]** und geben Sie dann die gewünschte URL im Feld **[!UICONTROL Aktivitäts-URL]** an.
+Um nach dem Öffnen von VEC eine andere Seite anzuzeigen, klicken Sie auf das Zahnradsymbol **[!UICONTROL Konfigurieren]**, wählen Sie **[!UICONTROL Seitenbereitstellung]** aus und geben Sie dann die gewünschte URL im Feld **[!UICONTROL Aktivitäts-URL]** an.
 
 ![Konfigurieren der Benutzeroberfläche für Seitenbereitstellungseinstellungen](assets/configure-page-delivery.png)
 
@@ -207,7 +207,7 @@ Wenn die URL Abfragezeichenfolgenparameter enthält, ist die Seite möglicherwei
 
 Die folgenden Optionen können verwendet werden, um zusätzliche Vorlagenregeln einzuschließen:
 
-* **Option 1** Die URL replizieren und in der Vorlagenregel belassen, indem die Option „contains“ ausgewählt wird.
+* **Option 1:** Replizieren Sie die URL und behalten Sie sie in der Vorlagenregel bei - mit der Option „contains“
 
   +++ Anzeigen der Vorlagenregel-Einrichtung
 
@@ -219,7 +219,7 @@ Die folgenden Optionen können verwendet werden, um zusätzliche Vorlagenregeln 
 
   +++
 
-* **Option 2:** Beschränken Sie die URL-Bedingung „contains“ auf die Abfragezeichenfolge.
+* **Option 2:** Schränken Sie die URL-Bedingung „contains“ auf die Abfragezeichenfolge ein.
 
   +++ Anzeigen der Vorlagenregel-Einrichtung
 
@@ -231,11 +231,11 @@ Die folgenden Optionen können verwendet werden, um zusätzliche Vorlagenregeln 
 
   +++
 
-* **Option 3:** Verwenden Sie anstelle der vollständigen URL einen bestimmten Teil der URL
+* **Option 3:** Anstatt die vollständige URL anzugeben, nutzen Sie einen bestimmten Teil der URL
 
   +++ Anzeigen der Vorlagenregel-Einrichtung
 
-  In diesem Szenario lautet die URL `https://shopping.mycart.com?type=Summers%20Offers`, und zusätzliche Vorlagenregeln geben eine **[!UICONTROL Abfrage]** mit **[!UICONTROL type]** > **[!UICONTROL ist (von Schreibweise abhängig)]** > type=Summers%20Offers an, getrennt durch einen OR-Operator:
+  In diesem Szenario lautet die URL `https://shopping.mycart.com?type=Summers%20Offers`, und zusätzliche Vorlagenregeln geben eine **[!UICONTROL Abfrage]** mit **[!UICONTROL Typ]** > **[!UICONTROL ist (von Schreibweise abhängig)]** > type=Summers%20Offers an, getrennt durch einen OR-Operator:
 
   ![Vorlagenregel, die einen bestimmten Teil der URL nutzt](assets/option3.png)
 
@@ -243,7 +243,7 @@ Die folgenden Optionen können verwendet werden, um zusätzliche Vorlagenregeln 
 
 ## Maskieren von Anführungszeichen in Profilattributwerten {#escape}
 
-Wenn Sie Werte senden, die doppelte Anführungszeichen in einem [!DNL Target] Profilattribut enthalten, müssen Sie sie wie unten dargestellt doppelt mit Escape-Zeichen versehen.
+Wenn Sie Werte senden, die doppelte Anführungszeichen in einem [!DNL Target]-Profilattribut enthalten, müssen Sie sie wie unten dargestellt doppelt mit Escape-Zeichen versehen.
 
 ```
 adobe.target.trackEvent({
@@ -258,14 +258,16 @@ adobe.target.trackEvent({
 
 In den folgenden Videos erhalten Sie weitere Informationen zu den in diesem Artikel behandelten Konzepten.
 
-### Fügen Sie die Erweiterung ![Tutorial-Badge) &#x200B;](/help/main/assets/tutorial.png)
+### Hinzufügen der Erweiterung ![Tutorial-Badge](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33823?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/23114t2/)
 
 ### Grundlegende Fehlerbehebung in Adobe Target ![Tutorial-Badge](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33824?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/23115t2/)
 
 ### Mbox Trace ![Tutorial-Badge](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33896?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/23113t2/)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-content-trouble.md}}

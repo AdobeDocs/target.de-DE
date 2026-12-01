@@ -1,6 +1,6 @@
 ---
 keywords: Partial Data;partielle Daten;A4T;Diskrepanzen;Analytics for Target;verwaist;virtuelle Report Suite;Phantom;Fehlerbehebung;unstichted;überhöht;unspecified
-description: Erfahren Sie, wie Sie bei der Verwendung von Analytics for [!DNL Target] (A4T) zu hohe Besuchs- und Besucherzahlen handhaben können. Erfahren Sie, was „Partial Data“ sind und wie Sie sie reduzieren können.
+description: Erfahren Sie, wie Sie bei der Verwendung von Analytics für [!DNL Target] (A4T) zu hohe Besuchs- und Besucherzahlen handhaben können. Erfahren Sie, was „Partial Data“ sind und wie Sie sie reduzieren können.
 title: Wie kann ich überhöhte Besuchs- und Besucherzahlen in A4T minimieren?
 feature: Analytics for Target (A4T)
 role: Admin, Developer
@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1366'
 ht-degree: 90%
@@ -75,7 +75,7 @@ Die nachfolgenden Informationen bezüglich dieser Änderung enthalten auch Anwei
 
 Meistens ist ein Treffer in [!DNL Target] auf jeder einzelnen Website mit einem Treffer in [!DNL Analytics] verknüpft. Diese Verknüpfung wird vorgenommen, wenn eine konsistente SDID sowohl im Aufruf von [!DNL Target] als auch von [!DNL Analytics] verwendet wird und eine [!DNL Experience Cloud ID] (MCID) im Aufruf [!DNL Analytics] auf der gleichen Seite enthalten ist. [!DNL Target] verfügt normalerweise ebenfalls über die MCID, wird [!DNL Target] jedoch vor Rückgabe der Besucher-ID aufgerufen, wird der Treffer aufgrund der SDID trotzdem zugewiesen. Außerdem muss der Besucher lange genug auf der Seite bleiben, um einen [!DNL Analytics]-Aufruf auslösen zu können, nachdem ein [!DNL Target]-Aufruf ausgelöst wurde. Dieses Szenario ist ideal.
 
-**Treffer mit partiellen Daten:** Manchmal bleiben Benutzer nicht lange genug auf einer Seite, um einen [!DNL Analytics]-Aufruf zu senden, aber [!DNL Target] verfügt über eine entsprechende MCID. Dies führt zu Treffern, zu denen nur partielle Daten vorliegen (d. h. Treffer, zu denen es keine Seitenaufrufe in [!DNL Analytics] gibt). Kehren solche Besucher auf Ihre Website zurück und sehen sich eine Seite an, die [!DNL Analytics]-Code enthält, werden sie ordnungsgemäß als wiederkehrende Besucher erfasst. Hierbei handelt es sich um Treffer, die nicht aufgezeichnet worden wären, wenn sich auf der Seite nur [!DNL Analytics]-Code befände. Einige Kunden möchten für diese Treffer keine Daten erheben, da sie bestimmte Metriken (Besuche) in die Höhe treiben, andere Metriken (Seitenansichten pro Besuch, Zeit pro Besuch usw.) aber stark reduzieren. Außerdem werden ihnen Besuche angezeigt, bei denen keine Seiten angesehen wurden. Es gibt jedoch einige gute Gründe, diese Daten trotzdem zu erfassen.
+**Treffer mit partiellen Daten:** Benutzer bleiben manchmal nicht lange genug auf einer Seite, um einen [!DNL Analytics]-Aufruf zu senden, aber [!DNL Target] verfügt über eine entsprechende MCID. Dies führt zu Treffern, zu denen nur partielle Daten vorliegen (d. h. Treffer, zu denen es keine Seitenaufrufe in [!DNL Analytics] gibt). Kehren solche Besucher auf Ihre Website zurück und sehen sich eine Seite an, die [!DNL Analytics]-Code enthält, werden sie ordnungsgemäß als wiederkehrende Besucher erfasst. Hierbei handelt es sich um Treffer, die nicht aufgezeichnet worden wären, wenn sich auf der Seite nur [!DNL Analytics]-Code befände. Einige Kunden möchten für diese Treffer keine Daten erheben, da sie bestimmte Metriken (Besuche) in die Höhe treiben, andere Metriken (Seitenansichten pro Besuch, Zeit pro Besuch usw.) aber stark reduzieren. Außerdem werden ihnen Besuche angezeigt, bei denen keine Seiten angesehen wurden. Es gibt jedoch einige gute Gründe, diese Daten trotzdem zu erfassen.
 
 Um solche Treffer mit partiellen Daten zu minimieren, können Sie Ihre Seite so gestalten, dass sie schneller geladen wird, Bibliotheken auf die neueste Version aktualisieren oder eine [virtuelle Report Suite](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html?lang=de) erstellen, in der solche Treffer ausgeschlossen sind. Eine schrittweise Anleitung hierzu finden Sie unter [Erstellen virtueller Report Suites](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html?lang=de) im *Analytics-Komponentenhandbuch*.
 
@@ -96,10 +96,12 @@ Beim Erstellen der virtuellen Report Suite müssen Sie für die Segmentdefinitio
 * Und
 * Exitlinkinstanzen: Nicht vorhanden
 
-**Verwaiste Treffer:** In weniger Situationen bleiben Benutzer nicht lange genug für einen Analytics-Aufruf auf der Seite und Target erhielt keine ordnungsgemäße MCID. Diese Treffer werden von Adobe als „verwaiste“ Treffer bezeichnet. Diese Treffer stehen für Kunden, die nur selten zurückkehren, und treiben die Zählungen der Besuche und Besucher unverhältnismäßig stark in die Höhe.
+**Verwaiste Treffer:** In weniger Situationen bleiben Benutzer nicht lange genug auf der Seite für einen Analytics-Aufruf, und Target hat keine richtige MCID erhalten. Diese Treffer werden von Adobe als „verwaiste“ Treffer bezeichnet. Diese Treffer stehen für Kunden, die nur selten zurückkehren, und treiben die Zählungen der Besuche und Besucher unverhältnismäßig stark in die Höhe.
 
 Möchten Sie die Anzahl dieser „verwaisten“ Treffer minimieren, können Sie eine [virtuelle Report Suite](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html?lang=de) erstellen, in der diese Treffer nicht erfasst werden.
 
 ## Was bedeutet dies für meine [!DNL Target]-Berichterstellung? {#section_AAD354C722BE46D4875507F0FCBA5E36}
 
 Sobald diese Änderung vorgenommen wurde, verzeichnen Sie möglicherweise einen Rückgang an neuen Besuchern und Besuchen in Live-Tests, da [!DNL Adobe] eingehende partielle Daten nicht verarbeitet. Bei Konversionen und Treffern in anderen [!DNL Analytics]-Metriken ändert sich nichts.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-minimizing-inflated-visit-and-visitor-counts-a4t.md}}

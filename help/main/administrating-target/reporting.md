@@ -1,7 +1,7 @@
 ---
 keywords: Bericht;Berichte;Reporting;Experience Cloud-Lösung;Zeitzone;Zeitzone;Währung;IP ausschließen;geschätzte Steigerung des Umsatzes;Umsatz;Steigerung des Umsatzes;detailliertere Prioritäten;detailliert
 description: Verwenden Sie [!DNL Target], [!DNL Adobe Analytics] oder [!DNL Adobe Customer Journey Analytics] als Berichtsquelle, geben Sie das standardmäßige Zeitzonen- und Währungsformat an, fügen Sie IP-Adressen hinzu, die vom Reporting ausgeschlossen werden sollen, und vieles mehr.
-title: Wie konfiguriere ich die Berichterstellung in [!DNL Target]?
+title: Wie konfiguriere ich das Reporting in [!DNL Target]?
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -25,18 +25,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 21%
 ---
 # Konfigurieren der Berichterstellung in [!DNL Target]
 
-Konfigurieren Sie allgemeine Einstellungen, die für [!DNL Adobe Target] Reporting-Berichte verwendet werden und für Ihr gesamtes [!DNL Target]-Konto gelten.
+Konfigurieren Sie allgemeine Einstellungen zur Verwendung in Berichten zu [!DNL Adobe Target], die für Ihr gesamtes [!DNL Target]-Konto gelten.
 
 {{permissions-update}}
 
-Um auf die Konfigurationsseite [!UICONTROL Reporting] zuzugreifen, klicken Sie auf **[!UICONTROL Administration]** > **[!UICONTROL Reporting].**
+Um auf die Konfigurationsseite für [!UICONTROL Berichte] zuzugreifen, klicken Sie auf **[!UICONTROL Administration]** > **[!UICONTROL Berichte].**
 
 Sie können die folgenden Einstellungen auf dieser Seite festlegen:
 
@@ -49,7 +49,7 @@ Sie können die folgenden Einstellungen auf dieser Seite festlegen:
 
 >[!NOTE]
 >
->Beachten Sie, dass die Einstellungen für Zeitzone, Währung und IP-Adressen zum Ausschließen für Aktivitäten gelten, die [!DNL Target] Reporting verwenden. Diese Einstellungen gelten nicht für Aktivitäten, die [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) oder [!DNL Customer Journey Analytics] als Berichtsquelle verwenden.
+>Beachten Sie, dass die Einstellungen für Zeitzone, Währung und IP-Adressen zum Ausschließen für Aktivitäten gelten, die Berichte vom Typ [!DNL Target] verwenden. Diese Einstellungen gelten nicht für Aktivitäten, die [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) oder [!DNL Customer Journey Analytics] als Berichtsquelle verwenden.
 
 ![Berichterstellungsseite](/help/main/administrating-target/assets/reporting.png)
 
@@ -57,30 +57,30 @@ Sie können die folgenden Einstellungen auf dieser Seite festlegen:
 
 Festlegen von Optionen, mit denen bestimmt wird, welche Daten für Ergebnisse und Berichte verwendet werden
 
-Wählen Sie die Berichtsquelle für Ihre Aktivitäten aus, entweder [!DNL Target], [!DNL Adobe Analytics] oder [!DNL Adobe Customer Journey Analytics]. Sie können bei der Erstellung der Aktivität auch die Berichtsquelle pro Aktivität als Teil eines dreiteiligen geleiteten Workflows auswählen.
+Berichtsquelle für Ihre Aktivitäten auswählen, entweder [!DNL Target], [!DNL Adobe Analytics] oder [!DNL Adobe Customer Journey Analytics]. Sie können bei der Erstellung der Aktivität auch die Berichtsquelle pro Aktivität als Teil eines dreiteiligen geleiteten Workflows auswählen.
 
 Beachten Sie bei der Auswahl der Berichtsquelle folgende Informationen:
 
-* **[!DNL Adobe Target]**: Wenn die Berichtsquelle hier auf **[!DNL Target]** festgelegt ist, dürfen Sie keine Aktivität erstellen oder aktivieren, die [!DNL Analytics] oder [!DNL Customer Journey Analytics] als Berichtsquelle verwendet. Sie müssen die Berichtsquelle ändern in **[!UICONTROL Pro Aktivität auswählen]**.
-* **[!DNL Adobe Analytics]**: Wenn die Berichtsquelle hier auf **[!DNL Analytics]** festgelegt ist, dürfen Sie keine Aktivität erstellen oder aktivieren, die [!DNL Target] oder [!DNL Customer Journey Analytics] als Berichtsquelle verwendet. Sie müssen die Berichtsquelle ändern in **[!UICONTROL Pro Aktivität auswählen]**.
-* **[!DNL Adobe Customer Journey Analytics]**: Wenn die Berichtsquelle hier auf **[!DNL Customer Journey Analytics]** festgelegt ist, dürfen Sie keine Aktivität erstellen oder aktivieren, die [!DNL Target] oder [!DNL Analytics] als Berichtsquelle verwendet. Sie müssen die Berichtsquelle ändern in **[!UICONTROL Pro Aktivität auswählen]**.
-* **Pro Aktivität auswählen**: Wenn die Berichtsquelle auf **[!UICONTROL Pro Aktivität auswählen]** hier festgelegt ist, können Sie Aktivitäten erstellen und aktivieren, die von der ausgewählten Berichtsquelle unterstützt werden.
+* **[!DNL Adobe Target]**: Wenn die Berichtsquelle hier auf **[!DNL Target]** festgelegt ist, dürfen Sie keine Aktivität erstellen oder aktivieren, die [!DNL Analytics] oder [!DNL Customer Journey Analytics] als Berichtsquelle verwendet. Sie müssen die Berichtsquelle in **[!UICONTROL Pro Aktivität auswählen]** ändern.
+* **[!DNL Adobe Analytics]**: Wenn die Berichtsquelle hier auf **[!DNL Analytics]** festgelegt ist, dürfen Sie keine Aktivität erstellen oder aktivieren, die [!DNL Target] oder [!DNL Customer Journey Analytics] als Berichtsquelle verwendet. Sie müssen die Berichtsquelle in **[!UICONTROL Pro Aktivität auswählen]** ändern.
+* **[!DNL Adobe Customer Journey Analytics]**: Wenn die Berichtsquelle hier auf **[!DNL Customer Journey Analytics]** festgelegt ist, dürfen Sie keine Aktivität erstellen oder aktivieren, die [!DNL Target] oder [!DNL Analytics] als Berichtsquelle verwendet. Sie müssen die Berichtsquelle in **[!UICONTROL Pro Aktivität auswählen]** ändern.
+* **Pro Aktivität auswählen**: Wenn die Berichtsquelle auf **[!UICONTROL Pro Aktivität auswählen]** eingestellt ist, können Sie hier Aktivitäten erstellen und aktivieren, die von der ausgewählten Berichtsquelle unterstützt werden.
 
 Beachten Sie bei der Bestimmung Ihrer Berichtsquelle die folgenden Informationen:
 
 * **[!DNL Analytics]**: Eine Matrix der unterstützten Aktivitäten, die [!DNL Analytics] als Berichtsquelle (A4T) verwenden, finden Sie unter [Unterstützte Aktivitätstypen](/help/main/c-integrating-target-with-mac/a4t/a4t.md#section_F487896214BF4803AF78C552EF1669AA) in *Adobe Analytics als Berichtsquelle für Adobe Target (A4T)*.
 
-  Die Erstellung und Aktivierung von [!UICONTROL Automated Personalization] (AP)-Aktivitäten ist unabhängig von der ausgewählten Berichtsquelle zulässig. [!UICONTROL Automated Personalization]-Aktivitäten werden nicht unterstützt, wenn Sie [Adobe Analytics als Berichtsquelle für Adobe Target (A4T) &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md).
+  Erstellung und Aktivierung von [!UICONTROL Automated Personalization] (AP)-Aktivitäten sind unabhängig von der ausgewählten Berichtsquelle zulässig. [!UICONTROL Automated Personalization]-Aktivitäten werden nicht unterstützt, wenn Sie [Adobe Analytics als Berichtsquelle für Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) auswählen.
 
   Selbst wenn Sie [!DNL Analytics] als Berichtsquelle angeben, wird [!DNL Target] als Berichtsquelle für [!DNL Automated Personalization] Aktivitäten verwendet.
 
-* **[!DNL Customer Journey Analytics]**: Eine Matrix der unterstützten Aktivitäten unter Verwendung der [!DNL Target]-Berichterstellung in [!DNL Customer Journey Analytics] finden Sie [Unterstützte Aktivitätstypen](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#supported-activities) in *[!DNL Target]Berichterstellung in[!DNL Adobe Customer Journey Analytics]*.
+* **[!DNL Customer Journey Analytics]**: Eine Matrix der unterstützten Aktivitäten, die die Berichterstellung [!DNL Target] in [!DNL Customer Journey Analytics] verwenden, finden Sie unter [Unterstützte Aktivitätstypen](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#supported-activities) in *[!DNL Target]Berichten in[!DNL Adobe Customer Journey Analytics]*.
 
-  Die Erstellung und Aktivierung von AP[!UICONTROL &#x200B; und &#x200B;]Automatisches Targeting)-Aktivitäten sind unabhängig von der auf Kontoebene ausgewählten Berichtsquelle zulässig. Diese Aktivitätstypen werden nicht unterstützt, wenn Sie [Adobe Customer Journey Analytics als Berichtsquelle](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md) für eine Aktivität auswählen.
+  Die Erstellung und Aktivierung von [!UICONTROL Automated Personalization] (AP) und [!UICONTROL automatischen Targeting]-Aktivitäten ist unabhängig von der auf Kontoebene ausgewählten Berichtsquelle zulässig. Diese Aktivitätstypen werden nicht unterstützt, wenn Sie [Adobe Customer Journey Analytics als Berichtsquelle](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md) für eine Aktivität auswählen.
 
   Selbst wenn Sie [!DNL Customer Journey Analytics] als Berichtsquelle auf Kontoebene angeben, wird [!DNL Target] als Berichtsquelle für [!DNL Automated Personalization] Aktivitäten verwendet.
 
-  [!UICONTROL Automatische Zuordnung] -Aktivitäten können [!DNL Customer Journey Analytics] als Berichtsquelle verwenden. Siehe [Erstellen einer Aktivität mit  [!DNL Customer Journey Analytics]  als Berichtsquelle](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source) in *[!DNL Target]Reporting in[!DNL Adobe Customer Journey Analytics]*. Wenn Sie [!DNL Customer Journey Analytics] als Berichtsquelle für Aktivitäten vom Typ [!UICONTROL Automatisches Targeting] angeben, können [!DNL Target] oder [!DNL Analytics] als Berichtsquelle verwendet werden.
+  [!UICONTROL Aktivitäten mit automatisierter Zuordnung] können [!DNL Customer Journey Analytics] als Berichtsquelle verwenden. Siehe [Erstellen einer Aktivität, die  [!DNL Customer Journey Analytics] als Berichtsquelle](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source) in *[!DNL Target]Berichten in[!DNL Adobe Customer Journey Analytics]* verwendet. Wenn Sie [!DNL Customer Journey Analytics] als Berichtsquelle für [!UICONTROL Aktivitäten mit automatischem Targeting] angeben, können [!DNL Target] oder [!DNL Analytics] als Berichtsquelle verwendet werden.
 
 ## Zeitzone für die Berichterstellung
 
@@ -90,7 +90,7 @@ Geben Sie die Zeitzone für das Reporting an.
 
 Geben Sie die Währung an, die für das Reporting verwendet werden soll.
 
-## Auszuschließende IPs aus [!DNL Target] Berichtsdaten
+## Auszuschließende IPs aus [!DNL Target]-Berichtsdaten
 
 Geben Sie alle IP-Adressen an, die Sie aus den Berichtsdaten ausschließen möchten. Beispielsweise können Sie durch den Ausschluss interner Unternehmensadressen sicherstellen, dass Ihre Berichtsdaten die Kundeninteraktionen auf Ihrer Website widerspiegeln.
 
@@ -100,7 +100,7 @@ Geben Sie jede IP-Adresse in einer neuen Zeile ein.
 
 Sie können die geschätzte Steigerung des Umsatzes anzeigen, wenn Sie einen Geldwert für Ihr Ziel eingeben. [!DNL Target] kann die Umsatzsteigerung schätzen, die Sie erzielen könnten, wenn sich alle Benutzer das erfolgreichste Erlebnis ansehen würden. Die Funktion zur Schätzung der Steigerung ist standardmäßig deaktiviert.
 
-Diese Funktion kann nur von [!DNL Experience Cloud] Admin-Benutzern aktiviert oder deaktiviert werden. Wenn die Schätzung der Steigerung deaktiviert ist, werden die entsprechenden Felder nicht auf der Benutzeroberfläche angezeigt. Durch die Deaktivierung der Funktion gehen keine Daten verloren, auch nicht die Daten, die für Ihre Schätzungen verwendet werden. Die Schätzungen basieren auf den erfassten Daten, unabhängig davon, ob die Funktion aktiviert ist oder nicht.
+Nur [!DNL Experience Cloud] Admin-Benutzer können diese Funktion aktivieren oder deaktivieren. Wenn die Schätzung der Steigerung deaktiviert ist, werden die entsprechenden Felder nicht auf der Benutzeroberfläche angezeigt. Durch die Deaktivierung der Funktion gehen keine Daten verloren, auch nicht die Daten, die für Ihre Schätzungen verwendet werden. Die Schätzungen basieren auf den erfassten Daten, unabhängig davon, ob die Funktion aktiviert ist oder nicht.
 
 Ausführliche Informationen finden Sie unter [Schätzen der Umsatzsteigerung](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md).
 
@@ -111,3 +111,5 @@ Lassen Sie numerische Einträge für den Prioritätsbereich von 0-999 zu.
 Je nach Ihren Einstellungen variieren die Benutzeroberfläche und die Optionen für die Priorität . Sie können die veralteten Einstellungen „Hoch“, „Mittel“ und „Niedrig“ verwenden oder eine genauere Einstufung mit Werten von 0 bis 999 aktivieren.
 
 Die Priorität wird verwendet, wenn mehrere Aktivitäten dem gleichen Ort mit der gleichen Zielgruppe zugewiesen sind. Wenn dem Ort zwei oder mehr Aktivitäten zugewiesen sind, wird die Aktivität mit der höchsten Priorität angezeigt.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-reporting.md}}

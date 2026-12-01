@@ -2,7 +2,7 @@
 keywords: Kriteriensequenz;mehrere Kriterien;Algorithmen;Kriterien;Recommendations-Kriterien;Sequenz;Anzahl der zurückgegebenen Elemente begrenzen;Steuerung auf Slot-Ebene;Slot
 description: Erfahren Sie, wie Sie Sequenzen von bis zu fünf Kriterien festlegen, um eine bessere Kontrolle über die Elemente auszuüben, die in Ihren Recommendations-Aktivitäten angezeigt werden.
 title: Wie erstelle ich Kriteriensequenzen in Recommendations?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '862'
 ht-degree: 9%
@@ -29,19 +29,19 @@ ht-degree: 9%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie Kriteriensequenzen erstellen, um die Elemente zu steuern, die in [!DNL Adobe Target Recommendations] Aktivitäten angezeigt werden.
+**Auf dieser Seite:** Erfahren Sie, wie Sie Kriteriensequenzen erstellen, um die Elemente zu steuern, die in [!DNL Adobe Target Recommendations] Aktivitäten angezeigt werden.
 
 >[!ENDSHADEBOX]
 
-Sequenzen von bis zu fünf Kriterien ermöglichen eine bessere Kontrolle über die Elemente, die in [!DNL Adobe Target] **[!UICONTROL Recommendations]**-Aktivitäten erscheinen. Die Anzahl der zurückgegebenen Elemente kann ebenfalls begrenzt sein (manchmal auch als „Steuerung der Slotebene“ bezeichnet).
+Sequenzen von bis zu fünf Kriterien ermöglichen eine bessere Kontrolle über die Elemente, die in [!DNL Adobe Target] **[!UICONTROL Recommendations]**-Aktivitäten angezeigt werden. Die Anzahl der zurückgegebenen Elemente kann ebenfalls begrenzt sein (manchmal auch als „Steuerung der Slotebene“ bezeichnet).
 
 Wenn ein Kriterium nicht genügend Ergebnisse zurückgibt, um den Entwurf auszufüllen, liefert eine Kriteriensequenz zusätzliche zielgerichtete Empfehlungen anstelle allgemeinerer Backup-Empfehlungen. In der Regel geht eine Kriteriensequenz von einer spezifischeren Zielgruppenbestimmung, die möglicherweise weniger Ergebnisse zurückgibt, zu einer allgemeineren Zielgruppenbestimmung über, die in der Regel mehr Ergebnisse zurückgibt.
 
 >[!NOTE]
 >
->Kriteriensequenzen können nicht mit Aktivitäten **[!UICONTROL Recommendations) verwendet werden,]** vor der [!DNL Target Premium] vom Oktober 2016 erstellt wurden.
+>Kriteriensequenzen können nicht mit **[!UICONTROL Recommendations]**-Aktivitäten verwendet werden, die vor der Version vom Oktober 2016 von [!DNL Target Premium] erstellt wurden.
 
-Um eine Kriteriensequenz zu erstellen, erstellen Sie zunächst die Kriterien, die in die Sequenz aufgenommen werden sollen. Weitere Informationen [&#x200B; Sie unter &#x200B;](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md) erstellen .
+Um eine Kriteriensequenz zu erstellen, erstellen Sie zunächst die Kriterien, die in die Sequenz aufgenommen werden sollen. Weitere Informationen finden Sie unter [Kriterien erstellen](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md).
 
 Die Reihenfolge einer Kriteriensequenz kann je nach Seitentyp variieren, wie in den folgenden Beispielen gezeigt:
 
@@ -52,37 +52,37 @@ Die Reihenfolge einer Kriteriensequenz kann je nach Seitentyp variieren, wie in 
 
 ## Erstellen einer Kriteriensequenz
 
-Kriteriensequenzen werden auf dem Bildschirm **[!UICONTROL Kriteriensequenz erstellen]** erstellt. Es gibt mehrere Möglichkeiten, um diesen Bildschirm zu erreichen. Einige Bildschirmoptionen variieren je nachdem, wie der Bildschirm erreicht wird.
+Kriteriensequenzen werden im Bildschirm **[!UICONTROL Kriteriensequenz erstellen]** erstellt. Es gibt mehrere Möglichkeiten, um diesen Bildschirm zu erreichen. Einige Bildschirmoptionen variieren je nachdem, wie der Bildschirm erreicht wird.
 
-* Klicken Sie im Bildschirm der Bibliothek **[!UICONTROL Empfehlungen]** > **[!UICONTROL Kriterien]** auf **[!UICONTROL Kriterien erstellen]** > **[!UICONTROL Kriteriensequenz erstellen]**. Hier erstellte Kriterien werden automatisch für alle **[!UICONTROL Recommendations]**-Aktivitäten verfügbar gemacht.
-* Klicken Sie beim Erstellen **[!UICONTROL Aktivität]** Recommendations“ auf dem Bildschirm **[!UICONTROL Kriterien auswählen]** auf **[!UICONTROL Neu erstellen]** > **[!UICONTROL Kriteriensequenz erstellen]**. Die neue Kriteriensequenz kann zur Verwendung mit anderen **[!UICONTROL Recommendations“-]** gespeichert werden.
-* Klicken Sie beim Bearbeiten einer **[!UICONTROL Recommendations]**-Aktivität in ein Feld **[!UICONTROL Recommendations-Speicherort]** auf der Seite und wählen Sie **[!UICONTROL Kriterien ändern]** aus. Klicken Sie im Bildschirm **[!UICONTROL Kriterien auswählen]** auf **[!UICONTROL Neu erstellen]** > **[!UICONTROL Kriteriensequenz erstellen]**. Die neuen Kriterien können zur Verwendung mit anderen **[!UICONTROL Recommendations“-]** gespeichert werden.
+* Klicken Sie im Bildschirm der Bibliothek **[!UICONTROL Empfehlungen]** > **[!UICONTROL Kriterien]** auf **[!UICONTROL Kriterien erstellen]** > **[!UICONTROL Kriteriensequenz erstellen]**. Die hier erstellten Kriterien werden automatisch für alle **[!UICONTROL Recommendations]**-Aktivitäten verfügbar gemacht.
+* Beim Erstellen einer **[!UICONTROL Recommendations]**-Aktivität klicken Sie im Bildschirm **[!UICONTROL Kriterien auswählen]** auf **[!UICONTROL Neue erstellen]** > **[!UICONTROL Kriteriensequenz erstellen]**. Die neue Kriteriensequenz kann zur Verwendung mit anderen **[!UICONTROL Recommendations]**-Aktivitäten gespeichert werden.
+* Klicken Sie beim Bearbeiten einer **[!UICONTROL Recommendations]**-Aktivität in ein Feld **[!UICONTROL Recommendations-Speicherort]** auf der Seite und wählen Sie dann **[!UICONTROL Kriterien ändern]** aus. Klicken Sie im Bildschirm **[!UICONTROL Kriterien auswählen]** auf **[!UICONTROL Neu erstellen]** > **[!UICONTROL Kriteriensequenz erstellen]**. Die neuen Kriterien können zur Verwendung mit anderen **[!UICONTROL Recommendations]**-Aktivitäten gespeichert werden.
 
-Bei den folgenden Schritten wird davon ausgegangen **[!UICONTROL dass der Bildschirm]** Kriteriensequenz erstellen“ über das Menü **[!UICONTROL Kriterien]** aufgerufen wird.
+Bei den folgenden Schritten wird davon ausgegangen, dass der Bildschirm **[!UICONTROL Kriteriensequenz erstellen]** über das Menü **[!UICONTROL Kriterien]** aufgerufen wird.
 
-1. Klicken Sie **[!UICONTROL Recommendations]** > **[!UICONTROL Kriterien]**.
+1. Klicken Sie auf **[!UICONTROL Empfehlungen]** > **[!UICONTROL Kriterien]**.
 
-1. Klicken Sie **[!UICONTROL Kriterien erstellen]** > **[!UICONTROL Kriteriensequenz erstellen]**.
+1. Klicken Sie auf **[!UICONTROL Kriterien erstellen]** > **[!UICONTROL Kriteriensequenz erstellen]**.
 
-   ![Kriterienseite mit der im Menü Kriterien erstellen ausgewählten Option Kriteriensequenz erstellen](../assets/criteria_create_6.png)
+   ![Seite „Kriterien“ mit ausgewählter Option „Kriteriensequenz erstellen“ im Menü „Kriterien erstellen“](../assets/criteria_create_6.png)
 
-1. Füllen Sie die Informationen im Abschnitt [Basisinformationen](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#info) aus.
+1. Füllen Sie die Informationen im Abschnitt [Grundlegende Informationen](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#info) aus.
 
-1. Klicken Sie **[!UICONTROL Abschnitt]** auf das Pluszeichen ( + ), um eine oder mehrere Kriteriensequenzen hinzuzufügen.
+1. Klicken Sie im Abschnitt **[!UICONTROL Kriteriensequenz]** auf das Pluszeichen ( + ), um eine oder mehrere Kriteriensequenzen hinzuzufügen.
 
    Die Sequenzreihenfolge definiert die Reihenfolge, in der ein Design ausgefüllt wird. Wenn Kriterium 1 nicht genügend Empfehlungen zum Ausfüllen des Designs enthält, werden die verbleibenden Slots mit Kriterium 2 usw. ausgefüllt.
 
    ![Abschnitt Kriteriensequenz des Dialogfelds „Kriteriensequenz erstellen“ mit fünf ausgewählten Kriterienfeldern und dem Pluszeichen von Kriterium 1](../assets/criteria_create_7.png)
 
-1. Wählen Sie **[!UICONTROL Bildschirm &quot;]** auswählen“ ein Kriterium aus und klicken Sie dann auf **[!UICONTROL Speichern]**.
+1. Wählen Sie im Bildschirm **[!UICONTROL Kriterien auswählen]** ein Kriterium aus und klicken Sie dann auf **[!UICONTROL Speichern]**.
 
-   Das **[!UICONTROL Suchen]** und die Filteroption können verwendet werden, um die gewünschten Kriterien zu finden.
+   Das Feld **[!UICONTROL Suchen]** und die Filteroption können verwendet werden, um die gewünschten Kriterien zu finden.
 
 1. (Optional) Aktivieren Sie **[!UICONTROL Begrenzung der Anzahl der zurückgegebenen Elemente]** und geben Sie dann die Anzahl der Elemente (zwischen 1 und 50) an.
 
-   ![Abschnitt „Kriteriensequenz“ mit der Option Für Sie als Kriterium 1 empfohlenen und „Anzahl der zurückgegebenen Elemente begrenzen“ aktiviert](../assets/criteria_create_8.png)
+   ![Abschnitt „Kriteriensequenz“ mit der für Sie als Kriterium 1 empfohlenen Option „Anzahl der zurückgegebenen Elemente begrenzen“ aktiviert](../assets/criteria_create_8.png)
 
-   Die folgenden Anwendungsfälle veranschaulichen den Wert der Option **[!UICONTROL Begrenzung der Anzahl der zurückgegebenen Elemente]** (manchmal auch als „Steuerung der Steckplatzebene“ bezeichnet).
+   Die folgenden Anwendungsfälle veranschaulichen den Wert der Option **[!UICONTROL Anzahl der zurückgegebenen Elemente begrenzen]** (manchmal auch als „Steuerung der Steckplatzebene“ bezeichnet).
 
    +++ Anwendungsfälle für die Begrenzung der Anzahl der zurückgegebenen Elemente
 
@@ -90,9 +90,9 @@ Bei den folgenden Schritten wird davon ausgegangen **[!UICONTROL dass der Bildsc
 
      Die Recommendations -Taskleiste könnte auf einer Site wie folgt aussehen:
 
-     ![Empfohlene Produkt-Taskleiste](assets/featured-products.png)
+     ![Empfohlene Produkte](assets/featured-products.png)
 
-   * **Anwendungsfall 2**: Eine Mischung aus alternativen Elementen und komplementären Elementen. Richten Sie ein Kriterium ein, um einen angezeigten/angezeigten Algorithmus zu verwenden, und einen dynamischen Filter, der die empfohlenen Elemente auf die Kategorie des aktuellen Elements beschränkt. Richten Sie das zweite Kriterium ein, um einen angezeigten/gekauften Algorithmus und einen dynamischen Filter zu verwenden, der nur empfohlene Artikel enthält, die nicht der Kategorie des aktuellen Artikels entsprechen. Fügen Sie schließlich beide Kriterien zu einer Sequenz hinzu und beschränken Sie das erste Kriterium auf zwei Slots.
+   * **Anwendungsfall 2**: Eine Mischung aus alternativen und komplementären Elementen. Richten Sie ein Kriterium ein, um einen angezeigten/angezeigten Algorithmus zu verwenden, und einen dynamischen Filter, der die empfohlenen Elemente auf die Kategorie des aktuellen Elements beschränkt. Richten Sie das zweite Kriterium ein, um einen angezeigten/gekauften Algorithmus und einen dynamischen Filter zu verwenden, der nur empfohlene Artikel enthält, die nicht der Kategorie des aktuellen Artikels entsprechen. Fügen Sie schließlich beide Kriterien zu einer Sequenz hinzu und beschränken Sie das erste Kriterium auf zwei Slots.
 
    +++
 
@@ -100,8 +100,10 @@ Bei den folgenden Schritten wird davon ausgegangen **[!UICONTROL dass der Bildsc
 
 1. Aktivieren Sie [Optionen für Sicherungsinhalte](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content).
 
-1. Klicken Sie **[!UICONTROL Erstellen]**.
+1. Klicken Sie auf **[!UICONTROL Erstellen]**.
 
 Die Kriteriensequenz wird in der Liste **[!UICONTROL Kriterien]** angezeigt.
 
 Weitere Informationen zu den Optionen für die Empfehlungslogik finden Sie unter [Erste Schritte mit Kriterien](/help/main/c-recommendations/c-algorithms/algorithms.md).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-criteria-sequence.md}}

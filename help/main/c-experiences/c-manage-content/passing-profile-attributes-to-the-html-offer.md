@@ -23,14 +23,14 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '548'
 ht-degree: 55%
 ---
 # Übergeben dynamischer Daten in Angebote
 
-Sie können Besucherinformationen, die im [!DNL Adobe Target] gespeichert sind, dynamisch anzeigen. Ebenso können Aktivitätsinformationen (wie der Name der Aktivität oder der Name des Erlebnisses) auch verwendet werden, um ein einzelnes Angebot zu erstellen, das personalisierte Inhalte dynamisch basierend auf den Interessen des Besuchers, dem vergangenem Verhalten und Gesamtprofil zurückgibt.
+Sie können Besucherinformationen, die im Profil [!DNL Adobe Target] gespeichert sind, dynamisch anzeigen. Ebenso können Aktivitätsinformationen (wie der Name der Aktivität oder der Name des Erlebnisses) auch verwendet werden, um ein einzelnes Angebot zu erstellen, das personalisierte Inhalte dynamisch basierend auf den Interessen des Besuchers, dem vergangenem Verhalten und Gesamtprofil zurückgibt.
 
 ## Business Cases
 
@@ -64,7 +64,7 @@ Bei folgenden Werten ist eine Tokenersetzung möglich:
 
 Informationen in der Konsole zum Debugging, wie `${campaign.name}`, `${campaign.id}`, `${campaign.recipe.name}`, `${campaign.recipe.id}`, `${offer.name}`, `${offer.id}`, `${campaign.name}`
 
-Weitere Beispiele für [!DNL Recommendations]-Designs finden Sie unter [Design-Übersicht](/help/main/c-recommendations/c-design-overview/design-overview.md).
+Weitere Beispiele für [!DNL Recommendations]-Designs finden Sie unter [Designübersicht](/help/main/c-recommendations/c-design-overview/design-overview.md).
 
 ## Implementierung
 
@@ -76,7 +76,7 @@ Verwenden Sie für in einem Profilskript erstellte Profilparameter die Syntax :
 
 `${user.parameter}`
 
-Bei Verwendung dynamischer Attribute in einem [!DNL Recommendations] müssen Sie einen umgekehrten Schrägstrich ( \ ) vor dem Dollarzeichen ( $ ) einfügen, damit der dynamische Wert ordnungsgemäß gerendert werden kann:
+Bei Verwendung dynamischer Attribute in einem [!DNL Recommendations]-Design müssen Sie einen umgekehrten Schrägstrich ( \ ) vor dem Dollarzeichen ( $ ) einfügen, damit der dynamische Wert ordnungsgemäß gerendert wird:
 
 `\${user.endpoint.lastViewedEntity}`
 
@@ -99,3 +99,5 @@ Sie können auch einen Escape und Unescape für anzuzeigende Werte durchführen.
 Für Angebotsparameter (offer.name, offer.id), die im Inhalt eines Angebots verwendet werden:
 
 Wenn dieses Angebot eines von mehreren Angeboten ist, die für ein Erlebnis festgelegt wurden, wird der Wert des zuletzt hinzugefügten Angebots in den Parameterwert eingefügt. Das bedeutet, dass diese Parameter auf Erlebnisebene ausgewertet werden.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

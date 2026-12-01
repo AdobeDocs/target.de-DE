@@ -1,6 +1,6 @@
 ---
 keywords: responsiv;mobile Viewports;Viewport;Geräte;mobil;responsives Webdesign;rwd
-description: Mit mobilen Viewports können Sie sehen, wie Ihre Adobe-[!DNL Target] auf Screens in verschiedenen Größen aussehen. Hier finden Sie eine Liste häufig verwendeter Viewport-Größen und -Auflösungen.
+description: Mit mobilen Viewports können Sie sehen, wie Ihre Adobe [!DNL Target]-Aktivitäten auf Screens in verschiedenen Größen aussehen. Hier finden Sie eine Liste häufig verwendeter Viewport-Größen und -Auflösungen.
 title: Wie verwende ich Mobile Viewports für responsive Erlebnisse?
 feature: Visual Experience Composer (VEC)
 role: User, Admin
@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1126'
 ht-degree: 19%
@@ -27,7 +27,7 @@ ht-degree: 19%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie mobile Viewports konfigurieren und verwenden können, um Erlebnisse für Bildschirme verschiedener Größen in der Vorschau anzuzeigen und zu erstellen.
+**Auf dieser Seite:** Erfahren Sie, wie Sie mobile Viewports konfigurieren und verwenden können, um Erlebnisse für Bildschirme unterschiedlicher Größe in der Vorschau anzuzeigen und zu erstellen.
 
 >[!ENDSHADEBOX]
 
@@ -64,7 +64,7 @@ Ein Viewport ist der Bereich des Bildschirms, den eine Web-Seite ausfüllt: die 
 | iPad Mini (A17 Pro) | 744 x 1133 | 1488 x 2266 |
 | iPad Air 11″ (M3 / M4) | 820 x 1180 | 1640 x 2360 |
 | iPad Pro 11″ (M5) | 834 x 1210 | 1668 x 2420 |
-| Google Pixel 11 | 412 x 924 (ca.) | 1080 x 2424 |
+| Google Pixel 11 | 412 x 924 (Est.) | 1080 x 2424 |
 | Google Pixel 11 Pro | 410 x 914 (Est.) | 1280 x 2856 |
 | Google Pixel 11 Pro XL | 448 x 997 (ca.) | 1344 x 2992 |
 | Google Pixel 10 | 412 x 924 | 1080 x 2424 |
@@ -80,7 +80,7 @@ Ein Viewport ist der Bereich des Bildschirms, den eine Web-Seite ausfüllt: die 
 
 +++
 
-Eine responsive Site wechselt bei bestimmten Bildschirmgrößen zu einem anderen Layout. Diese Größen werden als CSS Breakpoints oder [Medienabfragen) &#x200B;](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries). Wenn Sie die CSS Breakpoints der Website in [!DNL Target] speichern, können Sie jede Ansicht in der Vorschau anzeigen. Wenn Sie oben auf dem Display auf einen Viewport klicken, wird die Ansicht für diese Bildschirmgröße geöffnet.
+Eine responsive Site wechselt bei bestimmten Bildschirmgrößen zu einem anderen Layout. Diese Größen werden als CSS Breakpoints oder [Medienabfragen](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries) bezeichnet. Wenn Sie die CSS Breakpoints der Website in [!DNL Target] speichern, können Sie jede Ansicht in der Vorschau anzeigen. Wenn Sie oben auf dem Display auf einen Viewport klicken, wird die Ansicht für diese Bildschirmgröße geöffnet.
 
 Um eine Aktivität für ein bestimmtes Gerät bereitzustellen, wählen Sie im Aktivitätsdiagramm die Zielgruppe für dieses Gerät aus und bearbeiten Sie dann die Seite für dieses Gerät im Mobile Web Composer. Mit demselben Tool können Sie eine Site anzeigen, die nicht reagiert, wenn die Aktivität auf ein bestimmtes Gerät abzielt. Um eine Aktivität auf allen Geräten auszuführen, wenden Sie kein Targeting an und zeigen Sie die Aktivität mit mobilen Viewports auf jeder Bildschirmgröße in der Vorschau an.
 
@@ -92,14 +92,14 @@ Um eine Aktivität für ein bestimmtes Gerät bereitzustellen, wählen Sie im Ak
 
 Definieren Sie die mobilen Viewports, die beim Erstellen von Erlebnissen verfügbar sind.
 
-1. Klicken Sie **[!UICONTROL Administration]** > **[!UICONTROL Visual Experience Composer]**.
-1. Klicken Sie **[!UICONTROL Abschnitt „Konfiguration mobiler]**&quot; auf **[!UICONTROL Hinzufügen]**.
+1. Klicken Sie auf **[!UICONTROL Administration]** > **[!UICONTROL Visual Experience Composer]**.
+1. Klicken Sie im Abschnitt **[!UICONTROL Konfiguration mobiler Viewports]** auf **[!UICONTROL Hinzufügen]**.
 
    ![Viewport hinzufügen](/help/main/c-experiences/c-visual-experience-composer/assets/viewpoert_add.png)
 
    Oder
 
-   Um die Konfiguration eines vorhandenen mobilen Viewports zu ändern, wählen Sie diesen Viewport aus und klicken Sie dann auf das **[!UICONTROL Bearbeiten]**-Symbol.
+   Um die Konfiguration eines vorhandenen mobilen Viewports zu ändern, wählen Sie diesen Viewport aus und klicken Sie dann auf das Stiftsymbol **[!UICONTROL Bearbeiten]**.
 
 1. Geben Sie einen beschreibenden Namen für den mobilen Viewport ein. Der Name kann aus bis zu 36 Zeichen bestehen.
 1. Geben Sie die Bildschirmgröße des Mobilgeräts ein. Die Breite kann 150 bis 968 Pixel und die Höhe 150 bis 1280 Pixel betragen.
@@ -123,14 +123,14 @@ Definieren Sie die mobilen Viewports, die beim Erstellen von Erlebnissen verfüg
 
 ## Erstellen eines responsiven Erlebnisses {#task_D6332438B5EE48CCA8AF199270F1CAEF}
 
-Fügen Sie mobile Viewports zu [!DNL Target] Aktivitäten hinzu, um responsive Erlebnisse für Mobilgeräte zu erstellen.
+Fügen Sie [!DNL Target] Aktivitäten mobile Viewports hinzu, um responsive Erlebnisse für Mobilgeräte zu erstellen.
 
 1. Erstellen Sie die [gewünschte Aktivität](/help/main/c-activities/activities.md).
-1. Klicken Sie im **[!UICONTROL Visual Experience]**) auf das Symbol **[!UICONTROL Einstellungen]** und wählen Sie dann **[!UICONTROL Mobile Viewports hinzufügen]**.
+1. Klicken Sie im **[!UICONTROL Visual Experience Composer]** (VEC) auf das Zahnradsymbol **[!UICONTROL Einstellungen]** und wählen Sie dann **[!UICONTROL Mobile Viewports hinzufügen]** aus.
 
    ![Option „Mobile Viewports“](/help/main/c-experiences/c-visual-experience-composer/assets/add-mobile-viewports.png)
 
-1. Klicken Sie auf **[!UICONTROL Geräte]** und aktivieren Sie dann jedes Gerät, das über einen mobilen Viewport verfügen soll.
+1. Klicken Sie auf das Symbol **[!UICONTROL Geräte]** und aktivieren Sie dann jedes Gerät, das über einen mobilen Viewport verfügen soll.
 
    ![Mobile Viewports aktivieren](/help/main/c-experiences/c-visual-experience-composer/assets/mobileviewports.png)
 
@@ -159,10 +159,12 @@ Das folgende Demovideo enthält Informationen zur Verwendung von Visual Experien
 * Erlebnisse für responsive Websites ansehen und erstellen
 * Überlagerungen zum Hervorheben von Elementtypen nutzen
 
->[!VIDEO](https://video.tv.adobe.com/v/30166?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17401)
 
 ### Kontovoreinstellungen in Adobe Target ![Übersichts-Badge](/help/main/assets/overview.png)
 
 Dieses Video enthält Informationen zum Einrichten von mobilen Viewports, beginnend um 4:40 Uhr im Video.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507632?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17379)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-mobile-viewports.md}}

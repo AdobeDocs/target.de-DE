@@ -2,7 +2,7 @@
 keywords: Automated Personalization;AP;Fehlerbehebung;Fehlerbehebung;Modell;Steigerung
 description: Entdecken Sie die potenziellen Herausforderungen, vor denen Sie bei der Verwendung von [!UICONTROL Automated Personalization] (AP)-Aktivitäten in Adobe Target stehen könnten, zusammen mit Lösungsvorschlägen.
 title: Wie kann ich Fehler bei [!UICONTROL Automated Personalization]-Aktivitäten beheben?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate, Experienced
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 7%
@@ -35,11 +35,11 @@ ht-degree: 7%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** finden Sie Lösungen für häufige Probleme mit **[!UICONTROL Automated Personalization]**-Aktivitäten.
+**Auf dieser Seite:** Lösungen für häufige Probleme mit **[!UICONTROL Automated Personalization]**-Aktivitäten.
 
 >[!ENDSHADEBOX]
 
-Aktivitäten laufen nicht immer erwartungsgemäß ab. Anhand der folgenden Liste können Sie die Ursache häufiger Probleme bei [!UICONTROL Automated Personalization] (AP)-Aktivitäten identifizieren und die vorgeschlagene Lösung anwenden.
+Aktivitäten laufen nicht immer erwartungsgemäß ab. Anhand der folgenden Liste können Sie die Ursache häufiger Probleme bei [!UICONTROL Aktivitäten von Automated Personalization] (AP) ermitteln und die vorgeschlagene Lösung anwenden.
 
 ## Modelle und Aufzug {#models-and-lift}
 
@@ -47,7 +47,7 @@ Aktivitäten laufen nicht immer erwartungsgemäß ab. Anhand der folgenden Liste
 
 Mehrere Optionen zum Einrichten von Aktivitäten wirken sich auf die Zeit aus, die Modelle erstellen müssen, einschließlich der Anzahl der Erlebnisse in Ihrer **[!UICONTROL Automated Personalization]**-Aktivität, des Traffics auf Ihrer Site und der ausgewählten Erfolgsmetrik.
 
-**Lösung:** Überprüfen Sie die Einrichtung Ihrer Aktivität und überprüfen Sie, ob Sie Änderungen vornehmen können, die die Geschwindigkeit verbessern, mit der Modelle erstellt werden.
+**Lösung:** Überprüfen Sie Ihre Aktivitätseinrichtung und überprüfen Sie, ob Sie Änderungen vornehmen können, die die Geschwindigkeit verbessern, mit der Modelle erstellt werden.
 
 * Wenn Ihre Erfolgsmetrik auf „RPV“ festgelegt ist, können Sie dann zur Konversion wechseln? Bei Konversionsaktivitäten ist in der Regel weniger Traffic zum Erstellen von Modellen erforderlich. Sie verlieren keine Aktivitätsdaten, wenn Sie die Erfolgsmetrik von RPV auf Konversion ändern.
 * Liegt Ihre Erfolgsmetrik weit unten im Verkaufstrichter Ihrer Aktivitätserlebnisse? Eine niedrigere Konversionsrate erhöht die Traffic-Anforderungen für zu erstellende Modelle, da eine Mindestanzahl an Konversionen erforderlich ist.
@@ -65,15 +65,15 @@ Für eine **[!UICONTROL Automated Personalization]**-Aktivität sind mehrere Fak
 * Es müssen genügend Traffic- und Teststärke im Test vorhanden sein, um die Steigerung zu ermitteln.
 * Der Personalisierungsalgorithmus muss gut funktionieren.
 
-**Lösung:** Es empfiehlt sich zunächst mithilfe eines einfachen, nicht personalisierten A/B-Tests sicherzustellen, dass der Inhalt und die Positionen, aus denen die Aktivitätserlebnisse bestehen, tatsächlich einen Unterschied zu den Gesamtansprechraten darstellen. Berechnen Sie die Stichprobengrößen im Voraus, um sicherzustellen, dass ausreichend Energie vorhanden ist, um einen angemessenen Anstieg zu erkennen, und führen Sie dann den A/B-Test für eine feste Dauer durch, ohne ihn anzuhalten oder Änderungen vorzunehmen. Wenn die A/B-Testergebnisse eine statistisch signifikante Steigerung eines oder mehrerer Erlebnisse zeigen, ist eine personalisierte Aktivität wahrscheinlich erfolgreich. Personalization kann auch dann funktionieren, wenn sich die Gesamtansprechraten der Erlebnisse nicht unterscheiden. Normalerweise liegt das Problem darin, dass die Angebote oder Standorte keine ausreichende Auswirkung auf das Optimierungsziel haben, um mit statistischer Signifikanz erkannt zu werden.
+**Lösung:** Es empfiehlt sich zunächst mithilfe eines einfachen, nicht personalisierten A/B-Tests sicherzustellen, dass der Inhalt und die Positionen, aus denen die Aktivitätserlebnisse bestehen, wirklich einen Unterschied zu den Gesamtansprechraten darstellen. Berechnen Sie die Stichprobengrößen im Voraus, um sicherzustellen, dass ausreichend Energie vorhanden ist, um einen angemessenen Anstieg zu erkennen, und führen Sie dann den A/B-Test für eine feste Dauer durch, ohne ihn anzuhalten oder Änderungen vorzunehmen. Wenn die A/B-Testergebnisse eine statistisch signifikante Steigerung eines oder mehrerer Erlebnisse zeigen, ist eine personalisierte Aktivität wahrscheinlich erfolgreich. Personalization kann auch dann funktionieren, wenn sich die Gesamtansprechraten der Erlebnisse nicht unterscheiden. Normalerweise liegt das Problem darin, dass die Angebote oder Standorte keine ausreichende Auswirkung auf das Optimierungsziel haben, um mit statistischer Signifikanz erkannt zu werden.
 
 +++
 
-## Aktivitätseinrichtung und Reporting {#setup-and-reporting}
+## Aktivitätseinrichtung und Berichterstellung {#setup-and-reporting}
 
 +++ Meine [!UICONTROL Automated Personalization]-Aktivitäts-URL zeigt Angebotsinhalte auf falschen Seiten an
 
-**Ursache:** In **[!UICONTROL Automated Personalization]** werden die URL- und Vorlagentestregeln zur Einschränkung für den Eintrag von [!DNL Target]-Anfragen hinzugefügt (z. B. target-global-mbox), wo sie nur einmal ausgewertet werden. Nachdem sich ein Besucher für eine Aktivität qualifiziert hat, werden die Zielgruppenbestimmungsregeln auf [!DNL Target] Anforderungsebene nicht neu ausgewertet, während die Zielgruppe für die Zielgruppenbestimmung zu den Zielgruppenbestimmungsregeln für Standorte hinzugefügt wird.
+**Ursache:** In **[!UICONTROL Automated Personalization]** werden die URL- und Vorlagentestregeln zur Einschränkung für den Anforderungseintrag von [!DNL Target] hinzugefügt (z. B. target-global-mbox), wo sie nur einmal ausgewertet werden. Nachdem sich ein Besucher für eine Aktivität qualifiziert hat, werden die Zielgruppenbestimmungsregeln auf Anforderungsebene von [!DNL Target] nicht neu ausgewertet, während die Zielgruppe für die Zielgruppenbestimmung zu den Zielgruppenbestimmungsregeln für Standorte hinzugefügt wird.
 
 **Lösung:** Fügen Sie die erforderlichen Vorlagenregeln als Eingabe-Audience der Aktivität hinzu. Die Zielgruppe wird bei jeder Anfrage (Aufruf) ausgewertet.
 
@@ -91,9 +91,11 @@ Eine Aktivität hat beispielsweise eine Konversionsmetrik (C1) und eine zusätzl
 
 +++ Meine Erlebnis-URLs funktionieren nicht erwartungsgemäß
 
-**Lösung:** Verwenden Sie die folgenden Aktionen:
+**Lösung:** Führen Sie die folgenden Aktionen aus:
 
 * Wenn die Vorschau auf der neuen Registerkarte nicht angezeigt wird (aufgrund des Browser-Cache), aktualisieren Sie zwei oder drei Mal. Sie können den Link auch kopieren und in einem neuen Browser oder einer neuen Sitzung öffnen.
 * Wenn Sie Inhalte geändert haben, generieren Sie die Erlebnis-URL-Links neu und teilen Sie die neuen Links mit Ihren Teamkollegen.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-trouble.md}}

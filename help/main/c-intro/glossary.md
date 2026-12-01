@@ -1,5 +1,5 @@
 ---
-description: Was bedeuten die in Adobe verwendeten Begriffe [!DNL Target]? Hier finden Sie Definitionen allgemeiner Begriffe, die Sie kennen sollten, um [!DNL Target] optimal nutzen zu können.
+description: Was bedeuten die in Adobe [!DNL Target] verwendeten Begriffe? Hier finden Sie Definitionen allgemeiner Begriffe, die Sie kennen sollten, um [!DNL Target] optimal zu nutzen.
 title: Wo finde ich die in Target verwendeten Begriffe und deren Definitionen?
 feature: Overview
 role: User
@@ -54,7 +54,7 @@ topic_v2:
     internal-label: Web experience
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2528'
 ht-degree: 95%
@@ -195,7 +195,7 @@ Messung des Besucherinteresses an einer Site, gemessen anhand von Besuchszeit pr
 
 **Enhanced Experience Composer**
 
-Der [!UICONTROL Enhanced Experience Composer] ist eine Erweiterung des [!UICONTROL Visual Experience Composer] mit dem Sie ein Erlebnis für eine iFrame-Busting-Site oder Seiten bearbeiten können, die noch nicht die [!DNL Target] Implementierung enthalten. Sollten Sie Probleme dabei haben, Ihre Seite in [!UICONTROL Visual Experience Composer] zu öffnen, dann versuchen Sie es mit [!UICONTROL Enhanced Experience Composer].
+Der [!UICONTROL Enhanced Experience Composer] ist eine Erweiterung des [!UICONTROL Visual Experience Composer], mit dem Sie ein Erlebnis für eine iFrame-Busting-Site oder Seiten bearbeiten können, die noch nicht die Implementierung von [!DNL Target] enthalten. Sollten Sie Probleme dabei haben, Ihre Seite in [!UICONTROL Visual Experience Composer] zu öffnen, dann versuchen Sie es mit [!UICONTROL Enhanced Experience Composer].
 
 **Enterprise-Benutzerberechtigungen**
 
@@ -418,3 +418,5 @@ Eine WYSIWYG-Benutzeroberfläche in Target Standard, mit der Sie einfach persona
 **Erfolgreichstes Erlebnis**
 
 Das beste Erlebnis im Test.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-glossary.md}}

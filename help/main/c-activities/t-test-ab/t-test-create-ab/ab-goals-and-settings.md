@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%
@@ -36,21 +36,21 @@ ht-degree: 18%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, was Sie auf der Seite **[!UICONTROL Ziele und Einstellungen]** einer A/B-, Erlebnis-Targeting- (XT) oder Multivarianz-Test- (MVT)-Aktivität festlegen können: die Aktivitätseinstellungen, die Reporting-Einstellungen, die erweiterten Einstellungen und die Hinweise.
+**Auf dieser Seite:** Erfahren Sie, was Sie auf der Seite **[!UICONTROL Ziele und Einstellungen]** einer A/B-, Erlebnis-Targeting- (XT) oder Multivarianz-Test(MVT)-Aktivität festlegen können: Aktivitätseinstellungen, Reporting-Einstellungen, erweiterte Einstellungen und Hinweise.
 
 >[!ENDSHADEBOX]
 
-Auf **[!UICONTROL Seite „Ziele]** Einstellungen“ in [!DNL Adobe Target] geben Sie Informationen zu den Zielen der Aktivität an.
+Auf der Seite **[!UICONTROL Ziele und Einstellungen]** in [!DNL Adobe Target] geben Sie Informationen zu den Zielen der Aktivität an.
 
 Die verfügbaren Einstellungen hängen davon ab, ob Sie Target oder [Analytics als Berichtsquelle](/help/main/c-integrating-target-with-mac/a4t/a4t.md) verwenden.
 
-Die gleichen Einstellungen gelten für [!UICONTROL Erlebnis-Targeting] (XT)- und [!UICONTROL Multivarianz-Test]&#x200B;(MVT)-Aktivitäten, mit Ausnahme der [Statistische Methodik](#section_statistical-methodology), die nur für A/B-Aktivitäten verfügbar ist.
+Die gleichen Einstellungen gelten für [!UICONTROL Erlebnis-Targeting] (XT)- und [!UICONTROL Multivarianz-Test] (MVT)-Aktivitäten, mit Ausnahme der [Statistikmethodik](#section_statistical-methodology), die nur für A/B-Aktivitäten verfügbar ist.
 
 * [Aktivitätseinstellungen](#section_DCBDC354261F420EBD4B43EA34947BAC): Ziel, Priorität und Dauer
 * [Reporting-Einstellungen](#section_13119392051044FBA6387D9B3B1C43CF): Berichtsquelle, Zielmetrik, zusätzliche Metriken und Zielgruppen
 * [Erweiterte Einstellungen](#section_E2FE441AFB324E498793ABB025ED9974): Abhängigkeiten und was passiert, nachdem ein Besucher das Ziel erreicht hat
 * [Statistische Methodik](#section_statistical-methodology): So werden Ergebnisse analysiert
-* [Andere Metadaten](#section_2E8917BEFB954480A4206B9E9E917F80): Anmerkungen
+* [Andere Metadaten](#section_2E8917BEFB954480A4206B9E9E917F80): Hinweise
 
 ## [!UICONTROL Aktivitätseinstellungen] {#section_DCBDC354261F420EBD4B43EA34947BAC}
 
@@ -66,14 +66,14 @@ Geben Sie ein optionales Ziel ein. Das Ziel kann jede Information sein, die Ihne
 
 Die Priorität wird verwendet, wenn mehrere Aktivitäten dem gleichen Ort mit der gleichen Zielgruppe zugewiesen sind. Wenn dem Ort zwei oder mehr Aktivitäten zugewiesen sind, wird die Aktivität mit der höchsten Priorität angezeigt.
 
-Je nach Ihren Einstellungen variieren die [!DNL Target] Benutzeroberfläche und die Optionen für **[!UICONTROL Priorität]**:
+Je nach Ihren Einstellungen variieren die Benutzeroberfläche [!DNL Target] und die Optionen für **[!UICONTROL Priorität]**:
 
-* **Legacy-Prioritäten (Standard):** Wenn diese Option in **[!UICONTROL Administration]** nicht aktiviert ist (Standard), geben Sie die Priorität **[!UICONTROL Niedrig]**, **[!UICONTROL Medium]** oder **[!UICONTROL Hoch]** an.
-* **Detaillierte Prioritäten:** Geben Sie einen Wert zwischen 0 und 999 an, wobei 0 = **[!UICONTROL Niedrig]** und 999 = **[!UICONTROL Hoch]**.
+* **Legacy-Prioritäten (Standard):** Wenn diese Option in **[!UICONTROL Administration]** (Standard) nicht aktiviert ist, geben Sie eine Priorität von **[!UICONTROL Niedrig]**, **[!UICONTROL Medium]** oder **[!UICONTROL Hoch]** an.
+* **Detaillierte Prioritäten:** Geben Sie einen Wert von 0 bis 999 an, wobei 0 = **[!UICONTROL Niedrig]** und 999 = **[!UICONTROL Hoch]** ist.
 
-  Um [detaillierten Prioritäten](/help/main/administrating-target/reporting.md) zu aktivieren, greifen Sie auf **[!UICONTROL Administration]** > **[!UICONTROL Reporting]** zu und schalten Sie dann die Option **[!UICONTROL Aktivieren detaillierter Prioritäten]** um.
+  Um [feinkörnige Prioritäten](/help/main/administrating-target/reporting.md) zu aktivieren, greifen Sie auf **[!UICONTROL Administration]** > **[!UICONTROL Berichte]** zu und schalten Sie dann die Option **[!UICONTROL Feinkörnige Prioritäten aktivieren]** um.
 
-Für Aktivitäten, die in früheren Versionen von [!DNL Target] erstellt wurden **[!UICONTROL wird]** Priorität auf 0, **[!UICONTROL Medium]** auf 5 und **[!UICONTROL Hoch]** auf 10 konvertiert. Diese Werte können nach Wunsch angepasst werden.
+Für Aktivitäten, die in früheren Versionen von [!DNL Target] erstellt wurden, wird die Priorität **[!UICONTROL Niedrig]** in 0, die Priorität **[!UICONTROL Medium]** in 5 und die Priorität **[!UICONTROL Hoch]** in 10 konvertiert. Diese Werte können nach Wunsch angepasst werden.
 
 >[!NOTE]
 >
@@ -87,7 +87,7 @@ Die Zeitauswahl verwendet eine 24-Stunden-Uhr, wobei 00:00 Uhr Mitternacht entsp
 
 ## [!UICONTROL Berichterstellungseinstellungen] {#section_13119392051044FBA6387D9B3B1C43CF}
 
-Im **[!UICONTROL Reporting-]** der Seite **[!UICONTROL Ziele und Einstellungen]** können Sie die folgenden Optionen konfigurieren.
+Im Abschnitt **[!UICONTROL Reporting-Einstellungen]** der Seite **[!UICONTROL Ziele und Einstellungen]** können Sie die folgenden Optionen konfigurieren.
 
 ![](../../assets/goals-ab-2.png)
 
@@ -103,19 +103,19 @@ Geben Sie an, aus welcher Lösung Daten erfasst werden:
 
   Informationen über die Unterschiede zwischen den Berichterstellungslösungen und deren jeweilige Vorteile finden Sie unter [Adobe Analytics als Berichterstellungsquelle für Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md). Bei der Auswahl von [!DNL Analytics] als Berichtsquelle für [!DNL Target] wählen Sie eine [!DNL Analytics] Report Suite aus, um [!DNL Target] Aktivitätsdaten zu erhalten.
 
-  Um eine Berichtsquelle anzugeben, wählen Sie zunächst eines der [!DNL Analytics] Unternehmen aus, mit denen Ihr Konto verknüpft ist, und wählen Sie dann die entsprechende Report Suite für die Aktivität aus. Es stehen nur Report Suites zur Auswahl, die für die Verbindung mit [!DNL Adobe Target] bereitgestellt wurden. Wenn die erwarteten Report Suites nicht angezeigt werden, versuchen Sie zunächst, sich abzumelden und sich wieder bei der [!DNL Adobe Experience Cloud] anzumelden, um es dann erneut zu versuchen. Wenn die Report Suite noch immer in der Liste fehlt, wenden Sie sich an die Kundenunterstützung.
+  Um eine Berichtsquelle anzugeben, wählen Sie zunächst eines der [!DNL Analytics] Unternehmen aus, mit denen Ihr Konto verknüpft ist, und wählen Sie dann die entsprechende Report Suite für die Aktivität aus. Nur Report Suites, die für die Verbindung mit [!DNL Adobe Target] bereitgestellt wurden, sind zur Auswahl verfügbar. Wenn die erwarteten Report Suites nicht angezeigt werden, versuchen Sie zunächst, sich abzumelden und sich wieder bei [!DNL Adobe Experience Cloud] anzumelden, um es erneut zu versuchen. Wenn die Report Suite noch immer in der Liste fehlt, wenden Sie sich an die Kundenunterstützung.
 
-  [!DNL Analytics for Target] (A4T) erfordert einen Trackingserver, um Ergebnisse korrekt zu melden. Im Feld **[!UICONTROL Tracking-Server]** wird ein standardmäßiger Tracking-Server angezeigt. Wenn Sie mehr als einen Tracking-Server verwenden, stellen Sie sicher, dass Sie den richtigen Tracking-Server in dieses Feld einbeziehen. Weitere Informationen finden [&#x200B; unter „Verwenden eines Analytics](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md)Trackingservers“.
+  Für [!DNL Analytics for Target] (A4T) ist ein Trackingserver erforderlich, um Ergebnisse korrekt zu melden. Im Feld **[!UICONTROL Trackingserver]** wird ein standardmäßiger Trackingserver angezeigt. Wenn Sie mehr als einen Tracking-Server verwenden, stellen Sie sicher, dass Sie den richtigen Tracking-Server in dieses Feld einbeziehen. Weitere Informationen finden Sie unter [Verwenden eines Analytics-Tracking-Servers](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md).
   +++
 
 * [!DNL Adobe Customer Journey Analytics]
 
   +++ Weitere Informationen zu Customer Journey Analytics als Berichtsquelle
 
-  Unter [[!DNL Target] Reporting in [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md) finden Sie Informationen zu unterstützten Aktivitätstypen, zur Auswahl von Sandboxes und Datenansichten, zu Zielmetriken und zur Einrichtung von Berichten in [!DNL Customer Journey Analytics].
+  Siehe [[!DNL Target] Berichterstellung in [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md) für unterstützte Aktivitätstypen, Auswahl von Sandbox- und Datenansichten, Zielmetriken und Berichterstellungseinrichtung in [!DNL Customer Journey Analytics].
   +++
 
-Wenn in Ihren [Kontoeinstellungen“ eine Berichtsquelle angegeben ist](/help/main/administrating-target/reporting.md) wird die angegebene Quelle verwendet, und diese Einstellung ist nicht sichtbar.
+Wenn in Ihren [Kontoeinstellungen](/help/main/administrating-target/reporting.md) eine Berichtsquelle angegeben ist, wird die angegebene Quelle verwendet, und diese Einstellung ist nicht sichtbar.
 
 Sie können Ihre Berichtsquelle nicht ändern, nachdem die Aktivität live geschaltet wurde, um die Konsistenz der Berichte zu gewährleisten.
 
@@ -123,26 +123,26 @@ Sie können Ihre Berichtsquelle nicht ändern, nachdem die Aktivität live gesch
 
 >[!NOTE]
 >
->Wenn die Reporting-Lösung auf [!DNL Analytics] festgelegt ist, ist die einzige verfügbare Zielmetrik **[!UICONTROL Konversion]**. [!DNL Analytics] Metriken können nicht als Ziel ausgewählt werden.
+>Wenn die Reporting-Lösung auf [!DNL Analytics] festgelegt ist, ist die einzige verfügbare Zielmetrik die **[!UICONTROL Konversion]**. [!DNL Analytics] Metriken können nicht als Ziel ausgewählt werden.
 
-Wählen Sie die Aktion, die von einem Besucher ergriffen wird, um das Ziel zu erreichen. Wählen Sie beispielsweise eine Metrik **[!UICONTROL Konversion]** und legen Sie dann die Parameter fest, die bestimmen, wann der Erfolg erzielt wird.
+Wählen Sie die Aktion, die von einem Besucher ergriffen wird, um das Ziel zu erreichen. Wählen Sie beispielsweise eine **[!UICONTROL Konversions]**-Metrik aus und legen Sie dann die Parameter fest, die bestimmen, wann der Erfolg erzielt wird.
 
 Weitere Informationen zum Festlegen von Metriken finden Sie unter [Festlegen von Metriken](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-set-metrics.md).
 
-Klicken Sie für weitere Optionen auf das Symbol **[!UICONTROL Mehr]** neben der Zielmetrik und dann auf **[!UICONTROL Erweiterte Einstellungen]**. Siehe [Erweiterte Einstellungen](#section_E2FE441AFB324E498793ABB025ED9974)
+Für weitere Optionen klicken Sie auf das Symbol **[!UICONTROL Mehr]** neben der Zielmetrik und dann auf **[!UICONTROL Erweiterte Einstellungen]**. Siehe [Erweiterte Einstellungen](#section_E2FE441AFB324E498793ABB025ED9974).
 
 ![](../../assets/goals-ab-3.png)
 
-Wenn diese Option aktiviert ist **[!UICONTROL liefert der Feld „Geschätzter Wert]** Konversion“ einen Wert für Ihr Ziel, aber nicht für andere Metriken. Folgende Punkte gelten für dieses Feld:
+Wenn diese Option aktiviert ist, liefert der **[!UICONTROL geschätzte Wert des Felds Konversion]** einen Wert für Ihr Ziel, aber nicht für andere Metriken. Folgende Punkte gelten für dieses Feld:
 
 * Der Wert ermöglicht es [!DNL Target], eine geschätzte Steigerung des Umsatzes zu berechnen.
 * Das Feld ist optional. Der inkrementelle Umsatz für eine andere Metrik als Umsatz kann jedoch ohne dieses Feld nicht berechnet werden.
-* Das Feld ist nicht für die Metriken **[!UICONTROL Seitenbewertung]** verfügbar.
+* Das Feld ist für die Metriken **[!UICONTROL Seitenbewertung]** nicht verfügbar.
 * Für alle Umsatzmetriken (**[!UICONTROL Umsatz pro Besucher]**, **[!UICONTROL Durchschnittlicher Bestellwert]**, **[!UICONTROL Gesamtumsatz]** und **[!UICONTROL Bestellungen]**) verwendet die Schätzung **[!UICONTROL Umsatz pro Besucher]**. Der Datentyp ist eine Währung.
 
 ### Zusätzliche Metriken {#additional-metrics}
 
-Diese Einstellung ist nicht verfügbar, wenn die Reporting-Lösung auf [!DNL Analytics] festgelegt ist. In diesem Fall werden die für die [!DNL Analytics] Report Suite definierten Metriken angewendet.
+Diese Einstellung ist nicht verfügbar, wenn die Reporting-Lösung auf [!DNL Analytics] festgelegt ist. In diesem Fall werden die für die Report Suite [!DNL Analytics] definierten Metriken angewendet.
 
 ### Zielgruppen für die Berichterstellung {#audiences-for-reporting}
 
@@ -150,13 +150,13 @@ Diese Einstellung ist nicht verfügbar, wenn die Reporting-Lösung auf [!DNL Ana
 
 Standardmäßig zeigen Berichte Ergebnisse für alle qualifizierten Besucher. Sie können Berichtszielgruppen hinzufügen, um Informationen nur zu bestimmten Zielgruppen anzuzeigen.
 
-Beachten Sie, dass diese Einstellung nicht verfügbar ist, wenn Sie [!DNL Analytics] als Berichtslösung auswählen. Die für die [!DNL Analytics] Report Suite definierte Zielgruppe wird angewendet.
+Beachten Sie, dass diese Einstellung nicht verfügbar ist, wenn Sie [!DNL Analytics] als Berichtslösung auswählen. Die für die Report Suite [!DNL Analytics] definierte Zielgruppe wird angewendet.
 
 ## Erweiterte Einstellungen {#section_E2FE441AFB324E498793ABB025ED9974}
 
-Im Abschnitt **[!UICONTROL Erweiterte Einstellungen]** der Seite **[!UICONTROL Ziele und Einstellungen]** können Sie verfeinern, wie jede Erfolgsmetrik gezählt wird: ob dies von einer anderen Metrik abhängt, was mit einem Besucher passiert, nachdem das Ziel erreicht wurde, und wie die Anzahl erhöht wird.
+Im Abschnitt **[!UICONTROL Erweiterte Einstellungen]** der Seite **[!UICONTROL Ziele und Einstellungen]** können Sie die Zählung der einzelnen Erfolgsmetriken verfeinern: ob es von einer anderen Metrik abhängt, was mit einem Besucher passiert, nachdem das Ziel erreicht wurde, und wie die Zählung erhöht wird.
 
-Um erweiterte Einstellungen festzulegen, klicken Sie auf das Symbol **[!UICONTROL Mehr]** ( ![Mehr-](/help/main/assets/icons/MoreSmallList.svg) ) im Abschnitt **[!UICONTROL Mein Primäres Ziel]** und klicken Sie dann auf **[!UICONTROL Erweiterte Einstellungen]**.
+Um erweiterte Einstellungen anzugeben, klicken Sie auf das Symbol **[!UICONTROL Mehr]** ( ![Mehr-Symbol](/help/main/assets/icons/MoreSmallList.svg) ) im Abschnitt **[!UICONTROL Mein Primäres Ziel]** und dann auf **[!UICONTROL Erweiterte Einstellungen]**.
 
 ![](../../assets/goals-ab-3.png)
 
@@ -168,7 +168,7 @@ Um erweiterte Einstellungen festzulegen, klicken Sie auf das Symbol **[!UICONTRO
 
 Verwenden Sie diese Option, um einen Besucher nur dann als Besucher zu zählen, der eine Erfolgsmetrik erreicht hat, wenn der Besucher zuvor eine andere Erfolgsmetrik erreicht hat. Beispielsweise ist eine Aktivitätskonvertierung möglicherweise nur gültig, wenn der Besucher vor der Konvertierung auf das Angebot klickt oder eine bestimmte Seite erreicht.
 
-Sie können eine Metrik in Abhängigkeit von mehreren Metriken festlegen und für jede Metrik auswählen, ob sie erreicht werden muss oder nicht, damit die Anzahl steigt. Definieren Sie alle Erfolgsmetriken, bevor Sie eine von einer anderen abhängig machen. Mit **[!UICONTROL Option]** Abhängigkeit hinzufügen“ kann die Erfolgsmetrik inkrementiert werden, wenn eine andere Erfolgsmetrik erreicht oder nicht erreicht wurde.
+Sie können eine Metrik in Abhängigkeit von mehreren Metriken festlegen und für jede Metrik auswählen, ob sie erreicht werden muss oder nicht, damit die Anzahl steigt. Definieren Sie alle Erfolgsmetriken, bevor Sie eine von einer anderen abhängig machen. Mit der Option **[!UICONTROL Abhängigkeit hinzufügen]** kann die Erfolgsmetrik inkrementiert werden, wenn eine andere Erfolgsmetrik erreicht oder nicht erreicht wurde.
 
 So fügen Sie eine Abhängigkeit hinzu:
 
@@ -176,9 +176,9 @@ So fügen Sie eine Abhängigkeit hinzu:
 
 1. Klicken Sie auf die Option **[!UICONTROL Abhängigkeit hinzufügen.]**
 
-1. Ziehen Sie die Metriken, von denen die Erfolgsmetrik abhängt, per Drag-and-Drop und klicken Sie dann auf **[!UICONTROL Erreicht]**, um die Einstellung zwischen **[!UICONTROL Erreicht]** und **[!UICONTROL Nicht Erreicht]** umzuschalten.
+1. Ziehen Sie die Metriken, von denen die Erfolgsmetrik abhängt, per Drag-and-Drop und klicken Sie dann auf **[!UICONTROL Erreicht]**, um die Einstellung zwischen **[!UICONTROL Erreicht]** und **[!UICONTROL Nicht erreicht]** umzuschalten.
 
-Sie können Abhängigkeiten bearbeiten oder entfernen, nachdem Sie sie hinzugefügt haben. Die Fälle, in denen Abhängigkeiten nicht unterstützt werden, finden Sie unter [Abhängigkeit hinzufügen](/help/main/c-activities/r-success-metrics/success-metrics.md#add-dependency).
+Sie können Abhängigkeiten bearbeiten oder entfernen, nachdem Sie sie hinzugefügt haben. Die Fälle, in denen Abhängigkeiten nicht unterstützt werden, finden Sie unter [Hinzufügen einer Abhängigkeit](/help/main/c-activities/r-success-metrics/success-metrics.md#add-dependency).
 
 ### Nachdem ein Besucher das Ziel erreicht hat {#after-goal}
 
@@ -188,11 +188,11 @@ Es gibt drei Möglichkeiten, nachdem ein Besucher die Zielmetrik erreicht hat:
 
 * **[!UICONTROL Anzahl erhöhen und Benutzer in Aktivität belassen]:** Geben Sie an, wie die Anzahl erhöht wird, wie im nächsten Abschnitt beschrieben.
 * **[!UICONTROL Anzahl erhöhen, Benutzer freigeben und erneuten Eintritt erlauben]:** Geben Sie das Erlebnis an, das der Besucher sieht, wenn der Besucher die Aktivität erneut aufruft: dasselbe Erlebnis (Standard), ein zufälliges Erlebnis oder ein unsichtbares Erlebnis.
-* **[!UICONTROL Anzahl inkrementieren, Benutzer und Leiste aus Wiedereintritt freigeben]:** Geben Sie an, was der Besucher anstelle des Aktivitätsinhalts sieht: dasselbe Erlebnis ohne Tracking (Standard), Standardinhalt oder andere Aktivitätsinhalte.
+* **[!UICONTROL Anzahl inkrementieren, Benutzer und Balken von erneutem Eintritt freigeben]:** Geben Sie an, was der Besucher anstelle des Aktivitätsinhalts sieht: dasselbe Erlebnis ohne Tracking (Standard) oder Standardinhalt oder andere Aktivitätsinhalte.
 
 ### Zählungsinkrement {#count-increment}
 
-Bei Auswahl von **[!UICONTROL Anzahl erhöhen und Benutzer in Aktivität belassen]** gibt es drei Optionen für die Erhöhung der Anzahl:
+Wenn Sie **[!UICONTROL Anzahl erhöhen und Benutzer in Aktivität belassen]**, gibt es drei Optionen, wie die Anzahl erhöht werden soll:
 
 * **[!UICONTROL Einmal pro Teilnehmer]** (Standard)
 * **[!UICONTROL Bei jeder Impression (ohne Seitenaktualisierungen)]**
@@ -202,30 +202,32 @@ Weitere Informationen zu erweiterten Einstellungen finden Sie unter [Erfolgsmetr
 
 ## Statistische Methodik {#section_statistical-methodology}
 
-Im **[!UICONTROL Statistische Methodik]** der Seite **[!UICONTROL Ziele und Einstellungen]** können Sie auswählen, wie die Experimentergebnisse analysiert werden sollen.
+Im Abschnitt **[!UICONTROL Statistische Methodik]** der Seite **[!UICONTROL Ziele und Einstellungen]** können Sie auswählen, wie die Experimentergebnisse analysiert werden sollen.
 
 ### Methodenoptionen {#methodology-options}
 
-Diese Auswahl bestimmt das statistische Framework, die Ergebnismetriken und die Entscheidungskriterien, die für die Zielmetrik **[!UICONTROL Konversion]** dieser Aktivität verwendet werden:
+Diese Auswahl bestimmt das statistische Framework, die Ergebnismetriken und die Entscheidungskriterien, die für die **[!UICONTROL Konversions]**-Zielmetrik dieser Aktivität verwendet werden:
 
-* **[!UICONTROL Bayes]:** Wahrscheinlichkeitsbasierte Entscheidungsfindung, die Glaubenssätze aktualisiert, wenn Daten eingehen, und kontinuierliche Überwachung und kleinere Stichprobengrößen unterstützt. Die Ergebnisse werden als Wahrscheinlichkeit ausgedrückt, dass eine Variante besser ist als eine andere, z. B. „92%ige Wahrscheinlichkeit, dass Variante B die Kontrolle übertrifft“.
+* **[!UICONTROL BayesIan]:** Wahrscheinlichkeitsbasierte Entscheidungsfindung, die Glaubenssätze aktualisiert, wenn Daten eingehen, und die kontinuierliche Überwachung und kleinere Stichprobengrößen unterstützt. Die Ergebnisse werden als Wahrscheinlichkeit ausgedrückt, dass eine Variante besser ist als eine andere, z. B. „92%ige Wahrscheinlichkeit, dass Variante B die Kontrolle übertrifft“.
   * Am besten geeignet für kleinere Stichprobengrößen, kontinuierliche Überwachung, Stakeholder, die Wahrscheinlichkeiten bevorzugen, oder wenn Sie Vorkenntnisse aus früheren Tests haben, um sich zu bewerben.
   * Nicht ideal, wenn Sie eine strenge behördliche oder Compliance-Abnahme benötigen oder traditionelle p-Werte benötigen.
-  * Berichte zeigen **[!UICONTROL Chance zur Beat-Kontrolle]** und ein glaubwürdiges Intervall anstelle der frequentistischen **[!UICONTROL Konfidenz]** Spalte.
-* **[!UICONTROL Welchs t-Test (Frequentist)]:** Die bestehende, traditionelle Hypothesentestmethode. Verwendet p-Werte und erfordert eine feste Stichprobengröße. Berichte zeigen einen **[!UICONTROL Konfidenz]** Prozentsatz und ein Konfidenzintervall an.
+  * Berichte zeigen **[!UICONTROL Chance auf Beat-Kontrolle]** und ein glaubwürdiges Intervall anstelle der Spalte **[!UICONTROL Konfidenz]** des Häufigkeitsgebers.
+* **[!UICONTROL Welchs t-Test (Frequentist)]:** Die bestehende, traditionelle Methode zum Testen von Hypothesen. Verwendet p-Werte und erfordert eine feste Stichprobengröße. Berichte zeigen einen **[!UICONTROL Konfidenzwert]** in Prozent und ein Konfidenzintervall.
 
-Diese Einstellung ist nur für Aktivitäten verfügbar, deren primäre Zielmetrik &quot;**[!UICONTROL &quot;]**. Aktivitäten mit einem **[!UICONTROL Umsatz]** oder **[!UICONTROL Engagement]** primären Ziel verwenden immer **[!UICONTROL Welchs t-Test]**.
+Diese Einstellung ist nur für Aktivitäten verfügbar, deren primäre Zielmetrik **[!UICONTROL Konversion]** ist. Aktivitäten mit einem primären Ziel **[!UICONTROL Umsatz]** oder **[!UICONTROL Interaktion]** verwenden immer den T-Test von **[!UICONTROL Welch]**.
 
 Weitere Informationen zur Berechnung und Berichterstellung der einzelnen Methoden finden Sie unter [Statistische Berechnungen in A/Bn-Tests](/help/main/c-reports/statistical-methodology/statistical-calculations.md).
 
 ### Bayes&#39;sche Konfiguration {#bayesian-configuration}
 
-Diese Einstellung wird nur angezeigt, wenn **[!UICONTROL Bayes]** als **[!UICONTROL Statistische Methodik]** ausgewählt ist. Konfigurieren Sie die folgenden Optionen:
+Diese Einstellung wird nur angezeigt, wenn **[!UICONTROL Bayes&#39;sch]** als **[!UICONTROL Statistische Methodik]** ausgewählt ist. Konfigurieren Sie die folgenden Optionen:
 
 * **[!UICONTROL Glaubwürdiges Intervall]**: Legt den Bereich fest, in den der wahre Effekt fallen soll.
-* **[!UICONTROL Entscheidungsschwellenwert]**: Legt die Mindestwahrscheinlichkeit fest, die eine Variante erreichen muss, relativ **[!UICONTROL Kontrolle]**, bevor sie zum Gewinner erklärt werden kann.
-* **[!UICONTROL Vorkenntnisse aus vergangenen Tests verwenden?]**: Schalten Sie diese Option ein, um Vorkenntnisse aus vergangenen Tests bereitzustellen, die als Grundlage für die **[!UICONTROL Bayes&#39;sche]**-Berechnung dienen.
+* **[!UICONTROL Entscheidungsschwellenwert]**: Legt die Mindestwahrscheinlichkeit, die eine Variante erreichen muss, relativ zur **[!UICONTROL Kontrolle]** fest, bevor sie zum Gewinner erklärt werden kann.
+* **[!UICONTROL Vorheriges Wissen aus vergangenen Tests verwenden?]**: Schalten Sie diese Option ein, um Vorheriges Wissen aus früherer Performance bereitzustellen, das als Grundlage für die **[!UICONTROL Bayes&#39;sche]**-Berechnung dient.
 
 ## Sonstige Metadaten {#section_2E8917BEFB954480A4206B9E9E917F80}
 
-Im Abschnitt **[!UICONTROL Sonstige Metadaten]** der Seite **[!UICONTROL Ziele und Einstellungen]** können Sie alle Informationen zu Ihrer Aktivität angeben, die Sie für sich selbst oder andere Team-Mitglieder verfügbar halten können.
+Im Abschnitt **[!UICONTROL Sonstige Metadaten]** auf der Seite **[!UICONTROL Ziele und Einstellungen]** können Sie alle Informationen zu Ihrer Aktivität angeben, die Sie für sich selbst oder andere Team-Mitglieder bereithalten können.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-goals-and-settings.md}}

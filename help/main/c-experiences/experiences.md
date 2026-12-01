@@ -1,7 +1,7 @@
 ---
 keywords: Experience Composer; Visual Experience Composer; Enhanced Experience Composer; formularbasierter Erlebnis-Composer; Formular-Composer; Visual Composer; Experience Composer; gemischte Inhalte; iFrame; iFrame-Busting; Büsten-iFrame; X-Frame-Optionen; X-Frame-Optionen; Cross-Origin; ursprungsübergreifende Probleme; Authentifizierungs-Workflow
 description: Erfahren Sie mehr über Adobe Experience Composers - Visual Experience Composer (VEC), den formularbasierten Experience Composer und den Visual Experience Composer für Einzelseiten-Apps.
-title: Welche Experience Composers bietet [!DNL Target] an?
+title: Welche Experience Composers bietet [!DNL Target]?
 feature: Experiences and Offers
 role: User
 level: Beginner
@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '396'
 ht-degree: 28%
@@ -34,7 +34,7 @@ ht-degree: 28%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, was ein Erlebnis in [!DNL Adobe Target] ist und welche Experience Composers zum Erstellen von Erlebnissen verfügbar sind.
+**Auf dieser Seite:** Erfahren Sie, was ein Erlebnis in [!DNL Adobe Target] ist und welche Experience Composers zur Erstellung von Erlebnissen verfügbar sind.
 
 >[!ENDSHADEBOX]
 
@@ -51,3 +51,5 @@ Eine Aktivität enthält in der Regel mehr als ein Erlebnis. So sehen Besucher a
 | [Visual Experience Composer (VEC)](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) | Der VEC ist eine der Hauptkomponenten von [!DNL Adobe Target]. Es handelt sich dabei um einen Editor, mit dem Marketing-Experten und Designer Inhalte mithilfe einer visuellen Oberfläche erstellen und ändern können. Viele Design-Entscheidungen können ohne direkte Bearbeitung des Codes getroffen werden. HTML und JavaScript können auch mithilfe der Bearbeitungsoptionen im Composer bearbeitet werden. |
 | [Formularbasierter Experience Composer](/help/main/c-experiences/form-experience-composer.md) | Mit dem formularbasierten Experience Composer können Erlebnisse nicht visuell erstellt werden. Dadurch können [!DNL Target Standard] A/B-Tests, Erlebnis-Targeting, Automated Personalization und [!DNL Recommendations]-Aktivitäten in E-Mails, Kiosks und an anderen Orten bereitgestellt werden, die nicht mit Visual Experience Composer funktionieren. |
 | [Visual Experience Composer (VEC) für Einzelseiten-Apps (SPA)](/help/main/c-experiences/spa-visual-experience-composer.md) | Der VEC für SPAs ermöglicht es Marketing-Experten, unabhängig voneinander Tests zu erstellen und Inhalte in SPAs zu personalisieren, ohne von der kontinuierlichen Entwicklung abhängig zu sein. Damit können Sie A/B-Test- und Erlebnis-Targeting-Aktivitäten (XT) in gängigen Frameworks wie React und Angular erstellen. |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-experiences.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: Übersicht und Referenz
-description: Erfahren Sie, wie Sie Adobe [!DNL Target] mit Adobe Campaign verwenden, um E-Mail-Inhalte zu optimieren.
-title: Wie integriere ich [!DNL Target] mit Adobe Campaign?
+description: Erfahren Sie, wie Sie mit Adobe [!DNL Target] mit Adobe Campaign E-Mail-Inhalte optimieren können.
+title: Wie kann ich [!DNL Target] mit Adobe Campaign integrieren?
 feature: Integrations
 role: User, Admin
 level: Intermediate
@@ -18,26 +18,26 @@ topic_v2:
     internal-label: Customer experience
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '381'
 ht-degree: 34%
 ---
-# Integrieren von [!DNL Target] mit Adobe Campaign
+# [!DNL Target] mit Adobe Campaign integrieren
 
-Verwenden Sie [!DNL Target] mit [!DNL Adobe Campaign], um E-Mail-Inhalte zu optimieren.
+[!DNL Target] mit [!DNL Adobe Campaign] verwenden, um E-Mail-Inhalte zu optimieren.
 
-Um Ihren E-Mail-Inhalt zu optimieren, können Sie in [!DNL Target] ein Umleitungsangebot erstellen und dann [!DNL Adobe Campaign] verwenden, um die E-Mail-Angebote zu verwalten. Beispielsweise können Sie für männliche und weibliche Empfänger unterschiedliche Angebote anzeigen.
+Um Ihren E-Mail-Inhalt zu optimieren, können Sie ein Umleitungsangebot in [!DNL Target] erstellen und dann [!DNL Adobe Campaign] verwenden, um die E-Mail-Angebote zu verwalten. Beispielsweise können Sie für männliche und weibliche Empfänger unterschiedliche Angebote anzeigen.
 
 Die Integration erfolgt, wenn die E-Mail geöffnet wird. Wenn der Kunde die E-Mail öffnet, wird [!DNL Target] aufgerufen und eine dynamische Version des Inhalts wird angezeigt. Der Inhalt besteht aus einem statischen Bild, das von allen Browsern unterstützt wird. [!DNL Target] verfolgt die Reaktion auf das Angebot auf Audience- oder Sitzungsebene und stellt fest, dass Daten in [!DNL Target] Berichten verfügbar sind.
 
-[!DNL Target] können die folgenden Daten nachverfolgen:
+[!DNL Target] kann die folgenden Daten verfolgen:
 
 * Benutzeragent
 * IP-Adresse
 * Geografischer Standort
 * Segment, das mit der Besucher-ID in [!DNL Target] verknüpft ist (vorbehaltlich der gesetzlichen Genehmigung)
-* Daten aus [!DNL Campaign] Datamart
+* Daten vom Datamart [!DNL Campaign]
 
 Es gibt mehrere Einschränkungen:
 
@@ -63,25 +63,27 @@ Bevor Sie [!DNL Adobe Campaign] zum Einrichten Ihrer zielgerichteten E-Mail-Ange
 
   Siehe [Umleitungsangebot erstellen](/help/main/c-experiences/c-manage-content/offer-redirect.md).
 
-* Eine [!DNL Target] Aktivität mit einem Erlebnis für jedes Angebot und der gewünschten [Erfolgsmetrik](/help/main/c-activities/r-success-metrics/success-metrics.md).
+* Eine [!DNL Target]-Aktivität mit einem Erlebnis für jedes Angebot und der gewünschten [Erfolgsmetrik](/help/main/c-activities/r-success-metrics/success-metrics.md).
 
   Weitere Informationen finden Sie unter [Zu einer URL umleiten](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md).
 
-Starten Sie die Aktivität in [!DNL Target], bevor Sie den [!DNL Campaign] Teil der Integration einrichten.
+Starten Sie die Aktivität in [!DNL Target], bevor Sie den [!DNL Campaign]-Teil der Integration einrichten.
 
-## Einbinden eines [!DNL Target] Angebots in eine [!DNL Adobe Campaign] E-Mail {#section_B201BBE27A704E18AF0D553F35695837}
+## [!DNL Target] Angebot in eine [!DNL Adobe Campaign]-E-Mail einschließen {#section_B201BBE27A704E18AF0D553F35695837}
 
-1. Erstellen Sie eine E-Mail in [!DNL Adobe Campaign].
+1. E-Mail in [!DNL Adobe Campaign] erstellen.
 1. Klicken Sie in den E-Mail-Eigenschaften auf **[!UICONTROL Einschließen]** > **[!UICONTROL Dynamisches Bild bereitgestellt von Adobe Target]**.
 1. Wählen Sie aus den gemeinsamen Assets das Standardbild aus.
 1. Geben Sie den Speicherort an (Rawbox).
 1. Geben Sie andere entscheidende Parameter an, zum Beispiel das Geschlecht des Empfängers.
 1. Erstellen Sie eine Vorschau für die E-Mail und wählen Sie mindestens einen Empfänger für jedes Angebot aus (in diesem Fall einen männlichen und einen weiblichen Empfänger).
-1. Definieren Sie [!DNL Campaign] den [!DNL Target] Edge-Server, den Sie zum Steuern der Aktivität verwenden, und den Namen des Mandanten.
-1. Geben Sie das externe Konto an, das für die [!DNL Adobe Experience Cloud] verwendet wird, damit Sie auf die Ressourcen im [!DNL Experience Cloud] zugreifen können.
+1. Definieren Sie in [!DNL Campaign] den [!DNL Target] Edge-Server, den Sie verwenden, um die Aktivität und den Namen des Mandanten zu steuern.
+1. Geben Sie das für [!DNL Adobe Experience Cloud] verwendete externe Konto an, damit Sie auf die Ressourcen in der [!DNL Experience Cloud] zugreifen können.
 
-Weitere Informationen finden Sie in der [!DNL Adobe Campaign].
+Weitere Informationen finden Sie in der Dokumentation zu [!DNL Adobe Campaign].
 
 ## Video: Integrieren von [!DNL Target] mit [!DNL Campaign]
 
->[!VIDEO](https://video.tv.adobe.com/v/3508013?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/35149)
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-campaign-and-target.md}}

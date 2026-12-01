@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1004'
 ht-degree: 50%
@@ -34,11 +34,11 @@ ht-degree: 50%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie Klicks auf Seitenelemente als Erfolgsmetrik verfolgen, wie Sie die ausgewählten Elemente verwalten und was bei der Auswahl von Elementen zu beachten ist.
+**Auf dieser Seite:** Erfahren Sie, wie Sie Klicks auf Seitenelemente als Erfolgsmetrik verfolgen, wie Sie die ausgewählten Elemente verwalten und was bei der Auswahl von Elementen zu beachten ist.
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target] können Sie Klicks auf beliebige Elemente als Erfolgsmetrik verfolgen. Klick-Tracking bezieht sich auf den Prozess der Überwachung und Aufzeichnung von Benutzerinteraktionen, insbesondere Klicks auf Elemente innerhalb einer Web-Seite oder eines Erlebnisses. Dies ist ein wichtiger Bestandteil zur Messung der Interaktion und Leistung bei A/B-Tests, multivariaten Tests und Personalisierungsaktivitäten.
+Mit [!DNL Adobe Target] können Sie Klicks auf beliebige Elemente als Erfolgsmetrik verfolgen. Klick-Tracking bezieht sich auf den Prozess der Überwachung und Aufzeichnung von Benutzerinteraktionen, insbesondere Klicks auf Elemente innerhalb einer Web-Seite oder eines Erlebnisses. Dies ist ein wichtiger Bestandteil zur Messung der Interaktion und Leistung bei A/B-Tests, multivariaten Tests und Personalisierungsaktivitäten.
 
 >[!NOTE]
 >
@@ -58,9 +58,9 @@ Klick-Tracking ist eine Art von Konversionserfolgsmetrik. Es zählt die Klicks, 
 
 1. Wählen Sie die Elemente aus, die Sie verfolgen möchten.
 
-   Unter [Überlegungen](#considerations) finden Sie Tipps zum Auswählen von Elementen.
+   Tipps zur Auswahl von Elementen finden Sie unter [Überlegungen](#considerations).
 
-1. Klicken **[!UICONTROL oben]** Bildschirm auf „Fertig“, um Ihre Auswahl zu speichern.
+1. Klicken Sie oben im Bildschirm auf **[!UICONTROL Fertig]**, um Ihre Auswahl zu speichern.
 
    Die Zielmetrik auf der Seite **[!UICONTROL Ziele und Einstellungen]** zeigt dann die Anzahl der ausgewählten Elemente an. Bewegen Sie den Mauszeiger darüber, um die Elemente zu sehen.
 
@@ -70,15 +70,15 @@ Wenn ein Aktivitätsteilnehmer auf ein ausgewähltes Element klickt, wird dieser
 
 ## Bedienfeld „Ausgewählte Elemente“ {#selected-elements}
 
-Für **[!UICONTROL A/B]**-, **[!UICONTROL Erlebnis-Targeting]** (XT)-, **[!UICONTROL Automated Personalization]** (AP)- und **[!UICONTROL Multivarianz-Test]**(MVT)-Aktivitäten werden im Bereich **[!UICONTROL Ausgewählte Elemente]** die für Klick-Tracking ausgewählten Elemente auf der linken Seite aufgeführt.
+Für **[!UICONTROL A/B-Tests]**, **[!UICONTROL Erlebnis-Targeting]** (XT), **[!UICONTROL Automated Personalization]** (AP) und **[!UICONTROL Multivarianz-Tests]** (MVT) werden im Bedienfeld **[!UICONTROL Ausgewählte Elemente]** alle für Klick-Tracking ausgewählten Elemente auf der linken Seite aufgeführt.
 
 ![Bedienfeld „Ausgewählte Elemente“](../assets/click-tracking-3.png)
 
-Es gibt mehrere Aktionen, die ausgeführt werden können, wenn Sie im Bedienfeld „Ausgewählte Elemente“ auf **[!UICONTROL Element]**. In der folgenden Tabelle werden die einzelnen Aktionen beschrieben, die für ein Element durchgeführt werden können:
+Es gibt mehrere Aktionen, die ausgeführt werden können, wenn Sie im Bedienfeld **[!UICONTROL Ausgewählte Elemente]** auf ein Element klicken. In der folgenden Tabelle werden die einzelnen Aktionen beschrieben, die für ein Element durchgeführt werden können:
 
 | Aktion | Beschreibung |
 | --- | --- |
-| **[!UICONTROL Getrackte Aktionen]** | Zeigt die Elementaktion an. |
+| **[!UICONTROL verfolgte Aktionen]** | Zeigt die Elementaktion an. |
 | **[!UICONTROL CSS-Auswahl]** | Ermöglicht die Bearbeitung des CSS-Selektors. |
 | [!DNL Delete] | Löscht das Element. |
 
@@ -94,16 +94,16 @@ Wenn Sie den DOM-Pfad zum Selektor bereits kennen, können Sie ihn manuell hinzu
 
 * Wenn Sie auf ein Element klicken, wird das Menü VEC-Optionen angezeigt, und der DOM-Pfad des Elements wird unten auf der Seite angezeigt. Verwenden Sie den DOM-Pfad, um Informationen zum Element anzuzeigen (Typ, ID und Klasse), und um den Pfad nach oben oder unten zu verschieben, um das gewünschte Element auszuwählen.
 
-  Das Element, das Sie im DOM-Pfad auswählen, wird im VEC **[!UICONTROL Ausgewählt]** angezeigt. Um die Auswahl aufzuheben, klicken Sie erneut im DOM-Pfad darauf oder klicken Sie **[!UICONTROL VEC auf]** Feld „Ausgewählt“.
+  Das Element, das Sie im DOM-Pfad auswählen, wird im VEC als **[!UICONTROL Ausgewählt]** angezeigt. Um die Auswahl aufzuheben, klicken Sie erneut im DOM-Pfad darauf oder klicken Sie im VEC auf das Feld **[!UICONTROL Ausgewählt]**.
 
   ![DOM-Pfadauswahl](../assets/click-tracking-5.png)
 
   Weitere Informationen finden Sie unter [Navigate elements using the DOM path (In Elementen über den DOM-Pfad navigieren)](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path) in *Visual Experience Composer–Optionen*.
 
-* Sie können eine andere Seite aufrufen, um Klicks auf einer Seite zu verfolgen, auf der Sie möglicherweise keine Inhalte ändern. Diese andere Seite muss mithilfe der [Mehrseiten-Funktion“ in die Aktivität aufgenommen &#x200B;](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md) und dafür [!DNL at.js] implementiert werden.
+* Sie können eine andere Seite aufrufen, um Klicks auf einer Seite zu verfolgen, auf der Sie möglicherweise keine Inhalte ändern. Diese andere Seite muss mithilfe der [Mehrseiten-Funktion](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md) in die Aktivität aufgenommen werden und [!DNL at.js] muss dafür implementiert werden.
 * Achten Sie darauf, die Ebene des Elements auszuwählen, die Sie verfolgen möchten. Wenn Sie zum Beispiel eine Schaltfläche angeben möchten, achten Sie darauf, den Link und nicht den Schaltflächentext auszuwählen.
 * Wenn Sie mehr als ein Element auswählen und ein Teilnehmer auf eines der ausgewählten Elemente klickt, wird der Klick gezählt. Sie können die Elemente getrennt zählen, indem Sie jeweils einzelne Erfolgsmetriken für sie festlegen. Wenn nur ein einzelnes Element gezählt werden soll, obwohl auf mehrere Elemente der Seite geklickt wird, müssen Sie dem CSS-Element-Selektor mehrere Elemente zuordnen.
-* Bei **[!UICONTROL Automated Personalization]** (AP)- und Auto-Targeting-Aktivitäten in Single Page Applications (SPAs) können Sie Elemente für das Klick-Tracking auswählen, die zu einer bestimmten [!DNL Target] gehören. Weitere Informationen zu Ansichten finden Sie unter [Adobe Target-Ansichten und Einzelseitenanwendungen](/help/main/c-experiences/spa-visual-experience-composer.md).
+* Für **[!UICONTROL Automated Personalization]** (AP)- und automatische Targeting-Aktivitäten in Einzelseitenanwendungen (SPAs) können Sie Klick-Tracking-Elemente auswählen, die zu einer bestimmten [!DNL Target]-Ansicht gehören. Weitere Informationen zu Ansichten finden Sie unter [Adobe Target-Ansichten und Einzelseitenanwendungen](/help/main/c-experiences/spa-visual-experience-composer.md).
 
 ### Anzahl der Klicks
 
@@ -149,7 +149,9 @@ Wenn Sie den DOM-Pfad zum Selektor bereits kennen, können Sie ihn manuell hinzu
 In diesem Video sind Informationen zur Erstellung von Klick-Tracking-Erfolgsmetriken enthalten.
 
 * Erläuterung von „Zielmetriken“
-* Verstehen und Erstellen **[!UICONTROL Metriken]** Konversion **[!UICONTROL Umsatz]** und **[!UICONTROL Interaktion]**
+* Verstehen und Erstellen der Metriken **[!UICONTROL Konversion]**, **[!UICONTROL Umsatz]** und **[!UICONTROL Interaktion]**
 * Erstellen einer Metrik mit Klick-Tracking
 
->[!VIDEO](https://video.tv.adobe.com/v/3507822?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17380)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-click-tracking.md}}

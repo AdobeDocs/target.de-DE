@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '404'
 ht-degree: 80%
@@ -48,7 +48,9 @@ Wenn Sie heute mit Ihrem Optimierungs- und Personalisierungsprogramm beginnen, h
 | Auswahl von Erfolgsmetrikdaten, die bei der Entscheidungsfindung nicht hilfreich sind | Dokumentieren Sie alle primären Testmetriken und fügen Sie weitere Metriken hinzu, um mehr Einblick zu erhalten. |
 | Änderungen während des Tests, die sich auf die Ergebnisse auswirken | Legen Sie bevorstehende Promotions und Site-Änderungen verbindlich in einem Kalender fest. Kommunizieren Sie den Start von [!DNL Target]-Aktivitäten klar und deutlich, um Konflikte zu vermeiden. |
 | Änderung der Testerlebnisse oder -kriterien kurz vor Beginn einer Aktivität | Fordern Sie die Unterzeichnung durch die wichtigsten Stakeholder schon frühzeitig im Testaktivitätsprozess. |
-| Abschluss einer Aktivität noch vor einer statistischen Signifikanz der Ergebnisse | Überprüfen Sie die Testdauer mit dem [!DNL Adobe Target] [Rechner für den Stichprobenumfang](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6). |
+| Abschluss einer Aktivität noch vor einer statistischen Signifikanz der Ergebnisse | Die Testdauer mit dem [Rechner für den Stichprobenumfang](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) von [!DNL Adobe Target] überprüfen. |
 | Erhalt negativer oder aussageloser Ergebnisse aus einer [!DNL Target]-Aktivität | Fragen Sie sich, ob eine Aktivität einen Test wert ist. |
 | Versäumnis, das erfolgreichste Erlebnis hart zu codieren | Weisen Sie den Wert eines Setups mit Aktivitätsdaten nach, um Zustimmung für die Hartkodierung zu gewinnen. |
 | Kommunikation der Ergebnisse nicht über das Testteam hinaus | Erweitern Sie die Kommunikation auf „Lunch and Learns“, entwickeln Sie ein Programmdashboard und planen Sie Stakeholder-Meetings. |
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-6.md}}

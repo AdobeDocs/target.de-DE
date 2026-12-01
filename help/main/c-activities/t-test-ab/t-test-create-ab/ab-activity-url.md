@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -29,11 +29,11 @@ ht-degree: 25%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie die Aktivitäts-URL einer A/B-, Experience Targeting (XT)- oder Multivarianz-Test (MVT)-Aktivität angeben, wie Sie eine andere Seite anzeigen und wie Sie Regeln für weitere Seiten oder Abschnitte hinzufügen.
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Aktivitäts-URL einer A/B-, Erlebnis-Targeting- (XT) oder Multivarianz-Test-(MVT)-Aktivität angeben, wie Sie eine andere Seite anzeigen und wie Sie Regeln für weitere Seiten oder Abschnitte hinzufügen.
 
 >[!ENDSHADEBOX]
 
-Die [!UICONTROL Aktivitäts-URL] bestimmt die Seite, die in der Aktivität verwendet wird. Diese Seite wird in [!UICONTROL Visual Experience Composer] (VEC) oder im [!UICONTROL Form-Based Experience Composer) geöffnet] wenn die Aktivität in [!DNL Adobe Target] entworfen wird.
+Die [!UICONTROL Aktivitäts-URL] bestimmt die Seite, die in der Aktivität verwendet wird. Dies ist die Seite, die im [!UICONTROL Visual Experience Composer] (VEC) oder im [!UICONTROL formularbasierten Experience Composer] geöffnet wird, wenn die Aktivität in [!DNL Adobe Target] entworfen wurde.
 
 ## Angeben der Aktivitäts-URL {#specify-url}
 
@@ -41,23 +41,23 @@ Geben Sie die Aktivitäts-URL ein, wenn Sie während der Erstellung der Aktivit�
 
 >[!NOTE]
 >
->[!DNL Target] unterscheidet nicht zwischen URL-Protokollen ([!DNL https] und [!DNL http]). Daher stimmen [!DNL `http://www.adobe.com/de`] und [!DNL `https://www.adobe.com/de`] überein.
+>[!DNL Target] unterscheidet nicht zwischen URL-Protokollen ([!DNL https] und [!DNL http]). Daher stimmen [!DNL `http://www.adobe.com`] und [!DNL `https://www.adobe.com`] überein.
 
-Wenn Sie eine URL für eine Site angeben, die nicht die [!DNL Target]at.js[JavaScript-Bibliothek oder  [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html?lang=de){target=_blank} enthält, können Sie keine Seitenelemente auswählen.
+Wenn Sie eine URL für eine Site angeben, die nicht die JavaScript-Bibliothek [!DNL Target] [at.js oder  [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html){target=_blank} enthält, können Sie keine Seitenelemente auswählen.
 
 ## Eine andere Seite anzeigen {#different-page}
 
-Standardmäßig öffnet der VEC oder der [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md) die Seite, die in Ihren Einstellungen von [Visual Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md) angegeben ist. Sie können während der Erstellung der Aktivität eine andere Seite angeben.
+Standardmäßig öffnet der VEC oder der [formularbasierte Experience Composer](/help/main/c-experiences/form-experience-composer.md) die Seite, die in Ihren [Visual Experience Composer-Einstellungen](/help/main/administrating-target/visual-experience-composer-set-up.md) angegeben ist. Sie können während der Erstellung der Aktivität eine andere Seite angeben.
 
-So zeigen Sie nach dem Öffnen des VEC eine andere Seite an:
+So zeigen Sie nach dem Öffnen von VEC eine andere Seite an:
 
-1. Klicken Sie **[!UICONTROL der]** oben auf der Seite auf **[!UICONTROL Konfigurieren]** und wählen Sie dann **[!UICONTROL Seitenbereitstellung]** aus.
+1. Klicken Sie oben auf der Seite **[!UICONTROL Erlebnisse]** auf **[!UICONTROL Konfigurieren]** und wählen Sie dann **[!UICONTROL Seitenbereitstellung]** aus.
 
 1. Geben Sie die URL im Feld **[!UICONTROL URL]** an.
 
 1. Klicken Sie auf **[!UICONTROL „Speichern“]**, wenn Sie damit fertig sind.
 
-Standardmäßig gestattet der VEC das Ändern von Elementen mit JavaScript nicht (zum Beispiel sich drehende Banner). Sie können **[!UICONTROL Rendern mit JavaScript&quot; deaktivieren]** wenn Sie diese Elemente mithilfe des VEC ändern möchten.
+Standardmäßig gestattet der VEC das Ändern von Elementen mit JavaScript nicht (zum Beispiel sich drehende Banner). Sie können **[!UICONTROL Rendern mit JavaScript]** deaktivieren, wenn Sie diese Elemente mithilfe des VEC ändern möchten.
 
 >[!NOTE]
 >
@@ -65,7 +65,7 @@ Standardmäßig gestattet der VEC das Ändern von Elementen mit JavaScript nicht
 
 ## Hinzufügen von Regeln für weitere Seiten oder Abschnitte {#add-rules}
 
-Um der Aktivität weitere Seiten oder Abschnitte hinzuzufügen, klicken Sie in den Einstellungen für **[!UICONTROL Seitenbereitstellung]** auf **[!UICONTROL Regel hinzufügen]** und anschließend auf **[!UICONTROL Speichern]**, wenn Sie fertig sind.
+Um der Aktivität weitere Seiten oder Abschnitte hinzuzufügen, klicken Sie in den Einstellungen für den **[!UICONTROL Seitenversand]** auf **[!UICONTROL Regel hinzufügen]** und anschließend auf **[!UICONTROL Speichern]**.
 
 Zusätzliche Regeln können auf Folgendem basieren:
 
@@ -77,4 +77,6 @@ Zusätzliche Regeln können auf Folgendem basieren:
 * Parameter „mbox“
 * Benutzerdefiniert
 
-Zusätzliche Regeln können mit UND oder ODER mit der Aktivitäts-URL verbunden werden. Alle hinzugefügten Regeln werden per „AND“ miteinander verglichen.
+Zusätzliche Regeln können mit AND oder OR an die Aktivitäts-URL angehängt werden. Alle hinzugefügten Regeln werden per „AND“ miteinander verglichen.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-activity-url.md}}

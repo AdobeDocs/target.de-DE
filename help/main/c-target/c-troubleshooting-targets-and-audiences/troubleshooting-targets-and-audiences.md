@@ -1,6 +1,6 @@
 ---
 keywords: Fehlerbehebung; häufig gestellte Fragen; FAQ; FAQs; Targets; Zielgruppen
-description: Sehen Sie sich häufig gestellte Fragen (FAQs) zu Erlebnis-Targeting und Zielgruppen an, die in [!DNL Target]-Aktivitäten von Adobe verwendet werden.
+description: Häufig gestellte Fragen (FAQs) zu Erlebnis-Targeting und Zielgruppen für Adobe-[!DNL Target]-Aktivitäten anzeigen.
 title: Wo finde ich Fragen und Antworten zu Zielen und Zielgruppen?
 feature: Audiences
 role: User, Developer
@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -39,11 +39,11 @@ Betrachten Sie die folgende URL:
 
 ### Zielgruppen-URL-Targeting
 
-Um das Audience-URL-Targeting beim Erstellen einer Aktivität anzuwenden, klicken Sie auf der Seite **[!UICONTROL Erlebnisse]** (Schritt 1 des dreistufigen geleiteten Workflows) auf das Symbol **[!UICONTROL Konfigurieren]** ( ![Symbol Konfigurieren](/help/main/assets/icons/Setting.svg) ), klicken Sie auf **[!UICONTROL Seitenbereitstellung]** und geben Sie dann die gewünschte URL an.
+Um beim Erstellen einer Aktivität das Audience-URL-Targeting anzuwenden, klicken Sie auf der Seite **[!UICONTROL Erlebnisse]** (Schritt 1 des Drei-Schritte-Workflows) auf das Symbol **[!UICONTROL Konfigurieren]** (Symbol ![Konfigurieren](/help/main/assets/icons/Setting.svg) ), klicken Sie auf **[!UICONTROL Seitenbereitstellung]** und geben Sie dann die gewünschte URL an.
 
-![Seitenversand-URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/activity-url.png)
+![Seitenbereitstellungs-URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/activity-url.png)
 
-Die Zielgruppen-URL-Zielgruppenbestimmung sucht nach einer exakten URL-Übereinstimmung. Wenn die URL übereinstimmt, berücksichtigt Target keine weitere Logik. Wenn in der obigen URL die Aktivität auf „Am `www.example.com` auslösen“ eingestellt ist, stimmt die URL mit den folgenden URLs überein, da das Targeting von Zielgruppen-URLs abfragenunabhängig ist:
+Die Zielgruppen-URL-Zielgruppenbestimmung sucht nach einer exakten URL-Übereinstimmung. Wenn die URL übereinstimmt, berücksichtigt Target keine weitere Logik. Wenn in der obigen URL die Aktivität auf `www.example.com` ausgelöst werden soll, stimmt die URL mit den folgenden URLs überein, da das Targeting von Zielgruppen-URLs abfragenunabhängig ist:
 
 * `www.example.com?query=something`
 * `www.example.com?query=anything`
@@ -55,7 +55,7 @@ Zielgruppen-URL-Targeting und URL-Targeting, die über [!UICONTROL Vorlagenregel
 
 ### URL-Targeting {#url-targeting}
 
-Um das URL-Targeting beim Erstellen einer Zielgruppe anzuwenden, klicken Sie auf **[!UICONTROL Seiten der Website]** und legen Sie es im Bereich [!UICONTROL Zielgruppen erstellen] ab, klicken Sie auf **[!UICONTROL Seiten der Website]**, wählen Sie eine Option aus der ersten Dropdown-Liste ([!UICONTROL Aktuelle Seite], [!UICONTROL Vorherige Seite] oder [!UICONTROL Landingpage]), wählen Sie [!UICONTROL URL] aus der zweiten Dropdown-Liste aus, geben Sie einen Auswerter an und geben Sie dann die gewünschte URL an.
+Um das URL-Targeting beim Erstellen einer Zielgruppe anzuwenden, klicken Sie auf **[!UICONTROL Seiten der Website]** ziehen und ziehen Sie sie in den Fensterbereich [!UICONTROL Zielgruppen erstellen], klicken Sie auf **[!UICONTROL Seiten der Website]**, wählen Sie eine Option aus der ersten Dropdown-Liste ([!UICONTROL Aktuelle Seite], [!UICONTROL Vorherige Seite] oder [!UICONTROL Landingpage]), wählen Sie [!UICONTROL URL] aus der zweiten Dropdown-Liste aus, geben Sie einen Auswerter an und geben Sie dann die gewünschte URL an.
 
 ![Seiten der Site > Aktuelle Seite > URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/site-url.png)
 
@@ -74,13 +74,13 @@ Beispiel: in der folgenden URL-Zeichenfolge:
 
 `https://www.adobe.com/SearchResults.aspx?sc=BM&fi=1&fr=1&ps=0&av=0&Category=C0010438&Category=C000047`
 
-Die erste Instanz des `Category` wird ausgewertet, der zweite `Category` wird ignoriert.
+Die erste Instanz des Parameters `Category` wird ausgewertet, der zweite Parameter `Category` wird ignoriert.
 
 Es empfiehlt sich, mehrere Werte einer einzelnen Kategorie zuzuordnen, wie unten dargestellt:
 
 `https://www.adobe.com/SearchResults.aspx?sc=BM&fi=1&fr=1&ps=0&av=0&Category=C0010438,C000047`
 
-## Warum werden beim Erstellen von Zielgruppen vorgefertigte Zielgruppen unter [!DNL Target] Bibliothek unter anderen Kategorien gefunden? {#section_9EBF5B0F9DF94168A15B92B905CCF7E0}
+## Warum werden beim Erstellen von Zielgruppen vorgefertigte Zielgruppen unter der Bibliothek [!DNL Target] unter anderen Kategorien gefunden? {#section_9EBF5B0F9DF94168A15B92B905CCF7E0}
 
 Vorab eingestellte Zielgruppen in der Target-Bibliothekskategorie sind veraltete Zielgruppen und bestehen auch in anderen Kategorien. Beispiel: Die veraltete Target-Bibliothek > Zielgruppe „Neue Besucher“ verfügt über ein aktuelleres Gegenstück: Besucherprofil > Neuer Besucher.
 
@@ -96,7 +96,7 @@ Der Benutzer qualifiziert sich für das erste Erlebnis/die erste Zielgruppe, das
 
 Angenommen, in Erlebnis/Zielgruppe werden Windows als Erlebnis A, iOS als Erlebnis B und Kalifornien als Erlebnis C aufgeführt. Ein Benutzer aus Kalifornien, der ein Windows-Gerät verwendet, qualifiziert sich sowohl für Experience A (Windows-Zielgruppe) als auch für Experience C (Kalifornische Zielgruppe). Dem Benutzer wird in diesem Fall Erlebnis A angezeigt, da es in der Liste auf der Target-Seite vor Erlebnis C aufgeführt wird.
 
-## Warum unterscheiden sich Namen für dieselbe Zielgruppe in [!DNL Target] , Adobe Audience Manager (AAM) und die Zielgruppenbibliothek in den zentralen Services? {#section_F67E61A607B6444C8DAA4F99C3E95AED}
+## Warum unterscheiden sich die Namen für dieselbe Zielgruppe in [!DNL Target] , Adobe Audience Manager (AAM) und die Zielgruppenbibliothek in den zentralen Services? {#section_F67E61A607B6444C8DAA4F99C3E95AED}
 
 Zielgruppennamen in [!DNL Target] sind eindeutig; in [!DNL AAM] und [!DNL Audience Library] können Sie jedoch für mehrere Zielgruppen denselben Namen haben (wenn sie sich in verschiedenen Ordnern befinden). Wenn [!DNL Target] auf einen Zielgruppennamen trifft, der einer [!DNL AAM]- oder [!DNL Audience Library]-Zielgruppe entspricht, hängt [!DNL Target] ein &quot;#&lt;Nummer>&quot; an den Namen an.
 
@@ -106,7 +106,7 @@ So könnten Ihnen beispielsweise folgende Zielgruppen angezeigt werden: „PC-Nu
 
 Einige Zielgruppen wurden vorab eingerichtet, darunter „Neue Besucher“ und „Wiederkehrende Besucher“. Diese voreingestellten Zielgruppen können von Benutzern nicht umbenannt werden.
 
-## Warum werden nicht alle Profilparameter in der [!DNL Target] Benutzeroberfläche angezeigt? {#section_3CD947D15C984EE9AD19550220E0E8BD}
+## Warum werden nicht alle Profilparameter in der Benutzeroberfläche von [!DNL Target] angezeigt? {#section_3CD947D15C984EE9AD19550220E0E8BD}
 
 [!DNL Target] erlaubt pro Mbox-Aufruf maximal 50 eindeutige Profilattribute. Wenn Sie mehr als 50 Profilattribute an [!DNL Target] übergeben müssen, können Sie sie mit der API-Methode [!UICONTROL Profil-Update] übergeben. Weitere Informationen finden Sie unter [Profilupdate](https://developers.adobetarget.com/api/#authentication-tokens) in der Dokumentation zur Adobe Target-API.
 
@@ -114,7 +114,7 @@ Einige Zielgruppen wurden vorab eingerichtet, darunter „Neue Besucher“ und �
 
 Aktivitäten vom Typ „Automatisierte Personalisierung“ werden einmal pro Sitzung ausgewertet. Wenn für ein bestimmtes Erlebnis qualifizierte aktive Sitzungen vorhanden waren und diesen nun neue Angebote hinzugefügt werden, wird Benutzern der neue Inhalt zusammen mit den zuvor angezeigten Angeboten angezeigt. Da sie zuvor für diese Erlebnisse qualifiziert wurden, werden sie ihnen weiterhin für die Dauer der Sitzung angezeigt. Wenn Sie dies bei jedem einzelnen Seitenbesuch auswerten möchten, sollten Sie zum Aktivitätstyp Erlebnis-Targeting (XT) wechseln.
 
-## Warum werden Änderungen an Zielgruppen, die über die API erstellt wurden, nicht in der [!DNL Target] Benutzeroberfläche angezeigt? {#section_6BEB237CAC004A06A290F9644E5BF0FB}
+## Warum werden Änderungen an über die API erstellten Zielgruppen nicht in der Benutzeroberfläche von [!DNL Target] angezeigt? {#section_6BEB237CAC004A06A290F9644E5BF0FB}
 
 Im Gegensatz zu Angeboten und Profilskripten werden Änderungen, die per API an mit Target Standard erstellten Zielgruppen vorgenommen werden, derzeit nicht mit der Target-UI synchronisiert.
 
@@ -139,3 +139,5 @@ Zahlen in wissenschaftlicher Schreibweise werden immer als Zeichenfolgen verglic
 Beispiel:
 
 „4e-2“ entspricht nur „4e-2“. Es wird *nicht* „0,04“ entsprechen.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-troubleshooting-targets-and-audiences.md}}

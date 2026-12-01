@@ -1,8 +1,8 @@
 ---
 keywords: Einschlussregeln;Einschlusskriterien;Recommendations;Promotion;Promotions;dynamische Filterung;dynamische Parameterübereinstimmung
-description: Erfahren Sie, wie Sie in Adobe [!DNL Target] Recommendations dynamisch filtern können, indem Sie Elemente (Entitäten) mit einem Wert in der Anfrage (API oder Mbox) vergleichen.
+description: Erfahren Sie, wie Sie in Adobe-[!DNL Target]-Empfehlungen dynamisch filtern können, indem Sie Elemente (Entitäten) mit einem Wert in der Anfrage (API oder Mbox) vergleichen.
 title: Parameterübereinstimmung
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '311'
 ht-degree: 8%
@@ -29,11 +29,11 @@ ht-degree: 8%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie Empfehlungen dynamisch in [!DNL Adobe Target Recommendations] filtern können, indem Sie Elemente (Entitäten) mit einem Wert in der Anfrage (API oder Mbox) vergleichen.
+**Auf dieser Seite:** Erfahren Sie, wie Sie Empfehlungen in [!DNL Adobe Target Recommendations] dynamisch filtern können, indem Sie Elemente (Entitäten) mit einem Wert in der Anfrage (API oder Mbox) vergleichen.
 
 >[!ENDSHADEBOX]
 
-**[!UICONTROL Parameterübereinstimmung]** empfiehlt nur den Inhalt, der den Seitenparametern oder den Parametern des Besuchers entspricht, z. B. Geräteabmessungen oder Geografie. Beispielsweise können nur Inhalte empfohlen werden, die dem Seitenparameter „Industry“ entsprechen. Der Prozess zum Erstellen und Verwenden von Einschlussregeln für Kriterien und Promotions ist ähnlich, genauso wie die Anwendungsfälle und Beispiele. Weitere Informationen finden Sie unter [Verwenden dynamischer und statischer Einschlussregeln](/help/main/c-recommendations/c-algorithms/use-dynamic-and-static-inclusion-rules.md).
+**[!UICONTROL Parameter-Abgleich]** empfiehlt nur den Inhalt, der mit den Seitenparametern oder den Parametern des Besuchers übereinstimmt, z. B. Geräteabmessungen oder Geografie. Beispielsweise können nur Inhalte empfohlen werden, die dem Seitenparameter „Industry“ entsprechen. Der Prozess zum Erstellen und Verwenden von Einschlussregeln für Kriterien und Promotions ist ähnlich, genauso wie die Anwendungsfälle und Beispiele. Weitere Informationen finden Sie unter [Verwenden dynamischer und statischer Einschlussregeln](/help/main/c-recommendations/c-algorithms/use-dynamic-and-static-inclusion-rules.md).
 
 Weitere Beispiele:
 
@@ -43,12 +43,14 @@ Weitere Beispiele:
 
 ## Beispiele für Parameterübereinstimmung
 
-[!DNL Recommendations] können mit Parameterwerten übereinstimmen, die im [!DNL Target] Aufruf gesendet werden. Im folgenden Beispiel erkennt [!DNL Target] anhand der im [!DNL Target]-Aufruf gesendeten Parameter Bildschirmhöhe und Breite, dass ein Besucher ein Mobilgerät verwendet, und empfiehlt nur Elemente, die Mobilgeräte sind.
+[!DNL Recommendations] kann mit Parameterwerten übereinstimmen, die im Aufruf [!DNL Target] gesendet wurden. Im folgenden Beispiel erkennt [!DNL Target] anhand der im [!DNL Target]-Aufruf gesendeten Parameter für Bildschirmhöhe und Breite, dass ein Besucher ein Mobilgerät verwendet, und empfiehlt nur Elemente, die Mobilgeräte sind.
 
-Betrachten Sie das folgende [!DNL Target]:
+Betrachten Sie das folgende Beispiel für einen [!DNL Target]-Aufruf:
 
 ![Target-Aufruf](/help/main/c-recommendations/c-algorithms/assets/example-target-call-2.png)
 
 Auf der Seite, die eine Besucherin oder ein Besucher anzeigt, werden Produkte für Mobilgeräte angezeigt.
 
 ![Produkte für Mobilgeräte](/help/main/c-recommendations/c-algorithms/assets/phones.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-parameter-matching.md}}

@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Customer experience
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '3140'
 ht-degree: 42%
@@ -34,35 +34,35 @@ ht-degree: 42%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie entscheiden, wie lange Sie einen A/B-Test durchführen, warum Sie eine Aktivität nicht vorzeitig stoppen sollten, wie die automatische Zuordnung hilft und wie die fünf Parameter des Stichprobengrößenrechners zusammenarbeiten.
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Dauer eines A/B-Tests bestimmen können: Warum Sie eine Aktivität nicht frühzeitig stoppen sollten, wie die automatische Zuordnung hilft und wie die fünf Parameter des Stichprobengrößenrechners zusammenarbeiten.
 
 >[!ENDSHADEBOX]
 
-Für eine erfolgreiche **[!UICONTROL A/B-]**-Aktivität in [!DNL Adobe Target] sind ausreichend Besucher (Stichprobengröße) erforderlich, um die Konversionsrate zu verbessern. Wie weiß man, wie lange man einen A/B-Test durchführt? Dieser Artikel enthält Informationen zu **[!UICONTROL automatischen Zuordnungs]**-Aktivitäten und dem **[!UICONTROL Adobe Target]**-Stichprobengrößenrechner, um sicherzustellen, dass Ihre Aktivität über ausreichend Besuchende verfügt, um Ihre Ziele zu erreichen.
+Für eine erfolgreiche **[!UICONTROL A/B-Test]**-Aktivität in [!DNL Adobe Target] sind genügend Besucher (Stichprobengröße) erforderlich, um die Konversionsrate zu verbessern. Wie weiß man, wie lange man einen A/B-Test durchführt? Dieser Artikel enthält Informationen zu **[!UICONTROL Aktivitäten mit automatisierter Zuordnung]** und zum **[!UICONTROL Adobe Target]**-Stichprobengrößenrechner, mit dem Sie sicherstellen können, dass Ihre Aktivität über ausreichend Besuchende verfügt, um Ihre Ziele zu erreichen.
 
 ## Warum eine Aktivität nicht frühzeitig beenden? {#stop-early}
 
 >[!IMPORTANT]
 >
->Das vorzeitige Anhalten einer Aktivität ist eine der zehn signifikanten Fallstricke, die bei der Durchführung von A/B-Tests auftreten können. Weitere Informationen finden Sie unter [10 häufige Fehler bei A/B-Tests und wie diese vermieden werden](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md#section_DF01A97275E44CA5859D825E0DE2F49F).
+>Das vorzeitige Anhalten einer Aktivität ist eine der zehn signifikanten Fallstricke, die bei der Durchführung von A/B-Tests auftreten können. Weitere Informationen finden Sie unter [Zehn häufige Fehler bei A/B-Tests und deren Vermeidung](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md#section_DF01A97275E44CA5859D825E0DE2F49F).
 
 Es ist verlockend, eine Aktivität zu stoppen, wenn eines der Angebote in den ersten Tagen der Aktivität besser oder schlechter abschneidet als die anderen. Wenn jedoch die Anzahl der Beobachtungen gering ist, ist die Wahrscheinlichkeit hoch, dass eine positive oder negative Steigerung nur zufällig beobachtet wurde, da die Konversionsrate als Durchschnitt einer geringen Besucherzahl ermittelt wurde. Wenn die Aktivität mehr Datenpunkte erfasst, nähern sich die Konversionsraten ihren eigentlichen, langfristigen Werten an.
 
-[!DNL Adobe Target] stellt Tools bereit, mit denen Sie sicherstellen können, dass Ihre Aktivität über eine ausreichend große Stichprobengröße verfügt, um Ihre Konversionsziele zu erreichen[&#x200B; nämlich &#x200B;](#auto-allocate)Automatische Zuordnung“ und den [Rechner für den Stichprobenumfang](#section_6B8725BD704C4AFE939EF2A6B6E834E6).
+[!DNL Adobe Target] stellt Tools bereit, mit denen sichergestellt werden kann, dass Ihre Aktivität über eine ausreichend große Stichprobengröße verfügt, um Ihre Konversionsziele zu erreichen: [Automatische Zuordnung](#auto-allocate) und der [Rechner für den Stichprobenumfang](#section_6B8725BD704C4AFE939EF2A6B6E834E6).
 
 ## Automatische Zuordnung {#auto-allocate}
 
-Eine [automatische Zuordnung](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)-Aktivität ist eine Art von A/B-Test, der einen Gewinner aus zwei oder mehr Erlebnissen ermittelt. Ein Test **[!UICONTROL Automatische Zuordnung]** ordnet automatisch dem Gewinner mehr Traffic zu, um die Konversionen während der Fortführung des Tests und des Lernens zu erhöhen.
+Eine [Aktivität der automatischen Zuordnung](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) ist ein A/B-Test, der einen Gewinner aus zwei oder mehr Erlebnissen ermittelt. Ein **[!UICONTROL Test zur automatischen Zuordnung]** ordnet automatisch dem Gewinner mehr Traffic zu, um die Konversionen während der Fortführung des Tests und des Lernens zu erhöhen.
 
-Im Gegensatz zu einem standardmäßigen A/B-Test, bei dem die Traffic-Verteilung fest bleibt und die Aktivität ihren gesamten Verlauf nehmen muss, bevor Sie auf einen Gewinner reagieren können, überwacht **[!UICONTROL Automatische Zuordnung]** die Leistung der Zielmetriken aller Erlebnisse und sendet mehr neue Teilnehmer proportional zu den leistungsstarken Erlebnissen. Es wird ausreichend Traffic für die Erkundung der anderen Erlebnisse reserviert. Die vollständige Erklärung finden Sie unter [Automatische Zuordnung - Übersicht](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md).
+Im Gegensatz zu einem standardmäßigen A/B-Test, bei dem die Traffic-Verteilung fest bleibt und die Aktivität ihren gesamten Verlauf nehmen muss, bevor Sie eine Gewinneraktion durchführen können, überwacht die **[!UICONTROL automatische Zuordnung]** die Leistung der Zielmetrik aller Erlebnisse und sendet proportional mehr neue Teilnehmer an die leistungsstarken Erlebnisse. Es wird ausreichend Traffic für die Erkundung der anderen Erlebnisse reserviert. Die vollständige Erklärung finden Sie in der [Übersicht über die automatische Zuordnung](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md).
 
-Bei Verwendung der **[!UICONTROL automatischen Zuordnung]** zeigt [!DNL Target] oben auf der Seite der Aktivität ein Badge mit der Bezeichnung „Noch kein Gewinner“ an, bis die Aktivität die Mindestanzahl an Konversionen mit ausreichender Konfidenz erreicht. [!DNL Target] gibt dann das erfolgreichste Erlebnis aus, indem oben auf der Seite der Aktivität ein Abzeichen angezeigt wird.
+Bei Verwendung der **[!UICONTROL automatischen Zuordnung]** zeigt [!DNL Target] oben auf der Seite der Aktivität ein Abzeichen mit der Bezeichnung „Noch kein Gewinner“ an, bis die Aktivität die Mindestanzahl an Konversionen mit ausreichender Konfidenz erreicht. [!DNL Target] gibt dann das erfolgreichste Erlebnis aus, indem oben auf der Seite der Aktivität ein Abzeichen angezeigt wird.
 
-## Adobe [!DNL Target] Stichprobengrößenrechner {#section_6B8725BD704C4AFE939EF2A6B6E834E6}
+## Rechner für den Stichprobenumfang von Adobe [!DNL Target] {#section_6B8725BD704C4AFE939EF2A6B6E834E6}
 
-Wenn Sie eine manuelle Aktivität vom Typ **[!UICONTROL A/B-Test]** anstelle von **[!UICONTROL Automatische Zuordnung]** verwenden, hilft Ihnen der Rechner für den [!DNL Target] Stichprobenumfang bei der Bestimmung der für einen erfolgreichen Test erforderlichen Stichprobengröße. Ein manueller A/B-Test ist ein Test mit festem Horizont, daher ist der Rechner hilfreich. Die Verwendung des Taschenrechners für eine Aktivität **[!UICONTROL Automatische Zuordnung]** ist optional, da **[!UICONTROL Automatische Zuordnung]** für Sie einen Gewinner bestimmt. Der Rechner liefert eine grobe Schätzung der benötigten Stichprobengröße. Im Folgenden finden Sie weiter Informationen zur Verwendung des Rechners.
+Wenn Sie statt der **[!UICONTROL automatischen Zuordnung]** eine manuelle **[!UICONTROL A/B-Test]**-Aktivität verwenden, hilft Ihnen der Rechner für den Stichprobenumfang von [!DNL Target], die für einen erfolgreichen Test erforderliche Stichprobengröße zu bestimmen. Ein manueller A/B-Test ist ein Test mit festem Horizont, daher ist der Rechner hilfreich. Die Verwendung des Taschenrechners für eine **[!UICONTROL Aktivität mit automatisierter Zuordnung]** ist optional, da **[!UICONTROL Automatische Zuordnung]** einen Gewinner für Sie bestimmt. Der Rechner liefert eine grobe Schätzung der benötigten Stichprobengröße. Im Folgenden finden Sie weiter Informationen zur Verwendung des Rechners.
 
-Rufen Sie vor der Einrichtung Ihres A/B-Tests den [!DNL Adobe Target] [Rechner für den Stichprobenumfang](https://experienceleague.adobe.com/tools/calculator/testcalculator.html?lang=de) auf. Sie können auch den [Stichprobengrößenrechner) in &#x200B;](/help/main/c-activities/sample-size-calculator.md) Benutzeroberfläche &quot;[!DNL Target]&quot; verwenden.
+Bevor Sie Ihren A/B-Test einrichten, rufen Sie den [!DNL Adobe Target] [Rechner für den Stichprobenumfang](https://experienceleague.adobe.com/tools/calculator/testcalculator.html?lang=de) auf. Sie können auch den [Rechner für den Stichprobenumfang](/help/main/c-activities/sample-size-calculator.md) in der [!DNL Target]-Benutzeroberfläche verwenden.
 
 ![Adobe Target-Stichprobengrößenrechner](/help/main/c-activities/t-test-ab/assets/sample_size_calculator-new.png)
 
@@ -77,9 +77,9 @@ Es gibt fünf benutzerdefinierte Parameter zur Definition eines A/B-Tests. Diese
 
 | Parameter | Was sie steuert | Typischer Wert |
 |--- |--- |--- |
-| [Statistische Bedeutung](#section_8230FB9C6D1241D8B1786B72B379C3CD) | Wie viel Toleranz gibt es für falsch-positive Ergebnisse? | 5 % (ein Konfidenzniveau von 95 %) |
+| [Statistische Signifikanz](#section_8230FB9C6D1241D8B1786B72B379C3CD) | Wie viel Toleranz gibt es für falsch-positive Ergebnisse? | 5 % (ein Konfidenzniveau von 95 %) |
 | [Statistische Leistung](#section_1169C27F8E4643719D38FB9D6EBEB535) | Die Wahrscheinlichkeit, einen realen Unterschied in der Konversionsrate zu erkennen. | 80% |
-| [Minimaler zuverlässig detektierbarer Anstieg](#section_6101367EE9634C298410BBC2148E33A9) | Der kleinste Unterschied in der Konversionsrate, den der Test zuverlässig erkennt. | Bestimmt durch Ihre Geschäftsanforderungen |
+| [Minimaler zuverlässig feststellbarer Anstieg](#section_6101367EE9634C298410BBC2148E33A9) | Der kleinste Unterschied in der Konversionsrate, den der Test zuverlässig erkennt. | Bestimmt durch Ihre Geschäftsanforderungen |
 | [Baseline-Konversionsrate](#section_39380C9CA3C649B6BE6E1F8A06178B05) | Die Konversionsrate des Kontrollangebots (Angebot A). | Basierend auf den Erfahrungen oder an einem oder mehreren Tagen mit den Testdaten |
 | [Anzahl der Besucher](#section_19009F165505429E95291E6976E498DD) | Die Stichprobengröße, die der Test benötigt. | Von den anderen vier berechnet |
 
@@ -89,11 +89,11 @@ Es gibt fünf benutzerdefinierte Parameter zur Definition eines A/B-Tests. Diese
 
 Bei einem A/B-Test werden die statistische Bedeutung, Teststärke, zuverlässig bestimmbare Mindeststeigerung und Baseline-Konversionsrate durch einen Analysten festgelegt. Anschließend wird die erforderliche Anzahl der Besucher aus diesen Zahlen berechnet.
 
-![Diagramm: Statistische Signifikanz, statistische Aussagekraft, minimale Steigerung und Baseline-Konversionsrate bestimmen alle die Anzahl der Besucher](assets/samplesize.png)
+![Diagramm: Statistische Signifikanz, statistische Aussagekraft, minimaler Anstieg und allgemeine Konversionsrate bestimmen die Anzahl der Besucher](assets/samplesize.png)
 
 Die unten stehende Abbildung veranschaulicht die vier möglichen Ergebnisse eines A/B-Tests.
 
-![Tabelle mit den vier möglichen Ergebnissen eines A/B-Tests: wahr-positiv, falsch-positiv (gesteuert durch das Signifikanzniveau), falsch-negativ (gesteuert durch das Potenzniveau) und wahr-negativ](assets/outcomes.png)
+![Tabelle mit den vier möglichen Ergebnissen eines A/B-Tests: wahr-positiv, falsch-positiv (gesteuert durch das Signifikanzniveau), falsch-negativ (gesteuert durch das Leistungspegel) und wahr-negativ](assets/outcomes.png)
 
 Es ist wünschenswert, keine Falsch-Positiv-Werte bzw. Falsch-Negativ-Werte zu erhalten. Das Erzielen von Null-Falsch-Positiven kann jedoch niemals durch einen statistischen Test garantiert werden. Es ist immer möglich, dass beobachtete Trends nicht repräsentativ für die zugrundeliegenden Konversionsraten sind. Zum Beispiel könnte man bei einem Test, um zu sehen, ob Kopf oder Zahl bei einem Münzwurf wahrscheinlicher waren, auch bei einer fairen Münze zufällig zehn Kopf auf zehn Würfe bekommen. Die statistische Bedeutung und die Teststärke tragen zur Quantifizierung der Falsch-Positiv- und Falsch-Negativ-Raten bei und ermöglichen es, diese für einen gegebenen Test auf einem vertretbaren Niveau zu halten.
 
@@ -101,7 +101,7 @@ Es ist wünschenswert, keine Falsch-Positiv-Werte bzw. Falsch-Negativ-Werte zu e
 
 Das Signifikanzniveau eines Tests bestimmt, wie wahrscheinlich es ist, dass der Test einen signifikanten Unterschied bei den Konversionsraten zwischen zwei verschiedenen Angeboten meldet, obwohl es tatsächlich keinen echten Unterschied gibt. Diese Situation wird als falsch positiv oder als Fehler vom Typ I bezeichnet. Das Signifikanzniveau ist ein vom Benutzer angegebener Schwellenwert und ein Kompromiss zwischen der Toleranz für falsch positive Ergebnisse und der Anzahl der Besucher, die in den Test einbezogen werden müssen.
 
-Bei einem A/B-Test wird zunächst angenommen, dass beide Angebote dieselbe Konversionsrate aufweisen. Anschließend wird die Wahrscheinlichkeit des beobachteten Ergebnisses auf Basis dieser Annahme berechnet. Wenn diese Wahrscheinlichkeit (der p-Wert) kleiner ist als ein vordefinierter Schwellenwert (das Signifikanzniveau), kommt [!DNL Target] zu dem Schluss, dass die ursprüngliche Annahme - dass beide Angebote dieselbe Konversionsrate haben - falsch ist. Daher sind die Konversionsraten von A und B auf dem gegebenen Signifikanzniveau statistisch unterschiedlich.
+Bei einem A/B-Test wird zunächst angenommen, dass beide Angebote dieselbe Konversionsrate aufweisen. Anschließend wird die Wahrscheinlichkeit des beobachteten Ergebnisses auf Basis dieser Annahme berechnet. Wenn diese Wahrscheinlichkeit (der p-Wert) kleiner als ein vordefinierter Schwellenwert (das Signifikanzniveau) ist, kommt [!DNL Target] zu dem Schluss, dass die ursprüngliche Annahme - dass beide Angebote dieselbe Konversionsrate haben - falsch ist. Daher sind die Konversionsraten von A und B auf dem gegebenen Signifikanzniveau statistisch unterschiedlich.
 
 Ein allgemein übliches Signifikanzniveau bei A/B-Tests beträgt 5 %, was einem Konfidenzniveau von 95 % entspricht (Konfidenzniveau = 100 % - Signifikanzniveau). Ein Konfidenzniveau von 95 % bedeutet, dass Sie jedes Mal, wenn Sie einen Test durchführen, mit einer Wahrscheinlichkeit von 5 % eine statistisch signifikante Steigerung beobachten werden, auch wenn kein Unterschied zwischen den Angeboten besteht.
 
@@ -167,7 +167,7 @@ Es gibt einen Trade-off zwischen der durch den Test zuverlässig ermittelbaren M
 
 +++ Beispiel: Zeit für die Ausführung des Tests berechnen
 
-In diesem Beispiel könnten Sie entscheiden, dass es ausreichend ist, einen Anstieg von 5 % (entsprechend einer Konversionsrate des alternativen Angebots von (100 %+5 %)&#42;5 % = 5,25 %) in 80 von 100 Tests zu erkennen, sodass Sie eine Stichprobengröße von 100.000 Besuchern für jedes Angebot benötigen. Wenn die Website 20.000 Besucher pro Tag hat und Sie zwei Angebote testen, sollte der Test für 2.&#42;.000/20.000 = 10 Tage laufen, bevor festgestellt werden kann, ob das alternative Angebot dem Kontrollangebot statistisch signifikant überlegen ist.
+In diesem Beispiel könnten Sie entscheiden, dass es ausreichend ist, einen Anstieg von 5 % (entsprechend einer Konversionsrate des alternativen Angebots von (100 % + 5 %)&#42;5 % = 5,25 %) in 80 von 100 Tests zu erkennen, sodass Sie eine Stichprobengröße von 100.000 Besuchern für jedes Angebot benötigen. Wenn die Website 20.000 Besucher pro Tag hat und Sie zwei Angebote testen, sollte der Test 2&#42;100.000/20.000 = 10 Tage laufen, bevor festgestellt werden kann, ob das alternative Angebot dem Kontrollangebot statistisch signifikant überlegen ist.
 
 Auch hier wird in jedem Fall empfohlen, die erforderliche Zeit auf eine ganze Woche aufzurunden, um Wochentagseffekte zu vermeiden. In diesem Beispiel würde der Test vor der Auswertung der Ergebnisse über zwei Wochen ausgeführt werden.
 
@@ -175,7 +175,7 @@ Auch hier wird in jedem Fall empfohlen, die erforderliche Zeit auf eine ganze Wo
 
 ### Umsatz-pro-Besuch-Metrik {#section_C704C0861C9B4641AB02E911648D2DC2}
 
-Wenn Sie die Metrik Umsatz pro Besuch (RPV) als Metrik verwenden, wird eine zusätzliche Varianzquelle hinzugefügt, da RPV das Produkt aus Umsatz pro Bestellung und Konversionsrate `(RPV = Revenue / #visitors = (Revenue per order &#42; #orders) / # visitors = Revenue per order &#42; (#visitors &#42; CTR) / #visitors = Revenue per Order &#42; CTR)` mit jeweils einer eigenen Varianz ist. Die Varianz der Konversionsrate kann direkt mithilfe eines mathematischen Modells geschätzt werden, aber die Varianz des Umsatzes pro Bestellung ist spezifisch für die Aktivität. Nutzen Sie daher die Kenntnis dieser Varianz aus früheren Aktivitäten oder führen Sie den A/B-Test einige Tage lang durch, um die Varianz beim Umsatz zu schätzen. Die Varianz wird anhand der Werte Summe der Verkäufe, Summe der Verkäufe im Quadrat und Anzahl der Besucher berechnet, die in der CSV-Download-Datei zu finden sind. Nachdem dies eingerichtet wurde, verwenden Sie die Tabelle, um die erforderliche Zeit zum Abschließen des Tests zu berechnen.
+Bei Verwendung der Metrik Umsatz pro Besuch (RPV) wird eine zusätzliche Varianzquelle hinzugefügt, da RPV das Produkt aus Umsatz pro Bestellung und Konversionsrate `(RPV = Revenue / #visitors = (Revenue per order &#42; #orders) / # visitors = Revenue per order &#42; (#visitors &#42; CTR) / #visitors = Revenue per Order &#42; CTR)` mit jeweils einer eigenen Varianz ist. Die Varianz der Konversionsrate kann direkt mithilfe eines mathematischen Modells geschätzt werden, aber die Varianz des Umsatzes pro Bestellung ist spezifisch für die Aktivität. Nutzen Sie daher die Kenntnis dieser Varianz aus früheren Aktivitäten oder führen Sie den A/B-Test einige Tage lang durch, um die Varianz beim Umsatz zu schätzen. Die Varianz wird anhand der Werte Summe der Verkäufe, Summe der Verkäufe im Quadrat und Anzahl der Besucher berechnet, die in der CSV-Download-Datei zu finden sind. Nachdem dies eingerichtet wurde, verwenden Sie die Tabelle, um die erforderliche Zeit zum Abschließen des Tests zu berechnen.
 
 Der Stichprobengrößenrechner (Link siehe oben) kann Ihnen dabei helfen, die RPV-Metrik zu konfigurieren. Wenn Sie den Rechner öffnen, wird eine Registerkarte mit der Bezeichnung **[!UICONTROL RPV-Metrik]** angezeigt. Bei Verwendung der RPV-Version des Taschenrechners benötigen Sie folgende Informationen:
 
@@ -194,3 +194,5 @@ Im Allgemeinen erfordert die Verwendung von RPV als Metrik 20-30 % mehr, um dass
 ## Korrektur für den Vergleich mehrerer Angebote {#section_1474113764224D0B85472D8B023CCA15}
 
 Jedes Mal, wenn Sie zwei Angebote vergleichen, entspricht die Wahrscheinlichkeit eines Falsch-Positiv-Werts (Beobachtung eines statistisch signifikanten Unterschieds, auch wenn es keinen Unterschied bei der Konversionsrate gibt) dem Signifikanzniveau. Wenn zum Beispiel fünf Angebote A/B/C/D/E vorliegen und es sich bei A um das Kontrollangebot handelt, werden vier Vergleiche vorgenommen (Kontrolle zu B, Kontrolle zu C, Kontrolle zu D und Kontrolle zu E) und die Wahrscheinlichkeit eines Falsch-Positiv-Werts beträgt 18,5 %, selbst wenn das Konfidenzniveau 95 % beträgt, da Pr (mindestens ein Falsch-Positiv-Wert) = 1 - Pr (keine Falsch-Positiv-Werte) = 1 - 0,95<sup>4</sup> = 18,5 %. Als Falsch-Positiv-Wert gilt in diesem Zusammenhang, wenn der Kontrollwert besser als die Alternative bzw. wenn die Alternative besser als der Kontrollwert ausfällt, auch wenn es tatsächlich keinen Unterschied zwischen diesen Werten gibt.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-sample-size-determination.md}}

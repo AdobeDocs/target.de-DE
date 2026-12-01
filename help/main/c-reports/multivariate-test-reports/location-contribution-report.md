@@ -1,7 +1,7 @@
 ---
 keywords: MVT; Multivariater Tests; Location Contribution-Bericht
-description: Erfahren Sie, wie Sie den Bericht „Standortbeitrag“ für Aktivitäten von [!DNL Target] [!UICONTROL Erlebnis] verwenden, die die Leistung der einzelnen Elemente und Angebote zeigen.
-title: Wie verwende ich den [!UICONTROL Standortbeitrag] für [!UICONTROL Multivarianz-Test]-Aktivitäten?
+description: Erfahren Sie, wie Sie den Standortbeitragsbericht für [!DNL Target] [!UICONTROL Erlebnis-Targeting]-Aktivitäten von Adobe verwenden, die die Leistung der einzelnen Elemente und Angebote anzeigen.
+title: Wie verwende ich den Bericht [!UICONTROL Standortbeitrag] für [!UICONTROL Multivarianz-Test]-Aktivitäten?
 feature: Reports
 role: User
 level: Intermediate
@@ -18,14 +18,14 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '285'
 ht-degree: 35%
 ---
-# [!UICONTROL Location Contribution]-Bericht (MVT)
+# [!UICONTROL Standortbeitrag]-Bericht (MVT)
 
-Der [!UICONTROL Standortbeitrag] zeigt die Leistung der einzelnen Elemente und Angebote an.
+Der Bericht [!UICONTROL Standortbeitrag] zeigt die Leistung der einzelnen Elemente und Angebote an.
 
 Oben im Bericht werden Metrik, Beginn- und Enddatum sowie die Zielgruppe angezeigt, die in dem Bericht verwendet werden. Sie können jeden dieser Faktoren ändern.
 
@@ -35,11 +35,11 @@ Oben im Bericht werden Metrik, Beginn- und Enddatum sowie die Zielgruppe angezei
 >
 >* Die Zielgruppen- und Metrikauswahl sind nur verfügbar, wenn [!DNL Analytics] als Berichtsquelle (A4T) verwendet wird.
 >
->* Daten für den Bericht [!UICONTROL Standortbeitrag] werden auch dann aus dem [!DNL Target]-Backend abgerufen, wenn die Aktivität für die Verwendung von [!UICONTROL Analytics als Berichtsquelle] (A4T) konfiguriert ist.
+>* Daten für den Bericht [!UICONTROL Standortbeitrag] werden auch dann aus dem Backend [!DNL Target] abgerufen, wenn die Aktivität für die Verwendung von [!UICONTROL Analytics als Berichtsquelle] (A4T) konfiguriert ist.
 >
->* Daten für den [!UICONTROL Standortbeitrag]-Bericht werden für die „Produktionsumgebung“ abgerufen, auch wenn auf der Ebene des [!DNL Target]-Kontos eine andere Standardumgebung definiert ist.
+>* Daten für den Bericht [!UICONTROL Standortbeitrag] werden für die „Produktionsumgebung“ abgerufen, auch wenn auf Kontoebene [!DNL Target] eine andere Standardumgebung definiert ist.
 
-Der [!UICONTROL Standortbeitrag] enthält zwei Tabellen.
+Der Bericht [!UICONTROL Standortbeitrag] enthält zwei Tabellen.
 
 Die erste Tabelle zeigt den relativen Einfluss jedes einzelnen Elements an. Diese Tabelle zeigt, welche der Elemente, denen Sie Angebote hinzugefügt haben, zu den meisten Konversionen führt.
 
@@ -47,6 +47,8 @@ Die zweite Tabelle liefert einen Bericht auf Angebotsebene. Sie zeigt die Konver
 
 ## Schulungsvideo: Erstellen eines Multivarianz-Tests
 
-In diesem Video wird gezeigt, wie Sie mit dem [!DNL Target] dreistufigen Workflow einen Multivarianz-Test erstellen. Der Location Contribution-Bericht wird ab 8:45 beschrieben.
+In diesem Video wird gezeigt, wie Sie mit dem angeleiteten dreistufigen Workflow [!DNL Target] einen Multivarianz-Test erstellen. Der Location Contribution-Bericht wird ab 8:45 beschrieben.
 
->[!VIDEO](https://video.tv.adobe.com/v/30168?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-location-contribution-report.md}}

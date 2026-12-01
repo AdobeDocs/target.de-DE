@@ -2,7 +2,7 @@
 keywords: Arbeitsbereiche;Eigenschaft verwalten;Berechtigungen;Produktkonfiguration;Produktprofil;Rollen;Projekt;Beobachter;Editor;Genehmiger;Publisher
 description: Erfahren Sie, wie Sie separate Arbeitsbereiche (Produktprofile) erstellen und dann Benutzern verschiedene Rollen und Berechtigungen für einzelne Seiten, Eigenschaften oder Websites zuweisen.
 title: Was sind Enterprise-Benutzerberechtigungen und wie verwende ich sie?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Administration & Configuration
 role: Admin
 level: Intermediate, Experienced
@@ -47,14 +47,14 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '3255'
 ht-degree: 48%
 ---
 # Berechtigungen für Unternehmensbenutzer
 
-Enterprise-Benutzerberechtigungen sind eine Möglichkeit, den unternehmensweiten Benutzerzugriff auf [!DNL Adobe Target] formell zu verwalten. Fügen Sie Benutzer zu [!DNL Target] hinzu, weisen Sie Berechtigungen basierend auf deren Rollen zu und erstellen Sie Arbeitsbereiche für Teams basierend auf verschiedenen Abteilungen, globalen Standorten, Kanälen und anderen logischen Gruppierungen. Sie können Benutzern die Rollen [!UICONTROL Beobachter], [!UICONTROL Bearbeiter], [!UICONTROL Genehmiger] oder [!UICONTROL Publisher] zuweisen.
+Enterprise-Benutzerberechtigungen sind eine Möglichkeit, den unternehmensweiten Benutzerzugriff auf [!DNL Adobe Target] formell zu verwalten. Benutzer zu [!DNL Target] hinzufügen, Berechtigungen auf Grundlage ihrer Rollen zuweisen und Workspaces für Teams basierend auf verschiedenen Abteilungen, globalen Standorten, Kanälen und anderen logischen Gruppierungen erstellen. Sie können Benutzern die Rollen [!UICONTROL Beobachter], [!UICONTROL Bearbeiter], [!UICONTROL Genehmiger] oder [!UICONTROL Verleger] zuweisen.
 
 {{permissions-update}}
 
@@ -62,21 +62,21 @@ Enterprise-Benutzerberechtigungen sind eine Möglichkeit, den unternehmensweiten
 
 >[!NOTE]
 >
->[!UICONTROL Eigenschaften und Berechtigungen] ist als Teil der [!DNL Target] Premium-Lösung verfügbar. Für [!DNL Target] Standard sind sie nicht ohne [!DNL Target] Premium-Lizenz verfügbar.
+>Die Funktionen für [!UICONTROL Eigenschaften und Berechtigungen] sind als Teil der [!DNL Target] Premium-Lösung verfügbar. Für [!DNL Target] Standard sind sie nicht ohne [!DNL Target] Premium-Lizenz verfügbar.
 >
->Ihre [!DNL Target] kann jede Version von at.js oder [!DNL Adobe Experience Platform Web SDK] verwenden.
+>Ihre [!DNL Target]-Implementierung kann jede Version von at.js oder [!DNL Adobe Experience Platform Web SDK] verwenden.
 
-Sie können feststellen, ob Ihr Unternehmen über eine Standard- oder Premium-Lizenz verfügt[!UICONTROL &#x200B; indem Sie auf den Link &#x200B;]Administration“ oben in der [!DNL Target]-Benutzeroberfläche klicken.
+Sie können feststellen, ob Ihr Unternehmen über eine Standard- oder Premium-Lizenz verfügt, indem Sie oben in der Benutzeroberfläche von [!DNL Target] auf den Link [!UICONTROL Administration] klicken.
 
-* **[!DNL Target Standard]Kunden**: Wenn Sie die Registerkarte [!UICONTROL Benutzer] sehen ([!UICONTROL Administration > Benutzer]) (und nicht die Registerkarte [!UICONTROL Eigenschaften]), verfügt Ihr Unternehmen über eine [!DNL Target Standard]. [!DNL Target Standard] Kunden sollten die Anweisungen in [Benutzer](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) befolgen, um in der [!DNL Adobe Admin Console] Benutzer hinzuzufügen und Berechtigungen zuzuweisen.
+* **[!DNL Target Standard]Kunden**: Wenn Sie die Registerkarte [!UICONTROL Benutzer] sehen ([!UICONTROL Administration > Benutzer]) (und nicht die Registerkarte [!UICONTROL Eigenschaften]), verfügt Ihr Unternehmen über eine [!DNL Target Standard]-Lizenz. [!DNL Target Standard] Kunden sollten die Anweisungen in [Benutzer](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) befolgen, um in der [!DNL Adobe Admin Console] Benutzer hinzuzufügen und Berechtigungen zuzuweisen.
 
-* **[!DNL Target Premium]Kunden**: Wenn Sie die Registerkarte [!UICONTROL Eigenschaften] ([!UICONTROL Administration > Eigenschaften]) und die Registerkarte [!UICONTROL Benutzer] sehen, verfügt Ihr Unternehmen über eine [!DNL Target Premium]. [!DNL Target Premium]-Kunden sollten die Anweisungen in diesem Artikel und in [Konfigurieren von Unternehmensberechtigungen](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md) folgen.
+* **[!DNL Target Premium]Kunden**: Wenn Sie die Registerkarte [!UICONTROL Eigenschaften] ([!UICONTROL Administration > Eigenschaften]) und die Registerkarte [!UICONTROL Benutzer] sehen, verfügt Ihr Unternehmen über eine [!DNL Target Premium]-Lizenz. [!DNL Target Premium]-Kunden sollten die Anweisungen in diesem Artikel und in [Konfigurieren von Unternehmensberechtigungen](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md) folgen.
 
 ## Bevor Sie mit Enterprise-Berechtigungen beginnen
 
 >[!IMPORTANT]
 >
->Lesen Sie den Abschnitt [Einschränkungen](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#section_9714311B1CD9497A86F4910F8AE635E2) unten, bevor Sie mit den Unternehmensberechtigungen fortfahren.
+>Lesen Sie den Abschnitt [Einschränkungen](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#section_9714311B1CD9497A86F4910F8AE635E2) unten, bevor Sie mit Enterprise-Berechtigungen fortfahren.
 
 ## In diesem Abschnitt verwendete Begriffe und Definitionen {#section_F8D229544FEA41C3BC2EFD1F95AA0116}
 
@@ -84,7 +84,7 @@ Die folgenden Begriffe werden in diesem Abschnitt verwendet und sind möglicherw
 
 ### Eigenschaft
 
-Eigenschaften ähneln Eigenschaften in [!DNL Adobe Experience Platform] insofern, als sie ein eindeutiges Code-Fragment zur Unterscheidung verwenden.
+Eigenschaften ähneln Eigenschaften innerhalb von [!DNL Adobe Experience Platform] insofern, als sie ein eindeutiges Code-Fragment verwenden, um sie zu unterscheiden.
 
 Eine Webeigenschaft besteht aus einer Bibliothek von Regeln und einem Einbettungscode. Es kann sich bei einer Webeigenschaft um eine beliebige Gruppierung einer oder mehrerer Domänen bzw. Subdomänen handeln.
 
@@ -96,13 +96,13 @@ Eigenschaften sind bestimmten Kanälen (Web, mobil, E-Mail oder API/Sonstige) zu
 
 Mithilfe eines Arbeitsbereichs können Organisationen bestimmte Benutzergruppen bestimmten Eigenschaftsgruppen zuweisen. Arbeitsbereiche ähneln auf vielerlei Weise den Report Suites in [!DNL Adobe Analytics].
 
-Hinweis: Arbeitsbereiche werden im [!DNL Adobe Admin Console for Enterprise] als [!UICONTROL Produktprofile] bezeichnet.
+Hinweis: Arbeitsbereiche werden in [!DNL Adobe Admin Console for Enterprise] als [!UICONTROL Produktprofile] bezeichnet.
 
 Wenn Sie Teil einer multinationalen Organisation sind, besitzen Sie eventuell einen Arbeitsbereich für Ihre europäischen Webseiten, Eigenschaften oder Sites und einen weiteren Arbeitsbereich für Ihre amerikanischen Webseiten, Eigenschaften oder Sites. Wenn Sie einer Organisation angehören, die mehrere Marken besitzt, haben Sie eventuell für jede Marke einen eigenen Arbeitsbereich.
 
 Benutzer können mehreren Arbeitsbereichen angehören und in den verschiedenen Arbeitsbereichen sogar unterschiedliche Rollen einnehmen.
 
-Benutzer können unterschiedliche Ansichten von [!DNL Adobe Target] haben, wenn sie zwischen Arbeitsbereichen wechseln. Dies ähnelt [!DNL Analytics] unterschiedlichen Ansichten von [!DNL Analytics] durch den Wechsel zwischen Report Suites.
+Benutzer können unterschiedliche Ansichten von [!DNL Adobe Target] haben, indem sie zwischen Arbeitsbereichen wechseln, ähnlich wie [!DNL Analytics] Benutzer unterschiedliche Ansichten von [!DNL Analytics] haben, wenn sie zwischen Report Suites wechseln.
 
 Arbeitsbereiche können völlig unterschiedliche Zielgruppen, Code-Angebote und Aktivitäten enthalten.
 
@@ -112,13 +112,13 @@ Alle Aktivitäten, die über [!DNL Adobe Experience Manager] (AEM), [!DNL Adobe 
 
 ### Standardarbeitsbereich
 
-Alle vorhandenen Arbeitsbereiche (Produktprofile) in [!DNL Admin Console] werden während der Migration Ihres Unternehmens zum neuen Enterprise-Berechtigungsmodell in einem einzigen Arbeitsbereich namens „Standard-Workspace&quot; zusammengeführt.
+Alle in [!DNL Admin Console] vorhandenen Arbeitsbereiche (Produktprofile) werden während der Migration Ihres Unternehmens zum neuen Enterprise-Berechtigungsmodell in einem einzigen Arbeitsbereich namens „Standard-Workspace&quot; zusammengeführt.
 
 >[!IMPORTANT]
 >
 >Löschen Sie den Standardarbeitsbereich nicht.
 
-Alle Benutzerrollen und der Zugriff auf alle [!DNL Target] bleiben unverändert wie vor der Migration auf das neue Enterprise-Berechtigungsmodell.
+Alle Benutzerrollen und der Zugriff auf alle [!DNL Target]-Funktionen bleiben dieselben wie vor der Migration auf das neue Enterprise-Berechtigungsmodell.
 
 ### Benutzergruppen
 
@@ -126,18 +126,18 @@ Sie können Benutzergruppen erstellen, z. B. Entwickler, Analysten, Marketing-Ex
 
 ### Rollen und Berechtigungen {#roles-permissions}
 
-Rollen und Berechtigungen legen die Zugriffsebenen fest, über die Benutzer Aktivitäten in Ihrer [!DNL Target]-Implementierung erstellen und verwalten müssen. In [!DNL Target] umfassen die Rollen Folgendes:
+Rollen und Berechtigungen bestimmen die Zugriffsebenen, die Benutzer haben, um Aktivitäten in Ihrer [!DNL Target]-Implementierung zu erstellen und zu verwalten. In [!DNL Target] umfassen die Rollen Folgendes:
 
 | Rolle | Beschreibung |
 |--- |--- |
 | [!UICONTROL Genehmigende Person] | Kann Aktivitäten erstellen, bearbeiten, aktivieren oder stoppen. |
-| [!UICONTROL Editor] | Kann Aktivitäten erstellen und bearbeiten, bevor sie live sind, kann aber nicht den Start einer Aktivität genehmigen. |
+| [!UICONTROL Bearbeiter] | Kann Aktivitäten erstellen und bearbeiten, bevor sie live sind, kann aber nicht den Start einer Aktivität genehmigen. |
 | [!UICONTROL Beobachter] | Kann Aktivitäten anzeigen, aber nicht erstellen oder bearbeiten. |
 | [!UICONTROL Herausgeber] | Ähnlich wie die Rolle [!UICONTROL Beobachter] (kann Aktivitäten anzeigen, aber nicht erstellen oder bearbeiten). Die Rolle [!UICONTROL Publisher] verfügt jedoch zusätzlich über die Berechtigung zum Aktivieren von Aktivitäten. |
 
 ### Kanal
 
-Der Kanal bezieht sich auf den Inhaltstyp, über den Ihre [!DNL Target] bereitgestellt werden: Web-Seiten, Mobile Apps, E-Mail-Nachrichten usw.
+Kanal bezieht sich auf den Inhaltstyp der Aktivität, die Ihre [!DNL Target] Aktivitäten ausführt: Web-Seiten, Mobile Apps, E-Mail-Nachrichten usw.
 
 Wenn Sie eine Aktivität erstellen, wird diese im aktuell ausgewählten Arbeitsbereich erstellt. Im ersten Dialogfeld werden Optionen zur Kanalauswahl angezeigt, über die Sie den gewünschten Kanal für die Aktivität auswählen können: Web, Mobile App, E-Mail oder Sonstige/API.
 
@@ -145,13 +145,13 @@ Wenn Sie eine Aktivität erstellen, wird diese im aktuell ausgewählten Arbeitsb
 
 In den folgenden Informationen wird erläutert, wie Berechtigungen zuvor in [!DNL Target] erzwungen wurden und wie sie mithilfe der Funktionen [!UICONTROL Eigenschaften] und [!UICONTROL Berechtigungen] erzwungen werden.
 
-Mit [!UICONTROL &#x200B; neuen Funktion &#x200B;]Berechtigungen“ können Sie verschiedene Projekte erstellen (in der [!DNL Adobe Admin Console for Enterprise] als „Produktprofile“ bezeichnet). In „Projekte“ können Sie einem einzelnen Benutzer unterschiedliche Berechtigungen zuweisen, die dessen Zugriffsrechte für jedes Projekt festlegen. Diese voneinander unabhängigen Projekte funktionieren ähnlich wie Report Suites in [!DNL Adobe Analytics]. Jedes Projekt verfügt über bestimmte Benutzer mit bestimmten Rollen, die einer bestimmten Reihe Berechtigungen entsprechen. Dies hat zur Folge, dass Kundinnen und Kunden in der Lage sind, die Anzeige-, Bearbeitungs- und Genehmigungs-Zugriffsrechte für ihre Benutzenden auf der Grundlage von Region, Umgebung (dev/stage/prod), Kanal oder anderen benutzerdefinierten Kriterien einzuschränken, wie unten dargestellt:
+Mit der neuen Funktion [!UICONTROL Berechtigungen] können Sie verschiedene Projekte erstellen (in [!DNL Adobe Admin Console for Enterprise] als „Produktprofile“ bezeichnet). In „Projekte“ können Sie einem einzelnen Benutzer unterschiedliche Berechtigungen zuweisen, die dessen Zugriffsrechte für jedes Projekt festlegen. Diese voneinander unabhängigen Projekte funktionieren ähnlich wie Report Suites in [!DNL Adobe Analytics]. Jedes Projekt verfügt über bestimmte Benutzer mit bestimmten Rollen, die einer bestimmten Reihe Berechtigungen entsprechen. Dies hat zur Folge, dass Kundinnen und Kunden in der Lage sind, die Anzeige-, Bearbeitungs- und Genehmigungs-Zugriffsrechte für ihre Benutzenden auf der Grundlage von Region, Umgebung (dev/stage/prod), Kanal oder anderen benutzerdefinierten Kriterien einzuschränken, wie unten dargestellt:
 
 ![Bild für Berechtigungen](assets/permissions.png)
 
 Ein bestimmter Benutzer verfügt beispielsweise über Genehmigungszugriff auf die Websites für Nord- und Südamerika, jedoch nur auf Ansichtszugriff auf die mobile App für Europa. Dieser Benutzer verfügt möglicherweise nicht über die nötigen Rechte, die in Web- und Mobileigenschaften angebotenen Aktivitäten der APAC-Region einzusehen.
 
-Das [!DNL Target] [!UICONTROL Permissions]-Modell verfügt über die folgenden Berechtigungsrollen (Beobachter, Bearbeiter, Genehmiger und Beobachter). Die Beobachterrolle wird in den Abbildungen in diesem Artikel nicht angezeigt.
+Das Modell [!DNL Target] [!UICONTROL Berechtigungen] hat die folgenden Berechtigungsrollen (Beobachter, Bearbeiter, Genehmiger und Beobachter). Die Beobachterrolle wird in den Abbildungen in diesem Artikel nicht angezeigt.
 
 ![permissions_1 Bild](assets/permissions_1.png)
 
@@ -168,13 +168,13 @@ Es muss dabei berücksichtigt werden, dass die Benutzerrolle für alle Seiten, E
 
 ![permissions_2 Bild](assets/permissions_2.png)
 
-Das neue Modell [!DNL Target] [!UICONTROL Berechtigungen] verfügt über dieselben drei Berechtigungsrollen (Beobachter, Bearbeiter und Genehmiger). Sie können jedoch die Berechtigungsrollen eines Benutzers separat für einzelne Seiten, Eigenschaften oder Sites zuweisen, wie unten dargestellt:
+Das neue [!DNL Target] [!UICONTROL Berechtigungen]-Modell verfügt über dieselben drei Berechtigungsrollen (Beobachter, Bearbeiter und Genehmiger). Sie können jedoch die Berechtigungsrollen eines Benutzers für einzelne Seiten, Eigenschaften oder Sites separat zuweisen, wie unten dargestellt:
 
-![permissions_3 image](assets/permissions_3.png)
+![permissions_3 Bild](assets/permissions_3.png)
 
 In diesem Beispiel besitzt Jan Genehmigerrechte für die US-Homepage und die US-Site und Beobachterrechte für die französische Site.
 
-Darüber hinaus kann Jan keine Seiten, Eigenschaften oder Websites in anzeigen, [!DNL Target] sie nicht berechtigt ist, sie anzuzeigen, wie unten dargestellt:
+Darüber hinaus kann Jan keine Seiten, Eigenschaften oder Websites in [!DNL Target] sehen, für die sie nicht berechtigt ist, sie anzuzeigen, wie unten dargestellt:
 
 ![permissions_4 Bild](assets/permissions_4.png)
 
@@ -233,16 +233,16 @@ Die neue Berechtigungsfunktion findet sich in der Benutzeroberfläche von [!DNL 
 
 * **Dropdownliste „Arbeitsbereich“ (Produktprofil):** Die Dropdownliste „Arbeitsbereich“ wird am oberen Rand der Seiten [!UICONTROL Aktivitäten], [!UICONTROL Zielgruppen] und [!UICONTROL Angebote] angezeigt. Wählen Sie den gewünschten Arbeitsbereich aus, um die Liste zu filtern und nur die Elemente des ausgewählten Arbeitsbereichs anzuzeigen.
 
-* **Aktivitätserstellung** Wenn Sie eine Aktivität erstellen, wird sie im aktuell ausgewählten Arbeitsbereich erstellt. Im ersten Dialogfeld werden Optionen zur Kanalauswahl angezeigt, über die Sie den gewünschten Kanal für die Aktivität auswählen können: Web, Mobile App, E-Mail oder Sonstige/API.
+* **Aktivitätserstellung:** Wenn Sie eine Aktivität erstellen, wird sie im aktuell ausgewählten Arbeitsbereich erstellt. Im ersten Dialogfeld werden Optionen zur Kanalauswahl angezeigt, über die Sie den gewünschten Kanal für die Aktivität auswählen können: Web, Mobile App, E-Mail oder Sonstige/API.
 
-* **Zielgruppenerstellung:** Sie eine Zielgruppe erstellen, wird sie im aktuell ausgewählten Arbeitsbereich erstellt.
-* **Audience-Liste:** Mithilfe der Option [!UICONTROL Weitere Aktionen] > [!DNL Move] auf der Seite [!UICONTROL Audiences] können Sie Audiences zwischen Arbeitsbereichen verschieben.
+* **Zielgruppenerstellung:** Wenn Sie eine Zielgruppe erstellen, wird sie im aktuell ausgewählten Arbeitsbereich erstellt.
+* **Zielgruppenliste:** Mithilfe der Option [!UICONTROL Weitere Aktionen] > [!DNL Move] auf der Seite [!UICONTROL Zielgruppen] können Sie Zielgruppen zwischen Arbeitsbereichen verschieben.
 * **Angebotserstellung:** Wenn Sie ein Angebot erstellen, wird es im aktuell ausgewählten Arbeitsbereich erstellt.
-* **Eigenschaftenseite (Administration > Eigenschaften):** Sie können das Feld [!UICONTROL Suchen] verwenden, um die Liste [!UICONTROL Eigenschaft] zu durchsuchen.
+* Seite **Eigenschaften (Administration > Eigenschaften):** Im Feld [!UICONTROL Suchen] können Sie nach der Liste [!UICONTROL Eigenschaft] suchen.
 
 ## Einschränkungen {#section_9714311B1CD9497A86F4910F8AE635E2}
 
-Beachten Sie bei der Verwendung oder Konfiguration von Eigenschaften und Berechtigungen in [!DNL Target] Premium Folgendes:
+Beachten Sie Folgendes, wenn Sie Eigenschaften und Berechtigungen in [!DNL Target] Premium verwenden oder konfigurieren:
 
 * **Wichtig**: Löschen Sie keine Arbeitsbereiche mit Aktivitäten. Wenn Sie einen Arbeitsbereich mit Aktivitäten löschen, wenden Sie sich an die Kundenunterstützung, um diese Aktivitäten wiederherzustellen.
 * Bei der Verwendung der Ansicht „Alle meine Arbeitsbereiche“ gilt Folgendes:
@@ -252,7 +252,7 @@ Beachten Sie bei der Verwendung oder Konfiguration von Eigenschaften und Berecht
   * Wenn Sie eine Aktivität, eine Zielgruppe oder ein Angebot in der Ansicht „Alle meine Arbeitsbereiche“ erstellen, müssen Sie den Arbeitsbereich auswählen, in dem das Element erstellt werden soll. Hierbei können Sie nur Arbeitsbereiche auswählen, für die Sie über Editor- oder Genehmiger-Berechtigungen verfügen.
   * Wenn Sie eine Aktivität, eine Zielgruppe oder ein Angebot in der Ansicht „Alle meine Arbeitsbereiche“ kopieren, müssen Sie den Arbeitsbereich auswählen, in den das Element kopiert werden soll. Hierbei können Sie nur Arbeitsbereiche auswählen, für die Sie über Editor- oder Genehmiger-Berechtigungen verfügen.
 
-* Jede Einstellung auf den folgenden [!UICONTROL Administration]-Seiten kann von jedem ([!UICONTROL ) &#x200B;] Arbeitsbereich gesteuert werden:
+* Jede Einstellung auf den folgenden [!UICONTROL Administrations]-Seiten kann von jedem [!UICONTROL Genehmiger] in jedem Arbeitsbereich gesteuert werden:
 
   * Visual Experience Composer
   * Berichterstellung
@@ -268,7 +268,7 @@ Beachten Sie bei der Verwendung oder Konfiguration von Eigenschaften und Berecht
 * Beim Anzeigen der Zielgruppen über die [!DNL Audiences]-Seite lädt die Seite langsamer als erwartet. Nutzen Sie das Suchfeld, werden die Zielgruppen schneller geladen. Dieses Problem ist bekannt und wird in einer kommenden Aktualisierung behoben. Das Problem wirkt sich nicht auf die Auswahl von Zielgruppen bei der Erstellung von Aktivitäten aus.
 * Die folgenden Ressourcen sind Teil des neuen Unternehmensberechtigungsmodells:
 
-  * In [!DNL Target Standard/Premium] erstellte Aktivitäten, Zielgruppen und Code-Angebote können verwendet werden, nachdem der Kunde die Berechtigungen aktiviert hat. (Hinweis: Kunden müssen Anspruch auf [!DNL Target Premium] haben.)
+  * In [!DNL Target Standard/Premium] erstellte Aktivitäten, Zielgruppen und Code-Angebote sind verfügbar, nachdem der Kunde bzw. die Kundin die Berechtigungen aktiviert hat. (Hinweis: Kunden müssen berechtigt sein, [!DNL Target Premium] zu verwenden.)
   * Eigenschaften können zu bestehenden Aktivitäten in der Standard-Workspace hinzugefügt werden. Dieser Ansatz kann sich jedoch ändern.
   * Nur neue Ressourcen (wie Aktivitäten, Code-Angebote und Zielgruppen), die in Target Premium erstellt wurden (nachdem Enterprise-Berechtigungen aktiviert wurden), können durch -Berechtigungen eingeschränkt werden.
   * Externe Ressourcen sind nur für Benutzer im Standardarbeitsbereich verfügbar. Die Rolle eines Benutzers im Standardarbeitsbereich ist global gültig (für alle Target-Anfragen und alle Taget-Ressourcen).
@@ -279,10 +279,10 @@ Beachten Sie bei der Verwendung oder Konfiguration von Eigenschaften und Berecht
   * Alle Recommendations-Ressourcen, einschließlich Kriterienbibliothek, Designbibliothek, Katalog, Recommendations-Einrichtung.
   * Vorhandene Ressourcen (z. B. Aktivitäten, Code-Angebote und Zielgruppen), die in Target Premium vor der Aktivierung von Enterprise-Berechtigungen erstellt wurden, können kopiert, aber nicht in andere Arbeitsbereiche verschoben werden.
   * Aktivitäten, Audiences, Code-Angebote, Bildangebote oder andere Ressourcen, die mit den folgenden Lösungen oder Methoden erstellt wurden, können nicht mit dem Enterprise-Berechtigungsmodell gesteuert werden, sind jedoch Teil der Standard-Workspace: Target Classic, Adobe Experience Manager (AEM), Adobe Mobile Services und Ressourcen, die über die -API erstellt wurden. Unter über die API erstellte Ressourcen fallen Aktivitäten, Zielgruppen, Codeangebote und Bildangebote).
-  * Bildangebote (Assets), die unter `https://[tenantName].marketing.adobe.com/content/mac/[tenantName]/target/offers.html#image-library` gespeichert werden, können derzeit nicht vom Enterprise-Berechtigungsmodell gesteuert werden.
+  * Bildangebote (Assets, die unter `https://[tenantName].marketing.adobe.com/content/mac/[tenantName]/target/offers.html#image-library` gespeichert werden) können derzeit nicht vom Enterprise-Berechtigungsmodell gesteuert werden.
   * clickTracking und Weiterleitungen funktionieren, wenn der Ziel-Link oder die Zielseite Teil einer Eigenschaft ist, die in der Aktivität enthalten ist. Außerdem funktioniert das clickTracking bei Verwendung der Funktion `targetPageParams()` möglicherweise nicht. `targetPageParamsAll()` ist die empfohlene Funktion.
 
-  [!DNL Target] erfordert derzeit, dass auf jeder Seite, auf der Tracking stattfindet, ein `at_property`-Token vorhanden ist. Wenn das Token (1) nicht vorhanden ist, (2) zum Zeitpunkt der Aktivitätseinrichtung (innerhalb des VEC) nicht erkannt wurde oder (3) nicht über die Funktion `targetPageParamsAll()` an den Aufruf von ClickTracking Target übergeben wurde, wird die Metrik nicht inkrementiert und als „0“ angezeigt.
+  Für [!DNL Target] ist es derzeit erforderlich, dass auf jeder Seite, auf der Tracking stattfindet, ein `at_property`-Token vorhanden ist. Wenn das Token (1) nicht vorhanden ist, (2) zum Zeitpunkt der Aktivitätseinrichtung (innerhalb des VEC) nicht erkannt wurde oder (3) nicht über die Funktion `targetPageParamsAll()` an den Aufruf von ClickTracking Target übergeben wurde, wird die Metrik nicht inkrementiert und als „0“ angezeigt.
 
   Dasselbe gilt für Aktivitäten, die Umleitungen verwenden. Auf der Zielseite muss ein `at_property`-Token vorhanden sein, das beim Einrichten in VEC erkannt wird.
 
@@ -306,15 +306,15 @@ Aktivitäten, die vor der Migration angelegt wurden, laufen im Standardarbeitsbe
 
 ### Kann ich eine Zielgruppe von einem Arbeitsbereich in einen anderen verschieben? {#move-audience}
 
-Ja, Sie können Zielgruppen zwischen Arbeitsbereichen mithilfe der Option [!UICONTROL Mehr Aktionen] auf der Seite [!UICONTROL Zielgruppen] verschieben.
+Ja, Sie können Zielgruppen zwischen Arbeitsbereichen verschieben, indem Sie die Option [!UICONTROL Weitere Aktionen] auf der Seite [!UICONTROL Zielgruppen] verwenden.
 
-1. Klicken Sie auf die **[!UICONTROL Mehr Aktionen]**-Schaltfläche (die drei Auslassungspunkte) und dann auf **[!UICONTROL Verschieben]**.
+1. Klicken Sie auf die Schaltfläche **[!UICONTROL Weitere Aktionen]** (die drei Ellipsen) und dann auf **[!UICONTROL Verschieben]**.
 
    ![Weitere Aktionen > Verschieben](/help/main/administrating-target/c-user-management/property-channel/assets/move-audience.png)
 
-1. Wählen Sie den gewünschten Arbeitsbereich aus der Dropdown-Liste **[!UICONTROL Workspace]** aus und klicken Sie dann auf **[!UICONTROL Verschieben]**.
+1. Wählen Sie den gewünschten Arbeitsbereich aus der Dropdownliste **[!UICONTROL Workspace]** aus und klicken Sie dann auf **[!UICONTROL Verschieben]**.
 
-   ![Wählen Sie die gewünschte Zielgruppe aus, um zu einem neuen Arbeitsbereich zu wechseln](/help/main/administrating-target/c-user-management/property-channel/assets/workspace-move.png)
+   ![Die gewünschte Zielgruppe auswählen, um in einen neuen Arbeitsbereich zu wechseln](/help/main/administrating-target/c-user-management/property-channel/assets/workspace-move.png)
 
 >[!NOTE]
 >
@@ -322,7 +322,7 @@ Ja, Sie können Zielgruppen zwischen Arbeitsbereichen mithilfe der Option [!UICO
 
 ### Warum wird eine Fehlermeldung angezeigt, die besagt, dass keine Eigenschaft mit dieser Aktivität verknüpft ist, auch wenn eine Eigenschaft zugewiesen ist?
 
-Wenn Sie [!DNL Target] mit Tags in [!DNL Adobe Experience Platform] implementiert haben und eine Fehlermeldung erscheint, die angibt, dass mit der Aktivität keine Eigenschaft verknüpft ist, übergeben Sie den `at_property` mit der `targetPageParams`.
+Wenn Sie [!DNL Target] mit Tags in [!DNL Adobe Experience Platform] implementiert haben und eine Fehlermeldung erscheint, die angibt, dass mit der Aktivität keine Eigenschaft verknüpft ist, übergeben Sie den Parameter `at_property` mit der Funktion `targetPageParams`.
 
 ### Werden Klick-Tracking-Konversionen aufgezeichnet, wenn eine umgeleitete Seite und die Aktivitäts-URL zu unterschiedlichen Eigenschaften gehören?
 
@@ -342,7 +342,7 @@ Wenn die Weiterleitungsseite und die Aktivitäts-URL zu derselben Eigenschaft ge
 
 In den folgenden Videos erhalten Sie weitere Informationen zu den in diesem Artikel behandelten Konzepten.
 
-### Schulungsvideo: Schulungsvideo zu Enterprise-Berechtigungen ![Übersichts-Badge](/help/main/assets/overview.png)
+### Schulungsvideo: Schulungsvideo zu Unternehmensberechtigungen ![Übersichts-Badge](/help/main/assets/overview.png)
 
 Lernziele:
 
@@ -363,6 +363,8 @@ Dieses Video ist eine Aufzeichnung von Office Hours, einer Initiative, die vom T
 
 >[!NOTE]
 >
->Die Benutzeroberfläche des [!DNL Target] [!UICONTROL Administration]-Menüs (früher [!UICONTROL Setup]) wurde überarbeitet, um eine verbesserte Leistung zu erzielen, die Wartungszeit bei der Veröffentlichung neuer Funktionen zu reduzieren und das Benutzererlebnis im gesamten Produkt zu verbessern. Die Informationen im folgenden Video sind korrekt. Die Optionen können sich jedoch an etwas anderen Stellen befinden.
+>Die Menüoberfläche [!DNL Target] [!UICONTROL Administration] (früher [!UICONTROL Setup]) wurde neu gestaltet, um eine verbesserte Leistung zu erzielen, die Wartungszeit bei der Veröffentlichung neuer Funktionen zu reduzieren und das Benutzererlebnis im gesamten Produkt zu verbessern. Die Informationen im folgenden Video sind korrekt. Die Optionen können sich jedoch an etwas anderen Stellen befinden.
 
 >[!VIDEO](https://video.tv.adobe.com/v/23643/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-property-channel-property-channel.md}}

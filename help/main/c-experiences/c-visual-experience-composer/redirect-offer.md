@@ -1,6 +1,6 @@
 ---
 keywords: Umleiten;Umleitungs-URL;An andere Seite senden
-description: Erfahren Sie, wie Sie die Option Zu URL umleiten in Adobe [!DNL Target] verwenden, wenn Sie den Besucher zu einer anderen Seite senden möchten, anstatt Inhalte auf derselben Seite anzuzeigen.
+description: Erfahren Sie, wie Sie die Option „Zu URL umleiten“ in Adobe [!DNL Target] verwenden, wenn Sie den Besucher zu einer anderen Seite senden möchten, anstatt Inhalte auf derselben Seite anzuzeigen.
 title: Kann ich eine Seite an eine andere URL umleiten?
 feature: Visual Experience Composer (VEC)
 role: User
@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '433'
 ht-degree: 2%
@@ -32,13 +32,13 @@ ht-degree: 2%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, wie Sie mit der Option **[!UICONTROL Zu URL umleiten]** Besucher zu einer anderen Seite senden, anstatt Inhalte auf derselben Seite anzuzeigen.
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit der Option **[!UICONTROL Zu URL umleiten]** Besucher zu einer anderen Seite senden können, anstatt Inhalte auf derselben Seite anzuzeigen.
 
 >[!ENDSHADEBOX]
 
-Die Option **[!UICONTROL Umleiten zur URL]** in [!DNL Adobe Target] sendet einen Besucher zu einer anderen Seite, anstatt Inhalte auf derselben Seite anzuzeigen. Es eignet sich für den Vergleich von zwei völlig verschiedenen Seiten, im Gegensatz zu Änderungen an Inhaltsfragmenten innerhalb einer Seite. Ein A/B-Test vergleicht dann Seite A mit Seite B: ein Erlebnis verweist auf die Standardseite A, und das andere leitet zu Seite B weiter.
+Die Option **[!UICONTROL Zu URL umleiten]** in [!DNL Adobe Target] sendet einen Besucher zu einer anderen Seite, anstatt Inhalte auf derselben Seite anzuzeigen. Es eignet sich für den Vergleich von zwei völlig verschiedenen Seiten, im Gegensatz zu Änderungen an Inhaltsfragmenten innerhalb einer Seite. Ein A/B-Test vergleicht dann Seite A mit Seite B: ein Erlebnis verweist auf die Standardseite A, und das andere leitet zu Seite B weiter.
 
-Ein Umleitungsangebot führt den JavaScript-Code aus, der den Browser umleitet. Der Code verwendet die `window.location.replace();`-Methode, sodass die Seite, von der der Besucher umgeleitet wird, nicht im Browser-Verlauf gespeichert wird. Der Besucher kann daher weiterhin die Zurück-Schaltfläche des Browsers verwenden.
+Ein Umleitungsangebot führt den JavaScript-Code aus, der den Browser umleitet. Der Code verwendet die Methode `window.location.replace();`, sodass die Seite, von der der Besucher umgeleitet wird, nicht im Browser-Verlauf gespeichert wird. Der Besucher kann daher weiterhin die Zurück-Schaltfläche des Browsers verwenden.
 
 ## Umleitungsangebot erstellen {#create-redirect-offer}
 
@@ -46,15 +46,15 @@ Das umgeleitete Erlebnis definiert die Seite, an die Besucher gesendet werden, u
 
 1. Erstellen Sie ein Erlebnis.
 
-1. Klicken Sie im **[!UICONTROL Erlebnisse]** auf das Symbol **[!UICONTROL Mehr Aktionen]** ( ![Symbol Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) für das Erlebnis, das umleitet.
+1. Klicken Sie im Frame **[!UICONTROL Erlebnisse]** auf das Symbol **[!UICONTROL Weitere Aktionen]** (![Symbol für weitere Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) für das Erlebnis, das umleitet.
 
 1. Klicken Sie auf **[!UICONTROL Zu URL umleiten]**.
 
-   ![Symbol „Mehr Aktionen“](assets/redirect_1.png)
+   ![Symbol für weitere Aktionen](assets/redirect_1.png)
 
-1. Geben **[!UICONTROL im Dialogfeld Umleiten zur URL]** die URL von Seite B ein.
+1. Geben Sie im Dialogfeld **[!UICONTROL Umleiten zur URL]** die URL von Seite B ein.
 
-   ![Symbol „Mehr Aktionen“](assets/redirect_2.png)
+   ![Symbol für weitere Aktionen](assets/redirect_2.png)
 
 1. (Optional) Wählen Sie die Option aus, um die aktuellen Abfrageparameter einzuschließen.
 
@@ -65,7 +65,7 @@ Das umgeleitete Erlebnis definiert die Seite, an die Besucher gesendet werden, u
 Umleitungsangebote weisen die folgenden Einschränkungen auf:
 
 * **A4T:** Ein Umleitungsangebot in einer Aktivität, die A4T verwendet, erfordert eine Implementierung, die bestimmte Mindestanforderungen erfüllt, und es gelten andere wichtige Informationen. Siehe [Umleitungsangebote - Häufig gestellte Fragen zu A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md).
-* **Form-Based Experience Composer:** verwenden kein Umleitungsangebot in Mboxes, die Teil der Seite sind. Verwenden Sie ein Umleitungsangebot nur von einem Skript-Tag aus, das Teil der HTML-`<head>` ist, und verwenden Sie immer die automatische Erstellung und legen Sie das Umleitungsangebot für die globale Mbox fest.
+* **Form-Based Experience Composer:** verwenden in Mboxes, die Teil der Seite sind, kein Umleitungsangebot. Verwenden Sie ein Umleitungsangebot nur von einem Skript-Tag aus, das Teil von HTML `<head>` ist, und verwenden Sie immer die automatische Erstellung und legen Sie das Umleitungsangebot für die globale Mbox fest.
 
 >[!NOTE]
 >
@@ -73,4 +73,6 @@ Umleitungsangebote weisen die folgenden Einschränkungen auf:
 
 ## Bekannte Probleme
 
-Umleitungsaktivitäten in at.js-Implementierungen können dazu führen, dass die Vorschau-URL in eine Schleife gerät, wobei das Angebot wiederholt bereitgestellt wird. Verwenden Sie [QA-Modus](/help/main/c-activities/c-activity-qa/activity-qa.md) um die Aktivität stattdessen in der Vorschau anzuzeigen und zu testen. Dieses Problem hat keine Auswirkungen auf die tatsächliche Bereitstellung des Angebots. (TGT-23019)
+Umleitungsaktivitäten in at.js-Implementierungen können dazu führen, dass die Vorschau-URL in eine Schleife gerät, wobei das Angebot wiederholt bereitgestellt wird. Verwenden Sie stattdessen [QA-Modus](/help/main/c-activities/c-activity-qa/activity-qa.md), um die Aktivität in der Vorschau anzuzeigen und zu testen. Dieses Problem hat keine Auswirkungen auf die tatsächliche Bereitstellung des Angebots. (TGT-23019)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-redirect-offer.md}}

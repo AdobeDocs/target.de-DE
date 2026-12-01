@@ -1,7 +1,7 @@
 ---
 keywords: Zielgruppenbestimmung;Zielgruppen
-description: Erfahren Sie, wie Sie Zielgruppen in verwenden, [!DNL Adobe Target] verschiedene Inhalte und Erlebnisse für bestimmte Zielgruppen anzusprechen, um Ihre Web-Marketing-Maßnahmen zu optimieren.
-title: Wie kann ich [!UICONTROL Audiences] verwenden, um verschiedene Inhalte auf bestimmte Segmente auszurichten?
+description: Erfahren Sie, wie Sie Zielgruppen in [!DNL Adobe Target] verwenden können, um verschiedene Inhalte und Erlebnisse für bestimmte Zielgruppen anzusprechen und so Ihre Web-Marketing-Maßnahmen zu optimieren.
+title: Wie kann ich [!UICONTROL Zielgruppen] verwenden, um verschiedene Inhalte auf bestimmte Segmente auszurichten?
 feature: Audiences
 role: User
 level: Beginner
@@ -18,14 +18,14 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 38%
 ---
 # Erste Schritte mit Zielgruppen
 
-Verwenden Sie Zielgruppen in [!DNL Adobe Target], um Ihre Inhalte und Erlebnisse speziell an bestimmte Zielgruppen anzupassen. Durch geeignete Botschaften zum richtigen Zeitpunkt für die richtigen Personen können Sie so Ihr Web-Marketing optimieren.
+Verwenden Sie Zielgruppen in [!DNL Adobe Target], um verschiedene Inhalte und Erlebnisse für bestimmte Zielgruppen anzusprechen und so Ihr Web-Marketing zu optimieren, indem Sie den richtigen Personen zur richtigen Zeit die richtigen Botschaften anzeigen.
 
 Eine Zielgruppe ist eine Gruppe ähnlicher Aktivitätsteilnehmer, denen eine zielgerichtete Aktivität angezeigt wird. Eine Zielgruppe ist eine Gruppe von Personen mit denselben Merkmalen, wie z. B. neue Besucher, wiederkehrende Besucher oder wiederkehrende Besucher aus Kalifornien. Wird ein Besucher als Teil einer Zielgruppe identifiziert, bestimmt [!DNL Target] basierend auf den Kriterien, die bei der Erstellung der Aktivität festgelegt wurden, welches Erlebnis ihm angezeigt wird.
 
@@ -48,4 +48,6 @@ Dieses Video enthält Informationen zur Einrichtung und zum Targeting von Zielgr
 * Auswählen der Zuordnungsmethode für den Traffic
 * Zuweisen von Traffic zu verschiedenen Erlebnissen
 
->[!VIDEO](https://video.tv.adobe.com/v/3507596?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17385)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-target.md}}

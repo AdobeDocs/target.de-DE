@@ -1,7 +1,7 @@
 ---
 keywords: Priorität;Erlebnis erstellen;Prioritäten;Erlebnis;Zielgruppe;Erlebnisse;Erlebnisse wechseln;Visual Experience Composer
-description: Erfahren Sie, wie Besucherinnen und Besucher bei der Weiterentwicklung ihrer Profile in einer [!DNL Adobe Target]Experience [!UICONTROL Targeting] (XT)-Aktivität zwischen Erlebnissen wechseln können.
-title: Können Besucher in einer Experience Targeting[!UICONTROL -Aktivität zwischen Erlebnissen &#x200B;]?
+description: Erfahren Sie, wie Besucher in einer [!DNL Adobe Target] [!UICONTROL Erlebnis-Targeting] (XT)-Aktivität bei der Weiterentwicklung ihrer Profile zwischen Erlebnissen wechseln können.
+title: Können Besucher in einer [!UICONTROL Erlebnis-Targeting]-Aktivität zwischen Erlebnissen wechseln?
 feature: Experience Targeting
 role: User
 level: Intermediate
@@ -21,29 +21,29 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 20%
 ---
-# Wechsel zwischen Erlebnissen in [!UICONTROL Experience Targeting] {#switching-experiences}
+# Wechsel zwischen Erlebnissen in [!UICONTROL Erlebnis-Targeting] {#switching-experiences}
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie die Priorität in einer **[!UICONTROL Erlebnis-Targeting]**-Aktivität funktioniert und wann Besucher im Zuge der Weiterentwicklung ihrer Profile zwischen Erlebnissen wechseln.
+**Auf dieser Seite:** Erfahren Sie, wie die Priorität in einer **[!UICONTROL Erlebnis-Targeting]**-Aktivität funktioniert und wann Besucher während der Entwicklung ihrer Profile zwischen Erlebnissen wechseln.
 
 >[!ENDSHADEBOX]
 
-Mit **[!UICONTROL Erlebnis-Targeting]** können Sie steuern, welche Erlebnisse Besuchende im Laufe der Entwicklung ihrer Profile sehen. Das Profil eines Besuchers kann sich auf verschiedene Weise ändern. Möglicherweise möchten Sie auf der Grundlage dieser Änderungen andere Inhalte präsentieren. In der folgenden Tabelle sind einige Beispiele aufgeführt:
+Mit **[!UICONTROL Erlebnis-Targeting]** können Sie steuern, welche Erlebnisse Besucherinnen und Besucher im Zuge der Weiterentwicklung ihrer Profile sehen. Das Profil eines Besuchers kann sich auf verschiedene Weise ändern. Möglicherweise möchten Sie auf der Grundlage dieser Änderungen andere Inhalte präsentieren. In der folgenden Tabelle sind einige Beispiele aufgeführt:
 
 | Szenario | Details |
 |--- |--- |
 | Geografischer Standort | Wenn Besucher auf Geschäfts- oder private Reisen gehen, rufen sie Ihre Webseite oder mobile App möglicherweise von unterschiedlichen geografischen Standorten auf. |
 | Kundenstatus | Besucher werden unter Umständen als potenzielle Kunden gewertet, bevor sie ein Konto erstellen oder Produkte erwerben. |
-| Kategorieaffinität | Die [Kategorieaffinität](/help/main/c-target/c-visitor-profile/category-affinity.md) in [!DNL Target] erfasst automatisch die Kategorien, die Besucher anzeigen, und berechnet dann die Affinität der Besucher für jede Kategorie zu Targeting-Zwecken. Besucherinnen und Besucher, die mehrere Artikel auf Ihrer Website zu einem bestimmten Thema angesehen haben, erhalten beispielsweise Inhalte, die mit diesem Thema in Verbindung stehen. |
+| Kategorieaffinität | Die Funktion [Kategorieaffinität](/help/main/c-target/c-visitor-profile/category-affinity.md) in [!DNL Target] erfasst automatisch die Kategorien, die Besucher anzeigen, und berechnet dann zu Targeting-Zwecken die Affinität der Besucher für jede Kategorie. Besucherinnen und Besucher, die mehrere Artikel auf Ihrer Website zu einem bestimmten Thema angesehen haben, erhalten beispielsweise Inhalte, die mit diesem Thema in Verbindung stehen. |
 | Wochentag | Möglicherweise möchten Sie Besuchern kurz vor dem Wochenende Inhalte zu Filmen, Restaurants oder anderen Unterhaltungsmöglichkeiten anzeigen. |
 
-Um diese Funktionen in [!DNL Target] zu verwenden, müssen Sie bei der Arbeit mit Experience Targeting **[!UICONTROL -Aktivitäten die folgenden Informationen]**.
+Um diese Funktionen in [!DNL Target] nutzen zu können, müssen Sie bei der Arbeit mit **[!UICONTROL Erlebnis-Targeting]**-Aktivitäten die folgenden Informationen verstehen.
 
 ## Bereitstellung von Besuchern {#how-visitors-are-served}
 
@@ -65,7 +65,7 @@ Die folgenden Beispiele veranschaulichen diese Situationen.
 
 ### Priorität: New York und Vereinigte Staaten
 
-Wenn Sie zwei Erlebnisse haben, eine für „Vereinigte Staaten“ und eine für „New York“, qualifiziert sich ein Besucher in New York für beide Zielgruppen. Daher müssen Sie in der [!DNL Target] Benutzeroberfläche das Erlebnis „New York“ vor dem Erlebnis „Vereinigte Staaten“ definieren. Dadurch wird sichergestellt, dass das zielgerichtetere Erlebnis „New York“ die höhere Priorität hat, wie im folgenden Beispiel gezeigt:
+Wenn Sie zwei Erlebnisse haben, eine für „Vereinigte Staaten“ und eine für „New York“, qualifiziert sich ein Besucher in New York für beide Zielgruppen. Daher müssen Sie in der Benutzeroberfläche von [!DNL Target] das Erlebnis „New York“ vor dem Erlebnis „Vereinigte Staaten“ definieren. Dadurch wird sichergestellt, dass das zielgerichtetere Erlebnis „New York“ die höhere Priorität hat, wie im folgenden Beispiel gezeigt:
 
 ![Priorität NY > USA](/help/main/c-activities/t-experience-target/t-xt-create/assets/xt_priority_ny_us-refresh.png)
 
@@ -79,7 +79,7 @@ Im folgenden Aktivitäts-Setup hat ein Besucher Ihre Website aus den USA aufgeru
 
 Bei der folgenden Aktivitätseinrichtung hat ein Besucher Ihre Website aus den USA aufgerufen, ist dann nach Frankreich gereist und hat Ihre Website ein zweites Mal besucht. Während des ersten Besuchs qualifizierte er sich für Erlebnis A (Besucher in den USA). Nachdem Sie Ihre Website aus Frankreich angesehen haben, bleibt dieser Besucher in der ursprünglichen Erfahrung.
 
-![Priority US > Deutschland, Besucher aus Frankreich](/help/main/c-activities/t-experience-target/t-xt-create/assets/xt_priority_us_germany-refresh.png)
+![Priorität USA > Deutschland, Besucher aus Frankreich](/help/main/c-activities/t-experience-target/t-xt-create/assets/xt_priority_us_germany-refresh.png)
 
 ### Erlebnis für alle Besucher
 
@@ -93,6 +93,8 @@ Sollten Sie dies nicht wünschen, können Sie eine neue Zielgruppe erstellen, di
 
 ### Aktivität mit einem Erlebnis
 
-Mit einer Einzelerlebnis-**[!UICONTROL (Erlebnis-Targeting]**-Aktivität bleiben Besucher in einem Erlebnis, auch wenn sie sich nicht mehr für die Zielgruppe qualifizieren, die sie in dieses Erlebnis versetzt hat. Wenn dies nicht wünschenswert ist, können Sie ein weiteres Erlebnis erstellen, das auf die inverse Zielgruppe ausgerichtet ist (z. B. „Nicht die Vereinigten Staaten“ im Gegensatz zu „die Vereinigten Staaten„). Als weitere Option können Sie eine **[!UICONTROL A/B-Test]**-Aktivität erstellen, die mit 100 % Traffic-Zuordnung auf Ihre gewünschte Zielgruppe ausgerichtet ist, wie im folgenden Beispiel gezeigt:
+Mit einer **[!UICONTROL Erlebnis-Targeting]**-Aktivität für ein einzelnes Erlebnis bleiben Besucher in einem Erlebnis, auch wenn sie sich nicht mehr für die Zielgruppe qualifizieren, die sie in dieses Erlebnis versetzt hat. Wenn dies nicht wünschenswert ist, können Sie ein weiteres Erlebnis erstellen, das auf die inverse Zielgruppe ausgerichtet ist (z. B. „Nicht die Vereinigten Staaten“ im Gegensatz zu „die Vereinigten Staaten„). Als weitere Option können Sie eine **[!UICONTROL A/B-Test]**-Aktivität erstellen, die mit 100 % Traffic-Zuordnung auf Ihre gewünschte Zielgruppe ausgerichtet ist, wie im folgenden Beispiel gezeigt:
 
 ![Priorität ein einziges Erlebnis](/help/main/c-activities/t-experience-target/t-xt-create/assets/xt_priority_one_experience-refresh.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-switching-experiences.md}}

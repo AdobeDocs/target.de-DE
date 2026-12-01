@@ -1,6 +1,6 @@
 ---
 keywords: FAQ; häufig gestellte Fragen; Analytics für Target; a4T; Steigerung; Ad-hoc; Report Builder; Konfidenz
-description: Hier finden Sie Antworten auf Fragen zur Steigerung und Konfidenz bei der Verwendung von Analytics for [!DNL Target] (A4T). Mit A4T können Sie Analytics-Berichte für [!DNL Target]-Aktivitäten verwenden.
+description: Hier finden Sie Antworten auf Fragen zur Steigerung und Konfidenz bei der Verwendung von Analytics für [!DNL Target] (A4T). Mit A4T können Sie Analytics-Berichte für [!DNL Target] Aktivitäten verwenden.
 title: Wo finde ich Informationen über Steigerung und Konfidenz mit A4T?
 feature: Analytics for Target (A4T)
 role: User
@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '550'
 ht-degree: 21%
@@ -46,7 +46,7 @@ Die Steigerung ist die prozentuale Differenz zwischen den Ergebnissen Ihrer Kont
 ## Wie wird die Konfidenz berechnet? {#section_97DB24D833E742988318CA65DA65DAD9}
 
 +++Antwort
-Das Konfidenzniveau ist eine prozentuale Wahrscheinlichkeit, die `1 - p-value` entspricht, wobei die `p-value` aus einem t-Test berechnet wird. Siehe [Statistische Berechnungen in A/Bn-](/help/main/c-reports/statistical-methodology/statistical-calculations.md).
+Das Konfidenzniveau ist eine Wahrscheinlichkeit, ausgedrückt als Prozentsatz, die gleich `1 - p-value` ist, wobei `p-value` aus einem t-Test berechnet wird. Siehe [Statistische Berechnungen in A/Bn-Tests](/help/main/c-reports/statistical-methodology/statistical-calculations.md).
 
 +++
 
@@ -67,7 +67,7 @@ Beispiele für nicht unterstützte Metriken oder Anwendungsfälle sind:
 ## Wie verwaltet A4T Konfidenzberechnungen? {#section_66115EAF1BA34F7A8FCED7B08DA4F99C}
 
 +++Antwort
-[!DNL Adobe Analytics] behandelt alle Metriken als nicht-binär und berechnet daher Konfidenz-/p-Werte auf eine Weise, die sich von der Verwendung binärer Metriken in einem regulären t-Test unterscheidet. Insbesondere ermöglichen die von A4T verwendeten Berechnungen jedem Benutzer ein kontinuierliches metrisches Ergebnis (nicht nur 1 oder 0 für jeden Benutzer), sodass die Varianz (oder die damit verbundene Standardabweichung) für jedes Erlebnis entsprechend berechnet werden muss. Extreme Bestellungen werden nicht berücksichtigt. Außerdem wird bei der Konfidenzberechnung keine Bonferroni-Korrektur für mehrere Angebote angewendet.
+[!DNL Adobe Analytics] behandelt alle Metriken als nicht binär und berechnet daher Konfidenz-/p-Werte auf eine Weise, die sich von der Verwendung binärer Metriken in einem regulären t-Test unterscheidet. Insbesondere ermöglichen die von A4T verwendeten Berechnungen jedem Benutzer ein kontinuierliches metrisches Ergebnis (nicht nur 1 oder 0 für jeden Benutzer), sodass die Varianz (oder die damit verbundene Standardabweichung) für jedes Erlebnis entsprechend berechnet werden muss. Extreme Bestellungen werden nicht berücksichtigt. Außerdem wird bei der Konfidenzberechnung keine Bonferroni-Korrektur für mehrere Angebote angewendet.
 
 +++
 
@@ -76,3 +76,5 @@ Beispiele für nicht unterstützte Metriken oder Anwendungsfälle sind:
 +++Antwort
 Steigerung und Konfidenz funktionieren nicht mit Ad Hoc oder Report Builder und können nicht selbst für kontinuierliche Variablen errechnet werden. Es ist möglich, sie für binäre Metriken manuell zu errechnen.
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-lift-and-confidence.md}}

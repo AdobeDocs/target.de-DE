@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '387'
 ht-degree: 71%
@@ -45,3 +45,5 @@ Sie befinden sich gerade am Anfang unseres Welcome Kit. Daher gehen wir davon au
 Jetzt möchten wir sicherstellen, dass Sie Target von Beginn an optimal nutzen.
 
 Um Sie dabei zu unterstützen, haben wir dieses Welcome Kit mit den wichtigsten Informationen, Tools und Ressourcen zusammengestellt. Damit gelingt Ihnen die Vorbereitung und Ausführung Ihrer ersten [!DNL Target]-Aktivität im Handumdrehen. Aber auch darüber hinaus bilden diese Inhalte langfristig die Grundlage für die Entwicklung Ihres erfolgreichen Optimierungs- und Personalisierungsprogramm.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-1.md}}

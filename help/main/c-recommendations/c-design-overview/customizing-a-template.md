@@ -1,8 +1,8 @@
 ---
 keywords: Benutzerdefinierter Entwurf;Geschwindigkeit;Dezimal;Komma;Entwurf anpassen
-description: Erfahren Sie, wie Sie mit der Open-Source-[!DNL Velocity]-Entwurfssprache Empfehlungsentwürfe in [!DNL Target] Recommendations anpassen können.
+description: Erfahren Sie, wie Sie mit der Open-Source-Entwurfssprache [!DNL Velocity] Empfehlungsentwürfe in [!DNL Target] Empfehlungen anpassen können.
 title: Anpassen eines Designs mithilfe von Velocity
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced
@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1086'
 ht-degree: 21%
@@ -29,7 +29,7 @@ ht-degree: 21%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie mit der Open-Source-[!DNL Velocity]-Entwurfssprache Empfehlungsentwürfe in [!DNL Adobe Target Recommendations] anpassen können.
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit der Open-Source-Entwurfssprache [!DNL Velocity] Empfehlungsentwürfe in [!DNL Adobe Target Recommendations] anpassen können.
 
 >[!ENDSHADEBOX]
 
@@ -37,7 +37,7 @@ ht-degree: 21%
 
 Informationen zu [!DNL Velocity] finden Sie unter [https://velocity.apache.org](https://velocity.apache.org).
 
-Alle [!DNL Velocity] Logik, Syntax usw. können für einen Empfehlungsentwurf verwendet werden. Das bedeutet, *for*-Schleifen, *if*-Anweisungen und anderer Code mit [!DNL Velocity] anstelle von JavaScript erstellt werden können.
+Alle [!DNL Velocity] Logik, Syntax usw. können für einen Empfehlungsentwurf verwendet werden. Das bedeutet, dass *for*-Schleifen, *if*-Anweisungen und anderer Code mit [!DNL Velocity] anstelle von JavaScript erstellt werden können.
 
 Entitätsattribute, die an [!DNL Recommendations] in der `productPage`-Mbox oder im CSV-Upload gesendet werden, können in einem Design angezeigt werden, mit Ausnahme von Attributen mit mehreren Werten. Jeder Attributtyp kann gesendet werden. [!DNL Target] übergibt jedoch keine Attribute vom Typ „mehrwertig“ als Array, über das ein Design iterieren kann (z. B. `entityN.categoriesList`).
 
@@ -47,7 +47,7 @@ Folgende Syntax verweist auf diese Werte:
 $entityN.variable
 ```
 
-Entitätsattributnamen müssen [!DNL Velocity] Kurzschreibweise folgen, die aus einem führenden *$*-Zeichen gefolgt von einer Kennung für die [!DNL Velocity]-Vorlagensprache (VTL) besteht. Die VTL-Kennung muss mit einem Buchstaben (a-z oder A-Z) beginnen.
+Entitätsattributnamen müssen der [!DNL Velocity]-Kurzschreibweise folgen, die aus einem führenden *$*-Zeichen gefolgt von einer [!DNL Velocity]-Vorlagensprachkennung (VTL) besteht. Die VTL-Kennung muss mit einem Buchstaben (a-z oder A-Z) beginnen.
 
 [!DNL Velocity] Entitätsattributnamen sind auf die folgenden Zeichentypen beschränkt:
 
@@ -77,7 +77,7 @@ $entities[0].categoriesList[2]
 #end
 ```
 
-Weitere Informationen zu [!DNL Velocity] (Attributen) finden Sie unter [Velocity-Dokumentation](https://velocity.apache.org/engine/releases/velocity-1.7/user-guide.html#variables).
+Weitere Informationen zu [!DNL Velocity] Variablen (Attributen) finden Sie in der [Velocity-Dokumentation](https://velocity.apache.org/engine/releases/velocity-1.7/user-guide.html#variables).
 
 Wenn ein Profilskript in einem Design verwendet wird, muss das $ vor dem Skriptnamen mit einem `\` (umgekehrter Schrägstrich) maskiert werden. Beispiel:
 
@@ -89,7 +89,7 @@ Wenn ein Profilskript in einem Design verwendet wird, muss das $ vor dem Skriptn
 
 Ein Design, das in etwa der folgenden Abbildung entspricht:
 
-![Beispiel eines 4 x 1-Designs mit dem Titel „Andere lustige Aktivitäten“, mit vier Elementen, die jeweils ein Foto, einen Namen, einen Preis, eine Bewertung und eine Entfernung zeigen](/help/main/c-recommendations/c-design-overview/assets/velocity_example.png)
+![Beispiel eines 4 x 1-Designs mit dem Titel „Sonstige unterhaltsame Aktivitäten“ mit vier Elementen, von denen jedes ein Foto, einen Namen, einen Preis, eine Bewertung und eine Entfernung anzeigt](/help/main/c-recommendations/c-design-overview/assets/velocity_example.png)
 
 kann den folgenden Code verwenden:
 
@@ -142,14 +142,14 @@ sku: $entity3.prodId<br/> Price: $$entity3.value
 >
 >Um nach dem Wert eines Attributs und vor einem Tag, das anzeigt, dass der Attributname abgeschlossen ist, Text hinzuzufügen, verwenden Sie eine formale Notation, um den Namen des Attributs einzuschließen. Beispiel: `${entity1.thumbnailUrl}.gif`.
 
-`algorithm.name` und `algorithm.dayCount` können auch als Entitätsattribute in Designs verwendet werden, sodass ein Design zum Testen mehrerer Kriterien verwendet werden kann und der Kriterienname im Design dynamisch angezeigt werden kann. Dies zeigt dem Besucher, dass er „Topverkäufe“ oder „Personen, die dies angesehen und gekauft haben“ betrachtet. Die `dayCount` (die Anzahl der Tage der in den Kriterien verwendeten Daten, z. B. „Topverkäufe über die letzten 2 Tage„) kann ebenfalls angezeigt werden.
+`algorithm.name` und `algorithm.dayCount` können auch als Entitätsattribute in Designs verwendet werden, sodass ein Design zum Testen mehrerer Kriterien verwendet werden kann und der Kriterienname im Design dynamisch angezeigt werden kann. Dies zeigt dem Besucher, dass er „Topverkäufe“ oder „Personen, die dies angesehen und gekauft haben“ betrachtet. Die `dayCount` (die Anzahl der Tage der in den Kriterien verwendeten Daten, z. B. „Topverkäufe über die letzten 2 Tage„) können ebenfalls angezeigt werden.
 
 ## Arbeiten mit Zahlen in [!DNL Velocity] Designs {#numbers}
 
 Standardmäßig behandeln [!DNL Velocity]-Designs alle Entitätsattribute als Zeichenfolgenwerte. Ein Entitätsattribut muss möglicherweise als numerischer Wert behandelt werden, um einen mathematischen Vorgang durchzuführen oder ihn mit einem anderen numerischen Wert zu vergleichen. Gehen Sie wie folgt vor, um ein Entitätsattribut als numerischen Wert zu behandeln:
 
 1. Deklarieren Sie eine Platzhaltervariable und initialisieren Sie sie in eine beliebige Ganzzahl oder in einen doppelten Wert.
-1. Stellen Sie sicher, dass das zu verwendende Entitätsattribut nicht leer ist (erforderlich für den Design-Parser von [!DNL Target Recommendations] zum Überprüfen und Speichern des Designs).
+1. Stellen Sie sicher, dass das zu verwendende Entitätsattribut nicht leer ist (erforderlich für den Design-Parser von [!DNL Target Recommendations], um den Entwurf zu validieren und zu speichern).
 1. Übergeben Sie das Entitätsattribut an die Methode `parseInt` oder `parseDouble` für die in Schritt 1 erstellte Platzhaltervariable, um die Zeichenfolge in eine Ganzzahl oder in einen doppelten Wert umzuwandeln.
 1. Führen Sie den mathematischen Vorgang oder Vergleich für den neuen numerischen Wert durch.
 
@@ -210,7 +210,7 @@ Um die Länge eines Films in Stunden und Minuten anzuzeigen, wenn die Länge in 
 
 Ein Design kann das Schlüsselelement zusammen mit den anderen empfohlenen Produkten anzeigen. Beispielsweise kann das aktuelle Element als Referenz neben den Empfehlungen angezeigt werden.
 
-Erstellen Sie dazu eine Spalte im Design, die das `$key` verwendet, auf dem die Empfehlung basiert, und nicht das `$entity`. Beispielsweise könnte der Code für die Schlüsselspalte wie folgt aussehen:
+Erstellen Sie dazu eine Spalte im Design, die das Attribut `$key` verwendet, auf dem die Empfehlung basiert, und nicht das Attribut `$entity`. Beispielsweise könnte der Code für die Schlüsselspalte wie folgt aussehen:
 
 ```
 <div class="at-table-column"> 
@@ -227,7 +227,7 @@ Das Ergebnis ist ein Entwurf wie der folgende, in dem das Schlüsselelement in e
 
 ![Design mit vier Spalten, wobei die erste Spalte das als aktuelles Produkt markierte Schlüsselelement anzeigt](/help/main/c-recommendations/c-design-overview/assets/rec_key.png)
 
-Wenn beim Erstellen einer [!DNL Recommendations] Aktivität der Schlüsselartikel aus dem Profil des Besuchers übernommen wird, z. B. „Zuletzt gekaufter Artikel“, zeigt [!DNL Target] ein zufälliges Produkt im **[!UICONTROL Visual Experience Composer]** (VEC) an. Dies liegt daran, dass während der Erstellung der Aktivität kein Profil verfügbar ist. Wenn Besucher die Seite aufrufen, sehen sie das erwartete Schlüsselelement.
+Wenn beim Erstellen einer [!DNL Recommendations]-Aktivität das Schlüsselelement aus dem Profil des Besuchers übernommen wird, z. B. „Zuletzt gekaufter Artikel“, zeigt [!DNL Target] im **[!UICONTROL Visual Experience Composer]** (VEC) ein zufälliges Produkt an. Dies liegt daran, dass während der Erstellung der Aktivität kein Profil verfügbar ist. Wenn Besucher die Seite aufrufen, sehen sie das erwartete Schlüsselelement.
 
 ## Ersetzungen in einem String-Wert durchführen {#replacements}
 
@@ -258,12 +258,12 @@ Folgender Code stellt ein vollständiges bedingtes Beispiel eines Verkaufspreise
 
 ## Anpassen der Designgröße und Überprüfen auf leere Werte {#default}
 
-Ein [!DNL Velocity] kann die dynamische Größe der Entitätsanzeige steuern. Das folgende Design berücksichtigt ein 1:n-Ergebnis, um zu vermeiden, dass leere HTML-Elemente erstellt werden, wenn nicht genügend übereinstimmende Entitäten von [!DNL Recommendations] zurückgegeben werden. Dieses Skript eignet sich am besten für Szenarien, in denen Backup-Empfehlungen keinen Sinn machen und **[!UICONTROL Partielles Design-Rendering]** aktiviert ist.
+Ein [!DNL Velocity]-Skript kann die dynamische Größe der Entitätsanzeige steuern. Das folgende Design berücksichtigt ein 1:n-Ergebnis, um zu vermeiden, dass leere HTML-Elemente erstellt werden, wenn nicht genügend übereinstimmende Entitäten von [!DNL Recommendations] zurückgegeben werden. Dieses Skript eignet sich am besten für Szenarien, in denen Sicherungsempfehlungen keinen Sinn machen und das **[!UICONTROL partielle Design-Rendering]** aktiviert ist.
 
 Der folgende HTML-Abschnitt ersetzt den vorhandenen HTML-Teil im Standardentwurf von 4 x 2 (die CSS ist hier aus Platzgründen nicht enthalten):
 
 * Wenn eine fünfte Entität vorhanden ist, fügt das Skript ein schließendes div ein und öffnet eine neue Zeile mit `<div class="at-table-row">`.
-* Bei 4x2 beträgt die maximale Anzahl der angezeigten Ergebnisse acht, dies kann jedoch durch Ändern von `$count <=8` für kleinere oder größere Listen angepasst werden.
+* Bei 4x2 beträgt die maximale Anzahl der angezeigten Ergebnisse acht, diese kann jedoch durch Ändern von `$count <=8` für kleinere oder größere Listen angepasst werden.
 * Die Logik balanciert die Entitäten nicht in mehreren Zeilen aus. Wenn beispielsweise fünf oder sechs Entitäten angezeigt werden sollen, werden sie nicht dynamisch zu drei oben und zwei unten (oder drei oben und drei unten). In der oberen Zeile werden vier Elemente angezeigt, bevor eine zweite Zeile gestartet wird.
 
 ```
@@ -292,3 +292,5 @@ Der folgende HTML-Abschnitt ersetzt den vorhandenen HTML-Teil im Standardentwurf
   </div>
 </div>
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-customizing-a-template.md}}

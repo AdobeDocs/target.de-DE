@@ -1,8 +1,8 @@
 ---
 keywords: Targeting; AP-Berichte; Automatisierte Personalisierung-Berichte; auto-target; auto target; Auto-Target-Bericht; auto-target-Bericht; Personalisierung; Insights; automatisierte Segmente; FAQ; häufig gestellte Fragen
-description: Erfahren Sie, wie verschiedene von Adobe definierte Segmente [!DNL Target] Personalisierungsmodelle auf Angebote/Erlebnisse in der Aktivität reagieren, indem Sie den Bericht „Automatisierte Segmente“ anzeigen.
+description: Erfahren Sie, wie verschiedene von Adobe [!DNL Target]-Personalisierungsmodellen definierte Segmente auf Angebote/Erlebnisse in der Aktivität reagieren, indem Sie den Bericht „Automatisierte Segmente“ anzeigen.
 title: Was ist der Bericht „Automatisierte Segmente“?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Reports
 role: User
 level: Intermediate
@@ -33,14 +33,14 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '2351'
 ht-degree: 56%
 ---
-# [!UICONTROL Bericht &quot;] Segmente“
+# [!UICONTROL Bericht zu automatisierten Segmenten]
 
-Informationen zum [!UICONTROL Automated Segments]-Bericht, einem der beiden spezialisierten Berichte, die Benutzern von [!UICONTROL Automated Personalization] (AP)- und [!UICONTROL Automatisches Targeting] (AT) zur Verfügung stehen.
+Informationen zum Bericht [!UICONTROL Automatisierte Segmente], einer der beiden Sonderberichte, die Benutzern von [!UICONTROL Automated Personalization] (AP) und [!UICONTROL automatischen Targeting] (AT) zur Verfügung stehen.
 
 >[!NOTE]
 >
@@ -60,29 +60,29 @@ Verschiedene Besucher reagieren unterschiedlich auf die Angebote/Erlebnisse in I
 
 ## Zugreifen auf den Bericht „Automatisierte Segmente“ {#section_8E8F997AAAF44A1B9EE06EB6FB652801}
 
-1. Klicken Sie auf **[!UICONTROL Aktivitäten]** und dann auf die gewünschte [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview)- oder [Automatisches Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md)-Aktivität in der Liste.
+1. Klicken Sie auf **[!UICONTROL Aktivitäten]** und dann auf die gewünschte [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview)- oder [automatische Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md)-Aktivität in der Liste.
 
-   Wenn Sie viele Aktivitäten haben, klicken Sie auf das Symbol Filtern ![Filtersymbol](/help/main/assets/icons/Filter.svg) ), um die Liste zu filtern, indem Sie Optionen aus den Dropdown-Listen [!UICONTROL Typ], [!UICONTROL Status], [!UICONTROL Reporting Source], [!UICONTROL Experience Composer], [!UICONTROL Metriktyp] und [!UICONTROL Activity Source] auswählen.
+   Wenn Sie viele Aktivitäten haben, klicken Sie auf das Symbol Filtern ( ![Filtersymbol](/help/main/assets/icons/Filter.svg) ), um die Liste zu filtern, indem Sie Optionen aus den Dropdownlisten [!UICONTROL Typ], [!UICONTROL Status], [!UICONTROL Reporting-Source], [!UICONTROL Experience Composer], [!UICONTROL Metriktyp] und [!UICONTROL Aktivitäts-Source] auswählen.
 
 1. Klicken Sie auf **[!UICONTROL Berichte]**.
 
-   Der Bericht [Automated Personalization-](/help/main/c-reports/personalization-reports/reports-ap.md) oder [Automatische Targeting-Zusammenfassung](/help/main/c-reports/personalization-reports/auto-target-summary-report.md) wird angezeigt, der Informationen zur Leistung Ihrer Aktivitäten enthält, dargestellt durch das erste Bildschirmsymbol. Die beiden zusätzlichen Symbole stellen die beiden [!UICONTROL Personalization Insights]-Berichte dar: **[!UICONTROL Automatisierte Segmente]** ( ![Bericht Automatisierte Segmente](/help/main/assets/icons/AutomatedSegment.svg) ) und **[!UICONTROL Wichtige Attribute]** ( ![Symbol „Wichtige Attribute“](/help/main/assets/icons/ViewList.svg) ). Automatisches Targeting verfügt über ein zusätzliches Diagrammsymbol für die grafische Ansicht des [!UICONTROL Zusammenfassungsberichts].
+   Der Bericht [Automated Personalization-Zusammenfassung](/help/main/c-reports/personalization-reports/reports-ap.md) oder [Automatische Targeting-Zusammenfassung](/help/main/c-reports/personalization-reports/auto-target-summary-report.md) wird angezeigt, der Informationen zur Leistung Ihrer Aktivitäten enthält, dargestellt durch das erste Bildschirmsymbol. Die beiden zusätzlichen Symbole stellen die beiden [!UICONTROL Personalization Insights]-Berichte dar: **[!UICONTROL Automatisierte Segmente]** (![Bericht zu automatisierten Segmenten](/help/main/assets/icons/AutomatedSegment.svg) ) und **[!UICONTROL Wichtige Attribute]** (![Symbol für wichtige Attribute](/help/main/assets/icons/ViewList.svg) ). Automatisches Targeting verfügt über ein zusätzliches Diagrammsymbol für die grafische Ansicht des [!UICONTROL Zusammenfassungsberichts].
 
    >[!IMPORTANT]
    >
-   >Der Bericht [!UICONTROL Automated &#x200B;]Segments) ist frühestens 15 Tage nach Aktivierung Ihrer Aktivität verfügbar. In diesem Anfangszeitraum können Sie nicht auf diesen Bericht zugreifen oder auf das Symbol [!UICONTROL Automatisierte Segmente] klicken. Nach 15 Tagen und sofern ausreichend Personalisierungstraffic in Ihrer Aktivität verfügbar ist, ist der Bericht [!UICONTROL „Automatisierte Segmente“] verfügbar.
+   >Der Bericht zu [!UICONTROL automatisierten Segmenten] ist frühestens 15 Tage nach Aktivierung Ihrer Aktivität verfügbar. In diesem Zeitraum können Sie weder auf diesen Bericht zugreifen noch auf das Symbol [!UICONTROL Automatisierte Segmente] klicken. Nach 15 Tagen und sofern ausreichend Personalisierungstraffic in Ihrer Aktivität verfügbar ist, ist der Bericht [!UICONTROL „Automatisierte Segmente“] verfügbar.
 
 1. 15 Tage nach der Aktivierung der Aktivität können Sie auf das Symbol **[!UICONTROL Automatisierte Segmente]** klicken.
 
 1. Wählen Sie den gewünschten Datumsbereich aus.
 
-   Im Gegensatz zum [!UICONTROL Zusammenfassungsbericht] (Leistungsberichte) sind [!UICONTROL Personalization Insights] einschließlich [!UICONTROL Automated Segments] nur für feste Datumsbereiche verfügbar: 15 Tage, 30 Tage und 60 Tage. Diese festen Datumsbereiche ermöglichen es [!UICONTROL Personalization Insights], ausreichend Daten anzusammeln, um zu verhindern, dass Insights aus kurzfristigen Mustern in Ihrer Aktivität abgeleitet werden. Die beiden Entscheidungen, die Sie beim Datumsbereich treffen können, sind „Enddatum“ und „Dauer“. Sie werden feststellen, dass „Start“ ausgegraut ist. Das Startdatum ändert sich automatisch basierend auf Ihrer Auswahl für Enddatum und Dauer.
+   Im Gegensatz zum [!UICONTROL Zusammenfassungsbericht] (Leistungsberichte) sind [!UICONTROL Personalization Insights], einschließlich [!UICONTROL automatisierter Segmente], nur für feste Datumsbereiche verfügbar: 15 Tage, 30 Tage und 60 Tage. Diese festen Datumsbereiche ermöglichen es [!UICONTROL Personalization Insights], ausreichend Daten anzusammeln, um zu verhindern, dass Insights aus kurzfristigen Mustern in Ihrer Aktivität abgeleitet werden. Die beiden Entscheidungen, die Sie beim Datumsbereich treffen können, sind „Enddatum“ und „Dauer“. Sie werden feststellen, dass „Start“ ausgegraut ist. Das Startdatum ändert sich automatisch basierend auf Ihrer Auswahl für Enddatum und Dauer.
 
-   Sie können auf die verfügbaren festen Datumsbereiche über die Dropdown-Liste [!UICONTROL Vorgegebener Datumsbereich] zugreifen.
+   Sie können über die Dropdown-Liste [!UICONTROL Vorgegebener Datumsbereich] auf die verfügbaren festen Datumsbereiche zugreifen.
 
 1. Überprüfen Sie die Daten des Berichts [!UICONTROL „Automatisierte Segmente“].
 
-1. (Optional) Klicken Sie auf das Symbol **[!UICONTROL Herunterladen]** ( ![Herunterladen-Symbol](/help/main/assets/icons/Download.svg) ), um [den Bericht im CSV-Format &#x200B;](/help/main/c-reports/c-report-settings/report-settings.md#section_77E65C50BAAF4AB79242DB3A8778ADEF) Analyse in Excel und anderen Tools herunterzuladen.
+1. (Optional) Klicken Sie auf das Symbol **[!UICONTROL Herunterladen]** ( ![Herunterladen-Symbol](/help/main/assets/icons/Download.svg) ), um [den Bericht im CSV-Format](/help/main/c-reports/c-report-settings/report-settings.md#section_77E65C50BAAF4AB79242DB3A8778ADEF) zur Analyse in Excel und anderen Tools herunterzuladen.
 
    >[!NOTE]
    >
@@ -106,13 +106,13 @@ Folgende Tabelle enthält Informationen dazu, wie der Bericht zu interpretieren 
 
 Dieses automatisierte Segment wird basierend auf einem Attribut definiert. Bei Besuchern in diesem automatisierten Segment trat die AP-Aktivität an einem Werktag außerhalb der Geschäftszeiten oder am Wochenende auf.
 
-![Beispiel 1 für den Bericht zu automatisierten Segmenten](/help/main/c-reports/assets/automated_segment_example_1.png)
+Beispiel für den Bericht zu ![automatisierten Segmenten](/help/main/c-reports/assets/automated_segment_example_1.png)
 
 **Automatisierte Segmente – Beispiel 2**
 
 Dieses automatisierte Segment wird basierend auf zwei Attributen definiert. Besucher in diesem automatisierten Segment, bei denen diese AP-Aktivität auftrat, wiesen bei ihrem aktuellen Besuch weniger als drei Seitenaufrufe auf und befanden sich zwischen Breitengrad 42,57 und 47,29 (also ungefähr zwischen New Hampshire/Oregon und Washington/Maine für ein US-ansässiges Unternehmen).
 
-![Beispiel 2 im Bericht zu automatisierten Segmenten](/help/main/c-reports/assets/automated_segment_example_2.png)
+Beispiel für den Bericht zu ![automatisierten Segmenten](/help/main/c-reports/assets/automated_segment_example_2.png)
 
 ## Häufig gestellte Fragen zu automatisierten Segmenten {#section_740910A52FA646B4AC9452F98C2F5719}
 
@@ -122,7 +122,7 @@ Es kann verschiedene Gründe dafür geben, dass die [!UICONTROL Personalization 
 
 * Seit der Aktivierung der Aktivität sind noch keine 15 Tage vergangen. Die Berichte „Automatisierte Segmente“ und „Wichtige Attribute“ sind frühestens 15 Tage nach Beginn der Aktivität verfügbar. Während dieses anfänglichen Zeitraums können Sie nicht auf diese Berichte zugreifen oder auf die Symbole Automatisierte Segmente und Wichtige Attribute klicken.
 * Ihre Aktivität bietet nicht ausreichend Traffic im angegebenen Zeitraum. Nach 15 Tagen und sofern ausreichend Personalisierungstraffic in Ihrer Aktivität verfügbar ist, um die Personalisierungsmodelle zu erstellen, sind die Berichte „Automatisierte Segmente“ und „Wichtige Attribute“ verfügbar.
-* Ihre Aktivität verfügt über ein Ziel zur Umsatzoptimierung. Derzeit sind [!UICONTROL Personalization Insights] nur für Aktivitäten zur Konversionsoptimierung verfügbar. Adobe wird in einer zukünftigen Version Unterstützung für Aktivitäten zum Ziel der Umsatzoptimierung hinzufügen.
+* Ihre Aktivität verfügt über ein Ziel zur Umsatzoptimierung. Derzeit sind [!UICONTROL Personalization Insights] nur für Konversionsoptimierungsziel-Aktivitäten verfügbar. Adobe wird in einer zukünftigen Version Unterstützung für Aktivitäten zum Ziel der Umsatzoptimierung hinzufügen.
 
 **Was ist ein Attribut?**
 
@@ -136,20 +136,20 @@ Ein „automatisiertes Segment“ ist wie eine Zielgruppe, jedoch wird es statt 
 
 Ein automatisiertes Segment besteht aus bestimmten Werten (oder Wertbereichen) für spezifische Attribute. Ein Beispiel für automatisierte Segmente finden Sie oben in Schritt 5. Segmente können sich überschneiden.
 
-Weitere Informationen zum Personalisierungsalgorithmus für zufällige Gesamtstrukturen, der die Grundlage für die Personalisierungsmodelle von Target ist, finden Sie unter [Random Forest-Algorithmus](/help/main/c-activities/t-automated-personalization/algo-random-forest.md).
+Weitere Informationen zum Personalisierungsalgorithmus der zufälligen Gesamtstruktur, der die Grundlage für die Personalisierungsmodelle von Target ist, finden Sie unter [Algorithmus der zufälligen Gesamtstruktur](/help/main/c-activities/t-automated-personalization/algo-random-forest.md).
 
 **Was bestimmt die Reihenfolge der automatisierten Segmente?**
 
 Über eine Bewertung für jedes Segment, die auf seiner Größe und seiner Performance bezüglich des Inhalts in Ihrer Aktivität basiert. Die Kombination dieser Eingaben bestimmt die Reihenfolge der automatisierten Segmente. So werden beispielsweise größere Segmente, die bei der Interaktion mit den verschiedenen Inhalten größere Unterschiede aufweisen, weiter oben in der Segmentliste angezeigt.
 
-**Warum weisen alle Karten in einem Multi-Card-AP-Erlebnis dieselbe Konversionsrate auf, wenn „Any Card Clicked“ verwendet wird?**
+**Warum weisen alle Karten in einem Multi-Card-AP-Erlebnis dieselbe Konversionsrate auf, wenn „Auf eine Karte geklickt“ verwendet wird?**
 
 In [!UICONTROL Automated Personalization] werden Optimierung und Reporting auf Erlebnisebene bewertet, nicht auf der Ebene einzelner Karten oder Komponenten. Die Erfolgsmetrik [!UICONTROL Auf eine Karte geklickt] zeichnet eine Konversion auf, wenn ein Besucher in einem Erlebnis auf mindestens eine Karte klickt.
 Da der Klick dem Erlebnis als Ganzem zugeordnet wird, können alle Karten in diesem Erlebnis in Berichten dieselben Konversionszahlen und Konversionsraten anzeigen, einschließlich [!UICONTROL automatisierter Segmente]. Dieses Verhalten wird erwartet und spiegelt wider, wie [!UICONTROL Automated Personalization] Inhaltskombinationen anstelle von Einzelkarten optimiert.
 
 **Warum werden nur manche meiner Angebote/Erlebnisse im Bericht „Automatisierte Segmente“ angezeigt?**
 
-AP- und AT-Aktivitäten erstellen ein Modell pro Angebot (bei AP) bzw. pro Erlebnis (bei AT). Mit diesen beiden Modellen stellen die Aktivitäten personalisierten Traffic bereit und schaffen Ihre [!UICONTROL Personalization Insights]. Wenn Sie nicht alle Ihre Angebote/Erlebnisse in [!UICONTROL Personalization Insights] sehen, haben Sie wahrscheinlich keine Modelle für diese spezifischen Angebote/Erlebnisse erstellt. Sie können den Bericht „Zusammenfassung[!UICONTROL &#x200B; Ihrer Aktivität überprüfen &#x200B;] feststellen, ob neben diesem Angebot/Erlebnis ein Uhrensymbol vorhanden ist. Dieses Symbol zeigt an, dass für dieses Angebot/Erlebnis noch keine Modelle erstellt wurden.
+AP- und AT-Aktivitäten erstellen ein Modell pro Angebot (bei AP) bzw. pro Erlebnis (bei AT). Mit diesen beiden Modellen stellen die Aktivitäten personalisierten Traffic bereit und schaffen Ihre [!UICONTROL Personalization Insights]. Wenn Sie nicht alle Ihre Angebote/Erlebnisse in [!UICONTROL Personalization Insights] sehen, haben Sie wahrscheinlich keine Modelle für diese spezifischen Angebote/Erlebnisse erstellt. Sie können den Bericht [!UICONTROL Zusammenfassung] Ihrer Aktivität prüfen und feststellen, ob neben diesem Angebot/Erlebnis ein Uhrensymbol vorhanden ist. Dieses Symbol zeigt an, dass für dieses Angebot/Erlebnis noch keine Modelle erstellt wurden.
 
 **Warum erhalten in einem bestimmten automatisierten Segment manche Angebote/Erlebnisse mit einer geringeren Konversionsrate mehr Traffic als andere Angebote/Erlebnisse?**
 
@@ -165,15 +165,15 @@ Nein. Der UI-Bericht enthält ausgewählte Informationen. Der CSV-Download enth�
 
 **Kann ich [!UICONTROL Personalization Insights] für einen benutzerdefinierten Datumsbereich sehen?**
 
-Das Reporting zu Personalization Insights ([!UICONTROL automatisierte Segmente] und [!UICONTROL Wichtige Attribute]) ist nur für feste Datumsbereiche verfügbar: 15 Tage, 30 Tage und 60 Tage. Diese festen Datumsbereiche ermöglichen es [!UICONTROL Personalization Insights], ausreichend Daten anzusammeln, um zu verhindern, dass Insights aus kurzfristigen Mustern in Ihrer Aktivität abgeleitet werden. Sie können diese Zeiträume mit einem beliebigen Enddatum festlegen (sofern hierfür ausreichend Daten in der Aktivität vorhanden sind).
+Das Reporting zu Personalization Insights (sowohl [!UICONTROL automatisierte Segmente] als auch [!UICONTROL wichtige Attribute]) ist nur für feste Datumsbereiche verfügbar: 15 Tage, 30 Tage und 60 Tage. Diese festen Datumsbereiche ermöglichen es [!UICONTROL Personalization Insights], ausreichend Daten anzusammeln, um zu verhindern, dass Insights aus kurzfristigen Mustern in Ihrer Aktivität abgeleitet werden. Sie können diese Zeiträume mit einem beliebigen Enddatum festlegen (sofern hierfür ausreichend Daten in der Aktivität vorhanden sind).
 
 **Wie wird [!UICONTROL Personalization Insights] erstellt?**
 
-[!UICONTROL Personalization Insights wird mithilfe der patentierten Adobe-Technik namens MAGIX (Model Agnostic Globally Interpretable Explanations) erstellt. &#x200B;] Weitere Informationen zu MAGIX finden Sie im veröffentlichten Aufsatz des Adobe-Forschungsteams auf der [arXiv.org](https://arxiv.org/abs/1706.07160).
+[!UICONTROL Personalization Insights wird mithilfe der patentierten Adobe-Technik namens MAGIX (Model Agnostic Globally Interpretable Explanations) erstellt. ] Weitere Informationen zu MAGIX finden Sie im veröffentlichten Bericht des Adobe-Forschungsteams auf der Website [arXiv.org](https://arxiv.org/abs/1706.07160).
 
-**Warum stimmen die gesamten Traffic-Daten der Besucher im Bericht [!UICONTROL Automatisierte Segmente] nicht mit meinem AP- oder AT-Zusammenfassungs-/Leistungsbericht überein?**
+**Warum entsprechen die Traffic-Daten der gesamten Besucher im Bericht [!UICONTROL Automatisierte Segmente] nicht meinem AP- oder AT-Zusammenfassungs-/Leistungsbericht?**
 
-Die [!UICONTROL Personalization Insights]-Berichte enthalten nur Besucherinnen und Besucher, die einen von den Personalisierungsmodellen von Target ausgewählten Inhalt gesehen haben (d. h. sie berücksichtigen nicht den Kontroll-Traffic oder den Traffic, der vom allgemeinen Gewinnermodell bereitgestellt wird). Dieser Traffic wird als „personalisierter“ Traffic bezeichnet. Der zusammenfassende Leistungsbericht in AP/AT enthält Kontroll- versus „Targeting“-Traffic. Gezielter Traffic beinhaltet Personalisierungs-Traffic, Traffic, der mithilfe des Gesamt-Gewinnermodells bereitgestellt wird, sowie zufällig ausgewählten Traffic, der zum Lernen eingesetzt wird.
+Die [!UICONTROL Personalization Insights]-Berichte enthalten nur Besucherinnen und Besucher, die einen von den Personalisierungsmodellen von Target ausgewählten Inhalt gesehen haben (d. h. er berücksichtigt nicht den Kontroll-Traffic oder den Traffic, der vom allgemeinen Gewinnermodell bereitgestellt wird). Dieser Traffic wird als „personalisierter“ Traffic bezeichnet. Der zusammenfassende Leistungsbericht in AP/AT enthält Kontroll- versus „Targeting“-Traffic. Gezielter Traffic beinhaltet Personalisierungs-Traffic, Traffic, der mithilfe des Gesamt-Gewinnermodells bereitgestellt wird, sowie zufällig ausgewählten Traffic, der zum Lernen eingesetzt wird.
 
 **Schließen sich automatisierte Segmente gegenseitig aus?**
 
@@ -196,3 +196,5 @@ Zum jetzigen Zeitpunkt ist [!UICONTROL Personalization Insights] nur für Aktivi
 **Gibt es eine Logik bei der Reihenfolge, in der Attribute in einer Segmentkarte angezeigt werden?**
 
 Nein, die Reihenfolge der Karten basiert nur auf einer Rangfolge, die oben beschrieben wurde. Die Reihenfolge der Attribute innerhalb einer Karte basiert auf keiner Logik.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-personalization-insights-reports-automated-segments-report.md}}

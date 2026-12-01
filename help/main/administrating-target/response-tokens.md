@@ -1,6 +1,6 @@
 ---
 keywords: Antwort-Token;Token;Plug-ins;Plug-ins;at.js;Antwort;Platform Web SDK;Google Analytics
-description: Erfahren Sie, wie Sie Antwort-Token verwenden, [!DNL Adobe Target] ausgabespezifische Informationen zum Debugging und zur Integration mit Tools von Drittanbietern bereitzustellen.
+description: Erfahren Sie, wie Sie Antwort-Token in [!DNL Adobe Target] verwenden, um spezifische Informationen zum Debugging und zur Integration mit Tools von Drittanbietern auszugeben.
 title: Was sind Antwort-Token und wie verwende ich sie?
 feature: Administration & Configuration
 role: Admin
@@ -44,16 +44,16 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '1768'
 ht-degree: 22%
 ---
 # Antwort-Token
 
-Mit Antwort-Token können Sie automatisch Informationen ausgeben, die für die [!DNL Adobe Target] auf der Web-Seite Ihrer Marke spezifisch sind. Diese Informationen können Details zur Aktivität, zum Angebot, zum Erlebnis, zum Benutzerprofil, zu geografischen Informationen und mehr enthalten. Diese Details enthalten zusätzliche Antwortdaten, die für interne Tools oder Tools von Drittanbietern freigegeben oder zum Debugging verwendet werden können.
+Mit Antwort-Token können Sie automatisch [!DNL Adobe Target]-spezifische Informationen an die Web-Seite Ihrer Marke ausgeben. Diese Informationen können Details zur Aktivität, zum Angebot, zum Erlebnis, zum Benutzerprofil, zu geografischen Informationen und mehr enthalten. Diese Details enthalten zusätzliche Antwortdaten, die für interne Tools oder Tools von Drittanbietern freigegeben oder zum Debugging verwendet werden können.
 
-Mit Antwort-Token können Sie auswählen, welche Variablen (in Schlüsselwertpaaren) verwendet werden sollen, und dann aktivieren, dass sie als Teil einer [!DNL Target]-Antwort gesendet werden können. Sie aktivieren eine Variable mithilfe des Schalters und die Variable wird mit [!DNL Target] Antworten gesendet, die in Netzwerkaufrufen validiert werden können. Antwort-Token funktionieren auch im [!UICONTROL Vorschau]-Modus.
+Mit Antwort-Token können Sie auswählen, welche Variablen (in Schlüsselwertpaaren) verwendet werden sollen, und dann aktivieren, dass sie im Rahmen einer [!DNL Target]-Antwort gesendet werden können. Sie aktivieren eine Variable mithilfe des Schalters und die Variable wird mit [!DNL Target] Antworten gesendet, die in Netzwerkaufrufen validiert werden können. Antwort-Token funktionieren auch im Modus [!UICONTROL Vorschau].
 
 Ein wichtiger Unterschied zwischen Plug-ins und Antwort-Token besteht darin, dass Plug-ins JavaScript an die Seite senden, die beim Versand ausgeführt wird. Antwort-Token liefern jedoch ein -Objekt, das dann mithilfe von Ereignis-Listenern gelesen und bearbeitet werden kann. Der Ansatz mit Antwort-Token ist sicherer und ermöglicht eine einfachere Entwicklung und Wartung von Drittanbieter-Integrationen.
 
@@ -65,8 +65,8 @@ Ein wichtiger Unterschied zwischen Plug-ins und Antwort-Token besteht darin, das
 
 | Target SDK | Vorgeschlagene Aktionen |
 |--- |--- |
-| [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=de){target=_blank} | Stellen Sie sicher, dass Sie Platform Web SDK Version 2.6.0 oder höher verwenden. Informationen zum Herunterladen der neuesten Version von Platform Web SDK finden Sie unter [SDK installieren](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=de){target=_blank} im Handbuch *Platform Web SDK - Übersicht*. Weitere Informationen zu den neuen Funktionen der einzelnen Versionen von Platform Web SDK finden Sie unter [Versionshinweise](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=de) im Handbuch *Platform Web SDK - Übersicht*. |
-| [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=de){target=_blank} | Stellen Sie sicher, dass Sie at.js der Version 1.1 oder neuer verwenden. Weitere Informationen zum Herunterladen der neuesten Version von at.js finden Sie unter [Herunterladen von „at.js“](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=de){target=_blank}. Informationen zu neuen Funktionen in den einzelnen Versionen von at.js finden Sie unter [at.js-Versionsdetails](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=de){target=_blank}.<br>Kunden, die at.js verwenden, wird empfohlen, Antwort-Token zu verwenden und von Plug-ins wegzukommen. Einige Plug-ins, die sich auf interne Methoden stützen, die in mbox.js (inzwischen nicht mehr unterstützt), aber nicht in at.js vorhanden waren, werden bereitgestellt, schlagen jedoch fehl. |
+| [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=de){target=_blank} | Stellen Sie sicher, dass Sie Platform Web SDK Version 2.6.0 oder höher verwenden. Informationen zum Herunterladen der neuesten Version von Platform Web SDK finden Sie unter [Installieren des SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html){target=_blank} im Handbuch *Platform Web SDK - Übersicht*. Informationen zu neuen Funktionen in den einzelnen Versionen von Platform Web SDK finden Sie in den [Versionshinweisen](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=de) im Handbuch *Platform Web SDK - Übersicht*. |
+| [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank} | Stellen Sie sicher, dass Sie at.js der Version 1.1 oder neuer verwenden. Weitere Informationen zum Herunterladen der neuesten Version von at.js finden Sie unter [Herunterladen von „at.js“](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=en){target=_blank}. Informationen zu neuen Funktionen in den einzelnen Versionen von at.js finden Sie unter [at.js-Versionsdetails](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=de){target=_blank}.<br>Kunden, die at.js verwenden, wird empfohlen, Antwort-Token zu verwenden und von Plug-ins wegzugehen. Einige Plug-ins, die sich auf interne Methoden stützen, die in mbox.js (inzwischen nicht mehr unterstützt), aber nicht in at.js vorhanden waren, werden bereitgestellt, schlagen jedoch fehl. |
 
 ## Verwenden von Antwort-Token {#section_A9E141DDCBA84308926E68D05FD2AC62}
 
@@ -74,10 +74,10 @@ Ein wichtiger Unterschied zwischen Plug-ins und Antwort-Token besteht darin, das
 
    Weitere Informationen:
 
-   * **Platform Web SDK**: Siehe [Installieren von SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=de) im *Platform Web SDK - Übersicht*.
-   * **at.js**: Siehe &quot;[.js herunterladen](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=de){target=_blank}.
+   * **Platform Web SDK**: Siehe [Installieren von SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html) im Handbuch *Platform Web SDK - Übersicht*.
+   * **at.js**: Siehe [Herunterladen von at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}.
 
-1. Klicken Sie [!DNL Target] auf **[!UICONTROL Administration]** > **[!UICONTROL Antwort-Token]**.
+1. Klicken Sie in [!DNL Target] auf **[!UICONTROL Administration]** > **[!UICONTROL Antwort-Token]**.
 
 1. Aktivieren Sie die gewünschten Antwort-Token, z. B. `activity.id` und `offer.id`.
 
@@ -85,7 +85,7 @@ Ein wichtiger Unterschied zwischen Plug-ins und Antwort-Token besteht darin, das
 
    | Typ | Parameter | Hinweise |
    |--- |--- |--- |
-   | Integrierte Profile | `profile.activeActivities` | Gibt eine Reihe an `activityIds` aus, für die der Besucher qualifiziert ist. Die Inkrementierung erfolgt im Zuge der Benutzerqualifizierung. Auf einer Seite mit zwei [!DNL Target]-Anfragen, die zwei verschiedene Aktivitäten liefern, enthält die zweite Anfrage beispielsweise beide Aktivitäten. |
+   | Integrierte Profile | `profile.activeActivities` | Gibt eine Reihe an `activityIds` aus, für die der Besucher qualifiziert ist. Die Inkrementierung erfolgt im Zuge der Benutzerqualifizierung. Beispiel: Auf einer Seite mit zwei [!DNL Target] Anfragen, die zwei verschiedene Aktivitäten liefern, umfasst die zweite Anfrage beide Aktivitäten. |
    |  | `profile.isFirstSession` | Gibt „true“ oder „false“ zurück. |
    |  | `profile.isNewSession` | Gibt „true“ oder „false“ zurück. |
    |  | `profile.daysSinceLastVisit` | Gibt die Anzahl der Tage seit dem letzten Zugriff des Besuchers zurück. |
@@ -96,7 +96,7 @@ Ein wichtiger Unterschied zwischen Plug-ins und Antwort-Token besteht darin, das
    |  | `profile.categoryAffinities` | Gibt eine Reihe der Top-5-Kategorien des Besuchers als Zeichenfolgen zurück. |
    | Aktivität | `activity.name`<br>`activity.id`<br>`experience.name`<br>`experience.id`<br>`offer.name`<br>`offer.id` | Details der aktuellen Aktivität.<br> Beachten Sie, dass Werte für Angebotsparameter auf Erlebnisebene ausgewertet werden. |
    | Geo | `geo.country`<br>`geo.countryCode`<br>`geo.state`<br>`geo.city`<br>`geo.zip`<br>`geo.dma`<br>`geo.domainName`<br>`geo.ispName`<br>`geo.connectionSpeed`<br>`geo.mobileCarrier` | Weitere Informationen zur Verwendung von Geo-Targeting in Aktivitäten finden Sie unter [Geo](/help/main/c-target/c-audiences/c-target-rules/geo.md). |
-   | Traffic-Zuordnungsmethode<br>(Gilt nur für [!UICONTROL Automatisches Targeting] und [!UICONTROL Automated Personalization]-Aktivitäten.) | `experience.trafficAllocationId` | Gibt 0 zurück, wenn ein Besucher ein Erlebnis aus Kontroll-Traffic erhalten hat, und 1, wenn ein Besucher ein Erlebnis aus der Targeting-Traffic-Verteilung erhalten hat. |
+   | Traffic-Zuordnungsmethode<br>(Gilt nur für [!UICONTROL Aktivitäten mit automatischem Targeting] und [!UICONTROL Automated Personalization].) | `experience.trafficAllocationId` | Gibt 0 zurück, wenn ein Besucher ein Erlebnis aus Kontroll-Traffic erhalten hat, und 1, wenn ein Besucher ein Erlebnis aus der Targeting-Traffic-Verteilung erhalten hat. |
    |  | `experience.trafficAllocationType` | Gibt „Kontrolle“ oder „Targeting“ zurück. |
 
    Benutzerprofil- und Kundenattribute werden ebenfalls in der Liste angezeigt.
@@ -107,23 +107,23 @@ Ein wichtiger Unterschied zwischen Plug-ins und Antwort-Token besteht darin, das
 
 1. (Bedingt) Um einen Profilparameter als Antwort-Token zu verwenden, der Parameter jedoch nicht über eine [!DNL Target]-Anfrage weitergeleitet wurde und daher nicht in die [!DNL Target]-Benutzeroberfläche geladen wurde, können Sie die Schaltfläche [!UICONTROL Antwort-Token hinzufügen] verwenden, um das Profil zur Benutzeroberfläche hinzuzufügen.
 
-   Klicken Sie **[!UICONTROL Antwort-Token hinzufügen]** geben Sie den Token-Namen ein und klicken Sie dann auf **[!UICONTROL Aktivieren]**.
+   Klicken Sie auf **[!UICONTROL Antwort-Token hinzufügen]**, geben Sie den Token-Namen ein und klicken Sie dann auf **[!UICONTROL Aktivieren]**.
 
 1. Erstellen Sie eine Aktivität.
 
 ## Überwachen von Antworten und Lesen von Antwort-Token
 
-Der Prozess, mit dem Sie auf [!DNL Target] Antworten und Leseantwort-Token warten, hängt davon ab, ob Sie über eine [!DNL Platform Web SDK]- oder at.js-Implementierung verfügen.
+Der Prozess, den Sie zum Überwachen von [!DNL Target]-Antworten und Lese-Antwort-Token verwenden, unterscheidet sich, je nachdem, ob Sie eine [!DNL Platform Web SDK]- oder at.js-Implementierung haben.
 
-### ![Adobe Experience Platform Web SDK-Badge](/help/main/assets/platform.png) [!DNL Platform Web SDK] Verwendung der Handle-Objektklasse {#platform-web-sdk}
+### ![Adobe Experience Platform Web SDK-Badge](/help/main/assets/platform.png) [!DNL Platform Web SDK] unter Verwendung der Handle-Objektklasse {#platform-web-sdk}
 
 Verwenden Sie die Handle-Objektklasse, die über ein Metadatenobjekt und ein Datenobjekt verfügt, um auf [!DNL Target] Antworten zu warten und die Antwort-Token zu lesen.
 
-Im folgenden Antwortbeispiel wird ein [!DNL Platform Web SDK] benutzerdefinierter Ereignishandler direkt zur HTML-Seite hinzugefügt (in der Tabelle werden die im Code verwendeten Objekte erläutert):
+Im folgenden Antwortbeispiel wird ein benutzerdefinierter Ereignishandler [!DNL Platform Web SDK] direkt zur HTML-Seite hinzugefügt (in der Tabelle werden die im Code verwendeten Objekte erläutert):
 
 | Objekt | Informationen |
 | --- | --- |
-| Typ - Personalization.decision | Ob die Entscheidung vom [!DNL Target] oder Offer Decisioning-Provider getroffen wurde. |
+| Typ - Personalization.decision | Ob die Entscheidung vom [!DNL Target]- oder Offer Decisioning-Anbieter getroffen wurde. |
 | Entscheidungsanbieter - TGT | TGT-[!DNL Target]. [!DNL Target] stellt die Metadaten und Werte des Antwort-Tokens für die Seite bereit. |
 | Meta | Metadaten, die an die Seite übergeben werden. |
 | Daten | Werte der an die Seite übergebenen Metadaten. |
@@ -184,7 +184,7 @@ Im folgenden Antwortbeispiel wird ein [!DNL Platform Web SDK] benutzerdefinierte
 
 ### ![at.js-Badge](/help/main/assets/atjs.png) at.js mit benutzerdefinierten Ereignissen
 
-Verwenden Sie [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/atjs-custom-events.html?lang=de){target=_blank} benutzerspezifische Ereignisse, um auf die [!DNL Target] Antwort zu warten und die Antwort-Token zu lesen.
+Verwenden Sie [benutzerdefinierte Ereignisse von at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/atjs-custom-events.html?lang=en){target=_blank}, um auf die [!DNL Target]-Antwort zu warten und die Antwort-Token zu lesen.
 
 Mit dem folgenden Code-Beispiel wird direkt ein benutzerdefinierter [!DNL at.js]-Eventhandler auf der HTML-Seite hinzugefügt:
 
@@ -209,9 +209,9 @@ Mit dem folgenden Code-Beispiel wird direkt ein benutzerdefinierter [!DNL at.js]
 
 **Welche Rolle wird zum Aktivieren oder Deaktivieren von Antwort-Token benötigt?**
 
-Antwort-Token können nur von Benutzenden mit der Rolle [!DNL Target]Administrator[!UICONTROL &#x200B; aktiviert &#x200B;] deaktiviert werden.
+Antwort-Token können nur von Benutzern mit der Rolle [!DNL Target] [!UICONTROL Administrator] aktiviert oder deaktiviert werden.
 
-**Was passiert, wenn ich [!DNL Platform Web SDK] 2.6.0 (oder früher) verwende?**
+**Was passiert, wenn ich [!DNL Platform Web SDK] 2.6.0 (oder früher) ausführe?**
 
 Sie haben keinen Zugriff auf Antwort-Token.
 
@@ -219,7 +219,7 @@ Sie haben keinen Zugriff auf Antwort-Token.
 
 Die Antwort-Token werden angezeigt, aber at.js kann sie nicht verwenden.
 
-**Kann ich [!DNL Target Classic] Plug-ins und Antwort-Token gleichzeitig aktivieren?**
+**Kann ich gleichzeitig sowohl [!DNL Target Classic] Plug-ins als auch Antwort-Token aktivieren lassen?**
 
 Plug-ins und Antwort-Token sind parallel verfügbar; Plug-ins werden jedoch in Zukunft nicht mehr unterstützt.
 
@@ -229,7 +229,7 @@ Antwort-Token werden nur über [!DNL Target] Antworten bereitgestellt, die eine 
 
 **Mein [!DNL Target Classic]-Plug-in enthielt JavaScript. Wie reproduziere ich diese Funktionalität mithilfe von Antwort-Token?**
 
-Bei der Migration zu Antwort-Token muss dieser JavaScript-Typ in Ihrer Code-Basis oder Tag-Management-Lösung beibehalten werden. Sie können diesen Trigger mit [!DNL Platform Web SDK] oder [!DNL at.js] benutzerspezifischen Ereignissen erstellen und die Werte des Antwort-Tokens an Ihre JavaScript-Funktionen übergeben.
+Bei der Migration zu Antwort-Token muss dieser JavaScript-Typ in Ihrer Code-Basis oder Tag-Management-Lösung beibehalten werden. Sie können diesen Trigger mit [!DNL Platform Web SDK] oder [!DNL at.js] benutzerdefinierten Ereignissen erstellen und die Werte des Antwort-Tokens an Ihre JavaScript-Funktionen übergeben.
 
 **Warum wird mein Profil-/Kundenattribut-Parameter nicht in der Liste der Antwort-Token angezeigt?**
 
@@ -247,13 +247,13 @@ Antwort-Token extrahieren Informationen aus Benutzerprofilen und stellen diese I
 
 Wie zuvor erwähnt, agieren Antwort-Token mit den für Benutzer gespeicherten Profilinformationen. Obwohl Sie Ihr Profilskript umbenannt haben, wird den Benutzern, die Ihre Website besucht haben, der alte Wert des Profilskripts in ihren Profilen gespeichert. Das Token nimmt weiterhin den alten Wert auf, der bereits in den Benutzerprofilen gespeichert ist. Wenn Sie den Inhalt nun für den neuen Namen bereitstellen möchten, müssen Sie das vorherige Token deaktivieren und das neue Token aktivieren.
 
-**Wenn sich meine Attribute geändert haben, wann werden sie dann aus der Liste entfernt?**
+**Wenn sich meine Attribute geändert haben, wann werden sie aus der Liste entfernt?**
 
-[!DNL Target] führt in regelmäßigen Abständen eine Aktualisierung der Attribute durch. Attribute, die nicht aktiviert sind, werden bei der nächsten Aktualisierung entfernt. Wenn Sie jedoch über ein Attribut verfügen, das aktiviert wurde und entfernt wurde, wird dieses Skript erst aus der Attributliste entfernt, wenn Sie es deaktivieren. Beispielsweise haben Sie ein Profilskript entfernt, das als Token verwendet wurde. [!DNL Target] entfernt nur die ausgeschalteten Attribute aus der Liste, wenn sie gelöscht oder umbenannt werden.
+[!DNL Target] aktualisiert Attribute in regelmäßigen Abständen. Attribute, die nicht aktiviert sind, werden bei der nächsten Aktualisierung entfernt. Wenn Sie jedoch über ein Attribut verfügen, das aktiviert wurde und entfernt wurde, wird dieses Skript erst aus der Attributliste entfernt, wenn Sie es deaktivieren. Beispielsweise haben Sie ein Profilskript entfernt, das als Token verwendet wurde. [!DNL Target] entfernt nur die deaktivierten Attribute aus der Liste, wenn sie gelöscht oder umbenannt werden.
 
 ## Senden von Daten an Google Analytics
 
-In den folgenden Abschnitten wird beschrieben, wie Sie [!DNL Target] an Google Analytics 4 senden. Daten, die über Antwort-Token gesendet werden, können auch an andere Drittanbieter-Integrationen gesendet werden.
+In den folgenden Abschnitten wird beschrieben, wie Sie [!DNL Target]-Daten an Google Analytics 4 senden. Daten, die über Antwort-Token gesendet werden, können auch an andere Drittanbieter-Integrationen gesendet werden.
 
 ### ![AEP-Badge](/help/main/assets/platform.png) Senden von Daten an Google Analytics über Platform Web SDK
 
@@ -261,7 +261,7 @@ Google Analytics kann Daten über Platform Web SDK Version 2.6.0 (oder höher) g
 
 >[!NOTE]
 >
->Stellen Sie sicher, dass sich das Wertpaar des Antwort-Token-Schlüssels unter dem `alloy("sendEvent"` befindet.
+>Stellen Sie sicher, dass sich das Wertpaar des Antwort-Token-Schlüssels unter dem Objekt `alloy("sendEvent"` befindet.
 
 ```javascript
 <script async src="https://www.googletagmanager.com/gtag/js?id=TAG_ID"></script>
@@ -459,8 +459,10 @@ Im folgenden Video wird erläutert, wie Sie mit Antwort-Token und benutzerdefini
 
 >[!NOTE]
 >
->Die Benutzeroberfläche des [!DNL Target] [!UICONTROL Administration]-Menüs (früher [!UICONTROL Setup]) wurde überarbeitet, um eine verbesserte Leistung zu erzielen, die Wartungszeit bei der Veröffentlichung neuer Funktionen zu reduzieren und das Benutzererlebnis im gesamten Produkt zu verbessern. Die Informationen im folgenden Video sind korrekt, die Optionen befinden sich jedoch an etwas anderen Stellen.
+>Die Menüoberfläche [!DNL Target] [!UICONTROL Administration] (früher [!UICONTROL Setup]) wurde neu gestaltet, um eine verbesserte Leistung zu erzielen, die Wartungszeit bei der Veröffentlichung neuer Funktionen zu reduzieren und das Benutzererlebnis im gesamten Produkt zu verbessern. Die Informationen im folgenden Video sind korrekt, die Optionen befinden sich jedoch an etwas anderen Stellen.
 >
->Im Video werden `option.name` und `option.id` erwähnt, die durch `offer.name` bzw. `offer.id` ersetzt wurden.
+>Im Video wird `option.name` und `option.id` erwähnt, die durch `offer.name` bzw. `offer.id` ersetzt wurden.
 
->[!VIDEO](https://video.tv.adobe.com/v/33825?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/23253/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-response-tokens.md}}

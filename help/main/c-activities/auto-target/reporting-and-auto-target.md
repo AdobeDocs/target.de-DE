@@ -1,8 +1,8 @@
 ---
 keywords: Automatisches Targeting;Targeting;Traffic-Zuordnung;häufig gestellte Fragen;FAQ;Fehlerbehebung;Fehlerbehebung;Reporting;Berichte;Zusammenfassungsbericht für automatisches Targeting;Zusammenfassungsbericht;automatisierte Segmente;wichtige Attribute
-description: Erfahren Sie, wie [!UICONTROL Automatisches Targeting]-Aktivitätsberichte in [!DNL Target] interpretiert werden.
-title: Wie interpretiere ich einen [!UICONTROL automatisches Targeting]-Bericht?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+description: Erfahren Sie, wie [!UICONTROL automatische Targeting]-Aktivitätsberichte in [!DNL Target] interpretiert werden.
+title: Wie interpretiere ich einen [!UICONTROL Bericht für automatisches Targeting]?
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Auto-Target
 role: User
 level: Intermediate
@@ -28,25 +28,27 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '247'
 ht-degree: 5%
 ---
-# Reporting und [!UICONTROL Automatisches Targeting] {#reporting-and-auto-target}
+# Berichte und [!UICONTROL Automatisches Targeting] {#reporting-and-auto-target}
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, welche Berichte Ihnen bei der Interpretation der Ergebnisse einer **[!UICONTROL automatischen Targeting“-]** helfen.
+**Auf dieser Seite:** Erfahren Sie, welche Berichte Ihnen bei der Interpretation der Ergebnisse einer **[!UICONTROL Aktivität vom Typ Automatisches Targeting]** helfen.
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target] bietet drei Berichte zur Interpretation der Ergebnisse einer **[!UICONTROL Automatisches Targeting]**-Aktivität: den Bericht **[!UICONTROL Automatische Targeting-Zusammenfassung]** den Bericht **[!UICONTROL Automatisierte Segmente]** und den Bericht **[!UICONTROL Wichtige Attribute]**. Weitere Informationen zu den einzelnen Berichten finden Sie in den folgenden Themen:
+[!DNL Adobe Target] bietet drei Berichte, um die Ergebnisse einer **[!UICONTROL automatischen Targeting]**-Aktivität zu interpretieren: den Bericht **[!UICONTROL Automatische Targeting-Zusammenfassung]**, den Bericht **[!UICONTROL Automatisierte Segmente]** und den Bericht **[!UICONTROL Wichtige Attribute]**. Weitere Informationen zu den einzelnen Berichten finden Sie in den folgenden Themen:
 
 | Bericht | Details |
 | --- | --- |
-| [Automatisches Targeting-(AT)-Zusammenfassungsbericht](/help/main/c-reports/personalization-reports/auto-target-summary-report.md) | Mit **[!UICONTROL Bericht „Automatische]**&quot; können Sie Berichtsmetriken in einer Tabellenansicht oder Diagrammansicht anzeigen.<P>In diesem Bericht können Sie Metriken für **[!UICONTROL Besuche]**, **[!UICONTROL Konversionsrate]**, **[!UICONTROL Durchschnittlicher Anstieg und Konfidenzintervall]** und **[!UICONTROL Konfidenz]**. |
-| [Bericht „Automatisierte Segmente“](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) | Der Bericht **[!UICONTROL Automatisierte Segmente]** zeigt, wie verschiedene Besucher unterschiedlich auf die Angebote und Erlebnisse in Ihrer Aktivität vom Typ **[!UICONTROL Automatisches Targeting]** reagieren. Sie zeigt, wie die von den Personalisierungsmodellen der [!DNL Target] definierten automatisierten Segmente auf die Angebote und Erlebnisse in der Aktivität reagierten. |
+| [Automatisches Targeting-(AT)-Zusammenfassungsbericht](/help/main/c-reports/personalization-reports/auto-target-summary-report.md) | Der Bericht **[!UICONTROL Automatische Targeting-Zusammenfassung]** ermöglicht die Anzeige von Berichtsmetriken in einer Tabellenansicht oder Diagrammansicht.<P>In diesem Bericht können Sie Metriken für **[!UICONTROL Besuche]**, **[!UICONTROL Konversionsrate]**, **[!UICONTROL Durchschnittliche Steigerung und Konfidenzintervall]** und **[!UICONTROL Konfidenz]** anzeigen. |
+| [Bericht „Automatisierte Segmente“](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) | Der Bericht **[!UICONTROL Automatisierte Segmente]** zeigt, wie verschiedene Besucher unterschiedlich auf die Angebote und Erlebnisse in Ihrer **[!UICONTROL automatischen Targeting]**-Aktivität reagieren. Sie zeigt, wie die von den Personalisierungsmodellen von [!DNL Target] definierten automatisierten Segmente auf die Angebote und Erlebnisse in der Aktivität reagiert haben. |
 | [Bericht „Wichtige Attribute“](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md) | Der Bericht **[!UICONTROL Wichtige Attribute]** zeigt, wie bei verschiedenen Aktivitäten verschiedene Attribute für die Personalisierungsentscheidung des Modells mehr (oder weniger) wichtig sind. Es zeigt die wichtigsten Attribute, die das Modell beeinflusst haben, und ihre relative Bedeutung. |
 
 Allgemeine Berichtsinformationen finden Sie unter [Berichte](/help/main/c-reports/reports.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-reporting-and-auto-target.md}}

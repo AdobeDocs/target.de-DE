@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '915'
 ht-degree: 1%
@@ -30,7 +30,7 @@ ht-degree: 1%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, was ein A/A-Test ist, warum Sie einen Test durchführen könnten, warum es zu einer Steigerung zwischen identischen Erlebnissen kommen könnte und welche Best Practice es für die Durchführung von A/A-Tests in [!DNL Target] gibt.
+**Auf dieser Seite:** Erfahren Sie, was ein A/A-Test ist, warum Sie einen Test ausführen könnten, warum Sie möglicherweise eine Steigerung zwischen identischen Erlebnissen feststellen und welche Best Practice es für die Ausführung eines A/A-Tests in [!DNL Target] gibt.
 
 >[!ENDSHADEBOX]
 
@@ -40,12 +40,12 @@ Bei einem A/A-Test wird der Traffic auf zwei identische Erlebnisse aufgeteilt, s
 
 Ein A/A-Test unterscheidet sich von einem standardmäßigen A/B-Test in Bezug auf die Zuordnung des Traffics und das, was Sie lernen möchten:
 
-* **A/B-Test** Der Traffic wird zwei oder mehr verschiedenen Erlebnissen zugeordnet. Ein Erlebnis ist in der Regel das „Kontrollerlebnis“, und Varianten des Erlebnisses werden im Vergleich zum Kontrollerlebnis getestet, um zu sehen, welches Erlebnis in einer bestimmten Metrik den meisten Anstieg erzeugt. Normalerweise möchten Sie eine Steigerung der Konversion feststellen.
-* **A/A-Test** Der Traffic wird zwei identischen Erlebnissen zugeordnet, normalerweise mit einer Aufteilung der Traffic-Zuordnung von 50/50. Normalerweise besteht Ihr Ziel darin, festzustellen, *es* Unterschied in der Steigerung zwischen den identischen Erlebnissen gibt.
+* **A/B-Test:** Der Traffic wird zwei oder mehr unterschiedlichen Erlebnissen zugewiesen. Ein Erlebnis ist in der Regel das „Kontrollerlebnis“, und Varianten des Erlebnisses werden im Vergleich zum Kontrollerlebnis getestet, um zu sehen, welches Erlebnis in einer bestimmten Metrik den meisten Anstieg erzeugt. Normalerweise möchten Sie eine Steigerung der Konversion feststellen.
+* **A/A-Test:** Der Traffic wird zwei identischen Erlebnissen zugewiesen, normalerweise mit einer Aufteilung der Traffic-Zuordnung auf 50/50. Normalerweise möchten Sie ermitteln, ob zwischen den identischen Erlebnissen ein Unterschied in der Steigerung von *nein* besteht.
 
 ## Warum einen A/A-Test durchführen? {#why-aa}
 
-Einige Unternehmen führen A/A-Tests durch, wenn sie ein neues Test-Tool wie [!DNL Target] implementieren, um festzustellen, ob:
+Einige Unternehmen führen A/A-Tests durch, wenn sie ein neues Test-Tool implementieren, z. B. [!DNL Target], um festzustellen, ob:
 
 * Die Aktivität wurde korrekt eingerichtet
 * Der Code wurde korrekt implementiert
@@ -61,7 +61,7 @@ Es gibt zwei Hauptgründe, warum Sie eine Steigerung in einem Erlebnis gegenübe
 
 Ein häufiges Problem bei der Durchführung von Tests jeglicher Art, einschließlich A/A-Tests, besteht darin, die Ergebnisse kontinuierlich zu betrachten und einen Test vorzeitig zu stoppen, wenn Sie statistische Signifikanz sehen, und ein erfolgreichstes Erlebnis zu erklären. Analysten machen oft das, was als „Data Peeking“ bezeichnet wird. Beim Data Peeking werden die Testdaten früh und häufig betrachtet, während versucht wird festzustellen, welches Erlebnis eine bessere Leistung erzielt. Das Risiko besteht darin, den Test vorzeitig abzubrechen, wodurch die Ergebnisse ungültig werden könnten.
 
-Bei einem A/A-Test kann Data Peeking dazu führen, dass Analysten eine Steigerung in einem Erlebnis sehen, obwohl es eigentlich keinen Unterschied geben sollte, da die beiden Erlebnisse identisch sind. Tatsächlich zeigen A/A-Tests mit kontinuierlichem Peeking *garantiert* irgendwann während des Tests „statistische Signifikanz“ (d. h. eine Konfidenz oberhalb eines bestimmten Schwellenwerts, z. B. 95 %).
+Bei einem A/A-Test kann Data Peeking dazu führen, dass Analysten eine Steigerung in einem Erlebnis sehen, obwohl es eigentlich keinen Unterschied geben sollte, da die beiden Erlebnisse identisch sind. Tatsächlich werden A/A-Tests beim kontinuierlichen Peeking *garantiert* irgendwann während des Tests eine „statistische Signifikanz“ aufweisen (d. h. eine Konfidenz oberhalb eines bestimmten Schwellenwerts, z. B. 95 %).
 
 ### Statistische Signifikanz wirkt sich auf Testergebnisse aus {#statistical-significance}
 
@@ -77,11 +77,13 @@ Wenn Sie sich entscheiden, dass in Ihrer Organisation ein A/A-Test erforderlich 
 
 Verwenden Sie die reguläre A/B-Testmethode:
 
-1. Legen Sie im Voraus fest, welche Stichprobengröße verwendet werden soll, basierend auf der minimalen Effektgröße (der minimalen Steigerung, unterhalb derer ein Effekt für Ihr Unternehmen nicht wichtig ist), der Leistung und dem Signifikanzniveau, das Sie akzeptabel finden. Der **[!UICONTROL Adobe Target-Stichprobengrößenrechner]** ist ein wichtiges Tool, mit dem Sie bestimmen können, auf welche Stichprobengröße Sie abzielen und wie lange Sie den Test ausführen sollten. Siehe den [Adobe Target-Stichprobengrößenrechner](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6).
+1. Legen Sie im Voraus fest, welche Stichprobengröße verwendet werden soll, basierend auf der minimalen Effektgröße (der minimalen Steigerung, unterhalb derer ein Effekt für Ihr Unternehmen nicht wichtig ist), der Leistung und dem Signifikanzniveau, das Sie akzeptabel finden. Der **[!UICONTROL Adobe Target-Stichprobengrößenrechner]** ist ein wichtiges Tool, mit dem Sie bestimmen können, auf welche Stichprobengröße Sie abzielen und wie lange Sie den Test ausführen sollten. Siehe den [Rechner für den Stichprobenumfang von Adobe Target](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6).
 
-1. Lassen Sie sich ausreichend Zeit und Besuchende, bevor Sie irgendwelche Schlussfolgerungen ziehen. Bei einem A/A-Test besteht das Ziel darin *ein statistisch signifikantes Ergebnis* sehen, nachdem Ihr Test die gewünschte Stichprobengröße erreicht hat.
+1. Lassen Sie sich ausreichend Zeit und Besuchende, bevor Sie irgendwelche Schlussfolgerungen ziehen. Bei einem A/A-Test ist das Ziel, *kein* statistisch signifikantes Ergebnis zu sehen, nachdem Ihr Test die gewünschte Stichprobengröße erreicht hat.
 
 Informationen zur Dauer einer Aktivität sowie weitere hilfreiche Tipps und Tricks finden Sie in den folgenden Artikeln:
 
 * [Wie lange sollten A/B-Tests laufen?](/help/main/c-activities/t-test-ab/sample-size-determination.md)
 * [Zehn häufige A/B-Fehler und wie diese vermieden werden](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-aa-testing.md}}

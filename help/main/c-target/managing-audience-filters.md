@@ -1,6 +1,6 @@
 ---
 keywords: Zielgruppenbestimmung;Zielgruppenfilter;Zielgruppen;Filter
-description: Erfahren Sie, wie Sie in Zielgruppenfilter verwenden, [!DNL Adobe Target] Daten von Besucherinnen und Besuchern anzuzeigen, die dieselben Merkmale nutzen.
+description: Erfahren Sie, wie Sie in [!DNL Adobe Target] Zielgruppenfilter verwenden, um Daten von Besucherinnen und Besuchern mit gemeinsamen Merkmalen anzuzeigen.
 title: Kann ich Zielgruppenfilter für das Reporting verwenden?
 feature: Audiences
 role: User
@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 59%
@@ -48,10 +48,10 @@ Berücksichtigen Sie bei der Planung der Verwendung von Zielgruppenfiltern für 
 
 * **Besucher können sich in mehreren Zielgruppen befinden.** Wenn zwei Audiences eingerichtet sind (z. B. „neue Besucher“ und „Besucher aus Google„) und eine Person beide Kriterien erfüllt, wird diese Person in beiden Audiences gezählt und verfolgt. Daher stimmt die Summe der Besucher in den Zielgruppen nicht mit der Anzahl der Besucher in einer Aktivität überein.
 * **Richten Sie Zielgruppen ein, bevor Sie die Aktivität starten.** Zielgruppendaten können nicht rückwirkend abgerufen werden. Wenn Sie Zielgruppenfilter nicht vor dem Start einer Aktivität konfigurieren und sich schließlich dazu entscheiden, diese einzusetzen, nachdem die Aktivität bereits eine bestimmte Zeit läuft, können Sie für die bereits vergangene Dauer der Aktivität keine Daten erfassen.
-* **Beginnen Sie mit zwei bis vier Zielgruppen.** Fokussieren Sie sich auf grundlegenden Informationen, wie z. B. der Traffic-Quelle.
+* **Mit zwei bis vier Zielgruppen beginnen.** Fokussieren Sie sich auf grundlegenden Informationen, wie z. B. der Traffic-Quelle.
 * **Benennen Sie Zielgruppen nach Bedarf um.** Sie können eine Zielgruppe umbenennen, ohne die Daten zu beeinflussen, damit der Name der Zielgruppe für die erfassten Ergebnisse aussagekräftiger wird, auch wenn die Aktivität aktiv ist.
 * **Geben Sie genaue Werte ein.** Bei den Werten des Zielgruppenfilters wird zwischen Groß- und Kleinschreibung unterschieden. Wenn Sie z. B. eine Zielgruppe verwenden, die eine Filterung von Städten vornimmt, müssen Sie eine „ODER“-Bedingung verwenden, um mögliche Variationen von Recht- und Großschreibung einzubeziehen, wie z. B. „Vienna“, „vienna“, „wien“ und „Wien“.
-* **Zielgruppen, die aus der Liste [!UICONTROL Zielgruppen] erstellt wurden, sind wiederverwendbar.** Zielgruppen, die im Rahmen einer Aktivität erstellt wurden, können nicht wiederverwendet werden.
+* Aus der Liste [!UICONTROL Zielgruppen] erstellte **Zielgruppen sind wiederverwendbar.** Zielgruppen, die im Rahmen einer Aktivität erstellt wurden, können nicht wiederverwendet werden.
 
 In den folgenden Abschnitten finden Sie weitere Informationen zum Einrichten von Zielgruppen und zur Berichterstellung:
 
@@ -60,5 +60,7 @@ In den folgenden Abschnitten finden Sie weitere Informationen zum Einrichten von
 | Geeignete Aktivität oder geeigneten Test erstellen. | [Aktivitäten und Tests](/help/main/c-intro/target-key-concepts.md) |
 | Zielgruppen erstellen, sofern erforderlich. | [Erstellen von Zielgruppen](/help/main/c-target/c-audiences/create-audience.md) |
 | Mehrere Zielgruppen kombinieren, sofern erforderlich. | [Mehrere Zielgruppen kombinieren](/help/main/c-target/combining-multiple-audiences.md) |
-| Zielgruppen auf der Seite Ziele und Einstellungen der Aktivität anwenden. | A/B-Test: [Ziele und Einstellungen](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)<br>Automated Personalization: [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md)<br>Experience Targeting: [Ziele und Einstellungen](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)<br>Multivariater Test: [Ziele und Einstellungen](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#ab-goals-and-settings)<br>Recommendations: [Recommendations-Aktivitätseinstellungen](/help/main/c-recommendations/t-create-recs-activity/recs-activity-settings.md)<br>Aktivitätseinstellungen: [Aktivitätseinstellungen](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) |
+| Zielgruppen auf der Seite Ziele und Einstellungen der Aktivität anwenden. | A/B-Test: [Ziele und Einstellungen](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)<br>Automated Personalization: [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md)<br>Erlebnis-Targeting: [Ziele und Einstellungen](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)<br>Multivariater Test: [Ziele und Einstellungen](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#ab-goals-and-settings)<br>Recommendations-Aktivitätseinstellungen: [Aktivitätseinstellungen für Recommendations](/help/main/c-recommendations/t-create-recs-activity/recs-activity-settings.md)<br>Aktivitätseinstellungen: [Aktivitätseinstellungen](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) |
 | Berichte mit Informationen zu den Zielgruppenfiltern anzeigen. | [Berichtseinstellungen](/help/main/c-reports/c-report-settings/report-settings.md) |
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-managing-audience-filters.md}}

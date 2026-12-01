@@ -23,18 +23,18 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '536'
 ht-degree: 84%
 ---
 # Geschätzte Umsatzsteigerung
 
-Schätzen Sie mithilfe von [!DNL Adobe Target] die Umsatzsteigerung, die Sie erzielen würden, wenn alle Benutzer das erfolgreichste Erlebnis sehen.
+Schätzen Sie mit [!DNL Adobe Target] die Umsatzsteigerung, die Sie erzielen würden, wenn alle Benutzer das erfolgreichste Erlebnis sehen.
 
 >[!NOTE]
 >
->Die geschätzte Steigerung ist derzeit nicht für [!UICONTROL Erlebnis-Targeting]-Aktivitäten (XT) verfügbar.
+>Die geschätzte Steigerung ist derzeit nicht für [!UICONTROL Erlebnis-Targeting]&#x200B;(XT)-Aktivitäten verfügbar.
 
 Die Funktion zur Schätzung der Steigerung ist standardmäßig deaktiviert. Sie kann über die Kontovoreinstellungen aktiviert werden. Experience Cloud-Administratoren können diese Funktion aktivieren bzw. deaktivieren. Wenn die Schätzung der Steigerung deaktiviert ist, werden die entsprechenden Felder nicht auf der Benutzeroberfläche angezeigt. Durch die Deaktivierung der Funktion gehen keine Daten verloren, auch nicht die Daten, die für Ihre Schätzungen verwendet werden. Die Schätzungen basieren auf den erfassten Daten, unabhängig davon, ob die Funktion aktiviert ist oder nicht.
 
@@ -63,3 +63,5 @@ Das Feld für die geschätzte Umsatzsteigerung wird unter folgenden Bedingungen 
 Beim Festlegen eines Ziels für die Aktivität zeigt das Feld „Geschätzter Wert“ einen Wert für Ihr Ziel. Mit diesem Wert kann Target die geschätzte Umsatzsteigerung berechnen. Dieses Feld ist optional, ohne Eintrag kann jedoch kein Umsatzwachstum für eine nicht umsatzbezogene Metrik berechnet werden. Der Datentyp ist eine Währung. Dieses Feld wird progressiv angezeigt, nachdem der Benutzer die Maßnahme, die zur Erfüllung des Ziels ergriffen wurde, angibt.
 
 Der Umsatz, der geschätzt wird, wenn 100 % der Besucher das erfolgreichste Erlebnis anzeigen, wird oben in Ihren Target-Berichten angezeigt.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-r-target-account-preferences-estimating-lift-in-revenue.md}}

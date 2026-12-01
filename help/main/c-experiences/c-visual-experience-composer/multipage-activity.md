@@ -1,6 +1,6 @@
 ---
 keywords: mehrseitig;Verlaufstests;mehrseitige Aktivität
-description: Erfahren Sie, wie Sie in Adobe eine mehrseitige Aktivität erstellen, mit [!DNL Target] Sie eine Story über mehrere Seiten hinweg erstellen können, wobei das Design für jede Seite spezifisch ist.
+description: Erfahren Sie, wie Sie in Adobe [!DNL Target] eine mehrseitige Aktivität erstellen, mit der Sie eine Story über mehrere Seiten hinweg erstellen können, wobei das Design für jede Seite spezifisch ist.
 title: Wie erstelle ich eine mehrseitige Aktivität?
 feature: Visual Experience Composer (VEC)
 role: User
@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c18d9e03-ac7d-4811-9c92-3e92ddc70ade
     internal-label: Mobile experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '374'
 ht-degree: 13%
@@ -27,7 +27,7 @@ ht-degree: 13%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Sie, wie Sie mit einer mehrseitigen Aktivität eine Story über mehrere Seiten mit einem für jede Seite spezifischen Design erstellen können.
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit einer mehrseitigen Aktivität eine Story über mehrere Seiten hinweg erstellen können, wobei das Design für jede Seite spezifisch ist.
 
 >[!ENDSHADEBOX]
 
@@ -35,7 +35,7 @@ Eine mehrseitige Aktivität in [!DNL Adobe Target] erstellt eine Story über meh
 
 Beispielsweise kann ein Angebot für den kostenlosen Versand mit Käufen über einem bestimmten Betrag getestet werden. Das Angebot kann auf der Landingpage, einer Kategorieseite und bestimmten Produktseiten mit unterschiedlicher Größe und an unterschiedlichen Positionen je nach Seitentyp angezeigt werden. Ein hervorgehobenes Angebot kann auf der Startseite angezeigt und dann durch kleinere Angebote auf anderen relevanten Seiten untermauert werden.
 
-Eine mehrseitige Aktivität kann auch verschiedene Layouts für Desktop- und nicht-responsive Mobile-Sites definieren. Wenn die Site eine separate mobile Site wie [!DNL m.mysite.com] anstelle von [!DNL `www.mysite.com`] hat, erstellen Sie eine mehrseitige Aktivität, fügen Sie [!DNL m.mysite.com] als separate Seiten hinzu und wenden Sie dann die mobile Bearbeitung an, um entsprechende Änderungen an der Desktop-Version und der mobilen Version im selben Erlebnis vorzunehmen. Verwenden Sie für responsive mobile Sites die [Bearbeitung mobiler Erlebnisse](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md).
+Eine mehrseitige Aktivität kann auch verschiedene Layouts für Desktop- und nicht-responsive Mobile-Sites definieren. Wenn die Website über eine separate mobile Website verfügt, z. B. [!DNL m.mysite.com] statt [!DNL `www.mysite.com`], erstellen Sie eine mehrseitige Aktivität, fügen Sie [!DNL m.mysite.com] als separate Seiten hinzu und wenden Sie dann die mobile Bearbeitung an, um entsprechende Änderungen an der Desktop-Version und der mobilen Version im selben Erlebnis vorzunehmen. Verwenden Sie für responsive mobile Sites die [Bearbeitung mobiler Erlebnisse](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md).
 
 >[!NOTE]
 >
@@ -47,16 +47,18 @@ Vorlagenregeln können für jede Seite im mehrseitigen Test festgelegt werden. B
 
 Jede zur Aktivität hinzugefügte Seite kann ein eigenes Design des Angebots aufweisen.
 
-1. Klicken Sie auf das **[!UICONTROL Konfigurieren]**-Symbol ( ![Konfigurieren-Symbol](/help/main/assets/icons/Setting.svg) ).
+1. Klicken Sie auf das Symbol **[!UICONTROL Konfigurieren]** (![Symbol konfigurieren](/help/main/assets/icons/Setting.svg) ).
 
 1. Klicken Sie auf **[!UICONTROL Weitere Seiten hinzufügen]**.
 
-   Ein **[!UICONTROL Seiten]**-Bereich wird auf der linken Bildschirmseite angezeigt.
+   Links im Bildschirm wird ein Fenster **[!UICONTROL Seiten]** angezeigt.
 
-   ![Symbol „Konfigurieren“](assets/vec_edit_4.png)
+   ![Symbol konfigurieren](assets/vec_edit_4.png)
 
 1. Legen Sie die Seiten und die Standardseite fest.
 
    Klicken Sie auf **[!UICONTROL Seite hinzufügen]** ( ![Symbol hinzufügen](/help/main/assets/icons/Add.svg) ), um eine zusätzliche Seite hinzuzufügen, geben Sie den Seitennamen und die URL an und klicken Sie dann auf **[!UICONTROL Speichern]**.
 
 1. Verwenden Sie den [!UICONTROL Visual Experience Composer], um das Aussehen des Angebots auf jeder Seite zu gestalten.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-multipage-activity.md}}

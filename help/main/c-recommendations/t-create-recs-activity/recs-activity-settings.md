@@ -2,7 +2,7 @@
 keywords: Empfehlungen; Einstellungen; Name; Ziel; Priorität; Dauer; Berichterstellungseinstellungen; andere Metadaten
 description: Erfahren Sie, wie Sie die Einstellungen konfigurieren, die zur Beschreibung und Steuerung einer Recommendations-Aktivität in Adobe Target verwendet werden.
 title: Wie konfiguriere ich Einstellungen für Recommendations-Aktivitäten?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 13%
@@ -35,19 +35,19 @@ ht-degree: 13%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie mehr über die Einstellungen, die eine [!DNL Recommendations] in [!DNL Adobe Target] beschreiben und steuern.
+**Auf dieser Seite:** Erfahren Sie mehr über die Einstellungen, die eine [!DNL Recommendations]-Aktivität in [!DNL Adobe Target] beschreiben und steuern.
 
 >[!ENDSHADEBOX]
 
-Aktivitätseinstellungen identifizieren eine [!DNL Recommendations] Aktivität, steuern, wann und wo sie angezeigt wird, und definieren, wie ihre Ergebnisse berichtet werden.
+Aktivitätseinstellungen identifizieren eine [!DNL Recommendations]-Aktivität, steuern, wann und wo sie angezeigt wird, und definieren, wie ihre Ergebnisse gemeldet werden.
 
 ## Name
 
-Klicken Sie auf das Symbol Mehr Aktionen ![Symbol Mehr Aktionen](/help/main/assets/icons/MoreSmallListVert.svg) ) und klicken Sie dann auf **[!UICONTROL Umbenennen]**, um der Aktivität einen beschreibenden Namen zu geben, der ihr die Identifizierung erleichtert.
+Klicken Sie auf das Symbol Mehr Aktionen ( ![Symbol Mehr Aktionen](/help/main/assets/icons/MoreSmallListVert.svg) ) und klicken Sie dann auf **[!UICONTROL Umbenennen]**, um der Aktivität einen beschreibenden Namen zu geben, der die Identifizierung erleichtert.
 
-Die folgenden Zeichen sind in einem Aktivitätsnamen nicht zulässig: `/`, `?`, `#`, `:`, `=`, `+`, `-` und `@`.
+Folgende Zeichen sind in einem Aktivitätsnamen nicht zulässig: `/`, `?`, `#`, `:`, `=`, `+`, `-` und `@`.
 
-Wenn der Name einer [!DNL Recommendations] Aktivität bereits für eine andere Aktivität in [!UICONTROL Recommendations Classic] vorhanden ist, wird die neue Aktivität mit einem neuen Namen neu synchronisiert. Der neue Name ist der ursprüngliche Name mit einem Zeitstempel, der angehängt wird, um ihn eindeutig zu machen. Er wird sowohl in [!DNL Target Standard/Premium] als auch in [!UICONTROL Recommendations Classic] angezeigt.
+Wenn der Name einer [!DNL Recommendations]-Aktivität bereits für eine andere Aktivität in [!UICONTROL Recommendations Classic] vorhanden ist, wird die neue Aktivität mit einem neuen Namen neu synchronisiert. Der neue Name ist der ursprüngliche Name mit einem Zeitstempel, der angehängt wird, um ihn eindeutig zu machen. Er wird sowohl in [!DNL Target Standard/Premium] als auch in [!UICONTROL Recommendations Classic] angezeigt.
 
 ## Ziel
 
@@ -73,15 +73,15 @@ Die folgenden Einstellungen definieren, wie die Ergebnisse der Aktivität gemeld
 
 * **[!UICONTROL Reporting-Source]:** Gibt die Lösung an, aus der die Daten erfasst werden: [!DNL Adobe Target], [!DNL Adobe Analytics] oder [!DNL Adobe Customer Journey Analytics].
 
-  Wenn in den [Kontoeinstellungen“ eine Berichtslösung angegeben ist](/help/main/administrating-target/reporting.md) wird diese Lösung verwendet und diese Einstellung ist nicht sichtbar. Die Berichtsquelle kann nach der Live-Schaltung der Aktivität nicht geändert werden, um die Konsistenz der Berichte zu gewährleisten.
+  Wenn in den [Kontoeinstellungen](/help/main/administrating-target/reporting.md) eine Reporting-Lösung angegeben ist, wird diese Lösung verwendet und diese Einstellung ist nicht sichtbar. Die Berichtsquelle kann nach der Live-Schaltung der Aktivität nicht geändert werden, um die Konsistenz der Berichte zu gewährleisten.
 
-  **[!DNL Adobe Analytics]**: Siehe [[!DNL Adobe Analytics] als Berichtsquelle für [!DNL Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) für die Unterschiede zwischen den Berichtslösungen und deren Vorteile. Informationen zur Auswahl der [!DNL Analytics] Report Suite und des Tracking-Servers finden Sie unter [Reporting Source](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#reporting-source).
+  **[!DNL Adobe Analytics]**: Unter [[!DNL Adobe Analytics]  als Berichtsquelle für  [!DNL Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) finden Sie die Unterschiede zwischen den Berichtslösungen und deren jeweiligen Vorteile. Informationen zur Auswahl der Report Suite [!DNL Analytics] und des Tracking-Servers finden Sie unter [Reporting-Source](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#reporting-source).
 
-  **[!DNL Adobe Customer Journey Analytics]**: Siehe [[!DNL Target] Reporting in [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md) für weitere Informationen zur Integration zwischen [!DNL Adobe Customer Journey Analytics] und [!DNL Target].
+  **[!DNL Adobe Customer Journey Analytics]**: Siehe [[!DNL Target] Berichterstellung in [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md) für weitere Informationen zur Integration zwischen [!DNL Adobe Customer Journey Analytics] und [!DNL Target].
 
-* **[!UICONTROL Zielmetrik]:** Wählt die Erfolgsmetrik aus, die bestimmt, ob die Aktivität erfolgreich war.
+* **[!UICONTROL Zielmetrik]:** Wählt die Erfolgsmetrik aus, die bestimmt, ob die Aktivität erfolgreich ist.
 * **[!UICONTROL Zusätzliche Metriken]:** Konfiguriert zusätzliche Erfolgsmetriken für die Berichte.
-* **[!UICONTROL Zielgruppen für die Berichterstellung]:** Definiert Zielgruppen, die zum Filtern der Berichte verwendet werden können.
+* **[!UICONTROL Zielgruppen für das Reporting]:** definiert Zielgruppen, die zum Filtern der Berichte verwendet werden können.
 
 ## Sonstige Metadaten
 
@@ -97,4 +97,6 @@ In diesem Video werden die folgenden Aktivitätseinstellungen behandelt:
 * Audiences für das Reporting hinzufügen, um Berichtsfilter zu erstellen.
 * Notizen für die Aktivität eingeben.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507950?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17381)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-recs-activity-settings.md}}

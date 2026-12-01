@@ -2,7 +2,7 @@
 keywords: Entitätsattribute mit mehreren Werten; benutzerdefinierte Entitätsattribute; Gültiges JSON; Entitätsattributwert; JSON-Array; mehrere Werte; mehrwertig
 description: Erfahren Sie, wie Sie benutzerdefinierte Entitätsattribute mit einem oder mehreren Werten verwenden können, um zusätzliche Informationen über Elemente in Ihrem Adobe [!DNL Target] Recommendations-Katalog zu definieren.
 title: Wie verwende ich benutzerdefinierte Entitätsattribute?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced
@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1347'
 ht-degree: 55%
@@ -30,7 +30,7 @@ ht-degree: 55%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie benutzerdefinierte Entitätsattribute mit einem oder mehreren Werten, die die Elemente in Ihrem [!DNL Adobe Target Recommendations] beschreiben, definieren, senden und verwenden.
+**Auf dieser Seite:** Erfahren Sie, wie Sie benutzerdefinierte Entitätsattribute mit einem oder mehreren Werten, die die Elemente in Ihrem [!DNL Adobe Target Recommendations]-Katalog beschreiben, definieren, senden und verwenden.
 
 >[!ENDSHADEBOX]
 
@@ -48,7 +48,7 @@ Benutzerdefinierte Attribute mit mehreren Werten dürfen maximal 500 Werte entha
 
 Benutzerdefinierte Entitätsattribute können einen oder mehrere Werte umfassen. Die Werte der Entitätsattribute werden in der Produktansicht dargestellt.
 
-![Multi-Value_Product Image](assets/multi-value_product.png)
+![Produktbild mit mehreren Werten](assets/multi-value_product.png)
 
 Ein benutzerdefinierter Entitätswert mit einem einzelnen Wert ist genauso aufgebaut wie ein vordefiniertes Entitätsattribut mit nur einem Wert:
 
@@ -82,7 +82,7 @@ Wurde ein benutzerdefiniertes Attribut als gültiges JSON-Array übermittelt, wi
 
 ## Implementieren von Attributen mit mehreren Werten {#section_80FEFE49E8AF415D99B739AA3CBA2A14}
 
-Benutzerdefinierte Entitätsattribute mit mehreren Werten werden unterstützt, wenn Feeds (CSV), `targetPageParams` und die Bereitstellungs-API zum Hochladen von Produkten verwendet werden. Alte Werte werden durch neue Werte ersetzt, nicht ergänzt. Leere Arrays ( [] ) werden so behandelt, als hätten sie keine Werte.
+Benutzerdefinierte Entitätsattribute mit mehreren Werten werden bei der Verwendung von Feeds (CSV), `targetPageParams` und der Bereitstellungs-API zum Hochladen von Produkten unterstützt. Alte Werte werden durch neue Werte ersetzt, nicht ergänzt. Leere Arrays ( [] ) werden so behandelt, als hätten sie keine Werte.
 
 Doppelte Anführungszeichen müssen mit Escapezeichen angegeben werden. Zum Beispiel ist `"[""test"", ""value""]"` ein gültiges JSON-Array, das in CSV verwendet werden kann.
 
@@ -111,11 +111,11 @@ Sie können Ihre CSV-Dateien im Rohformat verwalten, indem Sie einen Texteditor 
 
 Eine CSV-Datei im Rohformat sieht wie folgt aus:
 
-![Multi-value_example_raw Bild](assets/multi-value_example_raw.png)
+![Mehrwert_Beispiel_Rohbild](assets/multi-value_example_raw.png)
 
 Der gleiche Katalog sieht im Tabellenformat so aus:
 
-![Multi-value_example_excel Bild](assets/multi-value_example_excel.png)
+![Multi-Value_Example_Excel-Bild](assets/multi-value_example_excel.png)
 
 Wird eine Tabelle in das .csv-Format konvertiert, werden vom Programm automatisch doppelte Anführungzeichen um Zelleninhalte gelegt, damit Kommata in den Zellenwerten nicht als Spaltentrennzeichen interpretiert werden. Außerdem werden doppelte Anführungszeichen um JSON-Zeichenfolgenwerte gelegt, die in benutzerdefinierten Attributen mit mehreren Werten enthalten sind. Die Arbeit mit der Rohdatei erschwert sich hierdurch etwas. Beispiel:
 
@@ -144,18 +144,18 @@ Sie können Attribute mit mehreren Werten mithilfe der Bereitstellungs-API in ei
   }
 ```
 
-Weitere Informationen zur Verwendung der Bereitstellungs- und [&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=de){target=_blank}-Entitäten-APIs finden Sie in der Dokumentation zur Adobe Recommendations-API .
+Informationen zur Verwendung der Bereitstellungs- und Speicherentitäten-APIs finden Sie in der Dokumentation zur Adobe Recommendations-API [](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.
 
 ## Verwenden von Operatoren mit Attributen mit mehreren Werten {#section_83C2288A805242D9A02EBC4F07DEE945}
 
 Wenden Sie Operatoren nur für benutzerdefinierte Attribute mit mehreren Werten in Algorithmuseinschlussregeln, Katalogregeln und Ausschlussregeln an, lautet das Ergebnis *true* (wahr), wenn mindestens ein Wert in der Liste die Operation (Boolesches *or*) erfolgreich durchläuft.
 
-Im folgenden Beispiel wird die Regel `message contains abc`.
+Im folgenden Beispiel ist die Regel `message contains abc`.
 
-* &#x200B;1. Fall: `entity.genre = ["ab", "bc", "de"]`. Das Ergebnis lautet „false“ (falsch), da keiner der Werte `abc`.
-* &#x200B;2. Fall: `entity.genre = ["abcde","de","ef"]`. Das Ergebnis lautet „true“ (wahr), da einer der Werte `abc`.
+* 1. Fall: `entity.genre = ["ab", "bc", "de"]`. Das Ergebnis lautet „false“ (falsch), da keiner der Werte `abc`.
+* 2. Fall: `entity.genre = ["abcde","de","ef"]`. Das Ergebnis lautet „true“ (wahr), da einer der Werte `abc`.
 
-Im Falle negativer Operatoren müssen alle Attributwerte die Operation (Boolesches *and*) erfolgreich durchlaufen. Wenn beispielsweise der Operator `notEquals` ist, ist das Ergebnis *false* wenn ein Wert übereinstimmt.
+Im Falle negativer Operatoren müssen alle Attributwerte die Operation (Boolesches *and*) erfolgreich durchlaufen. Wenn der Operator beispielsweise `notEquals` ist, ist das Ergebnis *false*, wenn ein Wert übereinstimmt.
 
 In der folgenden Tabelle wird zusammengefasst, wie sich die einzelnen Operatoren verhalten, und es werden die Fälle für jede Beispielregel aufgeführt.
 
@@ -163,10 +163,10 @@ In der folgenden Tabelle wird zusammengefasst, wie sich die einzelnen Operatoren
 |---|---|---|---|---|---|
 | Gleich | Jeder Attributwert entspricht dem Eingabewert. | `genre equals abc` | `["ab", "bc", "de"]` | Falsch | Kein Wert ist gleich `abc`. |
 |  |  |  | `["abc", "de", "ef"]` | Wahr | Ein Wert ist gleich `abc`. |
-|  |  |  | `["abcde", "de", "ef"]` | Falsch | `abc` entspricht keinem Element in der Liste. |
+|  |  |  | `["abcde", "de", "ef"]` | Falsch | `abc` ist nicht gleich einem Element in der Liste. |
 | Ist nicht gleich | Kein Attributwert entspricht dem Eingabewert. | `genre not equals abc` | `["ab", "bc", "de"]` | Wahr | Kein Wert ist gleich `abc`. |
 |  |  |  | `["abc", "de", "ef"]` | Falsch | Ein Wert ist gleich `abc`. |
-|  |  |  | `["abcde", "de", "ef"]` | Wahr | `abc` entspricht keinem Element in der Liste. |
+|  |  |  | `["abcde", "de", "ef"]` | Wahr | `abc` ist nicht gleich einem Element in der Liste. |
 | Enthält | Jeder Attributwert enthält den Eingabewert. | `genre contains abc` | `["ab", "bc", "de"]` | Falsch | Kein Wert enthält `abc`. |
 |  |  |  | `["abcde", "de", "ef"]` | Wahr | Ein Wert enthält `abc`. |
 | Enthält nicht | Kein Attributwert enthält den Eingabewert. | `genre does not contain abc` | `["ab", "bc", "de"]` | Wahr | Kein Wert enthält `abc`. |
@@ -202,3 +202,5 @@ Wenn auf `entity.genre=["genre1","genre2"]` in einem Entwurf als `$entity<N>.gen
 ## Verwandte Themen
 
 * [Entitätsattribute](/help/main/c-recommendations/c-products/entity-attributes.md#entity-attributes)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-custom-entity-attributes.md}}

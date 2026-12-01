@@ -2,7 +2,7 @@
 keywords: Sammlung; Targeting
 description: Erfahren Sie, wie Sie Sammlungen von Produkten oder Elementen in [!DNL Target Recommendations] verwenden.
 title: Wie verwende ich Sammlungen in Recommendations-Aktivitäten?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 8%
@@ -29,7 +29,7 @@ ht-degree: 8%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie Sammlungen von Elementen in [!DNL Adobe Target Recommendations] erstellen, verwalten und verwenden.
+**Auf dieser Seite:** Erfahren Sie, wie Sie in [!DNL Adobe Target Recommendations] Sammlungen von Elementen erstellen, verwalten und verwenden.
 
 >[!ENDSHADEBOX]
 
@@ -39,28 +39,28 @@ Sammlungen organisieren Produkte in logischen Buckets. Wenn beispielsweise einig
 
 Die folgenden Punkte beschreiben, wie Sammlungen mit dem Rest von [!DNL Recommendations] interagieren:
 
-* [Sicherungsempfehlungen](/help/main/c-recommendations/c-algorithms/backup-recs.md), die für jedes Kriterium generiert werden, verwenden auch die Sammlung, sodass nur Elemente in der Sammlung in die Sicherungsempfehlung aufgenommen werden. Daher werden nur Produkte angezeigt, die für einen Standort sinnvoll sind.
+* [Für jedes Kriterium generierte Sicherungsempfehlungen](/help/main/c-recommendations/c-algorithms/backup-recs.md) verwenden ebenfalls die Sammlung, sodass nur Elemente in der Sammlung in der Sicherungsempfehlung enthalten sind. Daher werden nur Produkte angezeigt, die für einen Standort sinnvoll sind.
 * Sammlungen werden stets neu erstellt oder aktualisiert, wenn die einzelnen Kriterien ausgeführt werden.
 * Sammlungsregeln gelten für Empfehlungselemente, die nach der Ausführung der Kriterien generiert werden. Sie wirken sich nur auf Entitätsempfehlungen (Entity Recommendations, ERs) in der Ausgabe aus, nicht auf den Schlüssel.
-* Sammlungen werden nicht angewendet, wenn der Empfehlungsschlüssel **[!UICONTROL Kürzlich angezeigte Elemente]** verwendet wird.
+* Sammlungen werden nicht angewendet, wenn der Empfehlungsschlüssel **[!UICONTROL Zuletzt angezeigte Elemente]** verwendet wird.
 * Einschlusskriterien können ähnliche Ergebnisse erzielen, müssen jedoch jedes Mal eingerichtet werden, wenn eine Aktivität erstellt wird. Eine Sammlung wird einmal erstellt und kann dann wiederverwendet werden, ohne erneut eingerichtet zu werden.
-* Wenn eine [!DNL Recommendations] erstellt oder bearbeitet wird, wird der Sammlungsname neben der Beschriftung **[!UICONTROL Kriterien]** im Aktivitätsdiagramm angezeigt.
+* Wenn eine [!DNL Recommendations]-Aktivität erstellt oder bearbeitet wird, wird der Sammlungsname neben der Beschriftung **[!UICONTROL Kriterien]** im Aktivitätsdiagramm angezeigt.
 
 ## Eine Sammlung erstellen {#task_1256DFF6842141FCAADD9E1428EF7F08}
 
-Sammlungen sind im gesamten Konto verfügbar, sodass eine einmal erstellte Sammlung in jeder [!DNL Recommendations] ausgewählt werden kann. Die Regeln werden in der Sammlung definiert, sodass sie nicht für jede Aktivität neu eingerichtet werden müssen.
+Sammlungen sind im gesamten Konto verfügbar, sodass eine einmal erstellte Sammlung in jeder [!DNL Recommendations]-Aktivität ausgewählt werden kann. Die Regeln werden in der Sammlung definiert, sodass sie nicht für jede Aktivität neu eingerichtet werden müssen.
 
-1. Klicken Sie **[!UICONTROL Recommendations]** > **[!UICONTROL Sammlungen]**, um die Liste der vorhandenen Sammlungen anzuzeigen.
+1. Klicken Sie auf **[!UICONTROL Recommendations]** > **[!UICONTROL Sammlungen]**, um die Liste der vorhandenen Sammlungen anzuzeigen.
 
-   Um eine vorhandene Sammlung zu bearbeiten, zu kopieren oder zu löschen, klicken Sie auf das Symbol Mehr Aktionen ( ![Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) neben der Sammlung und klicken Sie dann auf die gewünschte Option.
+   Um eine vorhandene Sammlung zu bearbeiten, zu kopieren oder zu löschen, klicken Sie auf das Symbol Mehr Aktionen ( ![Symbol Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) neben der Sammlung und klicken Sie dann auf die gewünschte Option.
 
    >[!NOTE]
    >
-   >Die „Anzahl der Elemente“, die für jede Sammlung in der Listenansicht **[!UICONTROL Sammlungen]** gemeldet wird, ist die Anzahl der Produkte, die den Regeln für diese Sammlung in der konfigurierten standardmäßigen Recommendations-[&#x200B; (Hostgruppe](/help/main/administrating-target/hosts.md) (Umgebung) entsprechen. Siehe [Einstellungen](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=de){target=_blank} zum Ändern der Standardhostgruppe.
+   >Die „Anzahl der Elemente“, die für jede Sammlung in der Listenansicht **[!UICONTROL Sammlungen]** gemeldet wird, ist die Anzahl der Produkte, die den Regeln für diese Sammlung in der konfigurierten Standard-Recommendations-[Hostgruppe](/help/main/administrating-target/hosts.md) (Umgebung) entsprechen. Siehe [Einstellungen](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} zum Ändern der Standardhostgruppe.
 
-1. Klicken Sie **[!UICONTROL Sammlung erstellen]**.
+1. Klicken Sie auf **[!UICONTROL Sammlung erstellen]**.
 
-   ![Sammlungsseite mit der Schaltfläche Sammlung erstellen](../assets/collection_1.png)
+   Seite ![Sammlungen mit der Schaltfläche Sammlung erstellen](../assets/collection_1.png)
 
 1. Geben Sie einen **[!UICONTROL Namen]** für die Sammlung ein. Eine optionale **[!UICONTROL Beschreibung]** kann ebenfalls eingegeben werden.
 
@@ -70,9 +70,9 @@ Sammlungen sind im gesamten Konto verfügbar, sodass eine einmal erstellte Samml
 
    Eine Sammlung kann auf einer Produkt-ID oder Kategorie, einer Spanne oder einem anderen Parameter in der Liste aufbauen. Fügen Sie Regeln hinzu, um mehrere Parameter zum Definieren einer Sammlung zu verwenden. Mehrere Regeln werden mit einem AND-Operator verbunden, sodass alle angegebenen Regeln übereinstimmen müssen, damit die Sammlung angewendet wird.
 
-1. Klicken Sie **[!UICONTROL Erstellen]**.
+1. Klicken Sie auf **[!UICONTROL Erstellen]**.
 
-1. Nachdem die Sammlung erstellt wurde, klicken Sie auf das Symbol Mehr Aktionen ![Symbol Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) und wählen Sie die entsprechende Option aus: **[!UICONTROL Bearbeiten]**, **[!UICONTROL Kopieren]** oder **[!UICONTROL Löschen]**.
+1. Nachdem die Sammlung erstellt wurde, klicken Sie auf das Symbol Mehr Aktionen ( ![Symbol Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) und wählen Sie die entsprechende Option aus: **[!UICONTROL Bearbeiten]**, **[!UICONTROL Kopieren]** oder **[!UICONTROL Löschen]**.
 
    ![Sammlungsliste mit geöffnetem Menü „Mehr Aktionen“ mit den Optionen Bearbeiten, Kopieren und Löschen](../assets/collection_2.png)
 
@@ -92,16 +92,18 @@ After creating a search using "id > contains," for example, you can then click [
 
 ## Verwenden einer Sammlung in einer Aktivität {#use-collection}
 
-Für jedes Erlebnis einer [!DNL Recommendations] wird eine Sammlung ausgewählt. Die Sammlung bestimmt, welche Elemente in den Empfehlungen dieses Erlebnisses angezeigt werden können.
+Für jedes Erlebnis einer [!DNL Recommendations]-Aktivität wird eine Sammlung ausgewählt. Die Sammlung bestimmt, welche Elemente in den Empfehlungen dieses Erlebnisses angezeigt werden können.
 
 1. [Sammlung erstellen](#task_1256DFF6842141FCAADD9E1428EF7F08).
 
-   ![Erstellen eines Sammlungsbildschirms mit den Abschnitten Sammlungsdetails und Regeln](../assets/collection_3.png)
+   ![Erstellen eines Sammlungsbildschirms mit den Abschnitten „Sammlungsdetails“ und „Regeln“](../assets/collection_3.png)
 
-1. Klicken Sie auf **[!UICONTROL Aktivitäten]** und [Erstellen einer neuen Recommendations-Aktivität](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md) oder bearbeiten Sie eine vorhandene Aktivität.
+1. Klicken Sie auf **[!UICONTROL Aktivitäten]** und [Erstellen Sie eine neue Recommendations-Aktivität](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md) oder bearbeiten Sie eine vorhandene Aktivität.
 
-   ![Seite „Alle Aktivitäten“ mit im Menü Aktivität erstellen ausgewählten Empfehlungen](../assets/collection_4.png)
+   ![Seite „Alle Aktivitäten“ mit ausgewählten Empfehlungen im Menü „Aktivität erstellen“](../assets/collection_4.png)
 
 1. Wählen Sie nach Auswahl eines Kriteriums und eines Designs die gewünschte Sammlung auf der Seite **[!UICONTROL Optionen]** aus.
 
-1. (Bedingt) Um die Sammlung einer vorhandenen Aktivität zu ändern, klicken Sie auf einen Recommendations-Speicherort auf den **[!UICONTROL Erlebnisse]**-Seiten, klicken Sie auf **[!UICONTROL Sammlung ändern]** und wählen Sie dann die gewünschte Sammlung aus.
+1. (Bedingt) Um die Sammlung einer vorhandenen Aktivität zu ändern, klicken Sie auf einen Recommendations-Speicherort auf den Seiten **[!UICONTROL Erlebnisse]**, klicken Sie auf **[!UICONTROL Sammlung ändern]** und wählen Sie dann die gewünschte Sammlung aus.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-collections.md}}

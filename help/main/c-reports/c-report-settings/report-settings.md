@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1937'
 ht-degree: 44%
@@ -52,15 +52,15 @@ Sie können auch einzelne Aktivitätsberichte nach Bedarf konfigurieren und als 
 
    Die verfügbaren Einstellungen, einschließlich Metriken, Datumsbereiche, Zielgruppen, erweiterte Einstellungen usw., werden unten erläutert.
 
-1. Klicken Sie neben **[!UICONTROL Zielvorgabe]** auf das Symbol **[!UICONTROL Weitere Optionen]** ( ![Symbol Weitere Optionen](/help/main/assets/icons/MoreSmallListVert.svg) ) > **[!UICONTROL Als neu speichern]**.
+1. Klicken Sie neben **[!UICONTROL Zielvorgabe]** auf das Symbol **[!UICONTROL Weitere Optionen]** (![Symbol für weitere Optionen](/help/main/assets/icons/MoreSmallListVert.svg) ) und dann auf **[!UICONTROL Als neu speichern]**.
 
-   Das [!UICONTROL Voreinstellung erstellen] wird angezeigt.
+   Das Dialogfeld [!UICONTROL Voreinstellung erstellen] wird angezeigt.
 
    ![Dialogfeld für neue Voreinstellung](/help/main/c-reports/c-report-settings/assets/report_preset_dialog-new.png)
 
-1. Überprüfen Sie die Informationen in den **[!UICONTROL Filtern]**, um sicherzustellen, dass der Bericht wie gewünscht konfiguriert ist, und geben Sie dann den **[!UICONTROL Vorgabenamen]** (bis zu 50 Zeichen) an.
-1. (Bedingt) Wenn Sie dies als Standard-/Favoritenansicht verwenden möchten, schieben Sie den Umschalter **[!UICONTROL Als Standardvorgabe festlegen]** auf „Ein“.
-1. Klicken Sie **[!UICONTROL Erstellen]**.
+1. Überprüfen Sie die Informationen in den Abschnitten **[!UICONTROL Filter]**, um sicherzustellen, dass der Bericht wie gewünscht konfiguriert ist, und geben Sie dann den **[!UICONTROL Voreinstellungsnamen]** (bis zu 50 Zeichen) an.
+1. (Bedingt) Wenn dies Ihre standardmäßige/bevorzugte Berichtsansicht sein soll, schieben Sie den Umschalter **[!UICONTROL Als Standardvorgabe festlegen]** auf „Ein“.
+1. Klicken Sie auf **[!UICONTROL Erstellen]**.
 
 ### Andere Vorgabe auswählen
 
@@ -73,14 +73,14 @@ Wählen Sie die gewünschte Voreinstellung aus der Dropdownliste **[!UICONTROL Z
 
    Nachdem Sie auf [!UICONTROL Speichern] geklickt haben, nachdem Sie die Berichtskonfiguration bearbeitet haben, wird nach dem Namen der Vorgabe ein Sternchen ( &#42; ) angezeigt, um anzugeben, dass die Vorgabe geändert wurde.
 
-1. Klicken Sie auf **[!UICONTROL Weitere Optionen]** ( ![Symbol Weitere Optionen](/help/main/assets/icons/MoreSmallListVert.svg) ) > **[!UICONTROL Als neu speichern]**, um eine neue Vorgabe zu erstellen.
+1. Klicken Sie auf das Symbol **[!UICONTROL Weitere Optionen]** ( ![Symbol für weitere Optionen](/help/main/assets/icons/MoreSmallListVert.svg) ) > **[!UICONTROL Als neu speichern]**, um eine neue Vorgabe zu erstellen.
 
 ### Löschen einer Vorgabe
 
 1. Wählen Sie die Voreinstellung aus, die Sie löschen möchten.
-1. Klicken Sie auf das Symbol **[!UICONTROL Weitere Optionen]** ( ![Symbol Weitere Optionen](/help/main/assets/icons/MoreSmallListVert.svg) ) > **[!UICONTROL Löschen]**.
+1. Klicken Sie auf das Symbol **[!UICONTROL Weitere Optionen]** ( ![Symbol für weitere Optionen](/help/main/assets/icons/MoreSmallListVert.svg) ) > **[!UICONTROL Löschen]**.
 
-1. Klicken Sie **[!UICONTROL erneut auf]** Löschen“, um das Löschen zu bestätigen (gelöschte Vorgaben können nicht wiederhergestellt werden).
+1. Klicken Sie erneut auf **[!UICONTROL Löschen]**, um das Löschen zu bestätigen (gelöschte Vorgaben können nicht wiederhergestellt werden).
 
 ### Behandlung von Voreinstellungsfehlern
 
@@ -96,7 +96,7 @@ Die folgende Liste enthält Beschreibungen zu verschiedenen Situationen, in dene
 
 ## [!UICONTROL Berichtsmetrik] {#section_894ABD7148244806B7CE556EBBA2AD62}
 
-Klicken Sie auf **[!UICONTROL Berichtsmetrik]** Dropdown-Liste, um eine andere [Erfolgsmetrik](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) oder mehrere Metriken auszuwählen, die im Diagramm angezeigt werden sollen.
+Klicken Sie auf die Dropdown-Liste **[!UICONTROL Berichtsmetrik]**, um eine andere [Erfolgsmetrik](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) oder mehrere Metriken auszuwählen, die im Diagramm angezeigt werden sollen.
 
 Standardmäßig wird die primäre Metrik in der Einrichtung der Erfolgsmetriken beim Erstellen der Aktivität bestimmt. Wenn Sie die Einrichtung ändern und die Aktivität erneut speichern, wird die primäre Metrik für die Berichterstattung aktualisiert.
 
@@ -104,13 +104,13 @@ Weitere Informationen zur Auswahl mehrerer Metriken, die in Berichten angezeigt 
 
 ## [!UICONTROL Zielgruppe] {#section_70926EB4618945D9AFF2B0564FF3717B}
 
-Klicken Sie auf **[!UICONTROL Dropdown]** Liste „Zielgruppe“, um die angezeigte Zielgruppe für den Bericht zu ändern.
+Klicken Sie auf die Dropdown-Liste **[!UICONTROL Zielgruppe]**, um die angezeigte Zielgruppe für den Bericht zu ändern.
 
 Weitere Informationen finden Sie unter [Zielgruppen](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522).
 
 ## [!UICONTROL Vorgegebener Datumsbereich]
 
-Klicken Sie auf **[!UICONTROL Dropdown-Liste]** Vorgegebener Datumsbereich“, um aus vordefinierten Datumsbereichen auszuwählen.
+Klicken Sie auf die Dropdown-Liste **[!UICONTROL Vorgegebener Datumsbereich]**, um aus vordefinierten Datumsbereichen auszuwählen.
 
 Wählen Sie neue **[!UICONTROL Start-]** und **[!UICONTROL Enddaten]** für den Bericht aus. Sie können auch die Bereiche **[!UICONTROL Beginn der Aktivität]** und **[!UICONTROL Beginn der Aktivität - Ende der Aktivität]** verwenden.
 
@@ -124,13 +124,13 @@ Für Berichte gelten folgende Datenbeschränkungen:
 
 ## Datumsbereich {#section_A410A768403C4E01891F95CB357E63ED}
 
-Das [!UICONTROL Datumsbereich] zeigt den aktuellen Datumsbereich des Berichts an. Klicken Sie auf **[!UICONTROL Kalender]** ( ![Kalendersymbol](/help/main/assets/icons/Calendar.svg) ), um einen Kalender anzuzeigen, in dem Sie den Datumsbereich des Berichts ändern können.
+Im Feld [!UICONTROL Datumsbereich] wird der aktuelle Datumsbereich des Berichts angezeigt. Klicken Sie auf das Symbol **[!UICONTROL Kalender]** ( ![Kalendersymbol](/help/main/assets/icons/Calendar.svg) ), um einen Kalender anzuzeigen, mit dem Sie den Datumsbereich des Berichts ändern können.
 
 ## Einstellungen {#section_D99CE462107D45CABE0960F820E1E972}
 
 So konfigurieren Sie Berichteinstellungen:
 
-1. Klicken Sie auf **[!UICONTROL Berichteinstellungen]** ( ![Berichteinstellungen-Symbol](/help/main/assets/icons/Setting.svg) ) und nehmen Sie die gewünschten Änderungen vor (wie unten beschrieben).
+1. Klicken Sie auf das Symbol **[!UICONTROL Berichteinstellungen]** ( Symbol ![Berichteinstellungen](/help/main/assets/icons/Setting.svg) ) und nehmen Sie die gewünschten Änderungen vor (wie unten beschrieben).
 1. Klicken Sie auf **[!UICONTROL Speichern]**, wenn Sie fertig sind.
 
 Die Optionen variieren abhängig vom gewählten Aktivitätstyp:
@@ -153,11 +153,11 @@ Wählen Sie die Umgebung (Hostgruppe) aus, die für den Bericht verwendet werden
 
 >[!NOTE]
 >
->Wenn Ihr Unternehmen [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=de){target=_blank} (AEP) verwendet, um Metrikdaten an [!DNL Target] zu senden, sollte die Umgebung im AEP-Datenstrom mit der Umgebung in Ihren [!DNL Target] Berichteinstellungen übereinstimmen.
+>Wenn Ihr Unternehmen [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP) verwendet, um Metrikdaten an [!DNL Target] zu senden, sollte die Umgebung im AEP-Datenstrom mit der Umgebung in Ihren [!DNL Target] Berichteinstellungen übereinstimmen.
 
 ### Berichtsdaten zurücksetzen
 
-Klicken Sie [!UICONTROL Berichtsdaten zurücksetzen]. Berichtsdaten zurücksetzen, um alte Daten zu entfernen. Aktuelle Besucher verbleiben in der Aktivität.  Diese Option steht nur Personen mit „Genehmiger[!UICONTROL -] zur Verfügung.
+Klicken Sie auf [!UICONTROL Berichtsdaten zurücksetzen]. Berichtsdaten zurücksetzen, um alte Daten zu entfernen. Aktuelle Besucher verbleiben in der Aktivität.  Diese Option ist nur für Personen mit [!UICONTROL Berechtigungen einer genehmigenden Person] verfügbar.
 
 >[!IMPORTANT]
 >
@@ -169,26 +169,26 @@ Der Umschalter [!UICONTROL Extreme Werte ausschließen] gilt nur für Aktivität
 
 ## Download {#section_77E65C50BAAF4AB79242DB3A8778ADEF}
 
-Klicken Sie auf **[!UICONTROL Herunterladen]** ( ![Herunterladen-Symbol](/help/main/assets/icons/Download.svg) ), um Berichtsdaten in einem [!DNL .csv] Format für den schnellen Import in Excel, Access oder andere Datenanalyseprogramme herunterzuladen.
+Klicken Sie auf das Symbol **[!UICONTROL Herunterladen]** ( ![Herunterladen-Symbol](/help/main/assets/icons/Download.svg) ), um Berichtsdaten im Format [!DNL .csv] zum schnellen Import in Excel, Access oder andere Datenanalyseprogramme herunterzuladen.
 
 Weitere Informationen finden Sie unter [Herunterladen von Daten in einer CSV-Datei](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md).
 
 ## Aktualisieren {#section_E203729F2F314DF3856D2EE67C60B370}
 
-Klicken Sie auf **[!UICONTROL Aktualisieren]** ( ![Aktualisierungssymbol](/help/main/assets/icons/Refresh.svg) ), um die Tabellen- und Diagrammansicht eines Berichts zu aktualisieren, ohne die gesamte Seite, ihre Konfiguration oder ihren Datumsbereich zu aktualisieren.
+Klicken Sie auf das Symbol **[!UICONTROL Aktualisieren]** ( ![Aktualisierungssymbol](/help/main/assets/icons/Refresh.svg) ), um die Tabellen- und Diagrammansicht eines Berichts zu aktualisieren, ohne die gesamte Seite, ihre Konfiguration oder ihren Datumsbereich zu aktualisieren.
 
 ## Weitere Optionen {#section_AB1B5C695D7045A0A0AC0E2698D2E7DE}
 
-Klicken Sie auf das Symbol **[!UICONTROL Weitere Optionen]** ( ![Symbol Weitere Optionen](/help/main/assets/icons/MoreSmallListVert.svg) ), um auf die [!UICONTROL Als neu speichern] und [!UICONTROL Löschen] zuzugreifen.
+Klicken Sie auf das Symbol **[!UICONTROL Weitere Optionen]** ( ![Symbol für weitere Optionen](/help/main/assets/icons/MoreSmallListVert.svg) ), um auf die Optionen [!UICONTROL Als neu speichern] und [!UICONTROL Löschen] zuzugreifen.
 
 ## Optionen anzeigen
 
 Je nach Aktivitätstyp können Sie den Bericht in verschiedenen Formaten anzeigen. Wählen Sie die gewünschte Option aus.
 
-* **Tabellenansicht** Klicken Sie auf das Symbol **[!UICONTROL Tabellenansicht]** ( ![Tabellenansichtssymbol](/help/main/assets/icons/Table.svg) ), um den Bericht als Tabelle anzuzeigen.
-* **Diagrammansicht**: Klicken Sie auf das Symbol **[!UICONTROL Diagrammansicht]** ( ![Diagrammansichtssymbol](/help/main/assets/icons/GraphTrend.svg) ), um den Bericht als Diagramm anzuzeigen.
-* **Automatisierte Segmente**:(Nur für [!UICONTROL Automated Personalization] (AP)- und [!UICONTROL Automatisches Targeting] (AT)-Aktivitäten verfügbar.) Klicken Sie auf das Symbol **[!UICONTROL Automatisierte Segmente] ( ![Symbol für automatisierte Segmente](/help/main/assets/icons/AutomatedSegment.svg) ), um den Bericht [Automatisierte Segmente“ &#x200B;](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md).
-* **Wichtige Attribute**: (Nur für [!DNL Automated Personalization] (AP)- und [!UICONTROL Automatisches Targeting] (AT)-Aktivitäten verfügbar.) Klicken Sie auf das Symbol **[!UICONTROL Wichtige Attribute]** ( ![Symbol „Wichtige Attribute“](/help/main/assets/icons/ViewList.svg) ), um den Bericht [Wichtige Attribute“ &#x200B;](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md).
+* **Tabellenansicht**: Klicken Sie auf das Symbol **[!UICONTROL Tabellenansicht]** ( ![Tabellenansichtssymbol](/help/main/assets/icons/Table.svg) ), um den Bericht als Tabelle anzuzeigen.
+* **Diagrammansicht**: Klicken Sie auf das Symbol **[!UICONTROL Diagrammansicht]** (![Diagrammansichtssymbol](/help/main/assets/icons/GraphTrend.svg) ), um den Bericht als Diagramm anzuzeigen.
+* **Automatisierte Segmente**:(Nur für [!UICONTROL Aktivitäten des Typs Automated Personalization] (AP) und [!UICONTROL Automatisches Targeting] (AT) verfügbar.) Klicken Sie auf das Symbol **[!UICONTROL Automatisierte Segmente] (![Symbol für automatisierte Segmente](/help/main/assets/icons/AutomatedSegment.svg) ), um den Bericht [Automatisierte Segmente](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) anzuzeigen.
+* **Wichtige Attribute**: (Nur für [!DNL Automated Personalization] (AP)- und [!UICONTROL automatische Targeting] (AT)-Aktivitäten verfügbar.) Klicken Sie auf das Symbol **[!UICONTROL Wichtige Attribute]** ( Symbol ![Wichtige Attribute](/help/main/assets/icons/ViewList.svg) ), um den Bericht [Wichtige Attribute](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md) anzuzeigen.
 
 ## Durchschnittliche Steigerung, Steigerungsgrenzen und Konfidenzintervall {#section_0D87615B1D3344B3858BA494EEBC16FB}
 
@@ -230,33 +230,33 @@ Der Name dieser Dropdown-Liste variiert je nach ausgewählter Ansicht, es handel
 
 Nur verfügbar, wenn der Bericht in der [!UICONTROL Diagrammansicht] angezeigt wird.
 
-Sie können die Zählmethodologie für Diagramme in Berichten wählen. Beachten Sie, dass dies für [!UICONTROL Automated Personalization]-Aktivitäten (AP) nicht unterstützt wird.
+Sie können die Zählmethodologie für Diagramme in Berichten wählen. Beachten Sie, dass dies für [!UICONTROL Automated Personalization] (AP)-Aktivitäten nicht unterstützt wird.
 
-Um auf die Option [!UICONTROL Zählmethodik] zuzugreifen, während Sie einen Bericht im Diagrammmodus anzeigen, klicken Sie auf die **[!UICONTROL Mein Primäres Ziel]** und wählen Sie dann die Zählmethodik aus.
+Um auf die Option [!UICONTROL Zählmethodik] zuzugreifen, während Sie einen Bericht im Diagrammmodus anzeigen, klicken Sie auf die Dropdown-Liste **[!UICONTROL Mein Primäres Ziel]** und wählen Sie dann die Zählmethodik aus.
 
 Die Zählmethodologie ist identisch mit der Auswahl im Dialogfeld [!UICONTROL Einstellungen], wie zuvor beschrieben.
 
 Standardmäßig wird das Diagramm im Modus [!UICONTROL Täglich] gezeichnet.
 
-Sie können den Modus ändern, indem Sie auf [!UICONTROL &#x200B; Dropdown-Liste &#x200B;]Täglich“ klicken und dann eine kumulative Option auswählen.
+Sie können den Modus ändern, indem Sie auf die Dropdown-Liste [!UICONTROL Täglich] klicken und dann eine kumulative Option auswählen.
 
 >[!NOTE]
 >
 >Der Name dieser Dropdown-Liste hängt vom ausgewählten Modus ab.
 
-Es gibt vier Modi für [!UICONTROL automatische Targeting]-Aktivitäten: [!UICONTROL Tägliche Kontrolle], [!UICONTROL Tägliches Targeting], [!UICONTROL Kumulative Kontrolle] und [!UICONTROL Kumulatives Targeting].
+Es gibt vier Modi für [!UICONTROL Aktivitäten mit automatischem Targeting]: [!UICONTROL Tägliche Kontrolle], [!UICONTROL Tägliches Targeting], [!UICONTROL Kumulative Kontrolle] und [!UICONTROL Kumulatives Targeting].
 
 Die Standardreihenfolge, in der das Diagramm gezeichnet wird, lautet wie folgt:
 
-* **[!UICONTROL A/B]Test) (einschließlich [!UICONTROL Automatische Zuordnung] und [!UICONTROL Automated Personalization])**: Reihenfolge der Erlebniserstellung, in absteigender Reihenfolge.
+* **[!UICONTROL A/B-Test] (einschließlich [!UICONTROL Automatische Zuordnung] und [!UICONTROL Automated Personalization])**: Reihenfolge der Erlebniserstellung, in absteigender Reihenfolge.
 * **[!UICONTROL Erlebnis-Targeting] (XT)**: Reihenfolge der Erlebnisse in der Aktivität.
 * **[!UICONTROL Multivarianz-Test] (MVT)**: Alphabetisch nach Erlebnisname.
 * **[!UICONTROL Recommendations]**: Reihenfolge der Erlebniserstellung in absteigender Reihenfolge.
 
-Beachten Sie bei der Arbeit mit den [!UICONTROL Zählmethodik]-Optionen die folgenden Einschränkungen:
+Beachten Sie bei der Arbeit mit der [!UICONTROL Zählmethodik] die folgenden Einschränkungen:
 
-* Bei [[!UICONTROL automatischen Targeting]-Aktivitäten](/help/main/c-activities/auto-target/auto-target-to-optimize.md) gibt es keine Option zur Auswahl von „Besuchern“ als Zählmethodik. [!UICONTROL Automatisches Targeting] ist der einzige Aktivitätstyp, den Sie nicht nach Besuchern grafisch darstellen können.
-* Bei Aktivitäten, die [Analytics als Berichtsquelle (A4T) verwenden](/help/main/c-integrating-target-with-mac/a4t/a4t.md) können Sie Besucher, Besuche oder Impressionen nicht kumulativ darstellen.
+* Für [[!UICONTROL Aktivitäten mit automatischem Targeting]](/help/main/c-activities/auto-target/auto-target-to-optimize.md) gibt es keine Option zur Auswahl von „Besuchern“ als Zählmethodik. Der einzige Aktivitätstyp, den Sie nicht nach Besuchern grafisch darstellen können, ist [!UICONTROL Automatisches Targeting].
+* Für Aktivitäten, die [Analytics als Berichtsquelle (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) verwenden, können Besucher, Besuche oder Impressionen nicht kumulativ dargestellt werden.
 
 ## Arbeiten mit Diagrammen, die mehr als 16 Erlebnisse in der Aktivität haben
 
@@ -273,3 +273,5 @@ Wenn Sie im Bereich Erlebnisse nach unten scrollen, werden Sie feststellen, dass
 Wenn Sie die Maus über eines der ausgegrauten Erlebnisse bewegen, wird im Diagramm vorübergehend eine neue graue Darstellungslinie angezeigt, die dem jeweiligen Erlebnis entspricht.
 
 Angenommen, Sie möchten die Zeichnungslinie für Erlebnis R anzeigen und möchten die Linie für Erlebnis P nicht sehen. Sie können auf den Namen von Experience P klicken, um die Auswahl aufzuheben, und dann auf den Namen von Experience P klicken, um sie auszuwählen, wie unten dargestellt:
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-report-settings.md}}

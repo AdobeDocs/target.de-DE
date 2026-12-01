@@ -1,6 +1,6 @@
 ---
 keywords: Targeting;EEC;Visual Experience Composer;Fehlerbehebung für Enhanced Experience Composer;Fehlerbehebung
-description: Erfahren Sie, wie Sie Probleme beheben können, die unter bestimmten Bedingungen manchmal in [!DNL Adobe Target] [!UICONTROL Enhanced Experience Composer] (EEC) auftreten.
+description: Erfahren Sie, wie Sie Probleme beheben können, die unter bestimmten Bedingungen manchmal im [!DNL Adobe Target] [!UICONTROL Enhanced Experience Composer] (EEC) auftreten.
 title: Wie behebe ich Probleme mit dem [!UICONTROL Enhanced Experience Composer]?
 feature: Visual Experience Composer (VEC)
 role: Admin
@@ -24,24 +24,24 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 5%
 ---
-# Beheben von Problemen mit dem [!UICONTROL Enhanced Experience Composer] {#eec-issues}
+# Fehlerbehebung bei Problemen mit [!UICONTROL Enhanced Experience Composer] {#eec-issues}
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, wie Sie die Probleme beheben, die nur den **[!UICONTROL Enhanced Experience Composer]** (EEC) betreffen, z. B. Seiten, die nicht geladen werden, weil die IP-Adressen des EEC-Proxys blockiert sind.
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Probleme beheben können, die nur den **[!UICONTROL Enhanced Experience Composer]** (EEC) betreffen, z. B. Seiten, die nicht geladen werden, weil die IP-Adressen des EEC-Proxys blockiert sind.
 
 >[!ENDSHADEBOX]
 
-Anzeigeprobleme treten unter bestimmten Bedingungen manchmal im [!DNL Adobe Target] **[!UICONTROL Enhanced Experience Composer]** (EEC) auf. Die folgenden Punkte beschreiben die Probleme, die nur den EEC betreffen und wie sie gelöst werden können.
+In [!DNL Adobe Target] **[!UICONTROL Enhanced Experience Composer]** (EEC) treten unter bestimmten Bedingungen manchmal Anzeigeprobleme auf. Die folgenden Punkte beschreiben die Probleme, die nur den EEC betreffen und wie sie gelöst werden können.
 
 ## Zulassungsliste der IP-Adressen des EEC-Proxys {#eec-ip-addresses}
 
-Der EEC lädt keine interne QA-URL, die nicht über eine öffentliche IP-Adresse zugänglich ist. Durch die Zulassungsauflistung der IP-Adressen des für den EEC-Proxy verwendeten [!DNL Adobe]-Servers wird dieses Problem behoben. Diese IP-Adressen sind nur für die Bearbeitung von Aktivitäten erforderlich, und die Besucher der Website benötigen sie nicht. Bitten Sie das IT-Team, die folgenden IP-Adressen auf die Zulassungsliste setzen.
+Der EEC lädt keine interne QA-URL, die nicht über eine öffentliche IP-Adresse zugänglich ist. Durch die Zulassungsauflistung der IP-Adressen des [!DNL Adobe]-Servers, der für den EEC-Proxy verwendet wird, wird dieses Problem behoben. Diese IP-Adressen sind nur für die Bearbeitung von Aktivitäten erforderlich, und die Besucher der Website benötigen sie nicht. Bitten Sie das IT-Team, die folgenden IP-Adressen auf die Zulassungsliste setzen.
 
 ### USA (va7)
 
@@ -159,35 +159,35 @@ Die folgende Fehlermeldung kann in [!DNL Target] angezeigt werden:
 
 `Error: Your website domain (ISP) is blocking the Enhanced Experience Composer. You can allowlist the Enhanced Experience Composer's IP addresses or turn off Enhanced Experience Composer in Configure > Page Delivery menu.`
 
-![Experience Composer mit der Fehlermeldung, dass die Website-Domain (ISP) den Enhanced Experience Composer blockiert, mit dem Vorschlag, die IP-Adressen zu ändern oder den Composer im Menü „Seitenbereitstellung konfigurieren“ zu deaktivieren](assets/EEC_error.png)
+![Experience Composer enthält die Fehlermeldung, dass der Enhanced Experience Composer von der Website-Domain (ISP) blockiert wird, mit dem Vorschlag, die IP-Adressen zu ändern oder den Composer im Menü „Seitenbereitstellung konfigurieren“ zu deaktivieren](assets/EEC_error.png)
 
 Diese Fehlermeldung hat zwei mögliche Ursachen:
 
-* Die Website Domain (ISP) blockiert den EEC. Um dieses Problem zu beheben, ändern Sie die IP-Adressen, die unter [&#x200B; aufgeführt sind, und wählen Sie die Zulassungsliste der IP-Adressen des EEC-Proxys aus](#eec-ip-addresses).
+* Die Website Domain (ISP) blockiert den EEC. Um dieses Problem zu beheben, ändern Sie die IP-Adressen, die unter [aufgeführt sind, und führen Sie eine Zulassungsliste der IP-Adressen des EEC-Proxys](#eec-ip-addresses) durch.
 * Die IP-Adressen werden auf die Zulassungsliste gesetzt, aber die Website unterstützt TLS 1.2 nicht. Informationen zum Beheben des Problems finden Sie unter dem folgenden Punkt.
 
 +++
 
 +++ EEC wird nicht auf sicheren Seiten einer Site geladen, die TLS 1.0 verwendet
 
-Die im vorherigen Element beschriebene Fehlermeldung kann angezeigt werden, wenn die IP-Adressen auf die Zulassungsliste gesetzt werden, die Website TLS 1.2 jedoch nicht unterstützt. [!DNL Target] verwendet derzeit Version 1.2 als Standardkonfiguration. Vor [!DNL Target] 18.4.1 (25. April 2018) unterstützte die Standardkonfiguration TLS 1.0. Weitere Informationen finden Sie unter [TLS-(Transport Layer Security)-Verschlüsselungsänderungen](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html?lang=de){target=_blank}.
+Die im vorherigen Element beschriebene Fehlermeldung kann angezeigt werden, wenn die IP-Adressen auf die Zulassungsliste gesetzt werden, die Website TLS 1.2 jedoch nicht unterstützt. [!DNL Target] verwendet derzeit Version 1.2 als Standardkonfiguration. Vor [!DNL Target] 18.4.1 (25. April 2018) unterstützte die Standardkonfiguration TLS 1.0. Weitere Informationen finden Sie unter [TLS-(Transport Layer Security)-Verschlüsselungsänderungen](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html){target=_blank}.
 
 So überprüfen Sie die TLS-Version einer Website in Firefox (andere Browser führen ähnliche Schritte aus):
 
 1. Öffnen Sie die betroffene Website in Firefox.
-1. Klicken Sie in **[!UICONTROL Adressleiste des Browsers auf]** Symbol „Site-Informationen anzeigen“.
+1. Klicken Sie auf **[!UICONTROL Website-Informationen anzeigen]** in der Adressleiste des Browsers.
 
    ![Firefox-Adressleiste mit hervorgehobenem Symbol „Site-Informationen anzeigen“ links neben der URL](assets/firefox_more_info.png)
 
 1. Klicken Sie auf **[!UICONTROL Verbindungsdetails anzeigen]** > **[!UICONTROL Weitere Informationen]**.
 
-   ![Firefox-Site-Informationsfenster mit hervorgehobenem Pfeil „Verbindungsdetails anzeigen“ neben „Sichere Verbindung“](assets/firefox_more_info_2.png)
+   ![Bedienfeld mit Informationen zur Firefox-Website mit hervorgehobenem Pfeil „Verbindungsdetails anzeigen“ neben „Sichere Verbindung“](assets/firefox_more_info_2.png)
 
 1. Überprüfen Sie die TLS-Versionsinformationen unter **[!UICONTROL Technische Details]**.
 
-   ![Fenster mit den Firefox-Seiteninformationen, Registerkarte „Sicherheit“, wobei die TLS-Version unter „Technische Details“ hervorgehoben ist](assets/firefox_more_info_3.png)
+   ![Fenster mit den Firefox-Seiteninformationen, Registerkarte „Sicherheit“, mit hervorgehobener TLS-Version unter „Technische Details“](assets/firefox_more_info_3.png)
 
-1. Wenn auf der Website TLS 1.0 angezeigt wird, finden Sie [TLS (Transport Layer Security)-Verschlüsselungsänderungen](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html?lang=de){target=_blank} Informationen zur TLS-Unterstützungsrichtlinie von [!DNL Target]. Um vorläufig Abhilfe zu schaffen (gültig bis 12. September 2018), wenden Sie sich zur Konfiguration mit der TLS[Version und der Domain an die &#x200B;](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)Kundenunterstützung“.
+1. Wenn auf der Website TLS 1.0 angezeigt wird, finden Sie unter [TLS (Transport Layer Security)-Verschlüsselungsänderungen](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html){target=_blank} Informationen zur TLS-Unterstützungsrichtlinie von [!DNL Target]. Um vorläufig Abhilfe zu schaffen (gültig bis 12. September 2018), wenden Sie sich zur Konfiguration mit der TLS-Version und der Domain an die [Kundenunterstützung](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
 
 +++
 
@@ -196,3 +196,5 @@ So überprüfen Sie die TLS-Version einer Website in Firefox (andere Browser fü
 Stellen Sie sicher, dass die Proxy-IP-Adressen in der Umgebung nicht blockiert werden. Die Adressen sind in [Zulassungsliste der IP-Adressen des EEC-Proxys](#eec-ip-addresses) aufgeführt.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md}}
