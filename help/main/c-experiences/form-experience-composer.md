@@ -151,4 +151,4 @@ In diesem Video werden die folgenden Themen gezeigt:
 * Erfahren Sie, wann der **[!UICONTROL formularbasierte Experience Composer]** anstelle des **[!UICONTROL Visual Experience Composer]** verwendet wird.
 * Verwenden Sie Verfeinerungen, um einen Standort auszuwählen.
 
->[!VIDEO](https://video.tv.adobe.com/v/17390)
+>[!VIDEO](https://video.tv.adobe.com/v/3507887?captions=ger)
