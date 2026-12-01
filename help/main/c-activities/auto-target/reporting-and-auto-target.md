@@ -2,7 +2,7 @@
 keywords: Automatisches Targeting;Targeting;Traffic-Zuordnung;häufig gestellte Fragen;FAQ;Fehlerbehebung;Fehlerbehebung;Reporting;Berichte;Zusammenfassungsbericht für automatisches Targeting;Zusammenfassungsbericht;automatisierte Segmente;wichtige Attribute
 description: Erfahren Sie, wie [!UICONTROL automatische Targeting]-Aktivitätsberichte in [!DNL Target] interpretiert werden.
 title: Wie interpretiere ich einen [!UICONTROL Bericht für automatisches Targeting]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Auto-Target
 role: User
 level: Intermediate

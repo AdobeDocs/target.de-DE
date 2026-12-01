@@ -2,7 +2,7 @@
 keywords: Automated Personalization;App;Vorschau;Erlebnis ausschließen
 description: Erfahren Sie, wie Sie mit dem [!UICONTROL Visual Experience Composer] (VEC) jedes Erlebnis in einer [!UICONTROL Automated Personalization] (AP)-Aktivität in der Vorschau anzeigen können.
 title: Wie kann ich eine Vorschau von [!UICONTROL Automated Personalization]-Erlebnissen in VEC anzeigen?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate

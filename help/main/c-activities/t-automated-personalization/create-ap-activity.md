@@ -2,7 +2,7 @@
 keywords: Automated Personalization;App
 description: Erfahren Sie, wie Sie mit dem [!UICONTROL Visual Experience Composer] eine [!UICONTROL Automated Personalization] (AP)-Aktivität erstellen.
 title: Wie erstelle ich eine [!UICONTROL Automated Personalization]-Aktivität?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate
@@ -88,7 +88,7 @@ Starten Sie die Aktivität und öffnen Sie die Seite, die Sie im **[!UICONTROL V
 
 1. Geben Sie im Feld **[!UICONTROL Aktivitäts-URL eingeben]** Ihre [Aktivitäts-URL](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-activity-url.md) an. Wenn Ihr Konto [mit einer Standard-URL konfiguriert wurde](/help/main/administrating-target/visual-experience-composer-set-up.md), dann wird diese URL standardmäßig angezeigt. Sie können bei Bedarf von der Standardeinstellung zu einer anderen URL wechseln.
 
-   [!DNL Target] unterscheidet nicht zwischen URL-Protokollen ([!DNL https] und [!DNL http]). Daher stimmen [!DNL `http://www.adobe.com`] und [!DNL `https://www.adobe.com`] überein.
+   [!DNL Target] unterscheidet nicht zwischen URL-Protokollen ([!DNL https] und [!DNL http]). Daher stimmen [!DNL `http://www.adobe.com/de`] und [!DNL `https://www.adobe.com/de`] überein.
 
 1. Klicken Sie dann auf **[!UICONTROL Erstellen]**. Die Seite mit der angegebenen URL wird in VEC geöffnet.
 

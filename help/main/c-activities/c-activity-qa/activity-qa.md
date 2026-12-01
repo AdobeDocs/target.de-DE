@@ -156,7 +156,7 @@ Wenn Sie beim Erstellen der Aktivität in den [Verbesserungen im formularbasiert
 
 +++ Browser, die Drittanbieter-Cookies blockieren (at.js 1.*x*)
 
-Wenn Sie den at.js-Modus 1.*x*, **[!UICONTROL Aktivitäts-QA]** verwenden, bleibt dieser nicht seitenübergreifend bestehen, wenn Sie Safari oder einen anderen Browser verwenden, der Drittanbieter-Cookies blockiert. In diesen Fällen müssen Sie die Vorschauparameter zu jeder URL hinzufügen, zu der Sie navigieren. Dasselbe gilt, wenn Sie [CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html){target=_blank} implementiert haben.
+Wenn Sie den at.js-Modus 1.*x*, **[!UICONTROL Aktivitäts-QA]** verwenden, bleibt dieser nicht seitenübergreifend bestehen, wenn Sie Safari oder einen anderen Browser verwenden, der Drittanbieter-Cookies blockiert. In diesen Fällen müssen Sie die Vorschauparameter zu jeder URL hinzufügen, zu der Sie navigieren. Dasselbe gilt, wenn Sie [CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html?lang=de){target=_blank} implementiert haben.
 
 +++
 
@@ -206,8 +206,8 @@ In der folgenden Tabelle sind die Parameter aufgeführt, die in Ihrer Domain auf
 
 [!DNL Target] unterstützt die folgenden JavaScript-Bibliotheken:
 
-* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
-* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=de)
+* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=de)
 * [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=de)
 
 In der folgenden Tabelle sind die verschiedenen Aktivitätstypen aufgeführt und angegeben, ob der Modus **[!UICONTROL Aktivitäts-QA]** für jede Bibliothek unterstützt wird:

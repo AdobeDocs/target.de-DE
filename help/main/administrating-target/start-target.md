@@ -43,7 +43,7 @@ Führen Sie diese Schritte aus, nachdem Sie über die [!DNL Adobe Experience Clo
 
 Ein Systemadministrator in [!DNL Adobe Admin Console] muss Sie als Benutzer in [!DNL Target] hinzufügen, indem er Sie einlädt, der Seite beizutreten. Der Administrator sollte Sie auch einem oder mehreren rollenspezifischen Produktprofilen (Benutzergruppen) hinzufügen. Beide Aufgaben werden in der [Adobe Admin Console](https://adminconsole.adobe.com) ausgeführt.
 
-Eine schrittweise Anleitung finden Sie unter [Verwalten von Benutzern und Produktprofilen](https://helpx.adobe.com/enterprise/using/users.html) in der Dokumentation zu Adobe Enterprise.
+Eine schrittweise Anleitung finden Sie unter [Verwalten von Benutzern und Produktprofilen](https://helpx.adobe.com/de/enterprise/using/users.html) in der Dokumentation zu Adobe Enterprise.
 
 Nachdem der Administrator diese Schritte ausgeführt hat, erhalten Sie eine Einladungs-E-Mail.
 

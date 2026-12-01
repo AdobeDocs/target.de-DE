@@ -32,7 +32,7 @@ Dieses Thema enthält Antworten auf Fragen, die häufig zu Klassifizierungen und
 ## Nachdem ich den [!UICONTROL Classifications-Importer] zum Herunterladen von Classifications verwendet habe, wie kann ich den Post-tnt-action-Wert mit einem Aktivitätsnamen abgleichen? {#section_6045DAC488B248418F430E663C38D001}
 
 +++Antwort
-Die Classifications für die A4T/TNT-Zeichenfolge können mithilfe des [Classification Importer](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html) der Admin Tools heruntergeladen werden. Die Variable wird in der Exportliste als „TNT“ bezeichnet. In den heruntergeladenen Daten sind die Anzeigenamen der Aktivitäten, Erlebnisse usw. enthalten.
+Die Classifications für die A4T/TNT-Zeichenfolge können mithilfe des [Classification Importer](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=de) der Admin Tools heruntergeladen werden. Die Variable wird in der Exportliste als „TNT“ bezeichnet. In den heruntergeladenen Daten sind die Anzeigenamen der Aktivitäten, Erlebnisse usw. enthalten.
 
 Diese Lookup-Datei ist für Kunden nützlich, die den Clickstream-Daten-Feed von [!DNL Adobe] erhalten. In der Tabelle sind die Anzeigenamen für die Spalten `post_tnt` und `post_tnt_action` angegeben.
 
@@ -56,7 +56,7 @@ activityId:experienceId:targettype:algorithmId|event
 * Erlebnis = 32767 steht für eine Aktivitätskonversion.
 * Ereignis -1 oder 65535 bedeutet, dass der/die Benutzende aus der Aktivität oder dem Erlebnis entfernt wird. Diese Situation tritt häufig auf, wenn der Besucher konvertiert. Der Besucher wird aus dem Erlebnis entlassen und kann sich jetzt für jedes andere Erlebnis qualifizieren.
 
-Sie können die Klassifizierungsdatei häufig über die Benutzeroberfläche importieren. Verwenden Sie dazu einen [Browser-Import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en) oder einen [FTP-Import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en). Außerdem können Sie sich an den technischen Support werden, um die Datei als Nachschlagetabelle gemeinsam mit Clickstream-Daten-Feed zu beziehen.
+Sie können die Klassifizierungsdatei häufig über die Benutzeroberfläche importieren. Verwenden Sie dazu einen [Browser-Import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=de) oder einen [FTP-Import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=de). Außerdem können Sie sich an den technischen Support werden, um die Datei als Nachschlagetabelle gemeinsam mit Clickstream-Daten-Feed zu beziehen.
 
 +++
 

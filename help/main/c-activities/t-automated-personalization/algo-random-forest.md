@@ -2,7 +2,7 @@
 keywords: Zufällige Gesamtstruktur;Entscheidungsbaum;AP;Automated Personalization
 description: Erfahren Sie, wie [!DNL Adobe Target] den Algorithmus der zufälligen Gesamtstruktur sowohl in [!UICONTROL Automated Personalization] (AP)- als auch in [!UICONTROL automatischen Targeting]-Aktivitäten verwendet.
 title: Wie verwendet [!DNL Target] den Algorithmus der zufälligen Gesamtstruktur?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization
 role: User
 level: Experienced

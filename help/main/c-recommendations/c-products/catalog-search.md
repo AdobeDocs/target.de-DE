@@ -2,7 +2,7 @@
 keywords: Katalogsuche;Katalog;Suche;Ausschluss;Sammlung;Filter;Recommendations
 description: Erfahren Sie, wie Sie mit der [!DNL Recommendations] [!UICONTROL Katalogsuche] Produkte oder Inhalte suchen, Elemente aus Ihrem Katalog entfernen und vieles mehr.
 title: Wie verwende ich die [!DNL Recommendations] [!UICONTROL Katalogsuche]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate

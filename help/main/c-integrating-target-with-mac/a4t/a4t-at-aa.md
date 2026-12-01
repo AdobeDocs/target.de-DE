@@ -51,7 +51,7 @@ Die A4T-Integration bietet folgende Möglichkeiten:
 * Verwenden Sie die Multi-Armed-Bandit-Funktion [Automatische Zuordnung](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md), um Traffic zu den erfolgreichsten Erlebnissen zu leiten.
 * Verwenden Sie den Machine-Learning-Algorithmus der [Automatisches Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md)-Ensemble-Funktionalität, um das beste Erlebnis für jeden Besucher auszuwählen. [!UICONTROL Automatisches Targeting] wählt das beste Erlebnis basierend auf dem Profil, dem Verhalten und dem Kontext jedes Benutzers aus und verwendet dabei eine [!DNL Adobe Analytics]-Zielmetrik und die umfangreichen Reporting- und Analysefunktionen von [!DNL Adobe Analytics].
 
-Stellen Sie sicher, dass Sie [&#x200B; A4T für die Verwendung mit A/B-Test- und Erlebnis-Targeting-Aktivitäten implementiert haben](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Wenn Sie `analyticsLogging = client_side` verwenden, müssen Sie auch den Wert `sessionId` an [!DNL Analytics] übergeben. Weitere Informationen finden Sie unter [Berichterstellung von Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank} im *Adobe Target-Entwicklerhandbuch*.
+Stellen Sie sicher, dass Sie [&#x200B; A4T für die Verwendung mit A/B-Test- und Erlebnis-Targeting-Aktivitäten implementiert haben](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Wenn Sie `analyticsLogging = client_side` verwenden, müssen Sie auch den Wert `sessionId` an [!DNL Analytics] übergeben. Weitere Informationen finden Sie unter [Berichterstellung von Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=de){target=_blank} im *Adobe Target-Entwicklerhandbuch*.
 
 Erster Schritt:
 
@@ -163,7 +163,7 @@ Für die [!UICONTROL Aktivitäten mit automatisierter Zuordnung] und [!UICONTROL
 
 * Bei Verwendung von [!DNL Analytics] als Datenquelle für eine [!UICONTROL Aktivität vom Typ Automatisches Targeting] enden Sitzungen nach Ablauf von sechs Stunden. Konversionen, die nach sechs Stunden auftreten, werden nicht gezählt.
 
-Weitere Informationen finden Sie unter [Attributionsmodelle und Lookback-Fenster](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html) im *Handbuch der Analytics-Tools*.
+Weitere Informationen finden Sie unter [Attributionsmodelle und Lookback-Fenster](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=de) im *Handbuch der Analytics-Tools*.
 
 ## Tutorials
 

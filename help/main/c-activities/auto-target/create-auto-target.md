@@ -2,7 +2,7 @@
 keywords: Automatisches Targeting erstellen;A/B-Test;automatische Targeting-Aktivität;neue A/B-Aktivität;automatisches Targeting;automatisches Targeting für personalisierte Erlebnisse;personalisierte Optimierung
 description: Erfahren Sie, wie Sie mit dem [!UICONTROL Visual Experience Composer] (VEC) eine [!UICONTROL automatische Targeting]-A/B-Test -Aktivität erstellen.
 title: Wie erstelle ich eine [!UICONTROL automatische Targeting]-Aktivität?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Auto-Target
 role: User
 level: Intermediate
