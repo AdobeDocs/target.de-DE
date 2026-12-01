@@ -65,7 +65,7 @@ at.js 2.x kann auch über Tags in [Adobe Experience Platform](https://experience
 
 ## TriggerView() für jede Ansicht aufrufen {#trigger-view}
 
-Nachdem die Ansichten der SPA, die einen A/B- oder XT-Test ausführen, definiert wurden, rufen Sie für jede Ansicht die Funktion [triggerView()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-triggerview-atjs-2.html){target=_blank} von at.js 2.x auf, wobei der Name der Ansicht als Parameter übergeben wird. Dieser Aufruf ermöglicht es Marketing-Experten, Tests für diese Ansichten in Visual Experience Composer zu entwerfen und durchzuführen.
+Nachdem die Ansichten der SPA, die einen A/B- oder XT-Test ausführen, definiert wurden, rufen Sie für jede Ansicht die Funktion [triggerView()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-triggerview-atjs-2.html?lang=de){target=_blank} von at.js 2.x auf, wobei der Name der Ansicht als Parameter übergeben wird. Dieser Aufruf ermöglicht es Marketing-Experten, Tests für diese Ansichten in Visual Experience Composer zu entwerfen und durchzuführen.
 
 Wenn `triggerView()` nicht für eine Ansicht aufgerufen wird, erkennt der VEC diese Ansicht nicht, sodass Marketing-Experten sie nicht in einem A/B- oder XT-Test verwenden können.
 

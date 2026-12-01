@@ -131,7 +131,7 @@ Die Einstellungen für den **[!UICONTROL Seitenversand]** konfigurieren die Rege
 
 ![Dialogfeld „Seitenbereitstellung“](/help/main/c-experiences/assets/page-delivery.png)
 
-Mit den oben gezeigten Einstellungen für den **[!UICONTROL Seitenversand]** ist eine [!DNL Target]-Aktivität qualifiziert und wird ausgeführt, wenn ein Besucher direkt auf `https://www.adobe.com` *oder* auf einer URL landet, die `https://www.adobe.com/products` enthält. Diese Konfiguration funktioniert für jedes mehrseitige Programm, bei dem jede Interaktion mit der Seite ein erneutes Laden der Seite aufruft, da at.js dann die Aktivitäten abruft, die für die URL qualifiziert sind, zu der der Benutzer navigiert.
+Mit den oben gezeigten Einstellungen für den **[!UICONTROL Seitenversand]** ist eine [!DNL Target]-Aktivität qualifiziert und wird ausgeführt, wenn ein Besucher direkt auf `https://www.adobe.com/de` *oder* auf einer URL landet, die `https://www.adobe.com/de/products` enthält. Diese Konfiguration funktioniert für jedes mehrseitige Programm, bei dem jede Interaktion mit der Seite ein erneutes Laden der Seite aufruft, da at.js dann die Aktivitäten abruft, die für die URL qualifiziert sind, zu der der Benutzer navigiert.
 
 SPAs funktionieren anders, daher müssen die Einstellungen für die **[!UICONTROL Seitenbereitstellung]** so konfiguriert sein, dass alle Aktionen auf die in der SPA VEC-Aktivität definierten Ansichten angewendet werden können.
 

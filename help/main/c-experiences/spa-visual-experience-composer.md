@@ -134,7 +134,7 @@ Der SPA VEC unterstützt kein automatisches Targeting, aber automatische Targeti
 | --- | --- |
 | [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) | Ja |
 | [Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md) | Ja |
-| [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank} | Ja |
+| [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=de){target=_blank} | Ja |
 | [AEM-Experience Fragments](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) | Ja |
 
 ## Unterstützte Funktionen {#supported-features}
