@@ -57,7 +57,7 @@ Die [!DNL Adobe Target]-zu-[!DNL Adobe Analytics]-Integration, bekannt als [Anal
 
 ## Bevor Sie beginnen {#before-you-begin}
 
-A4T muss für die Verwendung mit A/B-Test- und Erlebnis-Targeting-Aktivitäten [ implementiert sein.](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md) Wenn `analyticsLogging = client_side` verwendet wird, muss der Wert `sessionId` auch an [!DNL Analytics] übergeben werden. Weitere Informationen finden Sie unter [Berichterstellung von Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank} im *Adobe Target-Entwicklerhandbuch*.
+A4T muss für die Verwendung mit A/B-Test- und Erlebnis-Targeting-Aktivitäten [&#x200B; implementiert sein.](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md) Wenn `analyticsLogging = client_side` verwendet wird, muss der Wert `sessionId` auch an [!DNL Analytics] übergeben werden. Weitere Informationen finden Sie unter [Berichterstellung von Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank} im *Adobe Target-Entwicklerhandbuch*.
 
 ## Einrichten der Aktivität {#set-up-activity}
 
@@ -195,7 +195,7 @@ Weitere Informationen finden Sie unter [Attributionsmodelle und Lookback-Fenster
 
 ## Tutorials {#tutorials}
 
-[!DNL Adobe Analytics] [!UICONTROL Analysis Workspace] bietet umfangreiche Analysefunktionen. Es sind jedoch einige Änderungen am standardmäßigen Bedienfeld von [!UICONTROL Analytics for Target] erforderlich, um die [!UICONTROL Aktivitäten der automatischen Zuordnung] und des automatischen Targetings[!UICONTROL  korrekt zu interpretieren. ]Die Änderungen sind aufgrund der Unterschiede zwischen Experimentieraktivitäten (manuelle A/B- und [!UICONTROL automatische Zuordnungs]) und Personalisierungsaktivitäten ([!UICONTROL automatisches Targeting]) erforderlich. Jedes der folgenden Tutorials führt Sie durch die empfohlenen Änderungen zur Analyse der Aktivitäten in [!DNL Analysis Workspace].
+[!DNL Adobe Analytics] [!UICONTROL Analysis Workspace] bietet umfangreiche Analysefunktionen. Es sind jedoch einige Änderungen am standardmäßigen Bedienfeld von [!UICONTROL Analytics for Target] erforderlich, um die [!UICONTROL Aktivitäten der automatischen Zuordnung] und des automatischen Targetings[!UICONTROL &#x200B; korrekt zu interpretieren. &#x200B;]Die Änderungen sind aufgrund der Unterschiede zwischen Experimentieraktivitäten (manuelle A/B- und [!UICONTROL automatische Zuordnungs]) und Personalisierungsaktivitäten ([!UICONTROL automatisches Targeting]) erforderlich. Jedes der folgenden Tutorials führt Sie durch die empfohlenen Änderungen zur Analyse der Aktivitäten in [!DNL Analysis Workspace].
 
 | Aktivitätstyp | Tutorial |
 |---|---|

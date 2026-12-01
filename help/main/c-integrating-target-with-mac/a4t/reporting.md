@@ -98,7 +98,7 @@ Die Konfidenz- und Konfidenzintervalle für A4T können offline mit der Excel-Da
 
 ### Wie die Konfidenz berechnet wird {#offline-concept}
 
-Für A4T wird eine t-test](https://en.wikipedia.org/wiki/Welch%27s_t-test){target=_blank}-Berechnung von [Welch für kontinuierliche Variablen (anstelle binärer Metriken) verwendet. In [!DNL Analytics] wird ein Besucher immer verfolgt, und jede ausgeführte Aktion wird gezählt. Wenn ein Besucher also mehrmals kauft oder eine Erfolgsmetrik mehrmals erreicht, werden die zusätzlichen Treffer gezählt. Daher ist die Metrik eine kontinuierliche Variable.
+Für A4T wird eine t-test[&#128279;](https://en.wikipedia.org/wiki/Welch%27s_t-test){target=_blank}-Berechnung von Welch für kontinuierliche Variablen (anstelle binärer Metriken) verwendet. In [!DNL Analytics] wird ein Besucher immer verfolgt, und jede ausgeführte Aktion wird gezählt. Wenn ein Besucher also mehrmals kauft oder eine Erfolgsmetrik mehrmals erreicht, werden die zusätzlichen Treffer gezählt. Daher ist die Metrik eine kontinuierliche Variable.
 
 Zur Berechnung des t-Tests von Welch wird die „Summe der Quadrate“ benötigt, um die Varianz zu berechnen, die im Nenner der t-Statistik verwendet wird. [Statistische Berechnungen in A/Bn-Tests](/help/main/c-reports/statistical-methodology/statistical-calculations.md) erläutern die Details der verwendeten mathematischen Formeln. Die Summe der Quadrate kann von [!DNL Analytics] abgerufen werden. Um die Summe der Quadratdaten abzurufen, ist für die Metrik, die optimiert wird, ein Export auf Besucherebene für einen Beispielzeitraum erforderlich.
 

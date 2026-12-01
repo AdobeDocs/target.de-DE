@@ -125,7 +125,7 @@ Um genaue **[!UICONTROL Aktivitätsimpressionen]** und **[!UICONTROL Aktivitäts
 
 +++ Verschiedene Unique Visitors -Zahlen in Analytics und A4T
 
-Wenn ein A/B-Test ausgeführt wird, bei dem mithilfe des t-Tests](https://en.wikipedia.org/wiki/Welch%27s_t-test){target=_blank} von [Welch (die Konfidenzmetrik) ein Gewinner des Tests ausgewählt wird, wird davon ausgegangen, dass es einen festen Zeitrahmen gibt. Der Test ist nur dann statistisch gültig, wenn dieser feste Stichprobenumfang beobachtet wird.
+Wenn ein A/B-Test ausgeführt wird, bei dem mithilfe des t-Tests[&#128279;](https://en.wikipedia.org/wiki/Welch%27s_t-test){target=_blank} von Welch (die Konfidenzmetrik) ein Gewinner des Tests ausgewählt wird, wird davon ausgegangen, dass es einen festen Zeitrahmen gibt. Der Test ist nur dann statistisch gültig, wenn dieser feste Stichprobenumfang beobachtet wird.
 
 Die Metrik **[!UICONTROL Unique Visitors]** unterscheidet sich in [!DNL Analytics] und [!DNL Target] nur dann, wenn ein Zeitraum angezeigt wird, der kürzer ist als der tatsächliche Test. Wenn die Stichprobengröße nicht erreicht wurde, ist der Test nicht so zuverlässig. Weitere Informationen finden Sie unter [Wie führe ich keinen A/B-Test durch](https://www.evanmiller.org/how-not-to-run-an-ab-test.html) auf der [Website von Evan Miller](https://www.evanmiller.org/index.html).
 
