@@ -72,7 +72,7 @@ Die Erweiterung löst diese Probleme beim Laden der Site, für die Kundinnen und
 
 Durch das Installieren der Erweiterung in [!DNL Chrome] können Websites zuverlässig im VEC geladen werden, einschließlich Websites, die iFrames blockieren oder auf denen at.js noch nicht implementiert ist.
 
-1. Navigieren Sie zur Browser-Erweiterung [[!DNL Adobe Experience Cloud] **[!UICONTROL Visual Editing Helper ]**im Chrome Web Store](https://chrome.google.com/webstore/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca){target=_blank}.
+1. Navigieren Sie zur Browser-Erweiterung [[!DNL Adobe Experience Cloud] **[!UICONTROL Visual Editing Helper &#x200B;]**&#x200B;im Chrome Web Store](https://chrome.google.com/webstore/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca){target=_blank}.
 1. Klicken Sie auf **[!UICONTROL Zu Chrome hinzufügen]** > **[!UICONTROL Erweiterung hinzufügen]**.
 1. Öffnen Sie den VEC in [!DNL Target].
 1. Klicken Sie im VEC- oder QA-Modus auf das Symbol der Browser-Erweiterung **[!UICONTROL Visual Editing Helper]** (![Visual Editing Helper-Symbol](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/visual-editing-helper.png) ) in der Symbolleiste von [!DNL Chrome].

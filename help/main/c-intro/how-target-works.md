@@ -83,7 +83,7 @@ Verweisen Sie auf jeder Seite Ihrer Site auf die [!UICONTROL Experience Platform
 Die folgenden Ressourcen enthalten detaillierte Informationen zur Implementierung von [!DNL Experience Platform Web SDK] oder „at.js“:
 
 * [[!DNL Adobe Experience Platform Web SDK]-Erweiterung](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=de){target=_blank}
-* [ [!DNL Target] implementieren mit [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch){target=_blank}
+* [&#x200B; [!DNL Target] implementieren mit [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch){target=_blank}
 
 Jedes Mal, wenn ein Besucher eine für [!DNL Target] optimierte Seite anfordert, wird eine Echtzeit-Anfrage an das Targeting-System gesendet, um den bereitzustellenden Inhalt zu bestimmen. Diese Anfrage wird jedes Mal beim Laden einer Seite gestellt und erfüllt. Sie wird durch Aktivitäten und Erlebnisse gesteuert, die vom Marketing-Experten gesteuert werden. Inhalte sind auf individuelle Besucher der Website ausgerichtet, wodurch die Antwort- und Akquiseraten sowie der Umsatz maximiert werden. Personalisierte Inhalte helfen sicherzustellen, dass Besucher reagieren, interagieren oder Käufe tätigen.
 
@@ -112,7 +112,7 @@ Weitere Informationen finden Sie unter [[!UICONTROL Automatische Zuordnung]](/he
 
 ### [!UICONTROL Automatisches Targeting] (AT)
 
-[!UICONTROL Automatisches Targeting] nutzt fortschrittliche Machine Learning-Algorithmen zur Auswahl eines maßgeschneiderten Erlebnisses aus mehreren leistungsstarken, von Marketingexperten definierten Erlebnissen. Das automatische Targeting von [!UICONTROL 1} liefert jedem Besucher das passendste Erlebnis, basierend auf den individuellen Kundenprofilen und dem Verhalten früherer Besucher mit ähnlichen Profilen. ]Verwenden Sie [!UICONTROL Automatisches Targeting], um Inhalte zu personalisieren und Konversionen zu fördern.
+[!UICONTROL Automatisches Targeting] nutzt fortschrittliche Machine Learning-Algorithmen zur Auswahl eines maßgeschneiderten Erlebnisses aus mehreren leistungsstarken, von Marketingexperten definierten Erlebnissen. Das automatische Targeting von [!UICONTROL 1&rbrace; liefert jedem Besucher das passendste Erlebnis, basierend auf den individuellen Kundenprofilen und dem Verhalten früherer Besucher mit ähnlichen Profilen. &#x200B;]Verwenden Sie [!UICONTROL Automatisches Targeting], um Inhalte zu personalisieren und Konversionen zu fördern.
 
 Weitere Informationen finden Sie unter [Automatisches Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md).
 

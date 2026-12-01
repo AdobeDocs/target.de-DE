@@ -74,7 +74,7 @@ Weitere Informationen finden Sie unter [Mitarbeiterqualifikationen für Adobe Ta
 
 Durch Klicken auf das Symbol [!UICONTROL Hilfe] ( ![Hilfesymbol](/help/main/assets/icons/HelpOutline.svg) ) können Sie auf Informationen, Videos, Blogs und mehr zugreifen, um [!DNL Target] effektiver zu verwenden. Sie können ein Support-Ticket erstellen, Fragen über Twitter stellen oder Feedback zu [!DNL Target] geben, um uns mitzuteilen, wie es dem [!DNL Target]-Team geht.
 
-![Hilfe ](/help/main/c-intro/assets/help.png)
+![Hilfe &#x200B;](/help/main/c-intro/assets/help.png)
 
 ### Anfragen, Benachrichtigungen und Ankündigungen {#notifications-announcements}
 
@@ -84,7 +84,7 @@ Klicken Sie in der Kopfzeile auf das Symbol [!UICONTROL Benachrichtigungen] ( ![
 
 Das Bedienfeld enthält Registerkarten für [!UICONTROL Anfragen], [!UICONTROL Benachrichtigungen] und [!UICONTROL Ankündigungen].
 
-![ Benachrichtigungen ](assets/notifications.png)
+![&#x200B; Benachrichtigungen &#x200B;](assets/notifications.png)
 
 In den folgenden Abschnitten finden Sie Informationen zu den einzelnen Registerkarten sowie zum Konfigurieren von Benachrichtigungen und Ankündigungen:
 

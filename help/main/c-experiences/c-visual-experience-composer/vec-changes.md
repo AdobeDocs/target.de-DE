@@ -33,7 +33,7 @@ Mit der Version [!DNL Adobe Target Standard/Premium] 25.2.1 (17. Februar 2025) w
 
 >[!IMPORTANT]
 >
->Für den aktualisierten [!UICONTROL Visual Experience Composer] ist die Erweiterung [!DNL Adobe Experience Cloud] [**[!UICONTROL Visual Editing Helper ]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) erforderlich, die in [!DNL Chrome Web Store] verfügbar ist.
+>Für den aktualisierten [!UICONTROL Visual Experience Composer] ist die Erweiterung [!DNL Adobe Experience Cloud] [**[!UICONTROL Visual Editing Helper &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) erforderlich, die in [!DNL Chrome Web Store] verfügbar ist.
 
 Der VEC wird angezeigt, wenn eine Aktivität erstellt oder eine vorhandene Aktivität bearbeitet wird.
 

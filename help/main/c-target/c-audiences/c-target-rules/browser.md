@@ -147,11 +147,11 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 
 ## Aktualisierungen für [!DNL iPad] und [!DNL iPhone] in [!UICONTROL Browser]-Zielgruppenattributen (30. April 2024) {#updates}
 
-Mit [!DNL Adobe Target] können Sie [ für eines von mehreren Kategorieattributen ](/help/main/c-target/c-audiences/c-target-rules/target-rules.md) auswählen, einschließlich von Benutzern, die beim Besuch Ihrer Seite eine bestimmte Browser- oder Browser-Option verwenden.
+Mit [!DNL Adobe Target] können Sie [&#x200B; für eines von mehreren Kategorieattributen &#x200B;](/help/main/c-target/c-audiences/c-target-rules/target-rules.md) auswählen, einschließlich von Benutzern, die beim Besuch Ihrer Seite eine bestimmte Browser- oder Browser-Option verwenden.
 
 Seit Einführung von [!DNL Target] Standard/Premium 24.3.1 (4.-6. März 2024) wurden integrierte Zielgruppen, die mit der Target-Benutzeroberfläche erstellt wurden, wie z. B. `Browser:iPad` und `Browser:iPhone`, aktualisiert, um eine ordnungsgemäße Zielgruppenbestimmung für [!DNL iPad] und [!DNL iPhone] mit `profile.mobile.deviceVendor`, `profile.mobile.isMobilePhone` und `profile.mobile.isTablet` durchzuführen.
 
-Integrierte Zielgruppen, die mit der Benutzeroberfläche von [!DNL Target] erstellt wurden, wie z. B. `Browser:iPad` und `Browser:iPhone`, werden automatisch in die neue Zielgruppendefinition verschoben und erfordern keine Aktion seitens der Kundinnen und Kunden. In Zukunft sollten Sie jedoch die unten beschriebenen Einstellungen [ verwenden](#ui).
+Integrierte Zielgruppen, die mit der Benutzeroberfläche von [!DNL Target] erstellt wurden, wie z. B. `Browser:iPad` und `Browser:iPhone`, werden automatisch in die neue Zielgruppendefinition verschoben und erfordern keine Aktion seitens der Kundinnen und Kunden. In Zukunft sollten Sie jedoch die unten beschriebenen Einstellungen [&#x200B; verwenden](#ui).
 
 Wenn Sie `user.browserType` in Profilskripten verwenden, um zu überprüfen, ob es sich um [!DNL iPhone] oder [!DNL iPad] handelt (z. B. `user.browserType == 'iphone'` oder `user.browserType != 'ipad'`), sollten diese Profilskripte vor dem 30. April 2024 wie unten [angewiesen](#profile-scripts) geändert werden, um sicherzustellen, dass diese Zielgruppen weiterhin wie erwartet funktionieren.
 

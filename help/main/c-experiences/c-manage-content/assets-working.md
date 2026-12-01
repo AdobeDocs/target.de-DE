@@ -62,7 +62,7 @@ Wenn Sie die Seite [!UICONTROL Bildangebote] anzeigen, können Sie die folgenden
   * Download: Laden Sie den Ordner und seinen Inhalt herunter.
   * Kopieren: Kopieren Sie den Ordner und seinen Inhalt.
   * Verschieben: Klicken Sie auf das Symbol **[!UICONTROL Verschieben]**. Behalten Sie den Namen für den Ordner bei oder benennen Sie ihn um. Klicken Sie auf **[!UICONTROL Ziel auswählen]**, um den Speicherort auszuwählen, an den Sie den Ordner verschieben möchten, und klicken Sie dann auf **[!UICONTROL Verschieben]**.
-  * Löschen (Siehe [Überlegungen beim Löschen von Elementen ](#delete).)
+  * Löschen (Siehe [Überlegungen beim Löschen von Elementen &#x200B;](#delete).)
 
 * **Angebote**: Wählen Sie ein oder mehrere Bildangebote aus, für die die folgenden Aktionen ausgeführt werden sollen:
 
@@ -73,7 +73,7 @@ Wenn Sie die Seite [!UICONTROL Bildangebote] anzeigen, können Sie die folgenden
   * [!UICONTROL Anmerken]: Fügen Sie dem Asset eine Anmerkung hinzu. Klicken Sie auf das Asset, wählen Sie den Bereich aus, in dem Sie die Anmerkung hinzufügen möchten, und geben Sie dann Ihren Text ein.
   * [!UICONTROL Kopieren]: Kopieren Sie das Angebot. Durch Kopieren und anschließende Bearbeitung des Angebots können Sie ganz einfach ein ähnliches neues Angebot erstellen.
   * [!UICONTROL Verschieben]: Klicken Sie auf das Symbol [!UICONTROL Verschieben], navigieren Sie zu der Position, an die Sie das Angebot oder den Ordner verschieben möchten, und klicken Sie dann auf **[!UICONTROL Verschieben]**. Sie können beispielsweise einen oder mehrere Ordner in einen anderen Ordner verschieben, um Unterordner zu erstellen.
-  * [!UICONTROL Löschen]: Löschen Sie das Angebot. Weitere Informationen finden Sie unter [Überlegungen beim Löschen von Elementen ](#delete) unten.
+  * [!UICONTROL Löschen]: Löschen Sie das Angebot. Weitere Informationen finden Sie unter [Überlegungen beim Löschen von Elementen &#x200B;](#delete) unten.
 
 ## Überlegungen beim Löschen von Elementen {#delete}
 

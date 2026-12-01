@@ -115,7 +115,7 @@ Dann beträgt das 95-%-Konfidenzintervall der Steigerung:
 
 <p style="text-align:center;"><img width="40%" src="img/lift_CI.png"></p>
 
-Diese Berechnung verwendet die „Delta“-Methode und wird [ in diesem Dokument ](/help/main/assets/confidence_interval_lift.pdf) ausführlicher beschrieben.
+Diese Berechnung verwendet die „Delta“-Methode und wird [&#x200B; in diesem Dokument &#x200B;](/help/main/assets/confidence_interval_lift.pdf) ausführlicher beschrieben.
 
 ### [!UICONTROL Konfidenz]
 

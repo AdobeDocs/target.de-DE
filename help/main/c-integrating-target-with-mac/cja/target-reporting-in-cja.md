@@ -106,7 +106,7 @@ Das Erstellen einer [!DNL Target]-Aktivität, die [!DNL Customer Journey Analyti
 >
 >Sie können auch angeben, dass [!DNL Target] das Reporting in [!DNL Customer Journey Analytics] für alle in Ihrem Konto erstellten Aktivitäten verwendet (**[!UICONTROL Administration]** > **[!UICONTROL Berichterstellung]** > **[!UICONTROL Reporting Experience Cloud-Lösung]**). Weitere Informationen finden Sie unter *Reporting-Cloud-Lösung* in [Konfigurieren der Berichterstellung in [!DNL Target]](/help/main/administrating-target/reporting.md#solution).
 
-1. Klicken Sie in der Liste **[!UICONTROL Aktivitäten]** auf **[!UICONTROL Aktivität erstellen]**, wählen Sie dann den Aktivitätstyp aus (gemäß dem oben](#supported-activities) gezeigten [unterstützten Aktivitätsplan) und beginnen Sie mit der Einrichtung der Aktivität.
+1. Klicken Sie in der Liste **[!UICONTROL Aktivitäten]** auf **[!UICONTROL Aktivität erstellen]**, wählen Sie dann den Aktivitätstyp aus (gemäß dem oben[&#128279;](#supported-activities) gezeigten unterstützten Aktivitätsplan) und beginnen Sie mit der Einrichtung der Aktivität.
 
 1. Wenn Sie zur Seite **[!UICONTROL Ziele und Einstellungen]** des dreiteiligen Arbeitsablaufs für die Erstellung von Aktivitäten gelangen, wählen Sie **[!DNL Customer Journey Analytics]** als Berichtsquelle aus.
 

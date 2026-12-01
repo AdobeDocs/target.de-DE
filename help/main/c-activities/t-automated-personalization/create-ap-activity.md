@@ -168,7 +168,7 @@ Entscheiden Sie, welche Besucher in die Aktivität eintreten und wie viel Traffi
 
    +++
 
-1. (Bedingt) Wählen Sie aus der Dropdown-Liste **[!UICONTROL Kontrolle]** ein bestimmtes Erlebnis als Kontrolle aus](/help/main/c-activities/t-automated-personalization/experience-as-control.md) oder wählen Sie **[!UICONTROL Zufälliges Erlebnis aus]**.[
+1. (Bedingt) Wählen Sie aus der Dropdown-Liste **[!UICONTROL Kontrolle]** ein bestimmtes Erlebnis als Kontrolle aus[&#128279;](/help/main/c-activities/t-automated-personalization/experience-as-control.md) oder wählen Sie **[!UICONTROL Zufälliges Erlebnis aus]**.
 
    Das Kontrollerlebnis liefert einen Vergleich, um zu ermitteln, welche Steigerung der automatisierte Test ermöglicht. **[!UICONTROL Automated Personalization]** misst die Leistung immer an einer Kontrollgruppe. Es empfiehlt sich, mindestens 10 % der Teilnehmer in der Kontrollgruppe zu platzieren.
 

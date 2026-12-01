@@ -63,7 +63,7 @@ Die Liste [!UICONTROL Zielgruppen] enthält die Zielgruppen, die Sie in Ihren Ak
 
   >[!NOTE]
   >
-  >Die Quelle [!DNL Adobe Experience Platform] steht allen [!DNL Target] Kunden zur Verfügung, die die [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=de){target=_blank} verwenden. Zielgruppen, die in [!DNL Adobe Experience Platform] verfügbar sind, können unverändert oder [ in Kombination mit vorhandenen Zielgruppen verwendet werden](/help/main/c-target/combining-multiple-audiences.md).
+  >Die Quelle [!DNL Adobe Experience Platform] steht allen [!DNL Target] Kunden zur Verfügung, die die [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=de){target=_blank} verwenden. Zielgruppen, die in [!DNL Adobe Experience Platform] verfügbar sind, können unverändert oder [&#x200B; in Kombination mit vorhandenen Zielgruppen verwendet werden](/help/main/c-target/combining-multiple-audiences.md).
   >
   >Benutzende müssen in [!DNL Target] über den Status [!UICONTROL Genehmigende Person] oder höher verfügen, um [!DNL Target] [!UICONTROL Ziele]-Karten in AEP/RTCDP ([!DNL Real-time Customer Data Platform]) zu konfigurieren.
   >
@@ -102,7 +102,7 @@ Die Karte zur Zielgruppendefinition zeigt den Typ, die Quelle und die Attribute 
 
 Mithilfe der Informationen zur Zielgruppennutzung können Sie beim Bearbeiten von Zielgruppen versehentliche Auswirkungen auf andere Aktivitäten vermeiden. Die Informationen umfassen [!UICONTROL Live-Aktivitäten], [!UICONTROL Inaktive Aktivitäten], [!UICONTROL Archivierte Aktivitäten] und [!UICONTROL Synchronisierungsaktivitäten]. Diese Funktion ist für alle Zielgruppen verfügbar (Bibliotheks-Zielgruppen und [Zielgruppen, die nur Aktivitäten umfassen](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)).
 
-Wenn eine Zielgruppe [ mit einer anderen Zielgruppe kombiniert](/help/main/c-target/combining-multiple-audiences.md) wird und die kombinierte Zielgruppe zum Erstellen einer Aktivität verwendet wird, werden in den Nutzungsinformationen für beide Zielgruppen diese neu erstellte Aktivität aufgeführt.
+Wenn eine Zielgruppe [&#x200B; mit einer anderen Zielgruppe kombiniert](/help/main/c-target/combining-multiple-audiences.md) wird und die kombinierte Zielgruppe zum Erstellen einer Aktivität verwendet wird, werden in den Nutzungsinformationen für beide Zielgruppen diese neu erstellte Aktivität aufgeführt.
 
 ![audience_definition_list_usage Bild](assets/audience_definition_list_usage.png)
 

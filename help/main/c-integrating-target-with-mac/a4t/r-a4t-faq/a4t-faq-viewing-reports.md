@@ -182,7 +182,7 @@ Eine Quelle von Impressionen für den Bericht einer A4T-Aktivität nach der Deak
 ## Warum berechnen [!DNL Analytics] und [!UICONTROL Analytics for Adobe Target] (A4T) die Zahlen für die Metrik [!UICONTROL Unique Visitors] unterschiedlich? {#section_0C3B648AB54041F9A2AA839D51791883}
 
 +++Antwort
-Wenn Sie einen A/B-Test ausführen, bei dem mithilfe des t-Tests](https://en.wikipedia.org/wiki/Welch%27s_t-test){target=_blank} von [Welch (die Konfidenzmetrik) ein Gewinner eines Tests ausgewählt wird, wird davon ausgegangen, dass es einen festen Zeitrahmen gibt. Der Test ist nur dann statistisch gültig, wenn Sie diese feste Stichprobengröße betrachten.
+Wenn Sie einen A/B-Test ausführen, bei dem mithilfe des t-Tests[&#128279;](https://en.wikipedia.org/wiki/Welch%27s_t-test){target=_blank} von Welch (die Konfidenzmetrik) ein Gewinner eines Tests ausgewählt wird, wird davon ausgegangen, dass es einen festen Zeitrahmen gibt. Der Test ist nur dann statistisch gültig, wenn Sie diese feste Stichprobengröße betrachten.
 
 Die Metrik [!UICONTROL Unique Visitors] unterscheidet sich in [!DNL Analytics] und [!DNL Target] nur dann, wenn Sie einen kürzeren Zeitraum als den tatsächlichen Test betrachten. Wenn Sie Ihre Stichprobengröße nicht erreicht haben, ist der Test nicht so zuverlässig. Weitere Informationen finden Sie unter [How Not to Run an A/B-Test](https://www.evanmiller.org/how-not-to-run-an-ab-test.html) auf der [Website von Evan Miller](https://www.evanmiller.org/index.html).
 

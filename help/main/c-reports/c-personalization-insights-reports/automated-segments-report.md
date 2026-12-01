@@ -169,7 +169,7 @@ Das Reporting zu Personalization Insights (sowohl [!UICONTROL automatisierte Seg
 
 **Wie wird [!UICONTROL Personalization Insights] erstellt?**
 
-[!UICONTROL Personalization Insights wird mithilfe der patentierten Adobe-Technik namens MAGIX (Model Agnostic Globally Interpretable Explanations) erstellt. ] Weitere Informationen zu MAGIX finden Sie im veröffentlichten Bericht des Adobe-Forschungsteams auf der Website [arXiv.org](https://arxiv.org/abs/1706.07160).
+[!UICONTROL Personalization Insights wird mithilfe der patentierten Adobe-Technik namens MAGIX (Model Agnostic Globally Interpretable Explanations) erstellt. &#x200B;] Weitere Informationen zu MAGIX finden Sie im veröffentlichten Bericht des Adobe-Forschungsteams auf der Website [arXiv.org](https://arxiv.org/abs/1706.07160).
 
 **Warum entsprechen die Traffic-Daten der gesamten Besucher im Bericht [!UICONTROL Automatisierte Segmente] nicht meinem AP- oder AT-Zusammenfassungs-/Leistungsbericht?**
 

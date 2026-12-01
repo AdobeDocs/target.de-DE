@@ -84,7 +84,7 @@ Stellen Sie nach dem Hinzufügen eines Hosts zur [!UICONTROL Hostgruppenliste] s
 
 >[!NOTE]
 >
->Die [!UICONTROL Produktionsumgebung ] kann nicht gelöscht werden, auch nicht, wenn sie umbenannt wird. Es wird davon ausgegangen, dass in dieser Umgebung die endgültigen, aktiven Aktivitäten und Tests durchgeführt werden. In der Standardumgebung ist es nicht zulässig, inaktive Kampagnen anzuzeigen.
+>Die [!UICONTROL Produktionsumgebung &#x200B;] kann nicht gelöscht werden, auch nicht, wenn sie umbenannt wird. Es wird davon ausgegangen, dass in dieser Umgebung die endgültigen, aktiven Aktivitäten und Tests durchgeführt werden. In der Standardumgebung ist es nicht zulässig, inaktive Kampagnen anzuzeigen.
 
 ## Sortieren oder Durchsuchen der Hosts-Liste {#section_068B23C9D8224EB78BC3B7C8580251B0}
 

@@ -1,6 +1,6 @@
 ---
 keywords: Automated Personalization;App;Zielgruppen;Ensemble;Random Forest;Multi-Armed Bandit;Thompson-Stichprobenverfahren;ml;maschinelles Lernen
-description: Erfahren Sie, wie Sie [!UICONTROL Automated Personalization](AP)-Aktivitäten in [!DNL Adobe Target] verwenden, die erweitertes maschinelles Lernen verwenden, um für jeden Besucher unterschiedliche Angebotsvarianten abzugleichen.
+description: Erfahren Sie, wie Sie [!UICONTROL Automated Personalization] (AP)-Aktivitäten in [!DNL Adobe Target] verwenden, die erweitertes maschinelles Lernen verwenden, um für jeden Besucher unterschiedliche Angebotsvarianten abzugleichen.
 title: Was ist eine Aktivität vom Typ [!UICONTROL Automated Personalization] (AP)?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization

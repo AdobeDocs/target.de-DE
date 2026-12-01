@@ -51,7 +51,7 @@ Beachten Sie Folgendes bei der Arbeit mit AEM-[!UICONTROL Inhaltsfragmenten] in 
   * [[!UICONTROL Multivariate Tests] (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md)
   * [[!UICONTROL Recommendations]](/help/main/c-recommendations/recommendations.md)
 
-* [!UICONTROL Inhaltsfragmente] können nur mit dem [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) in [!DNL Target] Aktivitäten verwendet werden. Mit dem [!UICONTROL Visual Experience Composer] (VEC) können *Inhaltsfragmente] [!UICONTROL in [!DNL Target]-Aktivitäten nicht* verwendet werden.
+* [!UICONTROL Inhaltsfragmente] können nur mit dem [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) in [!DNL Target] Aktivitäten verwendet werden. Mit dem [!UICONTROL Visual Experience Composer] (VEC) können *Inhaltsfragmente in [!DNL Target]-Aktivitäten nicht* verwendet werden.
 
 Weitere Informationen zu AEM [!UICONTROL Inhaltsfragmenten] und [!UICONTROL Experience Fragments] finden Sie in der Übersicht über [AEM [!UICONTROL Experience Fragments] und [!UICONTROL Inhaltsfragmente]](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
 
@@ -81,7 +81,7 @@ Sie können nach [!UICONTROL HTML-XFs], [!UICONTROL JSON-XFs] und [!UICONTROL In
 
 Sie können den Mauszeiger über ein [!UICONTROL Experience Fragment] in der Liste bewegen und dann auf das [!UICONTROL Ansicht]-Symbol ![Info-Symbol](/help/main/assets/icons/InfoOutline.svg) klicken, um zusätzliche Informationen zum [!UICONTROL Inhaltsfragment] anzuzeigen, einschließlich seines [!UICONTROL Namens], [!UICONTROL Typs], [!UICONTROL Angebots-ID], [!UICONTROL Angebotspfads] und Informationen zur letzten Änderung. Klicken Sie auf [!UICONTROL [!UICONTROL Vollständige Details anzeigen]], um die Aktivitäten anzuzeigen, die auf dieses Angebot verweisen.
 
-[!UICONTROL Inhaltsfragmente] können nur mit dem [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) in [!DNL Target] Aktivitäten verwendet werden. Mit dem [Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) (VEC) können *Inhaltsfragmente] [!UICONTROL in [!DNL Target]-Aktivitäten nicht* verwendet werden. [!UICONTROL Inhaltsfragmente] werden als JSON-Dateien in [!DNL Target] exportiert und können nicht in Aktivitäten verwendet werden, die mit VEC erstellt wurden.
+[!UICONTROL Inhaltsfragmente] können nur mit dem [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) in [!DNL Target] Aktivitäten verwendet werden. Mit dem [Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) (VEC) können *Inhaltsfragmente in [!DNL Target]-Aktivitäten nicht* verwendet werden. [!UICONTROL Inhaltsfragmente] werden als JSON-Dateien in [!DNL Target] exportiert und können nicht in Aktivitäten verwendet werden, die mit VEC erstellt wurden.
 
 >[!TIP]
 >

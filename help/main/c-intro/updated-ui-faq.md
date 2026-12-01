@@ -89,7 +89,7 @@ Die folgenden Informationen beschreiben die Einschränkungen, die Sie bei der Ve
 * [[!DNL Target Standard/Premium] 25.2.1 (17. Februar 2025) Versionshinweise](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): Bietet eine Zusammenfassung der wichtigsten Änderungen an der Benutzeroberfläche in [!DNL Target] für [!UICONTROL Aktivitäten], [!UICONTROL Recommendations] und den [!UICONTROL Visual Experience Composer] (VEC).
 * [[!DNL Target Standard/Premium] 25.1.1 (9. Januar 2025) Versionshinweise](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): Enthält eine Zusammenfassung der wichtigsten Änderungen an der Benutzeroberfläche in [!DNL Target] für die [!UICONTROL Angebotsbibliothek].
 * [Die [!DNL Target] Benutzeroberfläche verstehen](/help/main/c-intro/understand-the-target-ui.md): Bietet einen kurzen Überblick, der Ihnen hilft, sich mit [!DNL Target] vertraut zu machen, und Links für detailliertere Informationen und schrittweise Anweisungen.
-* [[!UICONTROL Änderungen an Visual Experience Composer]: Mit der Version [!DNL Adobe Target Standard/Premium] 25.2.1 (17. Februar 2015) wird ein aktualisierter [!UICONTROL Visual Experience Composer] (VEC) eingeführt. ](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md)In diesem Artikel werden die Unterschiede zwischen der alten und der aktualisierten Version des VEC erläutert.
+* [[!UICONTROL Änderungen an Visual Experience Composer]: Mit der Version [!DNL Adobe Target Standard/Premium] 25.2.1 (17. Februar 2015) wird ein aktualisierter [!UICONTROL Visual Experience Composer] (VEC) eingeführt. &#x200B;](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md)In diesem Artikel werden die Unterschiede zwischen der alten und der aktualisierten Version des VEC erläutert.
 * [[!UICONTROL Optionen für Visual Experience Composer]](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): In diesem Artikel werden die aktualisierte VEC-Benutzeroberfläche und ihre Optionen erläutert.
 
 +++
@@ -103,7 +103,7 @@ Die folgenden Ressourcen enthalten Informationen, um mehr über die aktualisiert
 
 * [Die [!DNL Target] Benutzeroberfläche verstehen](/help/main/c-intro/understand-the-target-ui.md): Bietet einen kurzen Überblick, der Ihnen hilft, sich mit [!DNL Target] vertraut zu machen, und Links für detailliertere Informationen und schrittweise Anweisungen.
 
-* [[!UICONTROL Änderungen an Visual Experience Composer]: Mit der Version [!DNL Adobe Target Standard/Premium] 25.2.1 (17. Februar 2015) wird ein aktualisierter [!UICONTROL Visual Experience Composer] (VEC) eingeführt. ](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md)In diesem Artikel werden die Unterschiede zwischen der alten und der aktualisierten Version des VEC erläutert.
+* [[!UICONTROL Änderungen an Visual Experience Composer]: Mit der Version [!DNL Adobe Target Standard/Premium] 25.2.1 (17. Februar 2015) wird ein aktualisierter [!UICONTROL Visual Experience Composer] (VEC) eingeführt. &#x200B;](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md)In diesem Artikel werden die Unterschiede zwischen der alten und der aktualisierten Version des VEC erläutert.
 
 * [[!UICONTROL Optionen für Visual Experience Composer]](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): In diesem Artikel werden die aktualisierte VEC-Benutzeroberfläche und ihre Optionen erläutert.
 

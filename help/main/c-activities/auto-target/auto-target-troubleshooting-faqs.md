@@ -91,7 +91,7 @@ Die vier Faktoren, die zum Generieren der Steigerung erforderlich sind, und die 
 
 +++ Wann sollte ich meine Aktivität vom Typ [!UICONTROL Automatisches Targeting] anhalten?
 
-Das automatische Targeting von **[!UICONTROL 1} kann als eine „Always on“-Personalisierung verwendet werden, die kontinuierlich optimiert wird.]** Insbesondere für zeitlose Inhalte besteht keine Notwendigkeit, Ihre **[!UICONTROL Aktivität vom Typ Automatisches Targeting]** anzuhalten.
+Das automatische Targeting von **[!UICONTROL 1&rbrace; kann als eine „Always on“-Personalisierung verwendet werden, die kontinuierlich optimiert wird.]** Insbesondere für zeitlose Inhalte besteht keine Notwendigkeit, Ihre **[!UICONTROL Aktivität vom Typ Automatisches Targeting]** anzuhalten.
 
 Wenn Sie wesentliche Änderungen an den Inhalten in Ihrer **[!UICONTROL automatischen Targeting]**-Aktivität vornehmen möchten, empfiehlt es sich, eine neue Aktivität zu beginnen, damit andere Benutzer, die Berichte überprüfen, vergangene Ergebnisse nicht mit anderen Inhalten verwechseln oder in Beziehung setzen.
 
@@ -101,7 +101,7 @@ Wenn Sie wesentliche Änderungen an den Inhalten in Ihrer **[!UICONTROL automati
 
 Wie lange es dauert, bis die Modelle in Ihrer **[!UICONTROL automatischen Targeting]**-Aktivität erstellt werden, hängt in der Regel vom Traffic auf den ausgewählten Aktivitätsstandorten und den Konversionsraten Ihrer Aktivitätserfolgsmetrik ab.
 
-Das automatische Targeting von **[!UICONTROL 1} versucht erst dann, ein personalisiertes Modell für ein bestimmtes Erlebnis zu erstellen, wenn mindestens 50 Konversionen für dieses Erlebnis vorhanden sind.]** Außerdem wird das Modell nicht zur personalisierten Bereitstellung von Traffic verwendet, wenn die Qualität des erstellten Modells unzureichend ist (die Qualität wird durch Offline-Auswertung vorgehaltener „Test“-Daten mittels [einer Metrik namens AUC](https://de.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve) bestimmt).
+Das automatische Targeting von **[!UICONTROL 1&rbrace; versucht erst dann, ein personalisiertes Modell für ein bestimmtes Erlebnis zu erstellen, wenn mindestens 50 Konversionen für dieses Erlebnis vorhanden sind.]** Außerdem wird das Modell nicht zur personalisierten Bereitstellung von Traffic verwendet, wenn die Qualität des erstellten Modells unzureichend ist (die Qualität wird durch Offline-Auswertung vorgehaltener „Test“-Daten mittels [einer Metrik namens AUC](https://de.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve) bestimmt).
 
 Beachten Sie die folgenden Punkte bei der Modellerstellung in **[!UICONTROL Automatisches Targeting]**:
 

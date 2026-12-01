@@ -135,7 +135,7 @@ AP ist vollständig automatisiert, lernt kontinuierlich mit minimaler menschlich
 
 ### [!UICONTROL Automatisches Targeting]
 
-[Automatisches Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md) nutzt fortschrittliche Machine Learning-Algorithmen zur Identifizierung von leistungsstarken, von Marketingexperten definierten Erlebnissen. Anschließend wird jedem Besucher das passendste Erlebnis auf der Grundlage individueller Kundenprofile und des Verhaltens früherer Besucher mit ähnlichen Profilen geboten. Das automatische Targeting] von [!UICONTROL hilft bei der Personalisierung von Inhalten und steigert die Konversionen.
+[Automatisches Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md) nutzt fortschrittliche Machine Learning-Algorithmen zur Identifizierung von leistungsstarken, von Marketingexperten definierten Erlebnissen. Anschließend wird jedem Besucher das passendste Erlebnis auf der Grundlage individueller Kundenprofile und des Verhaltens früherer Besucher mit ähnlichen Profilen geboten. Das automatische Targeting von hilft bei der Personalisierung von Inhalten und steigert die Konversionen.
 
 ### Recommendations
 
