@@ -5,7 +5,6 @@ title: Erste Schritte mit dem Adobe Target MCP-Server
 description: Erfahren Sie, wie Sie den Adobe Target MCP-Server mit Ihrem KI-Assistenten verbinden, einschließlich Voraussetzungen, Client-Konfiguration und Fehlerbehebung.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 product_v2:
@@ -24,16 +23,16 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
 workflow-type: tm+mt
-source-wordcount: '744'
+source-wordcount: '743'
 ht-degree: 0%
 ---
-# Erste Schritte mit dem [!DNL Adobe Target] MCP-Server {#target-mcp-get-started}
+# Erste Schritte mit dem MCP-Server [!DNL Adobe Target] {#target-mcp-get-started}
 
 >[!AVAILABILITY]
 >
->Der [!DNL Adobe Target] MCP-Server steht allen Kunden in **Public Beta** zur Verfügung. Es wird derzeit in **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** und **ChatGPT** unterstützt.
+>Der MCP-Server [!DNL Adobe Target] steht allen Kunden in **Public Beta** zur Verfügung. Es wird derzeit in **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** und **ChatGPT** unterstützt.
 
 Diese Seite führt Sie durch alles, was Sie benötigen, um den [!DNL Adobe Target] MCP-Server mit Ihrem KI-Assistenten zu verbinden und Ihre Einrichtung zu überprüfen.
 
@@ -47,20 +46,20 @@ Diese Seite führt Sie durch alles, was Sie benötigen, um den [!DNL Adobe Targe
 
 ## Voraussetzungen {#mcp-prerequisites}
 
-Bevor Sie den [!DNL Adobe Target] MCP-Server an Ihren MCP-Client anschließen, stellen Sie Folgendes sicher:
+Bevor Sie den [!DNL Adobe Target] MCP-Server mit Ihrem MCP-Client verbinden, stellen Sie Folgendes sicher:
 
 * Sie besitzen eine aktive [!DNL Adobe Target]-Lizenz (Adobe Experience Cloud-Abonnement) bei einem Adobe Experience Platform-Unternehmen.
 * Sie haben eine unterstützte MCP-kompatible Anwendung (derzeit Claude Web, Claude Desktop, Claude Code, Cursor oder ChatGPT).
 * Sie haben [!DNL Adobe Target] Berechtigungen in Adobe Admin Console konfiguriert. Die erforderliche Rolle hängt von den Vorgängen ab, die Sie ausführen möchten:
-  * **Beobachterrolle** oder höher: Zugriff auf alle schreibgeschützten Tools (Überprüfung, Bericht, Audit)
-  * **Editor** Rolle oder höher: Zugriff auf Lese- und Schreib-Tools (Erstellen, Aktualisieren)
-  * **Genehmiger** Rolle: Zugriff auf alle Tools, einschließlich Aktivierung und Deaktivierung
+  * **Beobachterrolle** oder höher: Zugriff auf alle schreibgeschützten Tools (Prüfen, Bericht, Audit)
+  * **Editor**-Rolle oder höher: Zugriff auf Lese- und Schreib-Tools (Erstellen, Aktualisieren)
+  * Rolle **Genehmiger**: Zugriff auf alle Tools, einschließlich Aktivierung und Deaktivierung
 
-## MCP-Server [!DNL Adobe Target] {#mcp-connect}
+## [!DNL Adobe Target] MCP-Server verbinden {#mcp-connect}
 
 >[!NOTE]
 >
->Der [!DNL Adobe Target] MCP-Server verwendet OAuth 2.0 zur Authentifizierung. Wenn Sie ein Target-MCP-Tool zum ersten Mal verwenden, werden Sie zur Adobe Experience Cloud weitergeleitet, um sich anzumelden, Ihr Unternehmen auszuwählen und die angeforderten Berechtigungen zu erteilen. Es sind keine statischen Anmeldeinformationen erforderlich.
+>Der MCP-Server [!DNL Adobe Target] verwendet OAuth 2.0 zur Authentifizierung. Wenn Sie ein Target-MCP-Tool zum ersten Mal verwenden, werden Sie zur Adobe Experience Cloud weitergeleitet, um sich anzumelden, Ihr Unternehmen auszuwählen und die angeforderten Berechtigungen zu erteilen. Es sind keine statischen Anmeldeinformationen erforderlich.
 
 **Verbindung von Claude Desktop oder Claude Web herstellen:**
 
@@ -69,7 +68,7 @@ Bevor Sie den [!DNL Adobe Target] MCP-Server an Ihren MCP-Client anschließen, s
 1. Wenn Sie dazu aufgefordert werden, vervollständigen Sie die OAuth-Anmeldung bei Adobe IMS mit Ihren Adobe Experience Cloud-Anmeldeinformationen.
 1. Nach der Authentifizierung sind alle Tools sofort verfügbar. „Alle aktiven Target-Aktivitäten auflisten“ versuchen, die Verbindung zu überprüfen.
 
-**Verbindung von Claude Code herstellen:**
+**Verbindung von Claude-Code herstellen:**
 
 Fügen Sie Ihrer Claude Code-MCP-Konfiguration Folgendes hinzu:
 
@@ -85,7 +84,7 @@ Fügen Sie Ihrer Claude Code-MCP-Konfiguration Folgendes hinzu:
 
 Schließen Sie den OAuth-Browser-Fluss ab, wenn Sie bei der ersten Verwendung dazu aufgefordert werden.
 
-**Verbindung von Cursor:** herstellen
+**Vom Cursor aus verbinden:**
 
 1. Öffnen Sie **Cursor** und navigieren Sie zu **Einstellungen** → **MCP** → **Neuen globalen MCP-Server hinzufügen**.
 1. Fügen Sie die folgende Konfiguration hinzu:
@@ -101,7 +100,7 @@ Schließen Sie den OAuth-Browser-Fluss ab, wenn Sie bei der ersten Verwendung da
 }
 ```
 
-1. Speichern Sie die Konfiguration. Der [!DNL Target] MCP-Server wird auf den verfügbaren MCP-Servern angezeigt.
+1. Speichern Sie die Konfiguration. Der MCP-Server [!DNL Target] wird auf den verfügbaren MCP-Servern angezeigt.
 
 >[!TIP]
 >
@@ -126,7 +125,7 @@ Schließen Sie den OAuth-Browser-Fluss ab, wenn Sie bei der ersten Verwendung da
 
 +++Ein Tool gibt eine Fehlermeldung zurück
 
-1. Stellen Sie sicher, dass Sie über die erforderliche Rolle in [!DNL Adobe Target] für den Vorgang verfügen, den Sie ausführen (siehe [Voraussetzungen](#mcp-prerequisites)). Schreibgeschützte Tools erfordern einen Beobachter (Observer) oder höher; Schreibwerkzeuge erfordern einen Editor (Editor) oder höher; Aktivierung und Deaktivierung erfordern eine genehmigende Person.
+1. Vergewissern Sie sich, dass Sie die erforderliche Rolle in [!DNL Adobe Target] für den Vorgang haben, den Sie durchführen möchten (siehe [Voraussetzungen](#mcp-prerequisites)). Schreibgeschützte Tools erfordern einen Beobachter (Observer) oder höher; Schreibwerkzeuge erfordern einen Editor (Editor) oder höher; Aktivierung und Deaktivierung erfordern eine genehmigende Person.
 1. Überprüfen Sie, ob die referenzierten Ressourcen - Aktivitäten, Angebote, Zielgruppen - in Ihrer Organisation vorhanden sind.
 1. Überprüfen Sie, ob Aktivitäts-IDs und andere Kennungen korrekt sind.
 +++
@@ -140,14 +139,14 @@ Schließen Sie den OAuth-Browser-Fluss ab, wenn Sie bei der ersten Verwendung da
 
 ## Sicherheit und Berechtigungen {#mcp-security}
 
-Der [!DNL Adobe Target] MCP-Server kann nur auf Daten zugreifen, die Ihr Adobe-Benutzerkonto anzeigen oder ändern darf. Bei allen Vorgängen werden Ihre [!DNL Target] Rollenzuweisungen und Arbeitsbereichsberechtigungen berücksichtigt.
+Der MCP-Server [!DNL Adobe Target] kann nur auf Daten zugreifen, die Ihr Adobe-Benutzerkonto anzeigen oder ändern darf. Bei allen Vorgängen werden Ihre [!DNL Target] Rollenzuweisungen und Arbeitsbereichsberechtigungen berücksichtigt.
 
 Der -Server fordert die folgenden OAuth-Bereiche an:
 
-* `AdobeID` - Grundlegende Adobe-Identität
-* `openid` - OpenID Connect-Authentifizierung
-* `additional_info.projectedProductContext` - Mandantenerkennung
-* `read_organizations` — Betrieb auf Organisationsebene
+* `AdobeID` - Einfache Adobe-Identität
+* `openid` — OpenID Connect-Authentifizierung
+* `additional_info.projectedProductContext` — Mandantenerkennung
+* `read_organizations` — Vorgänge auf Organisationsebene
 * `additional_info.roles` - Rollenbasierte Zugriffssteuerung
 
 OAuth-Token werden bei jeder Anfrage anhand von Adobe IMS validiert, werden nicht dauerhaft vom MCP-Server gespeichert und die gesamte Kommunikation verwendet HTTPS.
@@ -158,4 +157,6 @@ OAuth-Token werden bei jeder Anfrage anhand von Adobe IMS validiert, werden nich
 * [Anwendungsbeispiele und exemplarische Vorgehensweisen](target-mcp-use-cases.md)
 * [MCP Server Tools-Referenz](target-mcp-tools-reference.md)
 * [Dokumentation zum Modellkontextprotokoll](https://modelcontextprotocol.io/introduction){target="_blank"}
-* [API-Referenz für [!DNL Adobe Target] Admin](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+* [[!DNL Adobe Target] Admin-API-Referenz](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-get-started.md}}
