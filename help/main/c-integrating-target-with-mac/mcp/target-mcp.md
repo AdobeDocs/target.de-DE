@@ -98,7 +98,7 @@ Nein. Der MCP-Server wurde für Marketing- und technische Personas entwickelt. M
 
 +++Werden [!DNL Adobe Target] Daten an den MCP-Client-Anbieter gesendet?
 
-Wenn eine Eingabeaufforderung gesendet wird, kann der MCP-Client relevanten Kontext, einschließlich [!DNL Adobe Target] vom MCP-Server zurückgegebener Daten, zur Verarbeitung an sein Modell senden. Überprüfen Sie die Datenschutz- und Datenverarbeitungsrichtlinien des MCP-Client-Anbieters, bevor Sie eine Verbindung zu Produktionsdaten herstellen. Die Datenverarbeitung von Adobe unterliegt den [Datenschutzrichtlinien von Adobe](https://www.adobe.com/privacy.html) und den [Datenschutzbedingungen](https://www.adobe.com/go/dpt-ww).
+Wenn eine Eingabeaufforderung gesendet wird, kann der MCP-Client relevanten Kontext, einschließlich [!DNL Adobe Target] vom MCP-Server zurückgegebener Daten, zur Verarbeitung an sein Modell senden. Überprüfen Sie die Datenschutz- und Datenverarbeitungsrichtlinien des MCP-Client-Anbieters, bevor Sie eine Verbindung zu Produktionsdaten herstellen. Die Datenverarbeitung von Adobe unterliegt den [Datenschutzrichtlinien von Adobe](https://www.adobe.com/de/privacy.html) und den [Datenschutzbedingungen](https://www.adobe.com/go/dpt-ww).
 +++
 
 +++Können Schreibvorgänge zu unbeabsichtigten Änderungen an Live-Aktivitäten führen?

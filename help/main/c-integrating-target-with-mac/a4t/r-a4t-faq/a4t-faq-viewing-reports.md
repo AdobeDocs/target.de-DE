@@ -78,7 +78,7 @@ Aktivitätsimpressionen werden in [!DNL Analysis Workspace] genau gezählt, wenn
 
 1. Klicken Sie in der Benutzeroberfläche von [!DNL Target] auf **[!UICONTROL In Analytics anzeigen]**.
 
-1. Fügen Sie die Spalte **[!UICONTROL Aktivitätsimpressionen]** zum Bericht [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html){target=_blank} hinzu.
+1. Fügen Sie die Spalte **[!UICONTROL Aktivitätsimpressionen]** zum Bericht [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=de){target=_blank} hinzu.
 
 1. Klicken Sie in der Spalte **[!UICONTROL Aktivitätsimpressionen]** auf das Symbol **[!UICONTROL Zahnrad]**.
 
@@ -113,7 +113,7 @@ Weitere Informationen finden Sie unter [Einrichten von A4T-Berichten in Analysis
 
 [!DNL Reports & Analytics] wendet auf „Aktivitätsimpressionen“ und „Aktivitätskonversionen“ ein Attributionsmodell für denselben Kontakt an, während [!DNL Analysis Workspace] die Rohmetriken anzeigt, die aufgrund der Persistenz der Dimension [!DNL Target] überhöht erscheinen können.
 
-Um genaue **[!UICONTROL Aktivitätsimpressionen]** und **[!UICONTROL Aktivitätskonversionen]** in [!DNL Analysis Workspace] auszuwerten, stellen Sie sicher, dass auf beide Metriken das Attributionsmodell **[!UICONTROL Gleicher Kontakt]** angewendet wurde. Modelle können angewendet werden, indem Sie auf das Zahnrad für die Spalteneinstellungen klicken, **[!UICONTROL Nicht standardmäßige Attributionsmodelle]** aktivieren und dann **[!UICONTROL Gleiche Berührung]** auswählen. Weitere Informationen zur Attribution finden Sie unter [Übersicht über Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html) im *Handbuch der Analytics-Tools*.
+Um genaue **[!UICONTROL Aktivitätsimpressionen]** und **[!UICONTROL Aktivitätskonversionen]** in [!DNL Analysis Workspace] auszuwerten, stellen Sie sicher, dass auf beide Metriken das Attributionsmodell **[!UICONTROL Gleicher Kontakt]** angewendet wurde. Modelle können angewendet werden, indem Sie auf das Zahnrad für die Spalteneinstellungen klicken, **[!UICONTROL Nicht standardmäßige Attributionsmodelle]** aktivieren und dann **[!UICONTROL Gleiche Berührung]** auswählen. Weitere Informationen zur Attribution finden Sie unter [Übersicht über Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=de) im *Handbuch der Analytics-Tools*.
 
 +++
 
@@ -200,7 +200,7 @@ Der Benutzer kehrt am 1. April zurück, betrachtet fünf weitere Seiten und t�
 
 Beide Erlebnisse wurden vor der Konversion gesehen, sodass sie beide für die Bestellung „angerechnet“ werden. Allerdings fand nur eine Bestellung im System statt, und die Summe spiegelt dies wider. Bei der Berichterstellung für [!DNL Target] wird eine [!DNL Target]-Aktivität nicht mit einer anderen Aktivität abgeglichen, um festzustellen, welche Aktivität erfolgreicher ist. Daher ist es nicht wichtig, dass alle Aktivitäten, die der Benutzer gesehen hat, gutgeschrieben wurden. Die Ergebnisse von zwei Elementen innerhalb der einzelnen Aktivität werden verglichen. Es ist für einen Benutzer nicht möglich, unterschiedliche Erlebnisse in derselben Aktivität zu sehen, daher ist eine Kreuzkontamination des Bestellguthabens kein Problem.
 
-Weitere Informationen finden Sie unter [Konversionsvariablen (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html) im *Analytics-Administratorhandbuch*.
+Weitere Informationen finden Sie unter [Konversionsvariablen (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=de) im *Analytics-Administratorhandbuch*.
 
 +++
 

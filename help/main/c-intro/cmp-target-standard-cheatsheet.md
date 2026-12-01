@@ -96,7 +96,7 @@ Treten Sie mit anderen [!DNL Target] Praktizierenden im [Target-Community-Forum]
 **Welche Browser werden von [!DNL Target] unterstützt?**
 
 +++Details anzeigen
-Weitere Details finden Sie in der [Unterstützte Browser](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank}-Matrix. Beachten Sie, dass es zwei Aspekte gibt: die Unterstützung der [!DNL Target Standard/Premium]-Benutzeroberfläche und die Unterstützung des Endbenutzer-Browsers auf Desktop/Geräten.
+Weitere Details finden Sie in der [Unterstützte Browser](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=de){target=_blank}-Matrix. Beachten Sie, dass es zwei Aspekte gibt: die Unterstützung der [!DNL Target Standard/Premium]-Benutzeroberfläche und die Unterstützung des Endbenutzer-Browsers auf Desktop/Geräten.
 
 [!DNL Safari] wird für die Schnittstelle [!DNL Target] unterstützt. Sie können formularbasierte Aktivitäten in [!DNL Safari] erstellen und alle Funktionen verwenden, mit Ausnahme von [!UICONTROL Visual Experience Composer] (VEC) und [!UICONTROL Enhanced Experience Composer] (EEC), die in [!DNL Safari] nicht unterstützt werden. Um Erlebnisse in VEC oder EEC zu bearbeiten, verwenden Sie [!DNL Google Chrome].
 
@@ -276,7 +276,7 @@ Verwenden Sie die prozentualen Zuordnungskontrollen, die in [Schritt 2 des dreit
 Lesen Sie die folgenden Aspekte des Produkts:
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
+* [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=de)
 * [Zielgruppen](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -423,7 +423,7 @@ Nutzen Sie die Leistungsfähigkeit [formularbasierter Aktivitäten](/help/main/c
 Lesen Sie die folgenden Aspekte des Produkts:
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
+* [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=de)
 * [Zielgruppen](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++

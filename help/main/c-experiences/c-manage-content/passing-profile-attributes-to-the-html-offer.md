@@ -48,7 +48,7 @@ Voreinstellungen, Verhalten und Status eines Besuchers können im Profil gespeic
 
 ## Beispiel
 
-Bei at.js 2.x wird der Profilparameter in der Seitenladeanforderung mit [targetPageParams()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html) übergeben:
+Bei at.js 2.x wird der Profilparameter in der Seitenladeanforderung mit [targetPageParams()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html?lang=de) übergeben:
 
 ```javascript
 targetPageParams = function() {

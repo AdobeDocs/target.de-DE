@@ -5,7 +5,7 @@ title: Integration von Target Recommendations und Adobe Journey Optimizer
 feature: Integrations
 role: User
 level: Intermediate
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#beta newtab=true" tooltip="Was sind Beta-Funktionen in [!DNL Adobe Target]?"
 hide: true
 hidefromtoc: true
@@ -45,8 +45,8 @@ Die folgenden Anforderungen gelten für die Integration von [!DNL Target Recomme
 
 | Anforderung | Details |
 |---|---|
-| [!DNL Adobe Target] | [[!DNL Adobe Target Premium]](/help/main/c-intro/intro.md#premium) mit der [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank} implementiert. Diese Funktion ist nicht mit einer [!DNL Target Standard]-Lizenz verfügbar oder wenn [!DNL Target] mit at.js oder anderen [!DNL Target] SDKs implementiert ist. |
-| [!DNL Adobe Journey Optimizer] | [[!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/ajo-home){target=_blank}. |
+| [!DNL Adobe Target] | [[!DNL Adobe Target Premium]](/help/main/c-intro/intro.md#premium) mit der [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/de/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank} implementiert. Diese Funktion ist nicht mit einer [!DNL Target Standard]-Lizenz verfügbar oder wenn [!DNL Target] mit at.js oder anderen [!DNL Target] SDKs implementiert ist. |
+| [!DNL Adobe Journey Optimizer] | [[!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/ajo-home){target=_blank}. |
 
 ## Beispiele für Anwendungsfälle {#sample-use-cases}
 
