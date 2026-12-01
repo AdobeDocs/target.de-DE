@@ -1,7 +1,7 @@
 ---
 keywords: Remote-Angebot;zwischengespeicherte Inhalte;dynamischer Inhalt;URL-Typ
-description: Erfahren Sie, wie Sie Remote-Angebote in [!DNL Target] nutzen können, um externe Inhalte von einem CMS oder anderen Systemen zu hosten.
-title: Wie erstelle ich Remote-Angebote?
+description: Erfahren Sie, wie Sie Remote-Angebote erstellen, die außerhalb von [!DNL Target] gehostete Inhalte bereitstellen, und wie Sie zwischen zwischengespeicherten und dynamischen Remote-Angeboten wählen können.
+title: Remote-Angebote erstellen
 feature: Experiences and Offers
 role: User, Developer
 level: Intermediate
@@ -23,20 +23,24 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '1148'
-ht-degree: 23%
+source-wordcount: '1278'
+ht-degree: 6%
 ---
-# Remote-Angebote erstellen
+# Remote-Angebote erstellen {#create-remote-offers}
 
-Verwenden Sie Remote-Angebote, um Inhalte außerhalb von [!DNL Adobe Target] zu hosten, sodass [!DNL Target] auf Benutzer-Websites verweisen und diese Inhalte bereitstellen kann. Diese Inhalte können sich aus Gründen der Benutzerfreundlichkeit oder der Sicherheit in einem Content-Management-System (CMS) oder einem anderen System befinden.
+>[!BEGINSHADEBOX]
 
-Remote-Angebote können auf der Seite [!UICONTROL Angebote] > [!UICONTROL Code-Angebote] oder im [Forms-basierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) erstellt werden. Remote-Angebote können im [!UICONTROL Visual Experience Composer] (VEC) nicht erstellt oder angewendet werden. Inhalte werden an den Stellen der [!DNL Target]-Anfrage eingefügt, sodass diese Stellen wahrscheinlich nicht für eine globale [!DNL Target]-Anfrage geeignet sind.
+**Auf dieser Seite:** Erfahren Sie, wie Sie Remote-Angebote erstellen, die außerhalb von [!DNL Target] gehostete Inhalte bereitstellen, und wie Sie zwischen zwischengespeicherten und dynamischen Remote-Angeboten wählen können.
 
-Einige Beispiele für Remote-Angebote sind:
+>[!ENDSHADEBOX]
 
-* Verschiedene Versionen Ihrer Querverkäufe
+Ein Remote-Angebot enthält Inhalte, die außerhalb von [!DNL Adobe Target] gehostet werden. [!DNL Target] verweist auf diesen Inhalt und stellt ihn für Websites bereit. Die Inhalte können sich aus Gründen der Benutzerfreundlichkeit oder aus Sicherheitsgründen in einem Content-Management-System (CMS) oder in einem anderen System befinden.
+
+Beispiele für Remote-Angebote:
+
+* Verschiedene Versionen von Crosssell
 * Dynamische Warenkorbmeldungen
 * Formulare
 * Rechner
@@ -45,9 +49,13 @@ Einige Beispiele für Remote-Angebote sind:
 * Kiosks
 * Sprachassistenten
 
+>[!NOTE]
+>
+>Remote-Angebote können auf der Seite **[!UICONTROL Angebote]** > **[!UICONTROL Code-Angebote]** oder im [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) erstellt werden. Sie können nicht in [!UICONTROL Visual Experience Composer] (VEC) erstellt oder angewendet werden, da Inhalte an den [!DNL Target] Anfragespeicherorten eingefügt werden, die für eine globale [!DNL Target]-Anfrage höchstwahrscheinlich nicht geeignet sind.
+
 ## Best Practices für die Verwendung von Remote-Angeboten {#section_7718512D08E14121B6F6B8C38134F4BC}
 
-Best Practices für die Verwendung von Remote-Angeboten in Ihren Aktivitäten:
+Die folgenden Best Practices gelten für Remote-Angebote in -Aktivitäten.
 
 * Remote-Angebote werden unterstützt in:
 
@@ -57,119 +65,54 @@ Best Practices für die Verwendung von Remote-Angeboten in Ihren Aktivitäten:
 
 * Remote-Angebote werden in nicht unterstützt:
 
-  * [Premium-Funktionen](/help/main/c-intro/intro.md#premium) (Automated Personalization (AP), Automatisches Targeting und Recommendations)
-  * Multivariate Testing (MVT), da der VEC keine Remote-Angebote unterstützt.
+  * [Premium-Funktionen](/help/main/c-intro/intro.md#premium): Automated Personalization (AP), Automatisches Targeting und Recommendations
+  * Multivariate Testing (MVT), das auf dem VEC basiert, und der VEC unterstützt keine Remote-Angebote
 
-* Wenn sich Ihr Angebot in derselben Domain wie die [!DNL Target] Anfragen befindet, können Sie mit der Option [!UICONTROL Zwischengespeichert] relative URLs zur Beschreibung Ihres Angebotsspeicherorts verwenden.
+* Wenn sich das Angebot in derselben Domain wie die [!DNL Target] Anfragen befindet, lässt die Option **[!UICONTROL Onsite zwischengespeichert]** relative URLs für den Angebotsspeicherort zu. Wenn die Aktivität von den Staging-Servern zur Produktion wechselt, bleibt der Inhalt ohne manuelle Änderung der URL zugänglich.
 
-  Das bedeutet, dass beim Verschieben Ihrer Aktivität von Ihren Staging-Servern in die Produktion automatisch auf die Inhalte zugegriffen werden kann, ohne dass die URL manuell geändert werden muss.
+* Für einen Test, bei dem vom Server dynamisch generierte Daten einbezogen werden, ist die Option **[!UICONTROL Dynamisch vor Ort]** möglicherweise die richtige Wahl.
+* Um nur das Erscheinungsbild vorhandener Remote-Angebotsinhalte zu testen, verwenden Sie den [!UICONTROL Visual Experience Composer], um das Erscheinungsbild der vom Content-Management-System zurückgegebenen Inhalte zu ändern.
+* Die [Remote-Angebotsauswahlmatrix](#reference_B23BEDD29DDD47709A7651AFD27E776B) hilft bei der Auswahl des für einen bestimmten Fall am besten geeigneten Angebotstyps. Bei Fragen wenden Sie sich an den Kundenbetreuer.
 
-* Sollten in Ihrem Test dynamisch vom Server generierte Daten enthalten sein, ist die Option [!UICONTROL Dynamisch] möglicherweise die richtige Wahl.
-* Sollten Sie lediglich planen, die Darstellung des Inhalts Ihres bestehenden Remote-Angebots zu prüfen, verwenden Sie den [!UICONTROL Visual Experience Composer], um Aussehen und Eindruck des Inhalts anzupassen, der vom Inhaltsverwaltungssystem ausgegeben wird.
-* Verwenden Sie die [Matrix zur Remote-Angebotsauswahl](#reference_B23BEDD29DDD47709A7651AFD27E776B) (unten), um das Angebot auszuwählen, das für Ihren spezifischen Fall am besten geeignet ist. Wenden Sie sich an Ihren Kundenbetreuer, wenn Sie Fragen haben.
+## [!UICONTROL Onsite zwischengespeichert] und [!UICONTROL Onsite Dynamic] URLs {#url-type}
 
-## Remote-Angebot über die Seite [!UICONTROL Code-Angebote] erstellen
+Der URL-Typ eines Remote-Angebots bestimmt, ob der Inhalt von [!DNL Target] oder vom System bereitgestellt wird, das ihn hostet.
 
-1. Klicken Sie auf **[!UICONTROL Angebote]** und wählen Sie anschließend die Registerkarte **[!UICONTROL Code-Angebote]** aus.
+### [!UICONTROL Onsite zwischengespeichert] URL {#onsite-cached}
 
-1. Klicken Sie auf **[!UICONTROL Angebot erstellen]** > **[!UICONTROL Remote-Angebot]**.
+Der Inhalt eines zwischengespeicherten Remote-Angebots wird von [!DNL Target] bereitgestellt.
 
-1. Geben Sie im Dialogfeld [!UICONTROL Remote-Angebot erstellen] einen beschreibenden Namen für das Angebot ein.
+Alle zwei Stunden ruft [!DNL Target] den Inhalt von der Remote-URL ab und speichert ihn innerhalb von [!DNL Target]. Wenn Besucher eine Website mit einem Erlebnis laden, das das Remote-Angebot enthält, stellt [!DNL Target] das Angebot bereit.
 
-   Ein beschreibender Name hilft Ihnen und anderen, das Angebot schnell in der Bibliothek [!UICONTROL Angebote] zu finden.
+Zwischengespeicherte Remote-Angebote bieten mehr Sicherheit: Ein Benutzer, der bei [!DNL Target] angemeldet ist, kann den Inhalt nicht ändern. Um Inhalte ändern zu können, müssen Sie sich beim Content-Management-System oder einem anderen System anmelden und dort ändern.
 
-1. (Bedingt) Wenn Sie über ein [Target Premium-Konto](/help/main/c-intro/intro.md#premium) verfügen, wählen Sie den gewünschten [Arbeitsbereich](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md##section_B82EB409B67C4D9D9D20CE30E48DB1DC) aus.
+Ein zwischengespeichertes Remote-Angebot akzeptiert eine absolute oder relative URL.
 
-1. Geben Sie den Umleitungs-URL-Typ an.
-
-   Siehe [Umleitungs-URL-Typ: [!UICONTROL Onsite-Cached] oder [!UICONTROL Onsite-Dynamic]](#url-type) unten für weitere Informationen.
-
-1. Geben Sie die absolute Remote-URL für das Remote-Angebot an.
-
-1. Klicken Sie auf **[!UICONTROL Erstellen]**.
-
-## Erstellen eines Remote-Angebots mit dem [!UICONTROL formularbasierten Experience Composer]
-
-1. Wählen Sie beim Erstellen einer Aktivität mit dem [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) den Speicherort aus, um den Abschnitt **[!UICONTROL Inhalt]** anzuzeigen.
-1. Klicken Sie auf die Dropdown-Liste **[!UICONTROL Inhalt]**, klicken Sie auf das Symbol **[!UICONTROL Liste]** ( ![Liste](/help/main/assets/icons/MoreSmallList.svg) ) und dann auf **[!UICONTROL Remote-Angebot ändern]**.
-
-1. Klicken Sie auf **[!UICONTROL Angebot erstellen]** > **[!UICONTROL Remote-Angebot]**.
-
-1. Geben Sie einen beschreibenden Namen für das Angebot an.
-
-   Ein beschreibender Name unterstützt Sie und andere dabei, das Angebot problemlos in der Bibliothek [!UICONTROL Assets] aufzufinden.
-
-1. (Bedingt) Wenn Sie über ein [Target Premium-Konto](/help/main/c-intro/intro.md#premium) verfügen, wählen Sie den gewünschten [Arbeitsbereich](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md##section_B82EB409B67C4D9D9D20CE30E48DB1DC) aus.
-
-1. Geben Sie den Umleitungs-URL-Typ an.
-
-   Siehe [Umleitungs-URL-Typ: [!UICONTROL Onsite-Cached] oder [!UICONTROL Onsite-Dynamic]](#url-type) unten für weitere Informationen.
-
-1. Geben Sie die Remote-URL für das Remote-Angebot an.
-
-1. Klicken Sie auf **[!UICONTROL Erstellen]**.
-
-## Umleitungs-URL-Typ: [!UICONTROL Onsite zwischengespeichert] oder [!UICONTROL Onsite-Dynamic] {#url-type}
-
-Die folgenden Informationen helfen Ihnen, die Unterschiede zwischen den beiden Optionen zu verstehen:
-
-### [!UICONTROL Onsite zwischengespeichert] URL
-
-Der Inhalt für ein zwischengespeichertes Remote-Angebot wird von [!DNL Target] bereitgestellt.
-
-Alle zwei Stunden ruft [!DNL Target] den Inhalt von der Remote-URL ab und speichert dann den Inhalt in [!DNL Target]. Wenn Besucher eine Site mit einem Erlebnis laden, das ein Remote-Angebot enthält, stellt [!DNL Target] das Angebot bereit.
-
-Zwischengespeicherte Remote-Angebote bieten mehr Sicherheit, da jemand, der bei [!DNL Target] angemeldet ist, den Inhalt nicht ändern kann. Um den Inhalt zu ändern, muss sich jemand beim Content Management oder einem anderen System anmelden und den Inhalt dort ändern.
-
-Sie können für zwischengespeicherte Remote-Angebote eine absolute oder relative URL angeben.
-
-### [!UICONTROL Onsite Dynamic]-URL
+### [!UICONTROL Onsite Dynamic]-URL {#onsite-dynamic}
 
 Ein dynamisches Remote-Angebot wird vom Content-Management-System oder einem anderen System bereitgestellt statt von [!DNL Target].
 
-Möglicherweise möchten Sie nicht, dass der Inhalt regelmäßig zwischengespeichert und dann von [!DNL Target] bereitgestellt wird, wenn Besucher eine Site mit einem Erlebnis laden, das ein Remote-Angebot enthält. Stattdessen sollten Sie das System aufrufen, das den Inhalt hostet, und möglicherweise bestimmte Informationen übergeben, damit das zurückgegebene Angebot für jeden Benutzer dynamisch (oder anders) sein kann. Meldet sich ein Benutzer beispielsweise auf einer Kreditkarten-Website an, auf der ein dynamisches Angebot enthalten ist, können Sie in die URL Parameter für die Kontoinformationen des Benutzers einfügen. In diesem Fall zeigt die Webseite benutzerspezifische Daten an, beispielsweise den Kontostand.
+Anstelle von Inhalten, die regelmäßig zwischengespeichert und von [!DNL Target] bereitgestellt werden, wenn Besucher die Site laden, ruft ein dynamisches Remote-Angebot das System auf, das den Inhalt hostet. In diesem Aufruf können bestimmte Informationen übergeben werden, sodass das zurückgegebene Angebot für jeden Benutzer dynamisch oder anders sein kann. Wenn sich ein Benutzer beispielsweise auf einer Kreditkarten-Website mit einem Erlebnis anmeldet, das ein dynamisches Remote-Angebot enthält, können Parameter mit den Kontoinformationen des Benutzers an die URL übergeben werden. Die Website kann dann benutzerspezifische Informationen bereitstellen, z. B. den Kontostand.
 
-Sie können auf **[!UICONTROL Parameter hinzufügen]** klicken, um eine oder mehrere [!DNL Target] Anfragen oder Anfrageparameter hinzuzufügen.
+Um eine oder mehrere [!DNL Target] Anfragen oder Anfrageparameter hinzuzufügen, klicken Sie auf **[!UICONTROL Parameter hinzufügen]**.
 
-## Remote-Angebote in Aktivitäten verwenden
+### Funktionsweise dynamischer Remote-Angebote {#concept_CC2A969420B34364A9FA78C1CE251818}
 
-Anwenden von Remote-Angeboten mit dem [!UICONTROL formularbasierten Experience Composer]. Mit dem [!UICONTROL Visual Experience Composer] (VEC) können Sie derzeit keine Remote-Angebote anwenden.
+Dynamische Remote-Angebote verwenden die dynamische Seitentechnologie der Site, um Werte an das Angebot zu übergeben.
 
-Der [!DNL Adobe Target] [!UICONTROL formularbasierte Experience Composer] ist eine nicht visuelle Oberfläche zur Erlebnis- und Angebotserstellung, die beim Erstellen von Erlebnissen für die Aktivitäten [!UICONTROL A/B-Tests], [!UICONTROL Erlebnis-Targeting] (XT), [!UICONTROL Automated Personalization] (AP) und [!UICONTROL Recommendations] nützlich ist, wenn der [!UICONTROL Visual Experience Composer] nicht verfügbar oder unpraktisch in der Anwendung ist. Beispielsweise können Sie den [!UICONTROL formularbasierten Experience Composer] verwenden, um Erlebnisse zu erstellen, die Remote-Angebote verwenden.
+Das Angebot wird ausgeführt, nachdem die Seite gerendert wurde. Ein unsichtbarer iFrame sammelt die Daten, kopiert sie aus dem Frame und fügt sie mit den übergebenen Werten auf der Seite ein.
 
-1. Erstellen oder bearbeiten Sie eine Aktivität im [!UICONTROL formularbasierten Experience Composer].
+![Abbildung der fünf Schritte eines dynamischen Remote-Angebots zwischen dem Browser des Besuchers, der Website und Target](assets/remote_offer_howitworks_2.png)
 
-   Eine detaillierte schrittweise Anleitung finden Sie unter [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md).
+1. Der Browser des Besuchers fordert eine Seite vom Server an.
+1. Der Browser rendert die Seite einschließlich der Mboxes.
+1. Der Aufruf `mboxCreate` enthält die Parameter, die zum Rendern des dynamischen Inhalts erforderlich sind.
+1. [!DNL Target] gibt eine URL mit dem Speicherort des dynamischen Inhalts und seiner Parameter zurück und legt einen iFrame im Mbox-Bereich fest.
+1. Der Browser fordert die URL an und rendert den Inhalt auf der Seite.
 
-1. Geben Sie den gewünschten Speicherort an und fügen Sie gegebenenfalls Zielgruppenverfeinerungen hinzu.
+### Remote-Angebotsauswahlmatrix {#reference_B23BEDD29DDD47709A7651AFD27E776B}
 
-1. Klicken Sie auf die Dropdown-Liste **[!UICONTROL Inhalt]**, klicken Sie auf das Symbol **[!UICONTROL Liste]** ( ![Liste](/help/main/assets/icons/MoreSmallList.svg) ) und dann auf **[!UICONTROL Remote-Angebot ändern]**.
-
-1. Wählen Sie das gewünschte Remote-Angebot aus dem Dialogfeld [!UICONTROL Remote-Angebot ändern] und klicken Sie dann auf **[!UICONTROL Angebot erstellen]** > **[!UICONTROL Remote-Angebot erstellen]**.
-
-1. Schließen Sie die Konfiguration der Aktivität ab.
-
-## Funktionsweise dynamischer Remote-Angebote {#concept_CC2A969420B34364A9FA78C1CE251818}
-
-Auf dynamischen Seiten können Werte an dynamische Remote-Angebote übergeben werden.
-
-Das Angebot wird ausgeführt, nachdem Sie die Seite gerendert haben. Ein unsichtbarer iFrame sammelt die Daten, kopiert sie aus dem Frame und fügt sie auf der Seite ein, wobei die übergebenen Werte geladen werden.
-
-![remote_offer_howitworks_2 Bild](assets/remote_offer_howitworks_2.jpeg)
-
-1. Der Browser des Besuchers fordert eine Seite von Ihrem Server an.
-
-2. Browser rendert die Seite, einschließlich Mboxes.
-
-3. Der Aufruf `mboxCreate` enthält Parameter, die zum Rendern dynamischer Inhalte erforderlich sind.
-
-4. [!DNL Target] gibt eine URL mit dem Speicherort des dynamischen Inhalts und seiner Parameter zurück. Legt einen iFrame im mbox-Bereich fest.
-
-5. Der Browser fordert die URL an und rendert sie in der -Seite.
-
-## Remote-Angebotsauswahlmatrix {#reference_B23BEDD29DDD47709A7651AFD27E776B}
-
-Die Matrix zur Remote-Angebotsauswahl hilft Ihnen bei der Auswahl des Remote-Angebots: [!UICONTROL Onsite zwischengespeichert] oder [!UICONTROL Onsite Dynamic].
+Die Matrix zur Remote-Angebotsauswahl hilft bei der Entscheidung, welcher Typ des Remote-Angebots ausgewählt werden soll: **[!UICONTROL Onsite zwischengespeichert]** oder **[!UICONTROL Onsite Dynamic]**.
 
 | Funktion | Onsite zwischengespeichert | Dynamische Onsite-Bereitstellung |
 |--- |--- |--- |
@@ -179,6 +122,75 @@ Die Matrix zur Remote-Angebotsauswahl hilft Ihnen bei der Auswahl des Remote-Ang
 | JavaScript wird auf Seite angezeigt | Ja | Nein, aber kann per URL übergeben werden |
 | Angebote können JavaScript enthalten. | Ja | Ja |
 | Angebots-URL | Absolut oder relativ | Relativ |
-| Anfordernder Computer | Adobe-Server | Der Computer des Besuchers, auf dem die Cookies des Besuchers gespeichert sind |
+| Anfordernder Computer | Adobe-Server | Der Computer des Besuchers, der die Cookies des Besuchers trägt |
+
+## Remote-Angebot über die Seite [!UICONTROL Code-Angebote] erstellen {#create-from-code-offers}
+
+Ein auf der Seite [!UICONTROL Code-Angebote] erstelltes Remote-Angebot verweist auf Inhalte, die in einer CMS oder in einem anderen System gehostet werden, damit [!DNL Target] diese Inhalte in Aktivitäten bereitstellen kann.
+
+1. Klicken Sie auf **[!UICONTROL Angebote]** und wählen Sie anschließend die Registerkarte **[!UICONTROL Code-Angebote]** aus.
+1. Klicken Sie auf **[!UICONTROL Angebot erstellen]** > **[!UICONTROL Remote-Angebot]**.
+
+   ![Dialogfeld „Umleitungsangebot ändern“ mit einem ausgewählten Umleitungsangebot und der Schaltfläche Hinzufügen](assets/remote_offer_2.png)
+
+1. Geben Sie im Dialogfeld **[!UICONTROL Remote-Angebot erstellen]** einen beschreibenden Namen für das Angebot ein.
+
+   Ein beschreibender Name hilft Benutzern, das Angebot schnell in der Bibliothek [!UICONTROL Angebote] zu finden.
+
+1. (Bedingt) Wählen Sie für ein [[!DNL Target Premium] Konto](/help/main/c-intro/intro.md#premium) den [Arbeitsbereich](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC) aus.
+
+1. Wählen Sie den URL-Typ aus: **[!UICONTROL Onsite zwischengespeichert]** oder **[!UICONTROL Onsite Dynamic]**. Siehe [Zwischengespeicherte und dynamische Onsite-URLs](#url-type).
+
+   ![Dialogfeld „Umleitungsangebot ändern“ mit einem ausgewählten Umleitungsangebot und der Schaltfläche Hinzufügen](assets/remote_offer_1.png)
+
+1. Geben Sie die Remote-URL des Angebots ein.
+
+1. Klicken Sie auf **[!UICONTROL Erstellen]**.
+
+## Erstellen eines Remote-Angebots im [!UICONTROL formularbasierten Experience Composer] {#create-from-form-composer}
+
+Ein Remote-Angebot kann auch erstellt werden, während eine Aktivität im [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) erstellt wird, um den gehosteten Inhalt direkt an einem Speicherort dieser Aktivität zu verwenden.
+
+1. Wählen Sie beim Erstellen der Aktivität den Speicherort aus, um den Abschnitt **[!UICONTROL Inhalt]** anzuzeigen.
+
+1. Klicken Sie auf die Dropdown-Liste **[!UICONTROL Inhalt]**, klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** ( Symbol ![Weitere Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) und dann auf **[!UICONTROL Remote-Angebot ändern]**.
+
+   ![Dialogfeld „Umleitungsangebot ändern“ mit einem ausgewählten Umleitungsangebot und der Schaltfläche Hinzufügen](assets/remote_offer_3.png)
+
+1. Klicken Sie auf **[!UICONTROL Angebot erstellen]** > **[!UICONTROL Remote-Angebot]**.
+
+   ![Dialogfeld „Umleitungsangebot ändern“ mit einem ausgewählten Umleitungsangebot und der Schaltfläche Hinzufügen](assets/remote_offer_4.png)
+
+1. Geben Sie einen beschreibenden Namen für das Angebot ein.
+
+   Ein beschreibender Name hilft Benutzenden, das Angebot schnell in der Bibliothek [!UICONTROL Assets] zu finden.
+
+1. (Bedingt) Wählen Sie für ein [[!DNL Target Premium] Konto](/help/main/c-intro/intro.md#premium) den [Arbeitsbereich](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC) aus.
+
+1. Wählen Sie den URL-Typ aus: **[!UICONTROL Onsite zwischengespeichert]** oder **[!UICONTROL Onsite Dynamic]**. Siehe [Zwischengespeicherte und dynamische Onsite-URLs](#url-type).
+
+   ![Dialogfeld „Umleitungsangebot ändern“ mit einem ausgewählten Umleitungsangebot und der Schaltfläche Hinzufügen](assets/remote_offer_1.png)
+
+1. Geben Sie die Remote-URL des Angebots ein.
+
+1. Klicken Sie auf **[!UICONTROL Erstellen]**.
+
+## Remote-Angebote in Aktivitäten verwenden {#use-remote-offers}
+
+Remote-Angebote werden mit dem [[!UICONTROL formularbasierten Experience Composer]](/help/main/c-experiences/form-experience-composer.md) angewendet, einer nicht visuellen Benutzeroberfläche zum Erstellen von Erlebnissen und Angeboten. Der Composer ist nützlich bei [!UICONTROL A/B-Tests], [!UICONTROL Erlebnis-Targeting] (XT), [!UICONTROL Automated Personalization] (AP) und [!UICONTROL Recommendations], wenn der [!UICONTROL Visual Experience Composer] nicht verfügbar oder praktisch ist, z. B. um Erlebnisse zu erstellen, die Remote-Angebote verwenden. Remote-Angebote können derzeit nicht in [!UICONTROL Visual Experience Composer] (VEC) angewendet werden.
+
+1. Erstellen oder bearbeiten Sie eine Aktivität im [!UICONTROL formularbasierten Experience Composer].
+
+   Eine detaillierte schrittweise Anleitung finden Sie unter [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md).
+
+1. Geben Sie den Speicherort an und fügen Sie ggf. Zielgruppenverfeinerungen hinzu.
+
+1. Klicken Sie auf die Dropdown-Liste **[!UICONTROL Inhalt]**, klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** ( Symbol ![Weitere Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) und dann auf **[!UICONTROL Remote-Angebot ändern]**.
+
+   ![Dialogfeld „Umleitungsangebot ändern“ mit einem ausgewählten Umleitungsangebot und der Schaltfläche Hinzufügen](assets/remote_offer_3.png)
+
+1. Wählen Sie das Remote-Angebot im Dialogfeld **[!UICONTROL Remote-Angebot ändern]** aus und klicken Sie dann auf **[!UICONTROL Hinzufügen]**.
+
+1. Schließen Sie die Konfiguration der Aktivität ab.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-about-remote-offers.md}}

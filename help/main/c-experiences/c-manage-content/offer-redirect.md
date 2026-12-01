@@ -1,7 +1,7 @@
 ---
 keywords: Umleitungsangebot;Umleitungsangebot erstellen;HTML-Angebot hinzufügen;alle URL-Parameter bei der Umleitung übergeben
-description: Erfahren Sie, wie Sie Umleitungsangebote erstellen, um Browser nahtlos zu neuen Seiten zu führen.
-title: Wie erstelle ich Umleitungsangebote?
+description: Erfahren Sie, wie Sie Umleitungsangebote erstellen, die Besucher zu einer anderen Seite senden, und wie Sie sie in -Aktivitäten anwenden.
+title: Erstellen von Umleitungsangeboten
 feature: Experiences and Offers
 role: User
 level: Intermediate
@@ -27,110 +27,126 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '1191'
-ht-degree: 24%
+source-wordcount: '1076'
+ht-degree: 1%
 ---
-# Erstellen von Umleitungsangeboten
+# Erstellen von Umleitungsangeboten {#create-redirect-offers}
 
-Erfahren Sie, wie Sie Umleitungsangebote erstellen, um Browser nahtlos zu neuen Seiten zu führen.
+>[!BEGINSHADEBOX]
 
-Es kann vorkommen, dass Sie zwei vollkommen verschiedene Seiten testen müssen, anstatt lediglich Inhaltselemente innerhalb einer Seite zu ändern. In diesem Fall vergleicht Ihr A/B-Test Seite A mit Seite B. Richten Sie eine [!UICONTROL A/B-Test]-Aktivität mit zwei Erlebnissen ein: einem, der auf die Standardseite A verweist, und einem, der zu Seite B umleitet. Das Angebot ist so konfiguriert, dass der Besucher auf eine andere Seite weitergeleitet wird.
+**Auf dieser Seite:** Erfahren Sie, wie Sie Umleitungsangebote erstellen, die Besucher an eine andere Seite senden, und wie Sie sie in Aktivitäten anwenden.
+
+>[!ENDSHADEBOX]
+
+>[!IMPORTANT]
+>
+>Konsultieren Sie den Implementierungsberater, bevor Sie Tests starten, die Umleitungsangebote verwenden.
+
+Ein Umleitungsangebot sendet Besucher zu einer anderen Seite, anstatt Inhaltselemente innerhalb einer Seite zu ändern. Er eignet sich für den Vergleich zweier völlig unterschiedlicher Seiten, bei denen ein A/B-Test Seite A mit Seite B vergleicht. Die Aktivität [!UICONTROL A/B-Test] verfügt über zwei Erlebnisse: eine verweist auf die Standardseite A, und die andere verwendet ein Umleitungsangebot, um den Besucher auf Seite B zu senden.
+
+Das Umleitungsangebot führt JavaScript-Code aus, der den Browser umleitet. Der Code verwendet die Methode `window.location.replace();`, sodass die Seite, von der der Besucher umgeleitet wird, nicht im Browser-Verlauf gespeichert wird. Besucher können daher weiterhin die Schaltfläche Zurück des Browsers verwenden. Um den Referrer-Wert der Landingpage zu übergeben, verwenden Sie ein HTML-Angebot anstelle eines Umleitungsangebots.
 
 >[!NOTE]
 >
-> * Umleitungsangebote können auf der Seite [!UICONTROL Angebote] > [!UICONTROL Code-Angebote] oder im [Forms-basierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) erstellt werden. Umleitungsangebote können im [!UICONTROL Visual Experience Composer] (VEC) nicht erstellt oder angewendet werden. Inhalte werden an den Stellen der [!DNL Target]-Anfrage eingefügt, sodass diese Stellen wahrscheinlich nicht für eine globale [!DNL Target]-Anfrage geeignet sind.
+>* Umleitungsangebote können auf der Seite **[!UICONTROL Angebote]** > **[!UICONTROL Code-Angebote]** oder im [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) erstellt werden. Sie können nicht in [!UICONTROL Visual Experience Composer] (VEC) erstellt oder angewendet werden, da Inhalte an den [!DNL Target] Anfragespeicherorten eingefügt werden, die für eine globale [!DNL Target]-Anfrage höchstwahrscheinlich nicht geeignet sind.
 >
 >* Umleitungsangebote können nicht in AJAX-Mboxes (`mboxUpdate`) verwendet werden.
 >
->* Für Umleitungsangebote in Aktivitäten, die [[!UICONTROL Analytics als Berichtsquelle]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) verwenden, muss Ihre Implementierung bestimmte Mindestanforderungen erfüllen. Darüber hinaus gibt es wichtige Informationen, die Sie benötigen. Siehe [Umleitungsangebote - A4T-FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#concept_21BF213F10E1414A9DCD4A98AF207905).
+>* Umleitungsangebote in Aktivitäten, die [**[!UICONTROL Analytics als Berichtsquelle]**](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) verwenden, erfordern eine Implementierung, die die Mindestanforderungen erfüllt, und es gelten weitere wichtige Informationen. Siehe [Umleitungsangebote - A4T-FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md).
 >
->* Weitere Informationen zum Einrichten eines Erlebnisses mit Umleitung finden Sie unter [Zu einer URL umleiten](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md#redirect-to-url).
+>* Informationen zum Einrichten eines Erlebnisses, das umgeleitet wird, finden Sie unter [Umleiten zu einer URL](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md#redirect-to-url).
 
-Bei diesem Umleitungsangebot wird JavaScript-Code ausgeführt, um den Browser umzuleiten. Hierbei wird die Methode `window.location.replace();` verwendet, sodass die Seite, von der der Besucher umgeleitet wird, nicht im Browserverlauf gespeichert wird. Dieser Prozess ermöglicht Besuchern die Verwendung der Zurück-Schaltfläche in ihren Browsern.
+
+## Umleitungs-URL und Optionen {#redirect-url-and-options}
+
+Die URL und die Optionen eines Umleitungsangebots definieren, wohin Besucher gesendet werden und welche Informationen an die Zielseite weitergeleitet werden. Bei beiden Erstellungsverfahren auf dieser Seite werden sie verwendet.
+
+Die Umleitungs-URL muss eine absolute URL sein.
 
 >[!NOTE]
 >
->Wenn Sie den Wert der verweisenden Stelle der Landingpage weitergeben möchten, verwenden Sie ein HTML-Angebot anstelle eines Umleitungsangebots.
+>Ein Umleitungsangebot verursacht eine Endlosschleife, wenn die Umleitungs-URL den Besucher ebenfalls für dieselbe Aktivität qualifiziert. Um die Schleife zu verhindern, fügen Sie einen Abfrageparameter zur Umleitungs-URL hinzu (z. B. `?redirect=true`) und überprüfen Sie dann in der Aktivitätszielgruppe oder in der Vorlagenregel, dass dieser Parameter nicht vorhanden ist. Der Besucher qualifiziert sich dann nach der Umleitung nicht erneut für die Aktivität.
 
-## Erstellen eines Umleitungsangebots über die Seite [!UICONTROL Code-Angebote]
+Die folgenden Optionen passen ein Umleitungsangebot an:
+
+* **[!UICONTROL Alle URL-Parameter einschließen]:** Gibt alle auf der vorherigen Seite vorhandenen URL-Parameter an die umgeleitete Seite weiter.
+
+  Beispielsweise kann eine Umleitung von einer Männerseite zur Kategorieseite für Herren-Shirts die dynamischen Parameter der URL beibehalten, die verfolgt, ob Besucher die Website per E-Mail, Banneranzeige, Suchanzeige oder organisch erreicht haben. Wenn diese Option aktiviert ist, wird das Umleitungsangebot auf der Seite `https://www.mycompany.com/mens.html?emailId=123` automatisch zu `https://www.mycompany.com/mensShirts.html?emailId=123`, wenn nur `https://www.mycompany.com/mensShirts.html` in das URL-Feld eingegeben wurde.
+
+* **[!UICONTROL Sitzungs-ID der Mbox weitergeben]:** Schließt `sessionId` automatisch in die Umleitung ein. Diese Option ist erforderlich, um zu einer anderen Domain umzuleiten, jedoch nur, wenn Klicks aus E-Mails oder von einer Domain zu einer anderen getestet werden. `sessionId` entspricht dem Cookie des Besuchers, sodass der Besucher weiterhin verfolgt wird und der richtige Inhalt angezeigt wird.
+
+  Bei der Einrichtung von Erstanbieter- und Drittanbieter-Cookies muss die Sitzungs-ID der Mbox beim Wechsel von Domains nicht übergeben werden. Die ID bleibt im Drittanbieter-Cookie bestehen, sodass sie in der URL nicht erforderlich ist.
+
+## Erstellen eines Umleitungsangebots über die Seite [!UICONTROL Code-Angebote] {#create-from-code-offers}
+
+Ein auf der Seite [!UICONTROL Code-Angebote] erstelltes Umleitungsangebot sendet Besucher zu einer anderen Seite, um beispielsweise zwei völlig verschiedene Seiten in einem A/B-Test zu vergleichen.
 
 1. Klicken Sie auf **[!UICONTROL Angebote]** und wählen Sie anschließend die Registerkarte **[!UICONTROL Code-Angebote]** aus.
+
 1. Klicken Sie auf **[!UICONTROL Angebot erstellen]** > **[!UICONTROL Umleitungsangebot]**.
-1. Geben Sie einen beschreibenden Namen für das Angebot an.
 
-   Ein beschreibender Name unterstützt Sie und andere dabei, das Angebot problemlos in der Bibliothek [!UICONTROL Assets] aufzufinden.
+   ![Registerkarte „Code-Angebote“ auf der Seite „Angebote“, wobei das Menü „Angebot erstellen“ geöffnet und das Umleitungsangebot hervorgehoben ist](assets/offer_redirect_1.png)
 
-1. (Bedingt) Wenn Sie über ein [Target Premium-Konto](/help/main/c-intro/intro.md#premium) verfügen, wählen Sie den gewünschten [Arbeitsbereich](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md##section_B82EB409B67C4D9D9D20CE30E48DB1DC) aus.
+1. Geben Sie einen beschreibenden Namen für das Angebot ein.
 
-1. Geben Sie die URL für den eindeutigen Inhalt oder das eindeutige Ziel an, zu dem Sie umleiten möchten. Diese URL muss eine absolute URL sein.
+   Ein beschreibender Name hilft Benutzenden, das Angebot schnell in der Bibliothek [!UICONTROL Assets] zu finden.
 
-   >[!NOTE]
-   >
-   >Umleitungsangebote führen zu einer Endlosschleife, wenn die Umleitungs-URL auch den Benutzer für dieselbe Aktivität qualifiziert. Um dies zu verhindern, fügen Sie einen Abfrageparameter zur Umleitungs-URL hinzu (z. B. `?redirect=true`). Vergewissern Sie sich dann in der Audience-Aktivität oder in der Vorlagenregel, dass dieser Abfrageparameter nicht vorhanden ist. Dadurch wird sichergestellt, dass sich der Benutzer nach der Weiterleitung nicht erneut für die Aktivität qualifiziert.
+1. (Bedingt) Wählen Sie für ein [[!DNL Target Premium] Konto](/help/main/c-intro/intro.md#premium) den [Arbeitsbereich](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC) aus.
 
-1. Wählen Sie die gewünschten Optionen aus, um Ihr Umleitungsangebot anzupassen:
+1. Geben Sie die absolute URL des Inhalts oder Ziels ein, zu dem umgeleitet werden soll.
 
-   * **[!UICONTROL Alle URL-Parameter einschließen]:** Aktivieren Sie diese Option, wenn alle auf der vorherigen Seite vorhandenen URL-Parameter auf die umgeleitete Seite übertragen werden sollen.
+1. Wählen Sie die Optionen zum Anpassen des Umleitungsangebots aus. Siehe [Umleitungs-URL und Optionen](#redirect-url-and-options).
 
-     Wenn Sie beispielsweise Besucher von einer Seite für Herrenmode direkt zu einer Kategorieseite für Herrenhemden umleiten möchten. Sie möchten auch, dass die dynamischen Parameter in der URL übergeben werden, da mit dieser Methode verfolgt wird, ob Personen Ihre Site per E-Mail, Banner, Suchanzeige oder organisch erreicht haben. Durch Aktivierung dieser Option wird Ihr Umleitungsangebot auf Seite `https://www.mycompany.com/mens.html?emailId=123` automatisch zu `https://www.mycompany.com/mensShirts.html?emailId=123`, wenn Sie nur `https://www.mycompany.com/mensShirts.html` in das URL-Feld eingegeben haben.
-
-   * **[!UICONTROL Sitzungs-ID der Mbox weitergeben]:** erforderlich für die Umleitung auf eine andere Domain. Schieben Sie den Umschalter, um diese Option zu aktivieren, wenn Sie möchten, dass `sessionId` automatisch in der Umleitung enthalten ist. Diese Option ist nur erforderlich, wenn Sie Klicks aus E-Mails oder von einer Domain zu einer anderen testen. Die `sessionId` passt das Cookie des Besuchers an, damit der Besucher auch weiterhin verfolgt und der richtige Inhalt angezeigt werden kann.
-
-     Wenn Sie die Einrichtung von Erstanbieter- und Drittanbieter-Cookies verwenden, müssen Sie bei der Domain-übergreifenden Verwendung die Sitzungs-ID der Mbox nicht übergeben. Sie bleibt beim Drittanbieter-Cookie erhalten, deshalb ist sie in der URL nicht erforderlich.
+   ![Das Dialogfeld „Umleitungsangebot erstellen“ mit den hervorgehobenen Feldern „Name“, &quot;Workspace&quot; und „Umleitungs-URL“, „Alle URL-Parameter einschließen“ und „Sitzungs-ID der Mbox übergeben“](assets/offer_redirect_2.png)
 
 1. Klicken Sie auf **[!UICONTROL Erstellen]**.
 
->[!IMPORTANT]
->
->Fragen Sie Ihren Implementierungsberater, bevor Sie diese Tests starten.
+## Erstellen eines Umleitungsangebots im [!UICONTROL formularbasierten Experience Composer] {#create-from-form-composer}
 
-## Erstellen eines Umleitungsangebots mit dem [!UICONTROL formularbasierten Experience Composer]
+Ein Umleitungsangebot kann auch erstellt werden, während eine Aktivität im [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) erstellt wird, um die Besucher eines Standorts in dieser Aktivität auf eine andere Seite zu senden.
 
-1. Wählen Sie beim Erstellen einer Aktivität mit dem [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) den Speicherort aus, um den Abschnitt **[!UICONTROL Inhalt]** anzuzeigen.
-1. Klicken Sie auf die Dropdown-Liste **[!UICONTROL Inhalt]**, klicken Sie auf das Symbol **[!UICONTROL Liste]** ( ![Liste](/help/main/assets/icons/MoreSmallList.svg) ) und dann auf **[!UICONTROL Umleitungsangebot ändern]**.
+1. Wählen Sie beim Erstellen der Aktivität den Speicherort aus, um den Abschnitt **[!UICONTROL Inhalt]** anzuzeigen.
+
+1. Klicken Sie auf die Dropdown-Liste **[!UICONTROL Inhalt]**, klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** ( Symbol ![Weitere Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) und dann auf **[!UICONTROL Umleitungsangebot ändern]**.
+
+   ![Inhaltsmenü eines Speicherorts im formularbasierten Experience Composer mit hervorgehobener Option „Umleitungsangebot ändern“](assets/offer_redirect_3.png)
+
 1. Klicken Sie auf **[!UICONTROL Angebot erstellen]** > **[!UICONTROL Umleitungsangebot]**.
-1. Geben Sie einen beschreibenden Namen für das Angebot an.
 
-   Ein beschreibender Name unterstützt Sie und andere dabei, das Angebot problemlos in der Bibliothek [!UICONTROL Assets] aufzufinden.
+   ![Dialogfeld „Umleitungsangebot ändern“ mit hervorgehobenem Menü „Angebot erstellen“ und hervorgehobenem Umleitungsangebot](assets/offer_redirect_4.png)
 
-1. Geben Sie die URL für den eindeutigen Inhalt oder das eindeutige Ziel an, zu dem Sie umleiten möchten. Diese URL muss eine absolute URL sein.
+1. Geben Sie einen beschreibenden Namen für das Angebot ein.
 
-   >[!NOTE]
-   >
-   >Umleitungsangebote führen zu einer Endlosschleife, wenn die Umleitungs-URL auch den Benutzer für dieselbe Aktivität qualifiziert. Um dies zu verhindern, fügen Sie einen Abfrageparameter zur Umleitungs-URL hinzu (z. B. `?redirect=true`). Vergewissern Sie sich dann in der Audience-Aktivität oder in der Vorlagenregel, dass dieser Abfrageparameter nicht vorhanden ist. Dadurch wird sichergestellt, dass sich der Benutzer nach der Weiterleitung nicht erneut für die Aktivität qualifiziert.
+   Ein beschreibender Name hilft Benutzenden, das Angebot schnell in der Bibliothek [!UICONTROL Assets] zu finden.
 
-1. Wählen Sie die gewünschten Optionen aus, um Ihr Umleitungsangebot anzupassen:
+1. Geben Sie die absolute URL des Inhalts oder Ziels ein, zu dem umgeleitet werden soll.
 
-   * **[!UICONTROL Alle URL-Parameter einschließen]:** Schieben Sie den Umschalter, um diese Option zu aktivieren, wenn alle auf der vorherigen Seite vorhandenen URL-Parameter auf die umgeleitete Seite übertragen werden sollen.
+1. Wählen Sie die Optionen zum Anpassen des Umleitungsangebots aus. Siehe [Umleitungs-URL und Optionen](#redirect-url-and-options).
 
-     Wenn Sie beispielsweise Besucher von einer Seite für Herrenmode direkt zu einer Kategorieseite für Herrenhemden umleiten möchten. Sie möchten auch, dass die dynamischen Parameter in der URL übergeben werden, da mit dieser Methode verfolgt wird, ob Personen Ihre Site per E-Mail, Banner, Suchanzeige oder organisch erreicht haben. Durch Aktivierung dieser Option wird Ihr Umleitungsangebot auf Seite `https://www.mycompany.com/mens.html?emailId=123` automatisch zu `https://www.mycompany.com/mensShirts.html?emailId=123`, wenn Sie nur `https://www.mycompany.com/mensShirts.html` in das URL-Feld eingegeben haben.
-
-   * **[!UICONTROL Sitzungs-ID der Mbox weitergeben]:** erforderlich für die Umleitung auf eine andere Domain. Schieben Sie den Umschalter, um diese Option zu aktivieren, wenn Sie möchten, dass `sessionId` automatisch in der Umleitung enthalten ist. Diese Option ist nur erforderlich, wenn Sie Klicks aus E-Mails oder von einer Domain zu einer anderen testen. Die `sessionId` passt das Cookie des Besuchers an, damit der Besucher auch weiterhin verfolgt und der richtige Inhalt angezeigt werden kann.
-
-     Wenn Sie die Einrichtung von Erstanbieter- und Drittanbieter-Cookies verwenden, müssen Sie bei der Domain-übergreifenden Verwendung die Sitzungs-ID der Mbox nicht übergeben. Sie bleibt beim Drittanbieter-Cookie erhalten, deshalb ist sie in der URL nicht erforderlich.
+   ![Das Dialogfeld „Umleitungsangebot erstellen“ mit den hervorgehobenen Feldern „Name“, &quot;Workspace&quot; und „Umleitungs-URL“, „Alle URL-Parameter einschließen“ und „Sitzungs-ID der Mbox übergeben“](assets/offer_redirect_2.png)
 
 1. Klicken Sie auf **[!UICONTROL Erstellen]**.
 
->[!IMPORTANT]
->
->Fragen Sie Ihren Implementierungsberater, bevor Sie diese Tests starten.
+## Verwenden von Umleitungsangeboten in -Aktivitäten {#use-redirect-offers}
 
-## Verwenden von Umleitungsangeboten in -Aktivitäten
-
-Anwenden von Umleitungsangeboten mithilfe des [[!UICONTROL formularbasierten Experience Composers]](/help/main/c-experiences/form-experience-composer.md). Umleitungsangebote können derzeit nicht mit dem [!UICONTROL Visual Experience Composer] (VEC) angewendet werden.
-
-Der [!DNL Adobe Target] [!UICONTROL formularbasierte Experience Composer] ist eine nicht visuelle Oberfläche zur Erlebnis- und Angebotserstellung, die beim Erstellen von Erlebnissen für die Aktivitäten [!UICONTROL A/B-Tests], [!UICONTROL Erlebnis-Targeting] (XT), [!UICONTROL Automated Personalization] (AP) und [!UICONTROL Recommendations] nützlich ist, wenn der [!UICONTROL Visual Experience Composer] nicht verfügbar oder unpraktisch in der Anwendung ist. Beispielsweise können Sie den [!UICONTROL formularbasierten Experience Composer] verwenden, um Erlebnisse zu erstellen, die Umleitungsangebote verwenden.
+Umleitungsangebote werden mit dem [[!UICONTROL formularbasierten Experience Composer]](/help/main/c-experiences/form-experience-composer.md) angewendet, einer nicht visuellen Benutzeroberfläche zum Erstellen von Erlebnissen und Angeboten. Der Composer ist nützlich bei [!UICONTROL A/B-Tests], [!UICONTROL Erlebnis-Targeting] (XT), [!UICONTROL Automated Personalization] (AP) und [!UICONTROL Recommendations], wenn der [!UICONTROL Visual Experience Composer] nicht verfügbar oder praktisch ist, z. B. um Erlebnisse zu erstellen, die Umleitungsangebote verwenden. Umleitungsangebote können derzeit nicht in [!UICONTROL Visual Experience Composer] (VEC) angewendet werden.
 
 1. Erstellen oder bearbeiten Sie eine Aktivität im [!UICONTROL formularbasierten Experience Composer].
 
    Eine detaillierte schrittweise Anleitung finden Sie unter [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md).
 
-1. Geben Sie den gewünschten Speicherort an und fügen Sie gegebenenfalls Zielgruppenverfeinerungen hinzu.
+1. Geben Sie den Speicherort an und fügen Sie ggf. Zielgruppenverfeinerungen hinzu.
 
-1. Klicken Sie auf die Dropdown-Liste **[!UICONTROL Inhalt]**, klicken Sie auf das Symbol **[!UICONTROL Liste]** ( ![Liste](/help/main/assets/icons/MoreSmallList.svg) ) und dann auf **[!UICONTROL Umleitungsangebot ändern]**.
-1. Wählen Sie das gewünschte Umleitungsangebot aus dem Dialogfeld [!UICONTROL Umleitungsangebot auswählen] und klicken Sie dann auf **[!UICONTROL Hinzufügen]**.
+1. Klicken Sie auf die Dropdown-Liste **[!UICONTROL Inhalt]**, klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** ( Symbol ![Weitere Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) und dann auf **[!UICONTROL Umleitungsangebot ändern]**.
+
+   ![Inhaltsmenü eines Speicherorts im formularbasierten Experience Composer mit hervorgehobener Option „Umleitungsangebot ändern“](assets/offer_redirect_3.png)
+
+1. Wählen Sie das Umleitungsangebot im Dialogfeld **[!UICONTROL Umleitungsangebot ändern]** aus und klicken Sie dann auf **[!UICONTROL Hinzufügen]**.
+
+   ![Dialogfeld „Umleitungsangebot ändern“ mit einem ausgewählten Umleitungsangebot und der Schaltfläche Hinzufügen](assets/offer_redirect_5.png)
+
 1. Schließen Sie die Konfiguration der Aktivität ab.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-offer-redirect.md}}

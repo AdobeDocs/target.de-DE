@@ -1,7 +1,7 @@
 ---
 keywords: a4t;Analytics;Analytics for Target;Analytics-Berichtsquelle;Adobe Analytics als Berichtsquelle für Target;at.js;Adobe Experience Platform Web SDK;Platform Web SDK;Plattform-SDK
 description: Verwenden Sie [!DNL Analytics] für [!DNL Target] (A4T), um Aktivitäten basierend auf [!DNL Analytics] Konversionsmetriken und Zielgruppensegmenten zu erstellen, und untersuchen Sie die Ergebnisse mithilfe von [!DNL Analytics] Berichten.
-title: Was ist [!DNL Analytics] für [!DNL Target] (A4T)?
+title: Erste Schritte mit A4T
 feature: Analytics for Target (A4T)
 role: User, Admin
 level: Beginner, Intermediate
@@ -35,116 +35,116 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
-source-wordcount: '1129'
-ht-degree: 75%
+source-wordcount: '1113'
+ht-degree: 17%
 ---
-# Erste Schritte mit A4T
+# Erste Schritte mit A4T {#get-started-a4t}
 
-[!DNL Adobe Analytics for Target] (A4T) ist eine lösungsübergreifende Integration, die Ihnen das Erstellen von Aktivitäten ermöglicht, die auf Konversionsmetriken und Zielgruppensegmenten aus [!DNL Analytics] basieren. Mit der A4T-Integration können Sie Ihre Ergebnisse anhand von [!DNL Analytics]-Berichten überprüfen. Wenn Sie [!DNL Analytics] als Berichterstellungsquelle für eine Aktivität verwenden, basiert die gesamte Berichterstellung und Segmentierung für diese Aktivität auf der [!DNL Analytics]-Datenerfassung.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, was [!DNL Analytics for Target] (A4T) ist, was sie in die Aktivitätsberichterstattung einbringt, welche Aktivitätstypen sie unterstützen und wie A4T-Berichte in [!DNL Target] angezeigt werden.
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Analytics for Target] (A4T) ist eine lösungsübergreifende Integration, die es [!DNL Target] Aktivitäten ermöglicht, sich auf [!DNL Analytics] Konversionsmetriken und Zielgruppensegmente zu verlassen, und die die Überprüfung der Ergebnisse in [!DNL Analytics] Berichten ermöglicht. Wenn [!DNL Analytics] die Berichtsquelle einer Aktivität ist, hängen das Reporting und die Segmentierung dieser Aktivität vollständig von der Datenerfassung von [!DNL Analytics] ab.
 
 ## Überblick {#section_92B66069210C40DBA937790E8CC596CF}
 
-Die [!DNL Analytics for Target]-Integration zwischen [!DNL Analytics] und [!DNL Target] bietet leistungsstarke Analysen und Tools, die Ihnen helfen, Zeit zu sparen und Ihr Marketing-Programm zu optimieren.
+Die [!DNL Analytics for Target]-Integration zwischen [!DNL Analytics] und [!DNL Target] bietet Analyse- und zeitsparende Tools für ein Optimierungsprogramm.
 
 Die Verwendung von [!DNL Analytics]-Daten in [!DNL Target] bietet drei grundlegende Vorteile:
 
-* Marketing-Experten können zu jedem Zeitpunkt [!DNL Analytics]-Erfolgsmetriken oder Berichterstellungssegmente dynamisch auf [!DNL Target]-Aktivitätsberichte anwenden. Es ist nicht erforderlich, vor Ausführung der Aktivität alles zu spezifizieren.
-* Da alle Daten aus einer einzigen Quelle stammen, sind keine Schwankungen zu erwarten, die bei der Erfassung von Daten in zwei separaten Systemen auftreten würden.
-* Alle erforderlichen Daten werden durch Ihre bestehende [!DNL Analytics]-Implementierung erfasst. Es ist nicht notwendig, Mboxes auf Seiten zu implementieren, nur um Daten für Berichte zu erfassen.
+* Marketing-Experten können [!DNL Analytics] Erfolgsmetriken oder Berichterstellungssegmente jederzeit auf [!DNL Target] Aktivitätsberichte anwenden. Daher muss nicht alles angegeben werden, bevor die Aktivität ausgeführt wird.
+* Eine einzige Datenquelle entfernt die Varianz, die auftritt, wenn Daten in zwei separaten Systemen erfasst werden.
+* Die vorhandene Implementierung [!DNL Analytics] erfasst alle erforderlichen Daten, sodass Mboxes nicht nur auf Seiten implementiert werden müssen, um Daten für Berichte zu erfassen.
 
-Wenn Sie [!DNL Analytics] als Berichtsquelle für eine Aktivität verwenden, basiert die gesamte Berichterstellung und Segmentierung für diese Aktivität auf [!DNL Analytics].
+Alle [!DNL Analytics] Metriken, einschließlich benutzerdefinierter und berechneter Metriken, sind in [!DNL Target] und im Bericht **[!UICONTROL Target-Aktivitäten]** in [!DNL Analytics] verfügbar. Die einzige Ausnahme sind die berechneten Metriken für **[!UICONTROL Steigerung und Konfidenz]**, die nicht unterstützt werden. Jedes in [!DNL Analytics] verfügbare Segment kann auch in beiden Lösungen angewendet werden. Eine Metrik oder eine Zielgruppe kann auf den Bericht in [!DNL Target] angewendet werden, nachdem die Aktivität gestartet wurde oder sogar nachdem sie abgeschlossen ist.
 
-Alle [!DNL Analytics] Metriken, einschließlich berechneter Metriken, sind in [!DNL Target] verfügbar und der Bericht [!UICONTROL Target-Aktivitäten] in [!DNL Analytics], mit einer Ausnahme. Die berechneten Metriken für [!UICONTROL Steigerung und Konfidenz] werden nicht unterstützt. Gleichermaßen können die in [!DNL Analytics] verfügbaren Segmente auf beide Lösungen angewendet werden. Sie können eine Metrik oder Zielgruppe auf einen [!DNL Target]-Bericht anwenden, nachdem eine Aktivität gestartet wurde oder sogar nachdem sie abgeschlossen ist.
+Nach Ablauf des Classification-Zeitraums werden Daten etwa eine Stunde nach Erfassung auf der Website in diesen Berichten angezeigt. Alle Metriken, Segmente und Werte in den Berichten stammen aus der Report Suite, die beim Einrichten der Aktivität ausgewählt wurde.
 
-Alle Metriken sind enthalten, einschließlich benutzerdefinierter oder berechneter Metriken, die in [!DNL Analytics] integriert sind.
+Die Implementierung von A4T mit at.js und [!DNL Adobe Experience Platform Web SDK] wird in [Analytics für [!DNL Target] Implementierung](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md) beschrieben.
 
-Nach dem Classification-Zeitraum werden Daten ca. eine Stunde nach Erfassung auf der Site in diesen Berichten angezeigt. Sämtliche Metriken, Segmente und Werte in den Berichten stammen aus der Berichtssuite, die Sie bei der Einrichtung der Aktivität ausgewählt haben.
+## Zu beachten {#a4t-considerations}
 
-Wenn Sie über einen Einsatz von A4T nachdenken, sollten Sie die folgenden Punkte beachten:
+Überprüfen Sie die folgenden Punkte, bevor Sie A4T als Berichtsquelle einer -Aktivität verwenden:
 
-* Zur Verwendung von [!DNL Analytics] als Berichtsquelle für [!DNL Target] müssen Sie und Ihr Unternehmen Zugriff auf [!DNL Analytics] und [!DNL Target] haben. [Wenden Sie sich an Ihren Kundenvertreter,](/help/main/cmp-resources-and-contact-information.md#concept_34A1CA16F2244D42930BB77846A5ABBB) wenn Sie eine der beiden Lösungen benötigen.
-* Die Berichtsquelle wird für jede Aktivität festgelegt. [!DNL Target] erfasst weiterhin Daten für die Verwendung in Berichten, und [!DNL Target]-Daten sind nach wie vor verfügbar, falls Sie möchten, dass Aktivitäten auf von [!DNL Target] erfassten Daten basieren.
-* Sie können eine der beiden Berichtsquellen verwenden. Sie können für eine einzelne Aktivität nicht Daten aus beiden Quellen erfassen.
-* Wenn Sie A4T verwenden, sind alle Erfolgsmetriken, die für Ihre Aktivitäten zur Verfügung stehen, [!DNL Analytics]-Metriken. Ihre Zielmetrik kann jedoch auf einem Mbox-Abruf basieren, wenn Sie at.js verwenden. So können Sie zum Beispiel die nativen Clicktracking-Funktionen von Target bei A4T nutzen, anstatt Clicktracking-Code für [!DNL Analytics] zu implementieren.
-* Wenn Sie in der [!DNL Target]-Benutzeroberfläche Berichte zu einer A4T-Aktivität anzeigen, werden Ihnen [!DNL Analytics]-Daten angezeigt. Wenn Sie beispielsweise die Metrik [!UICONTROL Besucher] in [!DNL Target] verwenden, verwenden Sie die Metrik [!DNL Analytics] [!UICONTROL Besucher] und nicht die Metrik [!DNL Target] [!UICONTROL Besucher], die jetzt [!UICONTROL Eintritte] heißt. Dieser Unterschied ist besonders wichtig für grundlegende Traffic-Metriken ([!UICONTROL Besucher], [!UICONTROL Besuche], [!UICONTROL Seitenansichten]) und Konversionsmetriken.
-* Bereits vorhandene [!DNL Target]-Aktivitäten verwenden weiterhin die von [!DNL Target] erfassten Daten und sind von der Aktivierung von A4T nicht betroffen.
-* Bei der Verwendung von A4T ist nur eine einzige Mbox-basierte Metrik zulässig.
-* Bei einem Server-zu-Server-Aufruf von [!DNL Target] an [!DNL Analytics] werden Aktivitäts- und Erlebnisinformationen an [!DNL Analytics] gesendet. Durch diese Integration werden keine zusätzlichen Server-Aufrufe für [!DNL Target] oder [!DNL Analytics] getätigt.
+* Die Verwendung von [!DNL Analytics] als Berichtsquelle für [!DNL Target] erfordert, dass sowohl der Benutzer als auch das Unternehmen Zugriff auf [!DNL Analytics] und [!DNL Target] haben. Um eine dieser Lösungen zu erhalten, [wenden Sie sich an den Kundenbetreuer](/help/main/cmp-resources-and-contact-information.md#concept_34A1CA16F2244D42930BB77846A5ABBB).
+* Die Berichtsquelle wird für jede Aktivität festgelegt. [!DNL Target] erfasst weiterhin Daten für das Reporting, sodass [!DNL Target] Daten verfügbar bleiben, wenn eine Aktivität auf Daten basiert, die von [!DNL Target] erfasst wurden.
+* Jede Aktivität verwendet eine einzige Berichtsquelle. Daten können nicht für dieselbe Aktivität aus beiden Quellen erfasst werden.
+* Bei A4T sind alle Erfolgsmetriken, die für eine Aktivität verfügbar sind, [!DNL Analytics] Metriken. Bei at.js kann die Zielmetrik jedoch auf einem Mbox-Aufruf basieren. Beispielsweise können die nativen Clicktracking-Funktionen von [!DNL Target] mit A4T verwendet werden, sodass kein [!DNL Analytics]-Clicktracking-Code implementiert werden muss.
+* In der Benutzeroberfläche von [!DNL Target] zeigt das Reporting für eine A4T-Aktivität [!DNL Analytics] Daten an. Die Metrik **[!UICONTROL Besucher]** ist beispielsweise die Metrik [!DNL Analytics] **[!UICONTROL Besucher]**, nicht die Metrik [!DNL Target] **[!UICONTROL Besucher]**, die jetzt **[!UICONTROL Eintritte]** heißt. Dieser Unterschied ist am signifikantesten für die grundlegenden Traffic-Metriken (**[!UICONTROL Besucher]**, **[!UICONTROL Besuche]**, **[!UICONTROL Seitenansichten]**) und für Konversionsmetriken.
+* Vorhandene [!DNL Target]-Aktivitäten verwenden weiterhin die [!DNL Target]-Datenerfassung, und die Aktivierung von A4T hat keine Auswirkungen auf sie.
+* Eine Aktivität kann nur eine einzige Mbox-basierte Metrik mit A4T verwenden.
+* Bei einem Server-zu-Server-Aufruf von [!DNL Target] an [!DNL Analytics] werden die Aktivitäts- und Erlebnisinformationen an [!DNL Analytics] gesendet. Die Integration fügt keine Server-Aufrufe für [!DNL Target] oder [!DNL Analytics] hinzu.
 
-  Manchmal schlagen die in [!DNL Target] durchgeführten Classifications in [!DNL Analytics] fehl und in [!DNL Analytics] werden für Aktivitäten keine Daten angezeigt. Weitere Informationen dazu finden Sie im Abschnitt [Fehlerbehebung bei der Analytics- und Target-Integration (A4T)](/help/main/c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md). Sie können auch die [Kundenunterstützung kontaktieren](/help/main/cmp-resources-and-contact-information.md#concept_34A1CA16F2244D42930BB77846A5ABBB), wenn Sie weitere Hilfe benötigen.
-
-## Implementieren von A4T
-
-Informationen zur Implementierung von A4T mit at.js und [!DNL Adobe Experience Platform Web SDK] finden Sie im Abschnitt [Analytics für  [!DNL Target] -Implementierung](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md).
+  In einigen Situationen schlägt die Klassifizierung von [!DNL Target] in [!DNL Analytics] fehl, sodass Aktivitäten keine Daten in [!DNL Analytics] anzeigen. Informationen zur Fehlerbehebung finden Sie unter [Fehlerbehebung bei der Analytics- und Target-Integration (A4T)](/help/main/c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md). Für weitere Unterstützung, [wenden Sie sich an die Kundenunterstützung](/help/main/cmp-resources-and-contact-information.md#concept_34A1CA16F2244D42930BB77846A5ABBB).
 
 ## Unterstützte Aktivitätstypen {#section_F487896214BF4803AF78C552EF1669AA}
 
-Die folgenden Abschnitte enthalten Informationen zu den unterstützten Aktivitätstypen bei der Verwendung von [!DNL Adobe Experience Platform Web SDK] oder at.js:
+In der folgenden Tabelle sind die Aktivitätstypen aufgeführt, die A4T mit [!DNL Adobe Experience Platform Web SDK] oder „at.js“ unterstützen:
 
-| Aktivitätstypen | Kompatibel mit A4T? | Anmerkungen (falls zutreffend) |
+| Aktivitätstyp | A4T-kompatibel | Hinweise |
 |--- |--- |--- |
 | [A/B-Aktivität mit manueller Traffic-Aufteilung](/help/main/c-activities/t-test-ab/test-ab.md) | Ja |  |
 | [A/B-Aktivität mit automatisierter Zuordnung](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | Ja | Siehe [A4T-Unterstützung für automatische Zuordnungs- und automatische Targeting-Aktivitäten](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md) |
-| [A/B-Aktivität mit automatischem Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | Ja | A4T-Unterstützung für Aktivitäten des Typs „Automatisches Targeting“ ist jetzt sowohl für [!DNL Platform Web SDK] als auch für at.js verfügbar. |
+| [A/B-Aktivität mit automatischem Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | Ja | A4T-Unterstützung für automatische Targeting-Aktivitäten ist sowohl für [!DNL Platform Web SDK] als auch für at.js verfügbar. |
 | [Erlebnis-Targeting (XT)](/help/main/c-activities/t-experience-target/experience-target.md) | Ja |  |
-| [Multivarianz-Tests (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | Ja | Erfordert, dass die Mbox-basierte Zielmetrik den Bericht [!UICONTROL Elementbeitrag] abruft. Der Bericht [!UICONTROL Elementbeitrag] unterstützt derzeit keine [!DNL Analytics] Metriken. |
+| [Multivarianz-Tests (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | Ja | Der Bericht [!UICONTROL Elementbeitrag] erfordert eine mbox-basierte Zielmetrik. Der Bericht [!UICONTROL Elementbeitrag] unterstützt derzeit keine [!DNL Analytics] Metriken. |
 | [AP-Aktivität (Automated Personalization)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | Nein |  |
 | [Recommendations-Aktivität](/help/main/c-recommendations/recommendations.md) | Ja |  |
 | [Jede Aktivität mit einem Umleitungsangebot](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md) | Ja |  |
 
-Da noch nicht alle Aktivitätstypen A4T unterstützen, empfiehlt es sich, wichtige Konversions-Mboxes (wie die Mbox „`orderConfirmPage`“) beizubehalten oder zu implementieren.
+Nicht alle Aktivitätstypen unterstützen A4T noch. Behalten Sie also die wichtigen Konversions-Mboxes bei oder implementieren Sie sie, z. B. die `orderConfirmPage`-Mbox.
 
 ## Beispiele für A4T-Berichte {#section_F0A43A1CB2F04E8282B909E4D7034361}
 
-Um A4T-Berichte in [!DNL Target] anzuzeigen, klicken Sie auf **[!UICONTROL Aktivitäten]**, klicken Sie in der Liste auf die gewünschte Aktivität, die [!DNL Analytics] als Berichtsquelle verwendet, und klicken Sie dann auf die Registerkarte **[!UICONTROL Berichte]**.
+A4T-Berichte sind in [!DNL Target] verfügbar und können auch in [!DNL Analytics] geöffnet werden.
+
+Um A4T-Berichte in [!DNL Target] anzuzeigen, klicken Sie auf **[!UICONTROL Aktivitäten]**, dann auf eine Aktivität, die [!DNL Analytics] als Berichtsquelle verwendet, und anschließend auf die Registerkarte **[!UICONTROL Berichte]**.
 
 >[!NOTE]
 >
->Sie können die Dropdown-Liste [!UICONTROL Reporting-Source] oben auf der Seite [!UICONTROL Aktivitäten] verwenden, um nur Aktivitäten anzuzeigen, die A4T verwenden.
+>In der Dropdown-Liste **[!UICONTROL Reporting-Source]** oben auf der Seite **[!UICONTROL Aktivitäten]** werden nur die Aktivitäten angezeigt, die A4T verwenden.
 
-Sie können zwischen der [!UICONTROL Tabellenansicht] und der [!UICONTROL Diagrammansicht] des Berichts wechseln, indem Sie oben rechts im Bericht auf das entsprechende Symbol klicken.
+Um zwischen der **[!UICONTROL Tabellenansicht]** und der **[!UICONTROL Diagrammansicht]** des Berichts zu wechseln, klicken Sie auf das entsprechende Symbol oben rechts im Bericht.
 
-Die folgende Abbildung zeigt die [!UICONTROL Diagrammansicht] eines A4T-Berichts mit der Dropdown-Liste [!UICONTROL Berichtsmetrik], in der die verfügbaren [!DNL Analytics] Zielmetriken angezeigt werden:
+Die folgende Abbildung zeigt die [!UICONTROL Diagrammansicht] eines A4T-Berichts, wobei in der Dropdown-Liste [!UICONTROL Berichtsmetrik] die verfügbaren [!DNL Analytics] Zielmetriken angezeigt werden:
 
-![a4t_report_graph1 Bild](assets/a4t_report_graph1.png)
-
-Die folgende Abbildung zeigt die [!UICONTROL Diagrammansicht] eines A4T-Berichts mit der Dropdown-Liste [!UICONTROL Zielgruppe], in der die verfügbaren [!DNL Analytics] Zielgruppen angezeigt werden:
-
-![a4t_report_graph2 Bild](assets/a4t_report_graph2.png)
+![Diagrammansicht eines A4T-Berichts mit geöffneter Dropdown-Liste Berichtsmetrik in der Liste der Analytics-Zielmetriken](assets/a4t_report_graph2.png)
 
 Die folgende Abbildung zeigt die [!UICONTROL Tabellenansicht] eines A4T-Berichts:
 
-![a4t_report_table Bild](assets/a4t_report_table.png)
+![Tabellenansicht eines A4T-Berichts mit den Spalten „Unique Visitors“, „Konversionsrate“, „Steigerung“ und „Konfidenz“ für jedes Erlebnis](assets/a4t_report_graph1.png)
 
 Um den Bericht in [!DNL Analytics] statt in [!DNL Target] anzuzeigen, klicken Sie oben im Bericht auf **[!UICONTROL In Analytics anzeigen]**.
 
-## Analytics und Target: Tutorial „Best Practices für Analysen“ {#section_3438E6E77A464424B717A4FD333B84B2}
+## Tutorial zu Best Practices für Analysen {#section_3438E6E77A464424B717A4FD333B84B2}
 
-Öffnen Sie das Tutorial [Analytics und Target: Best Practices für Analysen](https://spark.adobe.com/page/Lo3Spm4oBOvwF/) von [!DNL Adobe Experience League].
+Das von [!DNL Adobe Experience League] bereitgestellte Tutorial [Analytics und Target: Best Practices für Analysen](https://express.adobe.com/page/Lo3Spm4oBOvwF/) behandelt die Analyse von A4T-Daten.
 
-## Schulungsvideos:
+## Schulungsvideos
 
-In den folgenden Videos erhalten Sie weitere Informationen zu den in diesem Artikel behandelten Konzepten.
+Die folgenden Videos enthalten weitere Informationen zu den Konzepten auf dieser Seite.
 
 ### Analytics für Adobe Target (A4T) (4:32) ![Übersichts-Badge](/help/main/assets/overview.png)
 
-In diesem Video wird erläutert, wie sich [!DNL Analytics] als eine [!DNL Target]-Berichtsquelle einsetzen lässt, die die Analysen Ihres Marketing-Programms unterstützt.
+In diesem Video wird erläutert, wie [!DNL Analytics] als Berichtsquelle in [!DNL Target] verwendet wird, um die Analyse des Optimierungsprogramms zu fördern. Sie umfasst:
 
-* Erläuterung: Was ist A4T und wozu dient es?
-* Erläuterung der Funktionsweise von A4T
-* Verstehen der Voraussetzungen für die Verwendung von A4T
+* Was ist A4T und warum wird es verwendet?
+* Funktionsweise von A4T
+* Die Voraussetzungen von A4T
 
 >[!VIDEO](https://video.tv.adobe.com/v/17384)
 
 ### Analytics-/Adobe Target-Integration (A4T) (40:33) ![Tutorial-Badge](/help/main/assets/tutorial.png)
 
-Dieses Video ist eine Aufzeichnung von [Office Hours](/help/main/cmp-resources-and-contact-information.md#concept_58EA30379D3B48C4848BA2A8C464A5B7), eine Initiative, die vom Team der Adobe-Kundenunterstützung geleitet wird.
+Dieses Video ist eine Aufzeichnung von &quot;[Office Hours](/help/main/cmp-resources-and-contact-information.md#concept_58EA30379D3B48C4848BA2A8C464A5B7)&quot;, einer Initiative, die vom Team der Adobe-Kundenunterstützung geleitet wird. Sie umfasst:
 
-* So richten Sie die Integration ein und überprüfen, ob sie funktioniert
+* Einrichten der Integration und Überprüfen ihrer Funktionsweise
 * So funktioniert die Integration
-* Erfahren Sie, welche Berichte Sie in Analytics am besten verwenden
+* Die idealen Berichte für Analytics
 * Antworten auf häufige Fragen zu A4T
 
 [Analytics/Target-Integration (A4T) Office Hours](https://helpx.adobe.com/de/customer-care-office-hours/target/analytics-target-A4T-integration.html)

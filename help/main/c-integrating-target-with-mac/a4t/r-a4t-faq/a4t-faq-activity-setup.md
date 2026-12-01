@@ -1,7 +1,7 @@
 ---
 keywords: FAQ; häufig gestellte Fragen; Analytics für Target; a4T; Aktivitätseinrichtung
-description: Hier finden Sie Antworten auf Fragen zur Aktivitätseinrichtung bei Verwendung von Analytics für [!DNL Target] (A4T). Mit A4T können Sie Analytics-Berichte für [!DNL Target] Aktivitäten verwenden.
-title: Wo finde ich häufig gestellte Fragen zu Aktivitätseinstellungen mit A4T?
+description: Hier finden Sie Antworten auf Fragen zur Aktivitätseinrichtung bei Verwendung von Analytics für [!DNL Target] (A4T). A4T ermöglicht das Analytics-Reporting für [!DNL Target] Aktivitäten.
+title: Aktivitätseinstellungen – Häufig gestellte Fragen zu A4T
 feature: Analytics for Target (A4T)
 role: User, Admin
 level: Intermediate
@@ -20,83 +20,89 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '646'
-ht-degree: 13%
+source-wordcount: '641'
+ht-degree: 9%
 ---
-# Aktivitätseinstellungen – Häufig gestellte Fragen zu A4T
+# Aktivitätseinstellungen – Häufig gestellte Fragen zu A4T {#a4t-faq-activity-setup}
 
-Dieses Thema enthält Antworten auf Fragen, die häufig zur Einrichtung von Aktivitäten und zur Verwendung von [!DNL Analytics] als Berichtsquelle für [!DNL Target] (A4T) gestellt werden.
+>[!BEGINSHADEBOX]
 
-## Welche Aktivitätstypen werden [!DNL Analytics] als Berichtsquelle (A4T) unterstützt? {#section_5E4F58CD25A5424E869E6FE0803968EF}
+**Auf dieser Seite:** Erfahren Sie die Antworten auf häufig gestellte Fragen zur Aktivitätseinrichtung, zur Berichtsquelle und zu den Zielmetriken, wenn [!DNL Analytics] als Berichtsquelle für [!DNL Target] (A4T) verwendet wird.
 
-+++Antwort
-Eine vollständige Liste finden Sie unter „Unterstützte Aktivitätstypen“ in [Adobe Analytics als Berichtsquelle für Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE).
+>[!ENDSHADEBOX]
+
+Auf dieser Seite werden häufig gestellte Fragen zur Einrichtung von Aktivitäten und zur Verwendung von [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe Target] (A4T) beantwortet.
+
+## Aktivitätstypen, Namen und Ziele
+
++++ Aktivitätstypen, die Analytics als Berichtsquelle unterstützen (A4T)
+
+Eine vollständige Liste finden Sie unter „Unterstützte Aktivitätstypen“ in [Adobe Analytics als Berichtsquelle für Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t).
 
 +++
 
-## Kann ich denselben Aktivitätsnamen für zwei Aktivitäten aus separaten Arbeitsbereichen verwenden, wenn ich A4T-Berichte verwende?
-
-+++Antwort
++++ Derselbe Aktivitätsname für zwei Aktivitäten aus separaten Arbeitsbereichen
 
 Verwenden Sie nicht denselben Aktivitätsnamen für zwei Aktivitäten aus separaten [Arbeitsbereichen](/help/main/administrating-target/c-user-management/property-channel/property-channel.md), die A4T-Berichte verwenden.
 
-Obwohl dies bei der Verwendung von [!DNL Target] als Berichtsquelle unterstützt wird, wird bei der Verwendung von [!UICONTROL Analytics for Target] als Berichtsquelle die Verwendung desselben Aktivitätsnamens für zwei Aktivitäten nicht unterstützt.
+Dies wird zwar unterstützt, wenn [!DNL Target] die Berichtsquelle ist, die Verwendung desselben Aktivitätsnamens für zwei Aktivitäten wird jedoch nicht unterstützt, wenn [!UICONTROL Analytics for Target] die Berichtsquelle ist.
 
 +++
 
-## Warum kann ich bei der Konfiguration meiner Zielmetriken nicht auf die erweiterten Einstellungen zugreifen?
++++ Erweiterte Einstellungen für Zielmetriken nicht zugänglich
 
-+++Antwort
-Für Aktivitäten, die [!DNL Analytics] als Berichtsquelle (A4T) verwenden, verwendet die Zielmetrik die Einstellungen &quot;[!UICONTROL Anzahl erhöhen und Benutzer in Aktivität behalten]&quot; und &quot;[!UICONTROL Bei jeder Impression]&quot;. Diese Einstellungen sind *nicht* konfigurierbar.
+Für Aktivitäten, die [!DNL Analytics] als Berichtsquelle (A4T) verwenden, verwendet die Zielmetrik die Einstellungen **[!UICONTROL Anzahl erhöhen und Benutzer in Aktivität behalten]** und **[!UICONTROL Bei jeder Impression]**. Diese Einstellungen sind *nicht* konfigurierbar.
 
-Weitere Informationen finden Sie unter „Warum kann ich bei der Konfiguration meiner Zielmetriken nicht auf die erweiterten Einstellungen zugreifen?“. in [Metrikdefinitionen - Häufig gestellte Fragen zu A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-metric-definition.md).
-
-+++
-
-## Ich habe soeben eine Aktivität erstellt. Warum werden keine Daten angezeigt? {#section_9F8092BE4225442896F926540292F221}
-
-
-+++Antwort
-Wenn eine Aktivität erstellt wird, sendet [!DNL Target] eine Klassifizierungsdatei an [!DNL Analytics]. Obwohl [!DNL Analytics] die Daten erfasst und verarbeitet, wird dies in den Berichten erst angezeigt, nachdem die Klassifizierungsdatei aktualisiert wurde. Dieser Vorgang kann 24 bis 72 Stunden dauern. Wenn Sie nach 72 Stunden Ihre Daten nicht sehen, [wenden Sie sich an die Kundenunterstützung](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C). Wenn Sie wissen, dass Sie eine Aktivität starten, können Sie die Aktivität auch einige Tage zuvor erstellen. Die Klassifizierungen werden beim Speichern der Aktivität gesendet. Dadurch werden Ihre Daten gleich beim Start in den Berichten angezeigt. Beachten Sie, dass es 45-90 Minuten dauert, bis die Daten in [!DNL Analytics] verarbeitet werden.
+Weitere Informationen finden Sie unter „Erweiterte Einstellungen für Zielmetriken nicht zugänglich“ in [Metrikdefinitionen - Häufig gestellte Fragen zu A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-metric-definition.md).
 
 +++
 
-## Warum kann ich Analytics nicht als Berichtsquelle auswählen, wenn ich eine Aktivität erstelle? {#section_9F4F69C3085F4C2480AF439127EB27CD}
+## Berichtsquelle und -daten
 
-+++Antwort
-Sie können Ihre [!UICONTROL Berichterstellungseinstellungen] in [!UICONTROL Administration] ändern.
++++ Analytics kann beim Erstellen einer Aktivität nicht als Berichtsquelle ausgewählt werden
+
+Die **[!UICONTROL Reporting-Einstellungen]**-Optionen können in **[!UICONTROL Administration]** geändert werden.
 
 1. Klicken Sie in [!DNL Target] auf **[!UICONTROL Administration]**.
+
 1. Klicken Sie in der Dropdownliste **[!UICONTROL Für die Berichterstellung verwendete Experience Cloud-Lösung]** auf **[!UICONTROL Pro Aktivität auswählen]**.
 
-![Bild pro Aktivität auswählen](assets/select-per-activity.png)
+   ![Bild pro Aktivität auswählen](assets/select-per-activity.png)
 
-Die Dropdownliste **[!UICONTROL Berichterstellungsquelle]** wird auf dem Bildschirm **[!UICONTROL Ziele und Einstellungen]** für Erstellungs- und Bearbeitungsaktivitäten aktiviert.
+Die Dropdown-Liste **[!UICONTROL Reporting-Source]** wird dann im Bildschirm **[!UICONTROL Ziel und Einstellungen]** zum Erstellen und Bearbeiten von Aktivitäten aktiviert.
 
-Um [!DNL Analytics] immer als Berichtsquelle zu verwenden, wählen Sie **[!UICONTROL Adobe Analytics]** aus der Dropdown-Liste in [!UICONTROL Administration] aus.
+Um [!DNL Analytics] immer als Berichtsquelle zu verwenden, wählen Sie **[!UICONTROL Adobe Analytics]** aus der Dropdown-Liste in **[!UICONTROL Administration]** aus.
 
 +++
 
-## Kann ein Besucher bei verschiedenen Besuchen in einer automatischen Targeting-Aktivität, die A4T verwendet, zwischen zielgerichteten und gesteuerten Erlebnissen wechseln?
++++ Keine Daten für eine Aktivität, die gerade erstellt wurde
 
-+++Antwort
+Wenn eine Aktivität erstellt wird, sendet [!DNL Target] eine Klassifizierungsdatei an [!DNL Analytics]. Obwohl [!DNL Analytics] die Daten erfasst und verarbeitet, wird dies in den Berichten erst angezeigt, nachdem die Klassifizierungsdatei aktualisiert wurde. Dieser Vorgang kann 24 bis 72 Stunden dauern. Wenn die Daten nach 72 Stunden immer noch nicht angezeigt werden, [wenden Sie sich an die Kundenunterstützung](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+
+Wenn das Startdatum einer Aktivität bekannt ist, kann die Aktivität einige Tage zuvor erstellt werden. Die Klassifizierungen werden gesendet, wenn die Aktivität gespeichert wird. Dadurch werden Ihre Daten gleich beim Start in den Berichten angezeigt. Beachten Sie, dass es 45 bis 90 Minuten dauert, bis Daten in [!DNL Analytics] verarbeitet werden.
+
++++
+
+## Automatisches Targeting und automatische Zuordnung
+
++++ Besucherinnen und Besucher wechseln in einer automatischen Targeting -Aktivität, die A4T verwendet, zwischen Targeting- und Kontrollerlebnissen
+
 Im Folgenden wird davon ausgegangen, dass sich die visitorId für einen Besucher zwischen den Besuchen nicht ändert.
 
-Wenn der Prozentsatz der Traffic-Zuordnung während der Aktivität angepasst wird, ist es möglich, dass ein Besucher zwischen Targeting- und Kontrollerlebnissen wechseln kann.
+Wenn der Prozentsatz der Traffic-Zuordnung während der Aktivität angepasst wird, ist es möglich, dass ein Besucher zwischen Targeting- und Kontrollerlebnissen wechselt.
 
-Wenn die Prozentsätze nicht während der Aktivität angepasst werden, wird ein Besucher, der das Steuerelement anfänglich sieht, immer an das Steuerelement gesendet. Ein Besucher, der an zielgerichtete Erlebnisse gesendet wird, wird immer an zielgerichtete Erlebnisse gesendet.
+Wenn die Prozentsätze nicht während der Aktivität angepasst werden, wird ein Besucher, der das Steuerelement anfänglich sieht, immer an das Steuerelement gesendet. Besucher, die an zielgerichtete Erlebnisse gesendet werden, werden immer an zielgerichtete Erlebnisse gesendet.
 
 * Nachdem der Besucher in den anvisierten „Bucket“ des Traffics aufgenommen wurde, kann er von Besuch zu Besuch zu einem anderen Erlebnis weitergeleitet werden, wenn die Modelle für maschinelles Lernen bestimmen, dass ein anderes Erlebnis für den neuen Besuch relevant ist.
-* Nachdem ein Besucher dem Kontroll-„Bucket“ des Traffics zugewiesen wurde, sieht er immer dasselbe Erlebnis, da die Erlebniszuweisung auf einem deterministischen pseudo-zufälligen Hash der visitorId des Besuchers basiert.
+* Nach der Zuweisung zum Kontroll-„Bucket“ des Traffics sieht ein Besucher immer dasselbe Erlebnis, da die Erlebniszuweisung auf einem deterministischen pseudo-zufälligen Hash der visitorId des Besuchers basiert.
 
 +++
 
-## Kann ich eine binomische [!DNL Analytics]-Metrik mit einem Segment als Optimierungsziel in einer [!UICONTROL Aktivität zur automatischen Zuordnung] verwenden? {#binomial}
++++ Binomiale Analytics-Metrik mit einem Segment als Optimierungsziel in einer automatischen Zuordnungsaktivität
 
-+++Antwort
-Es kann keine [!DNL Analytics]-Metrik mit einem Segment als Optimierungsziel in einer [!UICONTROL Aktivität mit automatisierter Zuordnung] verwendet werden. Als Problemumgehung können Sie ein benutzerspezifisches Ereignis definieren, mit dem dasselbe Ziel erreicht wird, und dieses als Optimierungszielmetrik verwenden.
+Eine [!DNL Analytics]-Metrik mit angewendetem Segment kann nicht als Optimierungsziel in einer [!UICONTROL Aktivität zur automatischen Zuordnung] verwendet werden. Definieren Sie als Problemumgehung ein benutzerspezifisches Ereignis, mit dem dasselbe Ziel erreicht wird, und verwenden Sie es als Zielmetrik für die Optimierung.
 
 +++
 

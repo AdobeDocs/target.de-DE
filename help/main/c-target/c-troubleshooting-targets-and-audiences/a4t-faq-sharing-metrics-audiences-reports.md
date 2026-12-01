@@ -1,7 +1,7 @@
 ---
 keywords: Häufig gestellte Fragen, häufig gestellte Fragen, Analytics for Target, Segmente, A4T, Berichte freigeben
-description: Häufig gestellte Fragen zur Freigabe von Metriken, Zielgruppen und Berichten bei der Verwendung von Analytics for [!DNL Target] (A4T). Mit A4T können Sie Analytics-Berichte für Adobe-[!DNL Target]-Aktivitäten verwenden.
-title: Wo finden Sie häufig gestellte Fragen zur Freigabe von Metriken, Zielgruppen und Berichten in A4T?
+description: Häufig gestellte Fragen zur Freigabe von Metriken, Zielgruppen und Berichten bei der Verwendung von Analytics für [!DNL Target] (A4T). A4T ermöglicht das Analytics-Reporting für [!DNL Target] Aktivitäten.
+title: Freigabe von Metriken, Zielgruppen und Berichten – Häufig gestellte Fragen zu A4T
 feature: Analytics for Target (A4T)
 role: User, Admin
 level: Intermediate
@@ -24,29 +24,33 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '250'
-ht-degree: 65%
+source-wordcount: '249'
+ht-degree: 8%
 ---
-# Freigabe von Metriken, Zielgruppen und Berichten – Häufig gestellte Fragen zu A4T
+# Freigabe von Metriken, Zielgruppen und Berichten – Häufig gestellte Fragen zu A4T {#a4t-faq-sharing-metrics-audiences-reports}
 
-Dieses Thema enthält Antworten auf häufig gestellte Fragen zur Freigabe von Metriken, Segmenten und Berichten bei der Verwendung von Analytics als Berichtsquelle für Target (A4T).
+>[!BEGINSHADEBOX]
 
-## Wie kann ich einen Bericht für meine Benutzer kuratieren? {#section_24176388591A488C86F972213CD6A123}
+**Auf dieser Seite:** Erfahren Sie die Antworten auf häufig gestellte Fragen zur Freigabe von Metriken, Zielgruppen und Berichten, wenn [!DNL Analytics] als Berichtsquelle für [!DNL Target] (A4T) verwendet wird.
 
-+++Antwort
-Sie möchten häufig eine Ansicht von einem Test für verschiedene Benutzergruppen erstellen, um es den Benutzern zu erleichtern, die Testergebnisse anzuzeigen. In Analytics ist es möglich, ein Lesezeichen zu erstellen, mit dem die aktuelle Ansicht eines Berichts, einschließlich der Metriken, Datumsbereiche, Segmente usw., gespeichert wird.
+>[!ENDSHADEBOX]
+
+Diese Seite beantwortet häufig gestellte Fragen zur Freigabe von Metriken, Zielgruppen und Berichten, wenn [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe Target] (A4T) verwendet wird.
+
++++ Kuratieren eines Berichts für verschiedene Benutzergruppen
+
+Oft wird eine Ansicht eines Tests für verschiedene Benutzergruppen erstellt, um ihnen die Anzeige der Testergebnisse zu erleichtern. In [!DNL Analytics] kann ein Lesezeichen erstellt werden, um die aktuelle Ansicht eines Berichts zu speichern, einschließlich Metriken, Datumsbereichen, Segmenten und anderer Daten.
 
 Weitere Informationen finden Sie unter [Lesezeichen-Manager](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=de).
 
 +++
 
-## Wie kann ich sicherstellen, dass Metriken und Segmente für mein Optimierungsteam freigegeben werden? {#section_38BCA134A2F64C21B670CBD4491B7099}
++++ Freigabe von Metriken und Segmenten mit dem Optimierungs-Team
 
-+++Antwort
-Wenn Sie spezielle Metriken und Segmente mit einem Test verwenden, sollten Sie die Erstellung einer Benutzergruppe für Ihr Optimierungsteam in Betracht ziehen. Geben Sie diese Metriken und Segmente für die Gruppe anstelle von einzelnen Mitgliedern frei, um sicherzustellen, dass sie alle Zugriff auf die Segmente und Metriken haben. Nur Administratoren verfügen über die Freigabe für Gruppen.
+Wenn spezielle Metriken und Segmente mit einem Test verwendet werden, sollten Sie eine Benutzergruppe für das Optimierungs-Team erstellen. Geben Sie diese Metriken und Segmente für die Gruppe und nicht für einzelne Mitglieder frei, um sicherzustellen, dass alle Mitglieder Zugriff auf die Segmente und Metriken haben. Nur Administratoren verfügen über die Freigabe für Gruppen.
 
-Siehe [Freigeben von Segmenten](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=de) und [Freigeben berechneter Metriken](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=de).
+Weitere Informationen finden Sie unter [Freigeben von Segmenten](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=de) und [Freigeben berechneter Metriken](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=de).
 
 +++

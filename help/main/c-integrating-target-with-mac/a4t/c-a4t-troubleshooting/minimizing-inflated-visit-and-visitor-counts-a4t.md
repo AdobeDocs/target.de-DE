@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
 source-wordcount: '1366'
 ht-degree: 90%
@@ -49,8 +49,8 @@ Unter anderem können folgende Ursachen für partielle Daten verantwortlich sein
 * **Abweichende Report Suite-IDs (Implementierung):** Die während der Aktivitätseinrichtung festgelegte Report Suite stimmt nicht mit der Report Suite für die Seite überein, auf der der Test erfolgt. Die Daten können nicht in [!DNL Analytics]-Servern abgeglichen werden, sodass sie wie partielle Daten aussehen.
 * **Langsame Seiten:** [!DNL Target]-Aufrufe finden am Seitenanfang und [!DNL Analytics]-Aufrufe normalerweise am Seitenende statt. Wenn die Seite langsam geladen wird, ist die Wahrscheinlichkeit höher, dass ein Besucher die Seite verlässt, nachdem der [!DNL Target]-Aufruf ausgelöst wird, jedoch bevor der [!DNL Analytics]-Aufruf erfolgt. Langsame Seiten können besonders bei mobilen Websites zu einem Problem werden, da dort die Verbindungsgeschwindigkeiten meist niedriger sind.
 * **Seitenfehler:** Wenn JavaScript-Fehler auftreten oder andere Szenarien vorliegen, in denen die einzelnen Touchpoints nicht ausgelöst werden (Experience Cloud ID-Service, Target und Analytics), führt dies zu partiellen Daten.
-* **Umleitungsangebot(e) in [!DNL Target]-Aktivitäten:** Für Umleitungsangebote in Aktivitäten unter Verwendung von A4T muss Ihre Implementierung bestimmten Mindestanforderungen entsprechen. Darüber hinaus gibt es dazu wichtige Hinweise, die zu beachten sind. Weitere Informationen finden Sie unter [Umleitungsangebote – A4T-FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#section_FA9384C2AA9D41EDBCE263FFFD1D9B58).
-* **Alte Versionen der Bibliotheken:** Im Verlauf des letzten Jahres hat Adobe verschiedene Verbesserungen in den JavaScript-Bibliotheken ([!DNL appMeasurement.js], `at.js` und `visitorAPI.js`) vorgenommen. Damit soll sichergestellt werden, dass Daten so effizient wie möglich gesendet werden. Weitere Informationen zu Implementierungsanforderungen finden Sie unter [Vor der Implementierung](/help/main/c-integrating-target-with-mac/a4t/before-implement.md#concept_046BC89C03044417A30B63CE34C22543).
+* **Umleitungsangebot(e) in [!DNL Target]-Aktivitäten:** Für Umleitungsangebote in Aktivitäten unter Verwendung von A4T muss Ihre Implementierung bestimmten Mindestanforderungen entsprechen. Darüber hinaus gibt es dazu wichtige Hinweise, die zu beachten sind. Weitere Informationen finden Sie unter [Umleitungsangebote – A4T-FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#a4t-faq-redirect-offers).
+* **Alte Versionen der Bibliotheken:** Im Verlauf des letzten Jahres hat Adobe verschiedene Verbesserungen in den JavaScript-Bibliotheken ([!DNL appMeasurement.js], `at.js` und `visitorAPI.js`) vorgenommen. Damit soll sichergestellt werden, dass Daten so effizient wie möglich gesendet werden. Weitere Informationen zu Implementierungsanforderungen finden Sie unter [Vor der Implementierung](/help/main/c-integrating-target-with-mac/a4t/before-implement.md#before-implement-a4t).
 
 ## Was sind die Best Practices zum Reduzieren partieller Daten? {#section_065C38501527451C8058278054A1818D}
 

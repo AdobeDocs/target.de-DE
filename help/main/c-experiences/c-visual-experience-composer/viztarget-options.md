@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '2045'
 ht-degree: 3%
@@ -226,7 +226,7 @@ Das Menü am oberen Rand des Textelements bietet die folgenden Möglichkeiten:
 * Konfigurieren Sie die Attribute des Textes (fett, kursiv, unterstrichen oder durchgestrichen) ( ![Symbol für Texteigenschaften auswählen](/help/main/assets/icons/Text.svg) ).
 * Konfigurieren Sie die Ausrichtung des Textes (links, zentriert, rechts oder Blocksatz) ( ![Symbol für die Textausrichtung](/help/main/assets/icons/TextAlignCenter.svg) ).
 * Fügen Sie einen Link ein ( ![Link-Symbol einfügen](/help/main/assets/icons/Link.svg) ).
-* Ersetzen Sie den Inhalt durch ein HTML-Angebot, [Experience Fragment](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md) oder [Empfehlung](/help/main/c-recommendations/recommendations-as-an-offer.md).
+* Ersetzen Sie den Inhalt durch ein HTML-Angebot, [Experience Fragment](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) oder [Empfehlung](/help/main/c-recommendations/recommendations-as-an-offer.md).
 * Bearbeiten Sie die HTML ( ![Symbol &quot;HTML einfügen“](/help/main/assets/icons/Code.svg) ).
 * Personalisierung hinzufügen ( ![Personalization-Symbol hinzufügen](/help/main/assets/icons/PersonalizationField.svg) ).
 * Löschen Sie den Text ( ![Löschsymbol](/help/main/assets/icons/Delete.svg) ).

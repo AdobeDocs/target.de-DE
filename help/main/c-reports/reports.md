@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '951'
 ht-degree: 25%
@@ -98,6 +98,6 @@ Neben den allgemeinen Reporting-Informationen in diesem Thema und seinen Unterth
 
 Sie können Besucher von bestimmten IP-Adressen für die Aufnahme in Berichten blockieren. Diese Option ist beispielsweise hilfreich, um Berichtsdaten von internen Besuchern zu blockieren.
 
-[Wenden Sie sich an die Kundenunterstützung](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C), um IP-Filter einzurichten. Diese Filterung gilt nicht, wenn [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) (A4T) als Berichtsquelle verwendet wird.
+[Wenden Sie sich an die Kundenunterstützung](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C), um IP-Filter einzurichten. Diese Filterung gilt nicht, wenn [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) (A4T) als Berichtsquelle verwendet wird.
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reports.md}}

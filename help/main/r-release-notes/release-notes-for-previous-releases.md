@@ -73,10 +73,10 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 53cd01d2406b8a2f8560fe380ebb5044872e6711
+source-git-commit: 46a5c382710b9fadd00751abad3947f8f157940d
 workflow-type: tm+mt
-source-wordcount: '6587'
-ht-degree: 2%
+source-wordcount: '6522'
+ht-degree: 4%
 ---
 # Versionshinweise für vorherige Versionen
 
@@ -84,15 +84,15 @@ Versionshinweise für frühere Versionen von [!DNL Adobe Target] einschließlich
 
 Die Versionshinweise sind in absteigender Reihenfolge nach Monat und Jahr der Veröffentlichung aufgeführt.
 
+Die Problemnummern, z. B. TGT-12345, dienen internen [!DNL Adobe]-Zwecken.
+
 >[!NOTE]
 >
->Informationen zu den Target-Versionen (Plattform und Target Standard/Premium) finden Sie unter [Target-Versionshinweise (aktuell)](/help/main/r-release-notes/release-notes.md#reference_8FE40B43A5A34DDF8F26A53D55EE036A).
+>Informationen zu den Target-Versionen (Plattform und Target Standard/Premium) finden Sie unter [Target-Versionshinweise (aktuell)](/help/main/r-release-notes/release-notes.md).
 
 ## Versionshinweise 2026
 
 ## [!DNL Target Standard/Premium] 26.9.8 (30. September 2026)
-
-### Funktionen
 
 <table>
 <thead>
@@ -120,7 +120,7 @@ Die Versionshinweise sind in absteigender Reihenfolge nach Monat und Jahr der Ve
 <tbody>
 <tr>
 <td>
-<p>KI-Einblicke bieten KI-generierte Experimenterfahrungen und Optimierungsmöglichkeiten für A/B-Test -Aktivitäten mit manueller Traffic-Zuordnung. Sobald ein Experiment statistische Signifikanz erreicht, heben Einblicke Attribute des erfolgreichsten Erlebnisses hervor, die wahrscheinlich zu seiner Leistung beigetragen haben. Zu den vorgeschlagenen Möglichkeiten gehören neue Erfahrungsideen, Hypothesen und Implementierungshandbücher zur Verbesserung der Konversionsraten.</p>
+<p>KI-Einblicke bieten KI-generierte Experimenterfahrungen und Optimierungsmöglichkeiten für A/B-Test -Aktivitäten mit manueller Traffic-Zuordnung. Sobald ein Experiment statistische Signifikanz erreicht, heben Einblicke Attribute des erfolgreichsten Erlebnisses hervor, die wahrscheinlich zu seiner Leistung beigetragen haben. Zu den vorgeschlagenen Möglichkeiten gehören neue Ideen, Hypothesen und Implementierungshandbücher zur Verbesserung der Konversionsraten.</p>
 <p>Die Funktion für KI-Einblicke ist derzeit als Beta-Funktion verfügbar.</p>
 <p>Weitere Informationen finden Sie in der <a href="../c-activities/ai-insights.md">ausführlichen Dokumentation</a>.</p>
 </td>
@@ -128,46 +128,31 @@ Die Versionshinweise sind in absteigender Reihenfolge nach Monat und Jahr der Ve
 </tbody>
 </table>
 
-### Verbesserungen
 
-**[!UICONTROL Administration]**
-
-+++ Details anzeigen
-
-* **Benutzenden können keine KI-Berechtigungen erteilt werden**. Benutzende mit Produktadministrator- und Systemadministratorzugriff konnten anderen Benutzenden keine KI-Berechtigungen erteilen. Der Versuch, die KI-Berechtigung zu aktivieren, führte zu einem `Unauthorized`, selbst wenn die KI für die Organisation aktiviert war. (TGT-56261)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Administration] | **Benutzenden mit Produktadministrator- und Systemadministratorzugriff können keine KI-Berechtigungen gewährt werden**<br> Benutzenden mit Produktadministrator- und Systemadministratorzugriff konnten keine KI-Berechtigungen an andere Benutzende erteilen. Der Versuch, die KI-Berechtigung zu aktivieren, führte zu einem `Unauthorized`-Fehler, selbst wenn die KI für die Organisation aktiviert war. | TGT-56261 |
 
 ## [!DNL Target Standard/Premium] 26.9.7 (28. September 2026)
 
 
-**[!UICONTROL Recommendations]**
-
-+++ Details anzeigen
-
-* **Fehler „Ungültige Benutzereingabe“ im Visual Experience Composer**. Beim Bearbeiten einer Recommendations -Aktivität in Visual Experience Composer trat beim Versuch, die Aktivität zu speichern und zu schließen, der Fehler „Ungültige Benutzereingabe“ auf.
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Recommendations] | **Fehler „Ungültige Benutzereingabe“ in Visual Experience Composer**<br> Beim Bearbeiten einer Recommendations-Aktivität in Visual Experience Composer trat beim Versuch, die Aktivität zu speichern und zu schließen, der Fehler „Ungültige Benutzereingabe“ auf. |  |
 
 
 ## [!DNL Target Standard/Premium] 26.9.6 (24. September 2026)
 
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **Endlose Umleitungsschleife beim Zugriff auf eine SSO-authentifizierte Seite über den Visual Experience Composer**. Wenn eine in Visual Experience Composer geladene Seiten-URL einen SSO-/Anmelde-Umleitungsfluss durchlief, trat Visual Experience Composer in eine endlose Umleitungsschleife ein und erreichte nie die beabsichtigte Seite. (TGT-56233)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Visual Experience Composer] (VEC) | **Endlose Umleitungsschleife beim Zugriff auf eine SSO-authentifizierte Seite über Visual Experience Composer**<br> Wenn eine in Visual Experience Composer geladene Seiten-URL einen SSO-/Anmelde-Umleitungsfluss durchlief, trat Visual Experience Composer in eine endlose Umleitungsschleife ein und erreichte nie die beabsichtigte Seite. | TGT-56233 |
 
 ## [!DNL Target Standard/Premium] 26.9.5 (21. September 2026)
-
-### Funktion
 
 <table>
 <thead>
 <tr>
-<th><strong>Vorab-Ausblenden von Inhalten</strong><br/></th>
+<th>[!BADGE New]{type=Positive} <strong>Inhalt wird vorab ausgeblendet</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -181,856 +166,369 @@ Die Versionshinweise sind in absteigender Reihenfolge nach Monat und Jahr der Ve
 </tbody>
 </table>
 
-### Verbesserungen
-
-**[!UICONTROL Analytics for Target]**
-
-+++Details anzeigen
-
-* **Link zum A4T-Bericht wird nicht in [!DNL Target] Benutzeroberfläche generiert**. Bei [!DNL A4T] Aktivitäten wurde der Berichtlink nicht im Abschnitt **[!UICONTROL Berichte]** generiert, obwohl die zugrunde liegenden Berichtsdaten sowohl in der [!DNL Target]-Benutzeroberfläche als auch in der [!DNL Adobe Analytics]-Benutzeroberfläche sichtbar waren. (TGT-56247)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Analytics for Target] | **Berichtlink von A4T nicht in der Benutzeroberfläche von [!DNL Target] generiert**<br> Für [!DNL A4T] Aktivitäten wurde der Berichtlink nicht im Abschnitt **[!UICONTROL Berichte]** generiert, obwohl die zugrunde liegenden Berichtsdaten sowohl in der Benutzeroberfläche von [!DNL Target] als auch in der Benutzeroberfläche von [!DNL Adobe Analytics] sichtbar waren. | TGT-56247 |
 
 ## [!DNL Target Standard/Premium] 26.9.4 (17. September 2026)
 
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **[!UICONTROL Einfügen vor]-Steuerelement, auf das [!DNL Experience Fragments] im obersten Seitenelement nicht zugreifen**. Wenn Sie im Visual Experience Composer das oberste Element auf einer Seite auswählen, wird die Seite nach oben gescrollt, wodurch das Steuerelement **[!UICONTROL Einfügen vor]** über dem sichtbaren Ansichtsfenster gerendert wird, in dem es nicht ausgewählt werden konnte. (TGT-55829)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Visual Experience Composer] (VEC) | **[!UICONTROL Steuerelement vor] einfügen, auf das für [!DNL Experience Fragments] im obersten Seitenelement nicht zugegriffen werden kann**<br> Wenn Sie im Visual Experience Composer das oberste Element auf einer Seite auswählen, wird die Seite nach oben gescrollt, wodurch das Steuerelement **[!UICONTROL Einfügen vor]** über dem sichtbaren Ansichtsfenster dargestellt wird, in dem es nicht ausgewählt werden konnte. | TGT-55829 |
 
 ## [!DNL Target Standard/Premium] 26.9.3 (16. September 2026)
 
-**[!UICONTROL Berichterstellung]**
-
-+++Details anzeigen
-
-* **Fehlende Werte [!UICONTROL Anstieg] und [!UICONTROL Konfidenz] in einigen [!DNL A4T Auto-Target] Berichten**. Bei [!DNL A4T Auto-Target] Aktivitäten mit dem Optimierungsziel **[!UICONTROL Maximieren der Besuchsumrechnungsrate]** wurde die standardmäßige Berichtsmetrik **[!UICONTROL Meine Primäre Metrik]** nicht korrekt aufgelöst, sodass **[!UICONTROL Anstieg]** und **[!UICONTROL Konfidenz]** leer blieb. (TGT-56137)
-
-+++
-
-**[!UICONTROL Analytics for Target]**
-
-+++Details anzeigen
-
-* **[!UICONTROL Reporting-Source]-Feld ist jetzt schreibgeschützt für Live-Aktivitäten ohne [!DNL Analytics] Zugriff**. Wenn der Eigentümer einer Live-Aktivität keinen Zugriff auf [!DNL Adobe Analytics] hatte, konnten das Feld **[!UICONTROL Reporting-Source]** und das zugehörige Feld weiterhin bearbeitet werden. (TGT-56089)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Berichterstellung] | **Fehlende [!UICONTROL Werte für Steigerung] und [!UICONTROL Konfidenz] in einigen [!DNL A4T Auto-Target] Berichten**<br> Für [!DNL A4T Auto-Target] Aktivitäten, die das Optimierungsziel **[!UICONTROL Konversionsrate der Besuche maximieren]** verwenden, wurde die standardmäßige Berichtsmetrik **[!UICONTROL Meine Primäre Metrik]** nicht korrekt aufgelöst. Dadurch blieben **[!UICONTROL Steigerung]** und **[!UICONTROL Konfidenz]** leer. | TGT-56137 |
+| [!UICONTROL Analytics for Target] | Das Feld **[!UICONTROL Reporting-Source] ist jetzt schreibgeschützt für Live-Aktivitäten ohne [!DNL Analytics]-Zugriff**<br> Wenn der Eigentümer einer Live-Aktivität keinen Zugriff auf [!DNL Adobe Analytics] hatte, blieben das Feld **[!UICONTROL Reporting-Source]** und das zugehörige Feld weiterhin bearbeitbar. | TGT-56089 |
 
 ## [!DNL Target Standard/Premium] 26.9.2 (8. September 2026)
 
 
-**[!UICONTROL Recommendations]**
-
-+++Details anzeigen
-
-* **[!DNL New]Benutzeroberfläche codiert Feed-URLs falsch**. Beim Erstellen eines Recommendations-Feeds über eine URL in der neuen [!DNL Target] wurde die Feed-URL falsch codiert, was dazu führte, dass die Feed-Erstellung mit einem unbekannten Fehler fehlschlug. (TGT-56084)
-
-+++
-
-**[!UICONTROL Berichterstellung]**
-
-+++Details anzeigen
-
-* **Der Bericht „Automatisierte Segmente“ zeigt Attributwerte nicht konsistent**. Der Bericht Automatisierte Segmente zeigt Attributwerte und -bereiche für [!DNL Automated Personalization]- und [!DNL Auto-Target]-Aktivitäten inkonsistent an. Einige automatisierte Segmente zeigen nur den Attributnamen anstelle des zugehörigen Werts oder Bereichs an. (TGT-55855)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Recommendations] | Die **[!DNL New]-Benutzeroberfläche codiert Feed-URLs falsch**<br> Beim Erstellen eines Recommendations-Feeds über eine URL in der neuen [!DNL Target]-Benutzeroberfläche wurde die Feed-URL falsch codiert, was dazu führte, dass die Feed-Erstellung mit einem unbekannten Fehler fehlschlug. | TGT-56084 |
+| [!UICONTROL Berichterstellung] | **Der Bericht „Automatisierte Segmente“ zeigt Attributwerte nicht konsistent an**<br> Der Bericht „Automatisierte Segmente“ zeigt Attributwerte und -bereiche für [!DNL Automated Personalization] und [!DNL Auto-Target] Aktivitäten inkonsistent an. Einige automatisierte Segmente zeigen nur den Attributnamen anstelle des zugehörigen Werts oder Bereichs an. | TGT-55855 |
 
 ## [!DNL Target Standard/Premium] 26.9.1 (1. September 2026)
 
-**[!UICONTROL Zielgruppe]**
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Zielgruppe] | **Das Kopieren einer Aktivität mit einer Zielgruppe, die nur eine Aktivität enthält, schlägt fehl**<br> Wenn eine A/B-Aktivität eine Zielgruppenregel „Nur Aktivität“ (lokal) und eine Änderung am benutzerdefinierten Code verwendet, schlägt das Kopieren und Speichern der Kopie mit dem Fehler „Ungültige Zielgruppen-IDs“ fehl. | TGT-55785 |
 
-+++Details anzeigen
-
-* **Das Kopieren einer Aktivität mit einer Zielgruppe „Nur Aktivität“ schlägt fehl beim Speichern**. Wenn eine A/B-Aktivität eine Zielgruppenregel „Nur Aktivität“ (lokal) und eine benutzerdefinierte Code-Änderung verwendet, schlägt das Kopieren und Speichern der Kopie mit dem Fehler „Ungültige Zielgruppen-IDs“ fehl. (TGT-55785)
-
-+++
-
-**[!DNL Adobe Target]MCP-Server — Recommendations-Tools (Public Beta)**
-
-+++Details anzeigen
-
-Der [!DNL Adobe Target] MCP-Server stellt jetzt Recommendations-Tools bereit, mit denen Sie Kriterien, Sammlungen, Designs, Promotions und Ausschlüsse auflisten, überprüfen, erstellen und aktualisieren und den Produktkatalog direkt über Ihren KI-Assistenten durchsuchen können.
-
-Für diese Funktion ist ein Recommendations-aktivierter Mandant mit **Target Premium** erforderlich. Sie ist nicht für Nicht-Premium-Konten verfügbar.
-
-Weitere Informationen finden Sie unter [MCP Server Tools-Referenz](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md).
-
-+++
+<table>
+<thead>
+<tr>
+<th>[!BADGE New]{type=Positive} MCP-Server <strong>[!DNL Adobe Target] — Recommendations-Tools (Public Beta)</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>Der [!DNL Adobe Target] MCP-Server stellt jetzt Recommendations-Tools bereit, mit denen Sie Kriterien, Sammlungen, Designs, Promotions und Ausschlüsse auflisten, überprüfen, erstellen und aktualisieren und den Produktkatalog direkt über Ihren KI-Assistenten durchsuchen können.</p>
+<p>Für diese Funktion ist ein Recommendations-aktivierter Mandant mit <strong>Target Premium</strong> erforderlich. Sie ist nicht für Nicht-Premium-Konten verfügbar.</p>
+<p>Weitere Informationen finden Sie in der <a href="../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md">MCP Server Tools-Referenz</a>.</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## [!DNL Target Standard/Premium] 26.8.5 (18. August 2026)
 
-**Recommendations**
-
-+++Details anzeigen
-
-* **Null-Wert-Filter für Ausschlüsse und Sammlungen.** Sie können jetzt die Operatoren **Wert ist vorhanden** und **Wert ist nicht vorhanden** beim Definieren von Ausschlussregeln und Sammlungsfiltern in [!DNL Recommendations] verwenden. (TGT-55790)
-
-+++
-
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **Klicken Sie auf Metrikelemente, die nach dem Speichern der Aktivität nicht im VEC-Editor angezeigt werden.** Es wurde ein Problem behoben, bei dem zuvor konfigurierte Klickmetriken nicht angezeigt wurden, wenn Sie die Ziele und Metriken für eine Aktivität in [!UICONTROL Visual Experience Composer] bearbeitet haben, obwohl die Metriken in Aktivitätsberichten weiterhin korrekt verfolgt wurden. (TGT-55826)
-
-* **Meldung „Keine Änderungen“ im VEC** Es wurde ein Problem behoben **[!UICONTROL bei dem im Bedienfeld]**&#x200B;Änderungen“ zeitweise „Keine Änderungen“ für vorhandene Änderungen in aktiven Experience Targeting-Aktivitäten angezeigt wurde. (TGT-55842)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Recommendations | **Null-Wert-Filter für Ausschlüsse und Sammlungen**<br> Sie können jetzt die Operatoren **Wert ist vorhanden** und **Wert ist nicht vorhanden** verwenden, wenn Sie Ausschlussregeln und Sammlungsfilter in [!DNL Recommendations] definieren. | TGT-55790 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Klickmetriken-Elemente werden nach dem Speichern der Aktivität nicht im VEC-Editor angezeigt**<br> Es wurde ein Problem behoben, bei dem zuvor konfigurierte Klickmetriken nicht angezeigt wurden, wenn Sie die Ziele und Metriken für eine Aktivität im [!UICONTROL Visual Experience Composer] bearbeitet haben, obwohl die Metriken in den Aktivitätsberichten weiterhin korrekt verfolgt wurden. | TGT-55826 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Zeitweise auftretende Meldung „Keine Änderungen“ in VEC**<br> Es wurde ein Problem behoben, bei dem im Bedienfeld **[!UICONTROL Änderungen]** zeitweise „Keine Änderungen“ für vorhandene Änderungen in aktiven Experience Targeting-Aktivitäten angezeigt wurde. | TGT-55842 |
 
 ## [!DNL Target Standard/Premium] 26.8.3 (13. August 2026)
 
-**Aktivitäten, Angebote und Zielgruppen**
-
-+++Details anzeigen
-
-* **Bearbeiten aktiviert für API/MCP-erstellte Aktivitäten, Angebote und Zielgruppen.** Aktivitäten, Angebote und Audiences, die über die [!DNL Adobe Target] Admin-API und [!DNL Target] MCP erstellt wurden, können jetzt in der [!DNL Target]-Benutzeroberfläche bearbeitet werden. Nachdem eine von einer API erstellte Aktivität in der Benutzeroberfläche bearbeitet wurde, wird sie als in der Benutzeroberfläche geändert behandelt. Zuvor eingeschränkte Aktionen, einschließlich [!UICONTROL Kopieren] und [!UICONTROL Löschen], werden vorbehaltlich Ihrer Berechtigungen und des Aktivitätsstatus verfügbar. (TGT-55116)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten, Angebote und Audiences | **Die Bearbeitung ist für API/MCP-erstellte Aktivitäten, Angebote und Zielgruppen aktiviert**<br> Aktivitäten, Angebote und Zielgruppen, die über die [!DNL Adobe Target] Admin-API und die [!DNL Target] MCP erstellt wurden, können jetzt in der [!DNL Target]-Benutzeroberfläche bearbeitet werden. Nachdem eine von einer API erstellte Aktivität in der Benutzeroberfläche bearbeitet wurde, wird sie als in der Benutzeroberfläche geändert behandelt. Zuvor eingeschränkte Aktionen, einschließlich [!UICONTROL Kopieren] und [!UICONTROL Löschen], werden vorbehaltlich Ihrer Berechtigungen und des Aktivitätsstatus verfügbar. | TGT-55116 |
 
 ## [!DNL Target Standard/Premium] 26.8.2 (11. August 2026)
 
-**Zielgruppen**
-
-+++Details anzeigen
-
-* **Benutzerdefinierte Code-Änderung kann nicht in einer Aktivität mit einer Zielgruppe „Nur Aktivität“ kopiert und gespeichert werden.** Fehlerkorrektur - Das Kopieren einer Aktivität, die eine Zielgruppe nur für Aktivitäten verwendet, konnte nach dem Hinzufügen einer benutzerdefinierten Code-Änderung nicht mit dem Fehler „Ungültige Zielgruppen-IDs“ gespeichert werden. (TGT-55785)
-
-+++
-
-**Lokalisierung**
-
-+++Details anzeigen
-
-* **Beschädigte Multibyte-Zeichen in der Aktivitäts-URL.** Es wurde ein Problem behoben, bei dem Multi-Byte-Zeichen in der Aktivitäts-URL im [!UICONTROL Visual Experience Composer] und auf der Registerkarte **[!UICONTROL Kollisionen]** beschädigt schienen. (TGT-55708)
-
-* **Nicht lokalisierte Fehlermeldung beim Öffnen eines gelöschten Designs.** Fehlerkorrektur - Die Fehlermeldung **[!UICONTROL Angeforderte Ressource wurde nicht gefunden]** wurde nicht lokalisiert, wenn versucht wurde, ein Design zu öffnen, das von einem anderen Benutzer gelöscht wurde. (TGT-50902)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Zielgruppen | **Benutzerdefinierte Code-Änderung kann nicht in einer Aktivität mit einer Zielgruppe „Nur Aktivität“ kopiert und gespeichert werden**<br> Fehlerkorrektur: Beim Kopieren einer Aktivität, die eine Zielgruppe „Nur Aktivität“ verwendet, konnte nach dem Hinzufügen einer benutzerdefinierten Code-Änderung keine Speicherung mit dem Fehler „Ungültige Zielgruppen-IDs“ durchgeführt werden. | TGT-55785 |
+| Lokalisierung | **Beschädigte Multi-Byte-Zeichen in der Aktivitäts-URL**<br> Es wurde ein Problem behoben, bei dem Multi-Byte-Zeichen in der Aktivitäts-URL im [!UICONTROL Visual Experience Composer] und auf der Registerkarte **[!UICONTROL Kollisionen]** beschädigt zu sein schienen. | TGT-55708 |
+| Lokalisierung | **Fehlermeldung „Nicht lokalisiert“ beim Öffnen eines gelöschten Designs**<br> Es wurde ein Problem behoben, bei dem die **[!UICONTROL angeforderte Ressource nicht gefunden wurde]** Fehlermeldung beim Versuch, ein Design zu öffnen, das von einem anderen Benutzer gelöscht wurde, nicht lokalisiert wurde. | TGT-50902 |
 
 ## [!DNL Target Standard/Premium] 26.8.1 (4. August 2026)
 
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **Abgeschnittene Symbole im Bedienfeld [!UICONTROL Erlebniszielgruppen].** Es wurde ein Problem behoben **[!UICONTROL bei dem die Symbole „Hinzufügen]** und „Erweitern/Reduzieren“ im Bedienfeld **[!UICONTROL Erlebniszielgruppen]** während der Aktivitätserstellung ausgeblendet oder abgeschnitten wurden. (TGT-55372)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Visual Experience Composer] (VEC) | **Abgeschnittene Symbole im Bedienfeld [!UICONTROL Erlebniszielgruppen]**<br> Es wurde ein Problem behoben, bei dem die Symbole **[!UICONTROL Hinzufügen]** und Erweitern/Reduzieren im Bedienfeld **[!UICONTROL Erlebniszielgruppen]** während der Erstellung einer Aktivität ausgeblendet oder abgeschnitten wurden. | TGT-55372 |
 
 ## [!DNL Target Standard/Premium] 26.7.5 (30. Juli 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **Bayes&#39;sche Statistiken für [!DNL A/B Test (Manual)] Aktivitäten** unterstützen [!DNL A/B Test (Manual)] Aktivitäten jetzt Bayes&#39;sche Statistiken als Alternative zu Welchs t-Test. Wählen Sie die statistische Methodik unter [!UICONTROL Ziele und Einstellungen]: Der Bericht einer Bayes&#39;schen Aktivität zeigt wahrscheinlichkeitsbasierte Entscheidungsmetriken wie [!UICONTROL Chance zur Schlägerkontrolle] und glaubwürdige Intervalle anstelle des frequenzabhängigen Konfidenzintervalls an.
-
-* **[!DNL Customer Journey Analytics]für [!DNL Auto-Allocate] Aktivitäten.** [!DNL Auto-Allocate] -Aktivitäten können jetzt zusätzlich zu [!DNL Target] und [!DNL Adobe Analytics] (A4T) [!DNL Customer Journey Analytics] als Berichtsquelle verwenden.
-
-+++
-
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **HTML-Angebote können in der Aktivität nicht ausgewählt oder geändert werden.** Es wurde ein Problem behoben, bei dem das Hinzufügen bestimmter HTML- oder Experience Fragment-Angebote zu einer Aktivität zum Absturz von [!UICONTROL Visual Experience Composer] führte, wodurch Angebote nicht ausgewählt oder geändert werden konnten. (TGT-55732)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **Bayes-Statistiken für [!DNL A/B Test (Manual)] Aktivitäten**<br>[!DNL A/B Test (Manual)] Aktivitäten unterstützen jetzt Bayes-Statistiken als Alternative zum T-Test von Welch. Wählen Sie die statistische Methodik in [!UICONTROL Ziele und Einstellungen]: Der Bericht einer Bayes&#39;schen Aktivität zeigt wahrscheinlichkeitsbasierte Entscheidungsmetriken wie [!UICONTROL Chance zur Überwindung der Kontrolle] und glaubwürdige Intervalle anstelle des Häufigkeitsvertrauensintervalls an. |  |
+| Aktivitäten | **[!DNL Customer Journey Analytics]Berichte für [!DNL Auto-Allocate] Aktivitäten**<br>[!DNL Auto-Allocate] können jetzt [!DNL Customer Journey Analytics] als Berichtsquelle zusätzlich zu [!DNL Target] und [!DNL Adobe Analytics] (A4T) verwenden. |  |
+| [!UICONTROL Visual Experience Composer] (VEC) | **HTML-Angebote können in einer Aktivität nicht ausgewählt oder geändert werden**<br> Es wurde ein Problem behoben, durch das das Hinzufügen bestimmter HTML- oder Experience Fragment-Angebote zu einer Aktivität zum Absturz von [!UICONTROL Visual Experience Composer] führte, wodurch Angebote nicht ausgewählt oder geändert werden konnten. | TGT-55732 |
 
 ## [!DNL Target Standard/Premium] 26.7.4 (23. Juli 2026)
 
-**Berichterstellung**
-
-+++Details anzeigen
-
-* **Das Diagramm Konversionsrate ist für eine bestimmte mobile Zielgruppe nicht verfügbar.** Es wurde ein Problem behoben[!UICONTROL &#x200B; bei dem das Diagramm „Konversionsrate] für bestimmte mobile Zielgruppen nicht gerendert wurde. (TGT-55611)
-
-* **Konversionsziel „Eine Mbox angezeigt“ funktioniert nicht, wenn es aus dem Dropdown-Menü ausgewählt wird.** Es wurde ein Problem behoben, bei dem bei Auswahl einer Mbox aus der Dropdown-Liste [!UICONTROL Ziele und Einstellungen] für ein Konversionsziel vom Typ „Angezeigte Mbox“ der Mbox-Name falsch gespeichert und dadurch die Aufzeichnung von Konversionen verhindert wurde. (TGT-55588)
-
-+++
-
-**Zielgruppen**
-
-+++Details anzeigen
-
-* **Layout-Problem auf der Seite „Zielgruppenbibliothek“.** Es wurde ein Layout-Problem behoben, das auftrat, wenn Filter auf der Seite [!UICONTROL Zielgruppenbibliothek] aktiviert wurden, während die Seitennavigation reduziert war. (TGT-55502)
-
-+++
-
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **Mobile-Version wird nicht korrekt geladen.** Es wurde ein Problem behoben, bei dem [!UICONTROL Visual Experience Composer] keine Möglichkeit zum Aktualisieren bot und so verhinderte, dass die mobile Ansicht korrekt geladen wurde. (TGT-54408)
-
-* **Bearbeiten oder Löschen von Änderungsaktionen funktioniert nicht.** Es wurde ein Problem behoben, bei dem das Bearbeiten oder Löschen einer Änderung aus der [!UICONTROL Erlebnis bearbeiten]-Ansicht nicht funktionierte. (TGT-55250)
-
-* **Durchsuchen-Modus reagiert nach dem Laden der Aktivität nicht.** Es wurde ein Problem behoben[!UICONTROL &#x200B; bei dem der &#x200B;]Durchsuchen“ für Erlebnisse mit einer Änderung nicht mehr reagierte, was eine weitere Navigation und Bearbeitung verhinderte. (TGT-55306)
-
-* **Elemente im Salesforce LWC (Shadow DOM) können nicht ausgewählt werden.** Es wurde ein Problem behoben, bei dem [!UICONTROL Visual Experience Composer] mithilfe von Shadow DOM keine Elemente auswählen konnte, die in Salesforce Lightning-Web-Komponenten verschachtelt waren, was zu einem Fehler „Selektor nicht gefunden“ führte. (TGT-54956)
-
-* **Doppelte Angebote erschienen im [!UICONTROL Visual Experience Composer].** Es wurde ein Problem behoben, bei dem Änderungen und Angebote zeitweise in der Benutzeroberfläche für die Erstellung von Aktivitäten dupliziert erschienen. (TGT-55685)
-
-+++
-
-**Administration**
-
-+++Details anzeigen
-
-* **Der Assistent zur Inhaltserstellung wurde in „Inhalt [!UICONTROL &quot; &#x200B;].** Die Funktion zur Inhaltserstellung von „KI-Assistent“ wurde umbenannt, um [!UICONTROL Inhalte generieren] über [!DNL Target] Benutzeroberflächenoberflächen hinweg zu ermöglichen. (TGT-55689)
-
-+++
-
-**Recommendations**
-
-+++Details anzeigen
-
-* **Beliebtheitsbasierte Recommendations unter Verwendung von Profilattributen.** [!DNL Target] unterstützt jetzt die Gruppierung von Popularitätsempfehlungen, am häufigsten angezeigt und Topverkäufe, dynamisch nach Besucherprofilattributen wie Land, bevorzugte Sprache oder Mitgliedschaftsstufe. (TAPER-7614)
-
-* **Unstimmigkeit der Empfehlungssammlung zwischen [!UICONTROL Sammlungen] und der Aktivitätskonfiguration.** Es wurde ein Problem behoben, bei dem eine [!UICONTROL Recommendations]-Sammlung zusätzliche, nicht qualifizierte Entitäten zurückgab, wenn sie in der Aktivitätskonfiguration im Vergleich zur Ansicht [!UICONTROL Recommendations] > [!UICONTROL Sammlungen] angezeigt wurde. (TGT-55554)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Berichterstellung | **Konversionsratendiagramm nicht verfügbar für bestimmte mobile Zielgruppen**<br> Es wurde ein Problem behoben, bei dem das Diagramm [!UICONTROL Konversionsrate] für bestimmte mobile Zielgruppen nicht gerendert wurde. | TGT-55611 |
+| Berichterstellung | **Konversionsziel „Angezeigt eine Mbox“ funktioniert nicht, wenn es aus der Dropdown-Liste ausgewählt wird**<br> Es wurde ein Problem behoben, bei dem bei Auswahl einer Mbox aus der Dropdown-Liste in [!UICONTROL Ziele und Einstellungen] für ein Konversionsziel „Angezeigt eine Mbox“ der Mbox-Name falsch gespeichert wurde, was die Aufzeichnung von Konversionen verhinderte. | TGT-55588 |
+| Zielgruppen | **Layout-Problem auf der Seite mit der Zielgruppenbibliothek**<br> Es wurde ein Layout-Problem behoben, das auftrat, wenn Filter auf der Seite mit der [!UICONTROL Zielgruppenbibliothek] aktiviert waren, während die seitliche Navigation reduziert war. | TGT-55502 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Mobile-Version wird nicht korrekt geladen**<br> Es wurde ein Problem behoben, bei dem der [!UICONTROL Visual Experience Composer] keine Möglichkeit zur Aktualisierung bot, wodurch die Mobile-Ansicht nicht korrekt geladen wurde. | TGT-54408 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Die Aktionen zum Bearbeiten oder Löschen von Änderungen funktionieren nicht**<br> Es wurde ein Problem behoben, bei dem das Bearbeiten oder Löschen einer Änderung aus der Ansicht [!UICONTROL Erlebnis bearbeiten] nicht funktionierte. | TGT-55250 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Durchsuchen-Modus reagiert nicht nach dem Laden der Aktivität**<br> Es wurde ein Problem behoben, bei dem der [!UICONTROL Durchsuchen-Modus] für Erlebnisse, die eine Änderung enthielten, nicht mehr reagierte, was eine weitere Navigation und Bearbeitung verhinderte. | TGT-55306 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Elemente innerhalb des Salesforce-LWC (Shadow-DOM) können nicht ausgewählt werden.**<br> Es wurde ein Problem behoben, bei dem der [!UICONTROL Visual Experience Composer] keine Elemente auswählen konnte, die in Salesforce Lightning-Web-Komponenten mit dem Shadow-DOM verschachtelt waren. Dies führte zu einem Fehler „Auswahl nicht gefunden“. | TGT-54956 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Doppelte Angebote in [!UICONTROL Visual Experience Composer]**<br>Es wurde ein Problem behoben, bei dem Änderungen und Angebote zeitweise in der Benutzeroberfläche für die Bearbeitung von Aktivitäten doppelt vorkamen. | TGT-55685 |
+| Administration | **Der Assistent zur Inhaltserstellung wurde in [!UICONTROL Inhalt generieren]**<br>Die Inhaltserstellungsfunktion „KI-Assistent“ wurde in [!UICONTROL Inhalt generieren] auf [!DNL Target] Benutzeroberflächenoberflächen umbenannt. | TGT-55689 |
+| Recommendations | **Popularitätsbasierte Empfehlungen mit Profilattributen**<br>[!DNL Target] unterstützt jetzt die Gruppierung von Popularitätsempfehlungen, am häufigsten angezeigten und Topverkäufe, dynamisch nach Besucherprofilattributen wie Land, bevorzugte Sprache oder Mitgliedschaftsstufe. (TAPER-7614) |  |
+| Recommendations | **Fehlende Übereinstimmung der Empfehlungssammlung zwischen [!UICONTROL Sammlungen] und der Aktivitätskonfiguration**<br> Es wurde ein Problem behoben, bei dem eine [!UICONTROL Recommendations]-Sammlung zusätzliche, nicht qualifizierte Entitäten zurückgab, wenn sie in der Aktivitätskonfiguration im Vergleich zur Ansicht [!UICONTROL Recommendations] > [!UICONTROL Sammlungen] angezeigt wurde. | TGT-55554 |
 
 ## [!DNL Target Standard/Premium] 26.7.2 (16. Juli 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **Falsche Zielinformationen auf der Seite [!UICONTROL Aktivitätsübersicht].** Es wurde ein Problem behoben[!UICONTROL &#x200B; bei dem auf der Seite &#x200B;]Aktivitätsübersicht“ für [!DNL Automated Personalization] Aktivitäten zusätzliche Ziele anstelle des Optimierungsziels angezeigt wurden. (TGT-55553)
-
-* **Nicht reagierender Bildschirm beim Navigieren auf Seiten im [!UICONTROL Durchsuchen]-Modus.** Es wurde ein Problem behoben, bei dem der Bildschirm beim Navigieren zwischen Seiten im [!UICONTROL -Modus nicht &#x200B;] reagierte. (TGT-55565)
-
-+++
-
-**Startseite**
-
-+++Details anzeigen
-
-* **Änderung der Benutzeroberfläche für [!UICONTROL Beste Leistung] und [!UICONTROL Speichert].** Die Benutzeroberfläche für die leistungsstärksten Komponenten wurde aktualisiert und das Erlebnis wird gespeichert. (TGT-54975)
-
-+++
-
-**Zielgruppen**
-
-+++Details anzeigen
-
-* **Nicht lokalisierte Zeichenfolgen im Dialogfeld [!UICONTROL Profilskript erstellen].** Es wurde ein Problem behoben, bei dem Zeichenfolgen [!UICONTROL &#x200B; Dialogfeld „Profilskript erstellen] nicht lokalisiert wurden. (TGT-51527)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **Falsche Zielinformationen auf der Seite [!UICONTROL Aktivitätsübersicht]**<br> Es wurde ein Problem behoben, bei dem auf der Seite [!UICONTROL Aktivitätsübersicht] für [!DNL Automated Personalization] Aktivitäten zusätzliche Ziele anstelle des Optimierungsziels angezeigt wurden. | TGT-55553 |
+| Aktivitäten | **Nicht reagierender Bildschirm beim Navigieren auf Seiten im [!UICONTROL Durchsuchen]-Modus**<br> Es wurde ein Problem behoben, bei dem der Bildschirm beim Navigieren zwischen Seiten im [!UICONTROL Durchsuchen]-Modus nicht mehr reagierte. | TGT-55565 |
+| Homepage | **Änderung der Benutzeroberfläche für [!UICONTROL Die besten Ergebnisse] und [!UICONTROL Speichert]**<br>Die Benutzeroberfläche für die besten Ergebnisse wurde aktualisiert und speichert Erlebnis. | TGT-54975 |
+| Zielgruppen | **Nicht lokalisierte Zeichenfolgen im Dialogfeld [!UICONTROL Profilskript erstellen]**<br> Es wurde ein Problem behoben, bei dem Zeichenfolgen im Dialogfeld [!UICONTROL Profilskript erstellen] nicht lokalisiert wurden. | TGT-51527 |
 
 ## [!DNL Target Standard/Premium] 26.7.1 (9. Juli 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **Inkonsistente Quellanzeige auf [!UICONTROL Aktivitäten], [!UICONTROL Zielgruppen] und [!UICONTROL Angeboten] Seiten.** Es wurde ein Problem behoben, bei dem die Quelle auf den Seiten [!UICONTROL Aktivitäten], [!UICONTROL Zielgruppen] und [!UICONTROL Angebote] inkonsistent angezeigt wurde. (TGT-55247)
-
-* **Die Aktivitätsquelle ändert sich bei der Bearbeitung über die Benutzeroberfläche.** Es wurde ein Problem behoben, bei dem durch das Bearbeiten einer Aktivität über die Benutzeroberfläche die ursprüngliche Aktivitätsquelle geändert wurde. (TGT-55248)
-
-+++
-
-**Zielgruppen**
-
-+++Details anzeigen
-
-* **Falscher Standardarbeitsbereich beim Bearbeiten einer Zielgruppe.** Es wurde ein Problem behoben, bei dem der Standardarbeitsbereich nach der Bearbeitung einer Zielgruppe falsch war. (TGT-55510)
-
-+++
-
-**Berichterstellung**
-
-+++Details anzeigen
-
-* **CSV-Download-Fehler für Mai-Berichte.** Es wurde ein Problem behoben, bei dem das Herunterladen eines CSV-Berichts für Mai fehlgeschlagen ist. (TGT-55524)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **Inkonsistente Quellanzeige auf [!UICONTROL Aktivitäten], [!UICONTROL Zielgruppen] und [!UICONTROL Angeboten]-Seiten**<br> Es wurde ein Problem behoben, bei dem die Quelle auf den [!UICONTROL Aktivitäten], [!UICONTROL Zielgruppen] und [!UICONTROL Angeboten]-Seiten inkonsistent angezeigt wurde. | TGT-55247 |
+| Aktivitäten | **Die Aktivitätsquelle ändert sich beim Bearbeiten über die Benutzeroberfläche**<br> Es wurde ein Problem behoben, durch das beim Bearbeiten einer Aktivität über die Benutzeroberfläche die ursprüngliche Aktivitätsquelle geändert wurde. | TGT-55248 |
+| Zielgruppen | **Falscher Standardarbeitsbereich beim Bearbeiten einer Zielgruppe**<br> Es wurde ein Problem behoben, bei dem der Standardarbeitsbereich nach der Bearbeitung einer Zielgruppe falsch war. | TGT-55510 |
+| Berichterstellung | **Fehler beim CSV-Download für Mai-Berichte**<br> Es wurde ein Problem behoben, bei dem das Herunterladen eines CSV-Berichts für Mai fehlgeschlagen ist. | TGT-55524 |
 
 ## [!DNL Target Standard/Premium] 26.6.8 (24. Juni 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **Source-Filter für API- und MCP-erstellte Ressourcen.** Es wurde ein Problem behoben, bei dem das Filtern nach [!UICONTROL Adobe Target]API oder [!UICONTROL Adobe Target MCP] bei den Listenseiten für Aktivitäten, Zielgruppen und Angebote nicht funktionierte. (TGT-55236)
-
-* **Filterwerte der Aktivitätsquelle.** Es wurde ein Problem behoben, bei dem der Quellfilter &lbrace;0Adobe Target API oder  Adobe Target MCP2 keine neu erstellten Zielgruppen anzeigte. (TGT-55237)
-
-+++
-
-**Lokalisierung**
-
-+++Details anzeigen
-
-* **Nicht lokalisierte Zeichenfolgen im Modal [!UICONTROL JSON-Angebot erstellen].** Es wurde ein Problem behoben, bei dem Zeichenfolgen im [!UICONTROL JSON-Angebot erstellen]-Modal, einschließlich [!UICONTROL Name] und [!UICONTROL Workspace], während der Erstellung einer Aktivität nicht lokalisiert wurden. (TGT-50084)
-
-* **Nicht lokalisierte Popup-Nachricht in einer [!UICONTROL Recommendations]-Aktivität.** Fehlerkorrektur - Beim Hinzufügen von Recommendations in einer formularbasierten Aktivität (Recommendations) tritt jetzt keine [!UICONTROL &#x200B; mehr &#x200B;]. (TGT-50463)
-
-* **Nicht lokalisierte Zeichenfolge in den [!UICONTROL Sammlungen] und [!UICONTROL Ausschlüsse] Dialogfeldern.** Es wurde ein Problem behoben, bei dem die Zeichenfolge „Element-Payload“ in den Dialogfeldern [!UICONTROL Sammlungen] und [!UICONTROL Ausschlüsse] in [!UICONTROL Recommendations] nicht lokalisiert wurde. (TGT-51542)
-
-* **Nicht lokalisierte Zeichenfolge „Genehmigende Person“ auf der Registerkarte [!UICONTROL Zielgruppen].** Es wurde ein Problem behoben, bei dem die Zeichenfolge „Genehmigende Person“ nicht in der Spalte [!UICONTROL Workspace] auf der Seite [!UICONTROL Zielgruppenbibliothek] lokalisiert wurde. (TGT-51751)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **Source-Filter für API- und MCP-erstellte Ressourcen**<br> Es wurde ein Problem behoben, bei dem das Filtern nach [!UICONTROL Adobe Target-API] oder [!UICONTROL Adobe Target-MCP] bei den Listenseiten für Aktivitäten, Audiences und Angebote nicht funktionierte. | TGT-55236 |
+| Aktivitäten | **Aktivitätsquellenfilterwerte**<br> Es wurde ein Problem behoben, bei dem der [!UICONTROL Adobe Target-API] oder der [!UICONTROL Adobe Target-MCP]-Quellfilter nicht die neu von der API erstellten Zielgruppen anzeigte. | TGT-55237 |
+| Lokalisierung | **Nicht lokalisierte Zeichenfolgen im [!UICONTROL JSON-Angebot erstellen]-Modal**<br> Es wurde ein Problem behoben, bei dem Zeichenfolgen im [!UICONTROL JSON-Angebot erstellen]-Modal, einschließlich [!UICONTROL Name] und [!UICONTROL Workspace], während der Erstellung einer Aktivität nicht lokalisiert wurden. | TGT-50084 |
+| Lokalisierung | **Nicht lokalisierte Popup-Nachricht in einer [!UICONTROL Recommendations]-Aktivität**<br> Es wurde ein Problem behoben, bei dem beim Hinzufügen von Recommendations in einer formularbasierten [!UICONTROL Recommendations]-Aktivität eine nicht lokalisierte Popup-Nachricht angezeigt wurde. | TGT-50463 |
+| Lokalisierung | **Nicht lokalisierte Zeichenfolge in den [!UICONTROL Sammlungen]- und [!UICONTROL Ausschlüssen]-Dialogfeldern**<br> Es wurde ein Problem behoben, bei dem die Zeichenfolge „Element-Payload“ in den [!UICONTROL Sammlungen]- und [!UICONTROL Ausschlüssen]-Dialogfeldern in [!UICONTROL Empfehlungen] nicht lokalisiert war. | TGT-51542 |
+| Lokalisierung | **Nicht lokalisierte Zeichenfolge „Genehmigende Person“ auf der Registerkarte [!UICONTROL Zielgruppen]**<br> Es wurde ein Problem behoben, bei dem die Zeichenfolge „Genehmigende Person“ nicht in der Spalte [!UICONTROL Workspace] auf der Seite [!UICONTROL Zielgruppenbibliothek] lokalisiert wurde. | TGT-51751 |
 
 ## [!DNL Target Standard/Premium] 26.6.5 (17. Juni 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **Fehler, wenn eine Aktivität an der Quelle gelöschte Zielgruppen verwendet.** Es wurde ein Problem behoben, bei dem ein Fehler angezeigt wurde, der angibt, dass eine Aktivität eine oder mehrere Zielgruppen verwendet, die an der Quelle gelöscht wurden. (TGT-55272)
-
-+++
-
-**[!UICONTROL Analytics for Target] (A4T)**
-
-+++Details anzeigen
-
-* **A4T-Berichte nicht sichtbar.** Es wurde ein Problem behoben[!UICONTROL &#x200B; bei dem A4T-Berichte (Analytics for &#x200B;]) nicht angezeigt wurden. (TGT-55432)
-
-+++ 
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **Fehler, wenn eine Aktivität an der Quelle gelöschte Zielgruppen verwendet**<br> Es wurde ein Problem behoben, bei dem ein Fehler angezeigt wurde, der angibt, dass eine Aktivität eine oder mehrere Zielgruppen verwendet, die an der Quelle gelöscht wurden. | TGT-55272 |
+| [!UICONTROL Analytics for Target] (A4T) | **A4T-Berichte nicht sichtbar**<br> Es wurde ein Problem behoben, bei dem [!UICONTROL Analytics for Target]&#x200B;(A4T)-Berichte nicht angezeigt wurden. | TGT-55432 |
 
 ## [!DNL Target Standard/Premium] 26.6.4 (16. Juni 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **[!UICONTROL Speichern und schließen] in der aktualisierten [!DNL Target]-Benutzeroberfläche.** hat die Option **[!UICONTROL Speichern und schließen]** in der aktualisierten [!DNL Target] wiederhergestellt. (TGT-55152)
-
-* **QA-URLs in der aktualisierten [!DNL Target]-Benutzeroberfläche.** Es wurde ein Problem behoben, bei dem QA-URLs in der aktualisierten [!DNL Target]-Benutzeroberfläche nicht korrekt funktionierten. ([TGT-55110](https://jira.corp.adobe.com/browse/TGT-55110))
-
-+++
-
-**Lokalisierung**
-
-+++Details anzeigen
-
-* **Nicht lokalisiertes Prozentformat in Aktivitätsübersichtsdiagramm-Berichten.** Es wurde ein Problem behoben, bei dem das Prozentformat im Diagramm in der **[!UICONTROL Diagrammansicht]** auf der Registerkarte **[!UICONTROL Berichte]** auf der Seite **[!UICONTROL Aktivitätsübersicht]** nicht lokalisiert war. (TGT-50100)
-
-* **Japanische Zeichen in der Aktivitäts-URL.** Fehlerkorrektur - Japanische Zeichen in der Aktivitäts-URL erscheinen jetzt auf der Seite **[!UICONTROL Aktivitätsübersicht]** und in der Aktivitätsliste, nachdem Sie eine Aktivität gespeichert haben, beschädigt. (TGT-53459)
-
-* **Nicht lokalisierter Zeitstempel im Namen der Standardaktivität.** Fehlerkorrektur - Der Zeitstempel im Aktivitätstitel wurde nicht lokalisiert, wenn der Standardaktivitätsname bei der Erstellung der Aktivität beibehalten wurde. (TGT-53273)
-
-+++
-
-**[!UICONTROL Recommendations]**
-
-+++Details anzeigen
-
-* **Multi-Byte-Zeichen in der URL nach der Erstellung von Feeds.** Es wurde ein Problem behoben, bei dem Multi-Byte-Zeichen in der URL beschädigt erschienen, nachdem Sie -Feeds erstellt hatten. (TGT-54793)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **[!UICONTROL Speichern und schließen] in der aktualisierten [!DNL Target]-Benutzeroberfläche**<br> Die Option **[!UICONTROL Speichern und schließen]** in der aktualisierten [!DNL Target]-Benutzeroberfläche wurde wiederhergestellt. | TGT-55152 |
+| Aktivitäten | **QA-URLs in der aktualisierten [!DNL Target]-Benutzeroberfläche**<br> Es wurde ein Problem behoben, bei dem QA-URLs in der aktualisierten [!DNL Target]-Benutzeroberfläche nicht korrekt funktionierten. ([TGT-55110](https://jira.corp.adobe.com/browse/TGT-55110)) |  |
+| Lokalisierung | **Nicht lokalisiertes Prozentformat in Diagrammberichten zur Aktivitätsübersicht**<br> Es wurde ein Problem behoben, bei dem das Prozentformat im Diagramm in **[!UICONTROL Diagrammansicht]** auf der Registerkarte **[!UICONTROL Berichte]** auf der Seite **[!UICONTROL Aktivitätsübersicht]** nicht lokalisiert war. | TGT-50100 |
+| Lokalisierung | **Japanische Zeichen in der Aktivitäts-URL**<br> Es wurde ein Problem behoben, bei dem japanische Zeichen in der Aktivitäts-URL auf der Seite **[!UICONTROL Aktivitätsübersicht]** und in der Aktivitätsliste beschädigt erschienen, nachdem Sie eine Aktivität gespeichert hatten. | TGT-53459 |
+| Lokalisierung | **Nicht lokalisierter Zeitstempel im Standardaktivitätsnamen**<br> Fehlerkorrektur: Der Zeitstempel wurde im Aktivitätstitel nicht lokalisiert, wenn der Standardaktivitätsname bei der Aktivitätserstellung beibehalten wurde. | TGT-53273 |
+| [!UICONTROL Recommendations] | **Multi-Byte-Zeichen in der URL nach der Erstellung von Feeds**<br> Es wurde ein Problem behoben, bei dem Multi-Byte-Zeichen nach der Erstellung von Feeds in der URL beschädigt erschienen. | TGT-54793 |
 
 <!--
 * **Blank page or CORS errors with Enhanced Experience Composer.** Fixed an issue where the [!UICONTROL Visual Experience Composer] could fail to load when Enhanced Experience Composer (EEC) was enabled. (TGT-54576)
 
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++See details
-
-* **Click tracking for Experience B.** Fixed an issue where click tracking was not saved for **[!UICONTROL Experience B]** in the [!UICONTROL Visual Experience Composer]. (TGT-54843)
-
-+++
+|Area|Change|Issue|
+|---|---|---|
+|[!UICONTROL Visual Experience Composer] (VEC)|**Click tracking for Experience B**<br>Fixed an issue where click tracking was not saved for **[!UICONTROL Experience B]** in the [!UICONTROL Visual Experience Composer].|TGT-54843|
 -->
 
 ## [!DNL Target Standard/Premium] 26.6.3 (11. Juni 2026)
 
-**Lokalisierung**
-
-+++Details anzeigen
-
-* **Nicht lokalisierter erster Wochentag in Zielgruppen-Kalendermodalen während der Aktivitätserstellung.** Fehlerkorrektur - Der erste Wochentag wurde bei der Erstellung einer Aktivität nicht im Kalender in den Modalen **[!UICONTROL Erstellen]**, **[!UICONTROL Bearbeiten]** und **[!UICONTROL Zielgruppe duplizieren]** lokalisiert. (TGT-50510)
-
-* **Nicht lokalisiertes Prozentformat in Aktivitätsübersichtsberichten.** Es wurde ein Problem behoben, bei dem das Prozentformat nicht in einer Tabelle auf der Registerkarte **[!UICONTROL Berichte]** auf der Seite **[!UICONTROL Aktivitätsübersicht]** lokalisiert war. (TGT-50094)
-
-* **Unlokalisiertes Zahlenformat im Dialogfeld [!UICONTROL Kriterien erstellen].** Es wurde ein Problem behoben, bei dem das Zahlenformat im Dialogfeld **[!UICONTROL Kriterien erstellen]** in **[!UICONTROL Recommendations]** nicht lokalisiert war. (TGT-52250)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Lokalisierung | **Die Lokalisierung des ersten Wochentags in Zielgruppenkalender-Modalen während der Aktivitätserstellung wurde aufgehoben**<br> Es wurde ein Problem behoben, bei dem der erste Wochentag in den Modalen **[!UICONTROL Erstellen]**, **[!UICONTROL Bearbeiten]** und **[!UICONTROL Duplizieren der Zielgruppe]** während der Aktivitätserstellung nicht im Kalender lokalisiert wurde. | TGT-50510 |
+| Lokalisierung | **Nicht lokalisiertes Prozentformat in Aktivitätsübersichtsberichten**<br> Es wurde ein Problem behoben, bei dem das Prozentformat nicht in einer Tabelle auf der Registerkarte **[!UICONTROL Berichte]** auf der Seite **[!UICONTROL Aktivitätsübersicht]** lokalisiert war. | TGT-50094 |
+| Lokalisierung | **Nicht lokalisiertes Zahlenformat im Dialogfeld [!UICONTROL Kriterien erstellen]**<br> Es wurde ein Problem behoben, bei dem das Zahlenformat im Dialogfeld **[!UICONTROL Kriterien erstellen]** in **[!UICONTROL Recommendations]** nicht lokalisiert war. | TGT-52250 |
 
 ## [!DNL Target Standard/Premium] 26.6.1 (4. Juni 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **Unvollständige Aktivitäts-URL in [!UICONTROL Aktivitätsübersicht].** Es wurde ein Problem behoben[!UICONTROL &#x200B; bei dem in der &#x200B;]Aktivitätsübersicht“ nicht die vollständige URL für eine Aktivität angezeigt wurde. (TGT-54029)
-
-* **Nicht lokalisiertes Datumsformat in Aktivitätsberichten.** Fehlerkorrektur - Das Datumsformat ist jetzt auf der Registerkarte **[!UICONTROL Berichte]** nicht lokalisiert, wenn Sie eine Option **Letzte X Tage** aus der Dropdown-Liste **[!UICONTROL Vorgegebener Datumsbereich]** auswählen. (TGT-51637)
-
-* **Die formularbasierte Aktivität kann mit bestimmten GB2-18030 nicht in &quot;[!UICONTROL &quot; gespeichert &#x200B;].** Es wurde ein Problem behoben, bei dem Sie eine formularbasierte Aktivität nicht speichern konnten, wenn das Feld **[!UICONTROL Standort]** bestimmte GB18030-Zeichen enthielt. (TGT-46980)
-
-+++
-
-**[!UICONTROL Zielgruppen]**
-
-+++Details anzeigen
-
-* **Nicht lokalisierter Kalender im Zielgruppen-Fluss für vereinfachtes und traditionelles Chinesisch erstellen.** Es wurde ein Problem behoben, bei dem der Kalender in den **[!UICONTROL Start]** und **[!UICONTROL Ende]**-Feldern des **[!UICONTROL Zeitrahmen]**-Attributs während des Flusses Zielgruppe erstellen nicht in den Gebietsschemata Vereinfachtes Chinesisch (CHS) und Traditionelles Chinesisch (CHT) lokalisiert wurde. (TGT-50619)
-
-+++
-
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **Nicht lokalisierte QuickInfos im aktualisierten Activity Builder.** Es wurden Lokalisierungsprobleme behoben, bei **[!UICONTROL die QuickInfos für]** Verfeinerungen **[!UICONTROL und]** Inhalte“ im aktualisierten Activity Builder [!UICONTROL Visual Experience Composer] nicht lokalisiert wurden. (TGT-53721)
-
-* **Nicht lokalisiert [!UICONTROL Alle Besucher] in [!UICONTROL Experience Audiences].** Es wurde ein Problem behoben **[!UICONTROL bei dem die Zeichenfolge]** Alle Besucher **[!UICONTROL in Erlebniszielgruppen]** in der linken Leiste nicht im [!UICONTROL Visual Experience Composer) &#x200B;]. (TGT-50086)
-
-+++
-
-**[!UICONTROL Berichte]**
-
-+++Details anzeigen
-
-* **Nicht lokalisiertes Datumsformat im Fenster [!UICONTROL Vorgabe erstellen].** Es wurde ein Problem behoben, bei dem das Datumsformat im Feld **[!UICONTROL Datumsbereich]** des Fensters **[!UICONTROL Vorgabe erstellen]** nicht lokalisiert wurde. (TGT-49239)
-
-+++
-
-**Lokalisierung**
-
-+++Details anzeigen
-
-* **GB18030 Zeichenanzeige in mehreren Bereichen.** Es wurden Probleme behoben, bei denen einige Zeichen im Bereich für private Verwendung fälschlicherweise als Briefe in der **[!UICONTROL Zielgruppe]**-Benutzeroberfläche, **[!UICONTROL Administration]** > **[!UICONTROL Eigenschaften]**, der Konfiguration mobiler Viewports und in Popup-Benachrichtigungen angezeigt wurden. (TGT-49622, TGT-49623, TGT-49624 UND TGT-49625)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **Unvollständige Aktivitäts-URL in [!UICONTROL Aktivitätsübersicht]**<br>Es wurde ein Problem behoben, bei dem in der [!UICONTROL Aktivitätsübersicht] nicht die vollständige URL für eine Aktivität angezeigt wurde. | TGT-54029 |
+| Aktivitäten | **Nicht lokalisiertes Datumsformat in Aktivitätsberichten**<br> Fehlerkorrektur: Das Datumsformat wurde auf der Registerkarte **[!UICONTROL Berichte]** nicht lokalisiert, wenn Sie eine Option **Letzte X Tage** aus der Dropdown-Liste **[!UICONTROL Vorgegebener Datumsbereich]** ausgewählt haben. | TGT-51637 |
+| Aktivitäten | **Die formularbasierte Aktivität kann mit bestimmten GB18030-Zeichen nicht am [!UICONTROL Speicherort]**<br> gespeichert werden. Es wurde ein Problem behoben, bei dem eine formularbasierte Aktivität nicht gespeichert werden konnte, wenn das Feld&#x200B;**[!UICONTROL &#x200B; Speicherort &#x200B;]**&#x200B;bestimmte GB18030-Zeichen enthielt. | TGT-46980 |
+| [!UICONTROL Zielgruppen] | **Nicht lokalisierter Kalender im Zielgruppen-Fluss für vereinfachtes und traditionelles Chinesisch erstellen**<br> Es wurde ein Problem behoben, bei dem der Kalender in den Feldern **[!UICONTROL Start]** und **[!UICONTROL Ende]** der Attribute **[!UICONTROL Zeitrahmen]** während des Flusses „Zielgruppe erstellen“ nicht in den Gebietsschemata „Vereinfachtes Chinesisch“ (CHS) und „Traditionelles Chinesisch (CHT)“ lokalisiert wurde. | TGT-50619 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Nicht lokalisierte QuickInfos im aktualisierten Activity Builder**<br> Es wurden Lokalisierungsprobleme behoben, bei denen **[!UICONTROL Optimierungen]** und **[!UICONTROL Inhalts-QuickInfos]** in dem aktualisierten [!UICONTROL Visual Experience Composer]-Activity Builder nicht lokalisiert waren. | TGT-53721 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Nicht lokalisierte [!UICONTROL Alle Besucher] in [!UICONTROL Erlebniszielgruppen]**<br>Es wurde ein Problem behoben, bei dem die Zeichenfolge&#x200B;**[!UICONTROL &#x200B; Alle Besucher &#x200B;]**&#x200B;in&#x200B;**[!UICONTROL &#x200B; Erlebniszielgruppen &#x200B;]**&#x200B;in der linken Leiste nicht in [!UICONTROL Visual Experience Composer] lokalisiert war. | TGT-50086 |
+| [!UICONTROL Berichte] | **Nicht lokalisiertes Datumsformat im Fenster [!UICONTROL Vorgabe erstellen]**<br> Es wurde ein Problem behoben, bei dem das Datumsformat im Feld **[!UICONTROL Datumsbereich]** des Fensters **[!UICONTROL Vorgabe erstellen]** nicht lokalisiert war. | TGT-49239 |
+| Lokalisierung | **GB18030-Zeichen werden in mehreren Bereichen angezeigt**<br> Es wurden Probleme behoben, bei denen einige Zeichen des Bereichs für die private Verwendung fälschlicherweise als Briefe in der **[!UICONTROL Zielgruppen]**-Benutzeroberfläche, der **[!UICONTROL Administration]** > **[!UICONTROL Eigenschaften]**, der Konfiguration mobiler Viewports und von Popup-Benachrichtigungen angezeigt wurden. | TGT-49622, TGT-49623, TGT-49624 UND TGT-49625 |
 
 ## [!DNL Target Standard/Premium] 26.5.2 (14. Mai 2026)
 
-**Administration**
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Administration | **Regex-Validierung für zulässige URLs**<br> Es wurde ein Problem behoben, bei dem ungültige reguläre Ausdrücke ohne ordnungsgemäße Validierung in das Feld **[!UICONTROL Zulässige URLs]** eingegeben werden konnten. | TGT-55095 |
+| Zielgruppen | **Schaltflächen im Dialogfeld [!UICONTROL Zielgruppe bearbeiten]**<br> Es wurde ein Problem behoben, bei dem Schaltflächen im Dialogfeld **[!UICONTROL Zielgruppe bearbeiten]** nicht mehr korrekt gerendert wurden. | TGT-54638 |
 
-+++Details anzeigen
-
-* **Regex-Validierung für zulässige URLs.** Es wurde ein Problem behoben, bei dem ungültige reguläre Ausdrücke ohne ordnungsgemäße Validierung in das Feld **[!UICONTROL Zulässige]**&quot; eingegeben werden konnten. (TGT-55095)
-
-+++
-
-**Zielgruppen**
-
-+++Details anzeigen
-
-* **Schaltflächen im Dialogfeld [!UICONTROL Zielgruppe bearbeiten].** Es wurde ein Problem behoben, bei dem Schaltflächen im Dialogfeld **[!UICONTROL Zielgruppe bearbeiten]** nicht mehr korrekt wiedergegeben wurden. (TGT-54638)
-
-+++
-
-**[!DNL Adobe Target]MCP-Server (Public Beta)**
-
-+++Details anzeigen
-
-[!DNL Adobe Target] bietet jetzt einen MCP-Server (Model Context Protocol), der Experimentier-, Personalisierungs- und Berichtsvorgänge direkt in jeder MCP-kompatiblen Anwendung aufzeigt. Mit dieser Integration können Marketing- und technische Fachleute A/B-Tests untersuchen, Leistungsberichte analysieren und Audiences und Angebote untersuchen - und dies alles mithilfe von Aufforderungen in natürlicher Sprache, anstatt in mehreren Bildschirmen der Benutzeroberfläche zu navigieren oder Abfragen für die [!DNL Adobe Target] REST-API zu schreiben. Diese Funktion ist derzeit in **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** und **ChatGPT** verfügbar.
-
-Diese Funktion steht allen Kunden in Public Beta zur Verfügung.
-
-Weitere Informationen finden Sie unter [[!DNL Adobe Target] MCP-Server](../c-integrating-target-with-mac/mcp/target-mcp.md).
-
-+++
+<table>
+<thead>
+<tr>
+<th>[!BADGE New]{type=Positive} <strong>[!DNL Adobe Target] MCP-Server (Public Beta)</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>[!DNL Adobe Target] bietet jetzt einen MCP-Server (Model Context Protocol), der Experimentier-, Personalisierungs- und Berichtsvorgänge direkt in jeder MCP-kompatiblen Anwendung aufzeigt. Mit dieser Integration können Marketing- und technische Fachleute A/B-Tests untersuchen, Leistungsberichte analysieren und Audiences und Angebote untersuchen - und dies alles mithilfe von Aufforderungen in natürlicher Sprache, anstatt in mehreren Bildschirmen der Benutzeroberfläche zu navigieren oder Abfragen für die [!DNL Adobe Target] REST-API zu schreiben. Diese Funktion ist derzeit verfügbar in <strong>Claude Web</strong>, <strong>Claude Desktop</strong>, <strong>Claude Code</strong>, <strong>Cursor</strong> und <strong>ChatGPT</strong>.</p>
+<p>Diese Funktion steht allen Kunden in Public Beta zur Verfügung.</p>
+<p>Weitere Informationen finden Sie unter [[!DNL Adobe Target] MCP Server](../c-integrating-target-with-mac/mcp/target-mcp.md).</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## [!DNL Target Standard/Premium] 26.5.3 (21. Mai 2026)
 
-**[!UICONTROL Neue Funktionen] Seite**
-
-+++Details anzeigen
-
-* **Neu [!UICONTROL Neue Funktionen] Seite.** Es wurde eine neue Seite **[!UICONTROL Neue Funktionen]** in der [!DNL Adobe Target]-Benutzeroberfläche hinzugefügt, auf der Sie die neuesten Funktionen, Verbesserungen und Aktualisierungen kennenlernen können, ohne das Produkt verlassen zu müssen. (TGT-55137)
-
-+++
-
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **Falsches Erlebnis beim Bearbeiten von Targeting in [!UICONTROL Automated Personalization]-Aktivitäten ausgewählt.** Es wurde ein Problem behoben, bei dem beim Bearbeiten des Schritts **[!UICONTROL Targeting]** in einer [!UICONTROL Automated Personalization] (AP)-Aktivität das falsche Erlebnis ausgewählt werden konnte. (TGT-55176)
-
-* **Früheres Datum beim Schließen einer geplanten Aktivität.** Ein Problem wurde behoben, das dazu führte, dass Sie zum Schließen einer geplanten Aktivität kein früheres Datum auswählen konnten. (TGT-55163)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Neue Funktionen] Seite | **Neu [!UICONTROL Neue Funktionen] Seite**<br> Es wurde eine neue Seite **[!UICONTROL Neue Funktionen]** in der [!DNL Adobe Target]-Benutzeroberfläche hinzugefügt, auf der Sie die neuesten Funktionen, Verbesserungen und Aktualisierungen kennenlernen können, ohne das Produkt verlassen zu müssen. | TGT-55137 |
+| Aktivitäten | **Falsches Erlebnis beim Bearbeiten von Targeting in [!UICONTROL Automated Personalization]-Aktivitäten**<br> Es wurde ein Problem behoben, bei dem beim Bearbeiten des Schritts **[!UICONTROL Targeting]** in einer [!UICONTROL Automated Personalization] (AP)-Aktivität das falsche Erlebnis ausgewählt werden konnte. | TGT-55176 |
+| Aktivitäten | **Früheres Datum beim Schließen einer geplanten Aktivität**<br> Es wurde ein Problem behoben, das die Auswahl eines früheren Datums zum Schließen einer geplanten Aktivität verhinderte. | TGT-55163 |
 
 <!--
 * **Blank page or CORS errors with Enhanced Experience Composer.** Fixed an issue where the [!UICONTROL Visual Experience Composer] could fail to load when Enhanced Experience Composer (EEC) was enabled. (TGT-54576)
 
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++See details
-
-* **Click tracking for Experience B.** Fixed an issue where click tracking was not saved for **[!UICONTROL Experience B]** in the [!UICONTROL Visual Experience Composer]. (TGT-54843)
-
-+++
+|Area|Change|Issue|
+|---|---|---|
+|[!UICONTROL Visual Experience Composer] (VEC)|**Click tracking for Experience B**<br>Fixed an issue where click tracking was not saved for **[!UICONTROL Experience B]** in the [!UICONTROL Visual Experience Composer].|TGT-54843|
 -->
 
 ## [!DNL Target Standard/Premium] 26.5.1 (7. Mai 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **[!UICONTROL Diagrammansicht] nicht synchron mit Tabelle und Download.** Es wurde ein Problem behoben, bei dem Aktivitätsberichte in **[!UICONTROL Diagrammansicht) für einige Datumsbereiche fehlende oder]** Metriken anzeigen konnten, obwohl **[!UICONTROL Tabellenansicht]** und der heruntergeladene Bericht immer noch die richtigen Werte anzeigten. (TGT-54998)
-
-+++
-
-**[!UICONTROL Zielgruppen]**
-
-+++Details anzeigen
-
-* **Liste der Zielgruppennutzung nicht vollständig gerendert.** Es wurde ein Problem behoben, bei dem im **[!UICONTROL Nutzung]** in Zielgruppendetails nur eine Teilmenge der zugeordneten Aktivitäten angezeigt werden konnte, selbst wenn zusätzliche Aktivitäten mit dieser Zielgruppe verknüpft waren. (TGT-55094)
-
-+++
-
-**[!UICONTROL Administration]**
-
-+++Details anzeigen
-
-* **Klarere Bestätigung für IP-Verschleierung des letzten Oktetts.** Wenn Sie **[!UICONTROL IP-Adressen der Besucher verschleiern]** in **[!UICONTROL Letztes]**) unter **[!UICONTROL Administration]** > **[!UICONTROL Implementierung]** ändern, wird im Bestätigungsdialogfeld jetzt erklärt, dass [!DNL Target] das letzte Oktett der IP-Adresse des Besuchers ausblendet. (TGT-44821)
-
-+++
-
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **Leere oder unvollständige Seite mit Enhanced Experience Composer (EEC).** Es wurde ein Problem behoben, bei dem [!UICONTROL Visual Experience Composer] die Site nicht im Editor laden konnte, wenn **[!UICONTROL Enhanced Experience Composer]** aktiviert war. (TGT-54576)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **[!UICONTROL Diagrammansicht] ist nicht mit Tabelle und Download synchronisiert**<br> Es wurde ein Problem behoben, bei dem Aktivitätsberichte in **[!UICONTROL Diagrammansicht]** für einige Datumsbereiche fehlende oder Null-Metriken anzeigen konnten, obwohl in **[!UICONTROL Tabellenansicht]** und im heruntergeladenen Bericht weiterhin die richtigen Werte angezeigt wurden. | TGT-54998 |
+| [!UICONTROL Zielgruppen] | **Liste der Zielgruppennutzung nicht vollständig gerendert**<br> Es wurde ein Problem behoben, bei dem im Abschnitt **[!UICONTROL Nutzung]** in den Zielgruppendetails nur eine Teilmenge der zugeordneten Aktivitäten angezeigt werden konnte, selbst wenn dieser Zielgruppe zusätzliche Aktivitäten zugeordnet waren. | TGT-55094 |
+| [!UICONTROL Administration] | **Klarere Bestätigung für IP-Verschleierung des letzten Oktetts**<br> Wenn Sie **[!UICONTROL IP-Adressen der Besucher verschleiern]** zu **[!UICONTROL Letztes Oktett]** in der **[!UICONTROL Administration]** > **[!UICONTROL Implementierung]** ändern, wird im Bestätigungsdialogfeld jetzt erklärt, dass [!DNL Target] das letzte Oktett der IP-Adresse des Besuchers ausblendet. | TGT-44821 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Leere oder unvollständige Seite mit Enhanced Experience Composer (EEC)**<br> Es wurde ein Problem behoben, bei dem der [!UICONTROL Visual Experience Composer] die Site nicht im Editor laden konnte, wenn der **[!UICONTROL Enhanced Experience Composer]** aktiviert war. | TGT-54576 |
 
 ## [!DNL Target Standard/Premium] 26.4.4 (28. April 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **Fehler mit Zielgruppenfilter in Berichten.** Es wurde ein Problem behoben, bei dem das Ändern des Zielgruppenfilters in **[!UICONTROL Ziele und Einstellungen]** einen Fehler im Reporting-Abschnitt der [!DNL Target]-Benutzeroberfläche verursachte. (TGT-55006)
-
-* **Aktivitäten nach Priorität sortieren.** Es wurde eine Sortierung nach Priorität auf der Aktivitätenliste unter Verwendung der Spaltenüberschrift **[!UICONTROL Priorität]** hinzugefügt, wobei aufsteigende und absteigende Reihenfolge mit anderen sortierbaren Spalten übereinstimmen. (TGT-54948)
-
-* **Zusätzliche Aktivitätseigenschaften werden nach dem Speichern nicht beibehalten.** Es wurde ein Problem behoben **[!UICONTROL bei dem bestimmte]** (Eigenschaften) nach dem Speichern und erneuten Öffnen einer Aktivität nicht beibehalten wurden. (TGT-53889)
-
-+++
-
-**Lokalisierung**
-
-+++Details anzeigen
-
-* **Japanische Kennzeichnungen für [!UICONTROL Seitenbereitstellung] Regeloperatoren.** Fehlerkorrektur - Unlesbare oder beschädigte Zeichenfolgen für Operatorkennzeichnungen der Seitenbereitstellungsregel in der japanischen Benutzeroberfläche wurden korrigiert. (TGT-53097)
-
-+++
-
-**APIs**
-
-+++Details anzeigen
-
-* **Reporting [!DNL GraphQL] API-Unterstützung für `segmentId`.** `segmentId` zur Reporting-[!DNL GraphQL]-API hinzugefügt. (TGT-55021)
-
-+++
-
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **Änderungen werden im Editor am falschen Erlebnis angezeigt.** Es wurde ein Problem behoben, bei dem ein Löschen oder eine andere Änderung im falschen Erlebnis angezeigt werden konnte, nachdem zwischen Erlebnissen in [!UICONTROL Visual Experience Composer) &#x200B;] wurde. (TGT-54955)
-
-* **Änderungen beim Löschen von insert HTML entfernt.** Es wurde ein Problem behoben, durch das beim Löschen des zusätzlichen **[!UICONTROL HTML]**-Blocks, der mit **[!UICONTROL Einfügen vor]** oder **[!UICONTROL Einfügen nach]** hinzugefügt wurde, auch eine verknüpfte Änderung entfernt wurde, die keinen CSS-Selektor hatte. (TGT-54530)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **Fehler mit Zielgruppenfilter in Berichten**<br> Es wurde ein Problem behoben, bei dem das Ändern des Zielgruppenfilters in **[!UICONTROL Zielen und Einstellungen]** zu einem Fehler im Bereich Reporting der [!DNL Target]-Benutzeroberfläche führte. | TGT-55006 |
+| Aktivitäten | **Aktivitäten nach Priorität sortieren**<br> Es wurde eine Sortierung nach Priorität auf der Aktivitätenliste unter Verwendung der Spaltenüberschrift **[!UICONTROL Priorität]** hinzugefügt, wobei aufsteigende und absteigende Reihenfolge mit anderen sortierbaren Spalten übereinstimmt. | TGT-54948 |
+| Aktivitäten | **Zusätzliche Aktivitätseigenschaften werden nach dem Speichern nicht beibehalten**<br> Es wurde ein Problem behoben, bei dem bestimmte **[!UICONTROL Eigenschaften]** nach dem Speichern und erneuten Öffnen einer Aktivität nicht beibehalten wurden. | TGT-53889 |
+| Lokalisierung | **Japanische Kennzeichnungen für [!UICONTROL Seitenbereitstellungs-Regel-Operatoren]Korrigierte unlesbare oder beschädigte Zeichenfolgen für Beschriftungen von Seitenbereitstellungs-Regel-Operatoren in der japanischen Benutzeroberfläche.**<br> | TGT-53097 |
+| APIs | Unterstützung der **Reporting-[!DNL GraphQL]-API für `segmentId`**<br> hat `segmentId` zur Reporting-[!DNL GraphQL]-API hinzugefügt. | TGT-55021 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Änderungen am falschen Erlebnis im Editor angezeigt**<br> Es wurde ein Problem behoben, bei dem ein Löschvorgang oder eine andere Änderung am falschen Erlebnis angezeigt werden konnte, nachdem zwischen Erlebnissen im [!UICONTROL Visual Experience Composer] gewechselt wurde. | TGT-54955 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Änderungen beim Löschen von Einfüge-HTML entfernt**<br> Es wurde ein Problem behoben, bei dem beim Löschen des zusätzlichen **[!UICONTROL HTML]**-Blocks, der mit **[!UICONTROL Einfügen vor]** oder **[!UICONTROL Einfügen nach]** hinzugefügt wurde, auch eine verknüpfte Änderung entfernt wurde, die keine CSS-Auswahl hatte. | TGT-54530 |
 
 ## [!DNL Target Standard/Premium] 26.4.3 (9. April 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **Standort fehlt in einigen Aktivitäten.** Es wurde ein Problem behoben **[!UICONTROL bei dem]** Standort“ in einigen Aktivitäten fehlte. (TGT-54951)
-
-* **Spaltenreihenfolge der Berichtsmetriken.** Die aktualisierte [!DNL Target] ermöglicht die Neuanordnung von Berichtsmetriken, ohne die vollständige Auswahl zu löschen und Metriken der Reihe nach neu hinzuzufügen. Zuvor mussten Benutzende die Auswahl aller Metriken aufheben und sie in der gewünschten Reihenfolge erneut auswählen, was zeitaufwendig war, wenn viele Metriken aktiviert waren und die Spaltenplatzierung angepasst wurde, um das horizontale Scrollen zu begrenzen. (TGT-53044)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **Standort fehlt in einigen Aktivitäten**<br> Es wurde ein Problem behoben, bei dem **[!UICONTROL Standort]** in einigen Aktivitäten fehlte. | TGT-54951 |
+| Aktivitäten | **Spaltenreihenfolge der Berichtsmetriken**<br> Die aktualisierte Schnittstelle [!DNL Target] ermöglicht die Neuanordnung von Berichtsmetriken, ohne die vollständige Auswahl zu löschen und Metriken der Reihe nach neu hinzuzufügen. Zuvor mussten Benutzende die Auswahl aller Metriken aufheben und sie in der gewünschten Reihenfolge erneut auswählen, was zeitaufwendig war, wenn viele Metriken aktiviert waren und die Spaltenplatzierung angepasst wurde, um das horizontale Scrollen zu begrenzen. | TGT-53044 |
 
 <!--
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++See details
-
-* **Click tracking for Experience B.** Fixed an issue where click tracking was not saved for **[!UICONTROL Experience B]** in the [!UICONTROL Visual Experience Composer]. (TGT-54843)
-
-+++
+|Area|Change|Issue|
+|---|---|---|
+|[!UICONTROL Visual Experience Composer] (VEC)|**Click tracking for Experience B**<br>Fixed an issue where click tracking was not saved for **[!UICONTROL Experience B]** in the [!UICONTROL Visual Experience Composer].|TGT-54843|
 -->
 
 ## [!DNL Target Standard/Premium] 26.4.2 (7. April 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **Benutzerdefinierter Code wird beibehalten, wenn er auf zusätzliche Ansichten angewendet wird.** Es wurde ein Problem behoben, bei dem benutzerdefinierter Code, der auf eine **[!UICONTROL Ansicht]** angewendet wurde, entfernt werden konnte, wenn benutzerdefinierter Code für eine andere **[!UICONTROL Ansicht]** in derselben **[!UICONTROL Aktivität]** hinzugefügt oder gespeichert wurde. (TGT-53933)
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **Benutzerdefinierter Code wird beibehalten, wenn er auf zusätzliche Ansichten angewendet wird**<br> Es wurde ein Problem behoben, bei dem benutzerdefinierter Code, der auf eine **[!UICONTROL Ansicht]** angewendet wurde, entfernt werden konnte, wenn ein benutzerdefinierter Code für eine andere **[!UICONTROL Ansicht]** in derselben **[!UICONTROL Aktivität hinzugefügt oder gespeichert wurde]**. | TGT-53933 |
 
 ## [!DNL Target Standard/Premium] 26.4.1 (2. April 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **Zielgruppenattribute sind in der Ansicht „Aktivitäten“ sichtbar.** Es wurde ein Problem behoben, bei dem in einer **[!UICONTROL Aktivität]** angezeigte Zielgruppenregeldetails bestimmte Attribute nicht anzeigten, die beim Öffnen derselben Zielgruppe im Abschnitt **[!UICONTROL Zielgruppen]** angezeigt wurden. (TGT-54742)
-
-* **Exportieren von CSV auf der Listenseite „Aktivitäten“** Es wurde eine **[!UICONTROL CSV exportieren]**-Aktion hinzugefügt, mit der Sie Aktivitätslisten über die Benutzeroberfläche exportieren können, auch wenn Filter angewendet werden, ohne sich ausschließlich auf APIs für Routineexporte zu verlassen. (TGT-51466)
-
-* **Erlebnisänderungen werden gekennzeichnet, wenn keine Selektoren gefunden werden.** Bei Erlebnisänderungen wird jetzt eine Selektor-Existenzprüfung ausgeführt. Wenn ein Selektor auf der Seite nicht gefunden wird, wird die Änderung als ungültig markiert. (TGT-54815)
-
-* **[!UICONTROL Automated Personalization]-Aktivitäten.** Es wurden Probleme mit der Benutzeroberfläche und dem Laden von Aktivitäten behoben, die verhinderten, dass Benutzer Automated Personalization-Aktivitäten zuverlässig erstellen, bearbeiten oder verwalten konnten, wodurch die Kampagneneinrichtung blockiert und Anwendungsfälle für die Personalisierung verzögert wurden. (TGT-54421)
-
-+++
-
-**Zielgruppen**
-
-+++Details anzeigen
-
-* **Zielgruppenname und Beschreibung, die beim Erstellen von Zielgruppen aus einer Aktivität sichtbar sind.** Es wurde ein Problem behoben **[!UICONTROL bei dem die Felder]** Name“ und **[!UICONTROL Beschreibung]** beim Erstellen oder Bearbeiten einer Zielgruppe aus dem Aktivitätsfluss nicht deutlich hervortraten als beim Erstellen der Zielgruppe direkt unter **[!UICONTROL Zielgruppen]**. (TGT-54837)
-
-+++
-
-**Insights**
-
-+++Details anzeigen
-
-* **[!UICONTROL Live-Aktivitäten] zählen auf Insights.** Es wurde ein Problem behoben **[!UICONTROL bei dem die Metrik „Live]** Aktivitäten“ im Insights-Dashboard eine höhere Gesamtzahl als die Anzahl der Aktivitäten zurückgab, die als live in &quot;**[!UICONTROL Alle Aktivitäten“]**. (TGT-54788)
-
-+++
-
-**Recommendations**
-
-+++Details anzeigen
-
-* **Lange ID-Listen in [!UICONTROL Globale Ausschlüsse].** Es wurde ein Problem behoben, bei dem das Einfügen oder Eingeben einer langen Liste von IDs in **[!UICONTROL Globale Ausschlüsse]** in der aktualisierten Benutzeroberfläche im Vergleich zur alten gekürzt werden konnte, was zu einer unvollständigen Ausschlussliste führte. (TGT-54422)
-
-+++
-
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **Enhanced Experience Composer (EEC)-Statusanzeige im [!UICONTROL Visual Experience Composer].** Der EEC-Indikator gibt an, ob Enhanced Experience Composer aktiviert ist. Die Darstellung wurde überarbeitet, sodass sie nicht mehr einem interaktiven Umschalter ähnelt, da sie nur als nicht interaktive Statusanzeige dient. (TGT-54828)
-
-* **Reduzierbare linke Leiste in [!UICONTROL Visual Experience Composer].** Die linke Leiste kann jetzt reduziert werden, während eine Aktivität zur Bearbeitung geöffnet ist. Dadurch wird der Zugriff auf **[!UICONTROL Komponenten]** und **[!UICONTROL Eigenschaften]** für Aktivitäten verbessert, die mehrere Zielgruppen und Seiten enthalten, einschließlich auf kleineren Displays. (TGT-54269)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **Zielgruppenattribute, die in der Aktivitätsansicht sichtbar sind**<br> Es wurde ein Problem behoben, bei dem in einer **[!UICONTROL Aktivität]** angezeigte Zielgruppenregeldetails bestimmte Attribute, die beim Öffnen derselben Zielgruppe im Abschnitt **[!UICONTROL Zielgruppen]** erschienen sind, nicht anzeigten. | TGT-54742 |
+| Aktivitäten | **CSV über die Listenseite „Aktivitäten“ exportieren**<br> Es wurde eine **[!UICONTROL CSV exportieren]**-Aktion hinzugefügt, mit der Sie Aktivitätslisten über die Benutzeroberfläche exportieren können, auch wenn Filter angewendet werden, ohne sich ausschließlich auf APIs für Routineexporte zu verlassen. | TGT-51466 |
+| Aktivitäten | **Erlebnisänderungen werden gekennzeichnet, wenn keine Selektoren gefunden werden**<br> Erlebnisänderungen führen jetzt eine Selektorexistenzprüfung durch. Wenn kein Selektor auf der Seite gefunden wird, wird die Änderung als ungültig markiert. | TGT-54815 |
+| Aktivitäten | **[!UICONTROL Automated Personalization]-Aktivitäten**<br> Es wurden Probleme mit der Benutzeroberfläche und dem Laden von Aktivitäten behoben, aufgrund derer Benutzer keine Automated Personalization-Aktivitäten zuverlässig erstellen, bearbeiten oder verwalten konnten. Dadurch wurden die Kampagneneinrichtung blockiert und Anwendungsfälle für die Personalisierung verzögert. | TGT-54421 |
+| Zielgruppen | **Zielgruppenname und -beschreibung, die beim Erstellen von Zielgruppen aus einer Aktivität sichtbar sind**<br> Es wurde ein Problem behoben, bei dem die Felder **[!UICONTROL Name]** und **[!UICONTROL Beschreibung]** der Zielgruppe beim Erstellen oder Bearbeiten einer Zielgruppe aus dem Aktivitätsfluss nicht deutlich hervorzuheben waren, im Vergleich zum Erstellen der Zielgruppe direkt unter **[!UICONTROL Zielgruppen]**. | TGT-54837 |
+| Erkenntnisse | **[!UICONTROL Live-Aktivitäten] zählen auf Insights**<br> Es wurde ein Problem behoben, bei dem die Metrik **[!UICONTROL Live-Aktivitäten]** im Insights-Dashboard eine höhere Gesamtzahl als die Anzahl der Aktivitäten zurückgab, die in **[!UICONTROL Alle Aktivitäten]** als live erschienen. | TGT-54788 |
+| Recommendations | **Lange ID-Listen in [!UICONTROL Globale Ausschlüsse]**<br>Es wurde ein Problem behoben, bei dem das Einfügen oder Eingeben einer langen Liste von IDs in&#x200B;**[!UICONTROL &#x200B; Globale Ausschlüsse &#x200B;]**&#x200B;in der aktualisierten Oberfläche im Vergleich zur veralteten Liste abgeschnitten werden konnte, was zu einer unvollständigen Ausschlussliste führte. | TGT-54422 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Statusanzeige von Enhanced Experience Composer (EEC) im [!UICONTROL Visual Experience Composer]**<br>Der EEC-Indikator gibt an, ob Enhanced Experience Composer aktiviert ist. Die Darstellung wurde überarbeitet, sodass sie nicht mehr einem interaktiven Umschalter ähnelt, da sie nur als nicht interaktive Statusanzeige dient. | TGT-54828 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Reduzierbare linke Leiste in [!UICONTROL Visual Experience Composer]**<br>Die linke Leiste kann jetzt reduziert werden, während eine Aktivität zur Bearbeitung geöffnet ist. Dadurch wird der Zugriff auf&#x200B;**[!UICONTROL &#x200B; Komponenten &#x200B;]**&#x200B;und&#x200B;**[!UICONTROL &#x200B; Eigenschaften &#x200B;]**&#x200B;für Aktivitäten verbessert, die mehrere Zielgruppen und Seiten enthalten, einschließlich auf kleineren Displays. | TGT-54269 |
 
 ## [!DNL Target Standard/Premium] 26.3.7 (26. März 2026)
 
-**Zielgruppen**
-
-+++Details anzeigen
-
-* **Genauigkeit der Beschriftung der Zielgruppenquelle in der Benutzeroberfläche „Zielgruppen“.** Es wurde ein Problem behoben, bei dem Zielgruppen aus dem Adobe Target v2 -Ziel in Adobe Experience Platform mit **Adobe Experience Cloud** als Quelle anstelle von **Adobe Experience Platform** angezeigt wurden. Diese Aktualisierung verbessert die Konsistenz der Quellkennzeichnung beim Filtern und Überprüfen von Zielgruppen. (TGT-54802)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Zielgruppen | **Genauigkeit der Beschriftung der Zielgruppenquelle in der Zielgruppenschnittstelle**<br> Es wurde ein Problem behoben, bei dem Zielgruppen aus dem Adobe Target v2-Ziel in Adobe Experience Platform mit **Adobe Experience Cloud** als Quelle anstelle von **Adobe Experience Platform** angezeigt wurden. Diese Aktualisierung verbessert die Konsistenz der Quellkennzeichnung beim Filtern und Überprüfen von Zielgruppen. | TGT-54802 |
 
 ## [!DNL Target Standard/Premium] 26.3.6 (23. März 2026)
 
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **Nach der Authentifizierung in der neuen Visual Experience Composer-Benutzeroberfläche wird der Bildschirm immer wieder grau angezeigt.** Es wurde ein Problem behoben, bei dem Benutzer nach der Anmeldung beim neuen Visual Experience Composer gelegentlich einen grauen Bildschirm sehen konnten, was eine weitere Bearbeitung verhinderte. Diese Aktualisierung verbessert die Ladezuverlässigkeit nach der Authentifizierung. (TGT-54626)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Visual Experience Composer] (VEC) | **Intermittierender Graubildschirm nach der Authentifizierung in der neuen Visual Experience Composer-Benutzeroberfläche**<br> Es wurde ein Problem behoben, bei dem Benutzer nach der Anmeldung beim neuen Visual Experience Composer gelegentlich einen Graubildschirm sehen konnten, was eine weitere Bearbeitung verhinderte. Diese Aktualisierung verbessert die Ladezuverlässigkeit nach der Authentifizierung. | TGT-54626 |
 
 ## [!DNL Target Standard/Premium] 26.3.4 (19. März 2026)
 
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **Auswahl des Design-/Durchsuchen-Modus sichtbar im Visual Experience Composer-Web-Editor.** Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem das Wechseln zwischen dem Design-, Durchsuchen- und Vorschaumodus ordnungsgemäß funktionierte, der aktive Modus jedoch in der Benutzeroberfläche nicht deutlich angezeigt wurde. Der ausgewählte Modus ist jetzt sichtbar hervorgehoben, sodass Sie sehen können, in welchem Modus Sie sich befinden. (TGT-54790)
-
-* **Private Netzwerk-URLs im Visual Experience Composer (Chrome).** Chrome kann Seiten in einem privaten Netzwerk blockieren, es sei denn, der Zugriff auf das lokale Netzwerk ist erlaubt. Der **[!UICONTROL Visual Experience Composer]** fordert diese Berechtigung jetzt beim Einrahmen an, den Experience Cloud verwendet, damit Chrome eine Eingabeaufforderung für „Zulassen“ anzeigen kann, anstatt im Hintergrund zu fehlschlagen. Nachdem Sie den Zugriff zugelassen haben, können interne URLs in VEC geladen werden, wenn Ihre Umgebung dies unterstützt. (TGT-54346)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Visual Experience Composer] (VEC) | **Auswahl des Design-/Durchsuchen-Modus, die im Web-Editor von Visual Experience Composer sichtbar ist**<br> Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem der Wechsel zwischen dem Design-, Durchsuchen- und Vorschaumodus ordnungsgemäß funktionierte, der aktive Modus jedoch in der Benutzeroberfläche nicht deutlich angezeigt wurde. Der ausgewählte Modus ist jetzt sichtbar hervorgehoben, sodass Sie sehen können, in welchem Modus Sie sich befinden. | TGT-54790 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Private Netzwerk-URLs im Visual Experience Composer (Chrome)**<br> Chrome können Seiten in einem privaten Netzwerk blockieren, es sei denn, der Zugriff auf das lokale Netzwerk ist zulässig. Der **[!UICONTROL Visual Experience Composer]** fordert diese Berechtigung jetzt beim Einrahmen an, den Experience Cloud verwendet, damit Chrome eine Eingabeaufforderung mit „Zulassen“ anzeigen kann, anstatt im Hintergrund zu fehlschlagen. Nachdem Sie den Zugriff zugelassen haben, können interne URLs in VEC geladen werden, wenn Ihre Umgebung dies unterstützt. | TGT-54346 |
 
 ## [!DNL Target Standard/Premium] 26.3.2 (10. März 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **Direkte Angebotsänderungen in Experience Platform werden nicht gespeichert.** Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem Änderungen an direkten Angeboten innerhalb eines Aktivitätserlebnisses nicht gespeichert wurden. Zuvor, als Benutzer ein Direktangebot öffneten, Änderungen vornahmen und speicherten, schienen die Änderungen zunächst widergespiegelt, gingen aber beim erneuten Öffnen des Angebots verloren. Die Korrektur stellt sicher, dass Änderungen an direkten Angeboten ordnungsgemäß gespeichert werden und beim erneuten Öffnen des Angebots beibehalten werden. (TGT-54653)
-
-+++
-
-**Implementierung**
-
-+++Details anzeigen
-
-* **Im Bildschirm Implementierung den Umschalter für die Flackerverwaltung hinzufügen.** Zum Bildschirm [!UICONTROL Implementierung“ wurde ein neuer Umschalter &#x200B;], um die Aktivierung der Flimmerverwaltungseinstellung zu steuern. Mit diesem Umschalter können Administratoren die Flimmerverwaltung direkt im Bildschirm Implementierung konfigurieren. (TGT-52247)
-
-+++
-
-**Übersicht**
-
-+++Details anzeigen
-
-* **Vollständiger Name der Zielgruppe und des Erlebnisses auf der Übersichtsseite anzeigen.** Diese Verbesserung aktualisiert die Seite [!UICONTROL Übersicht], um den vollständigen Namen der Zielgruppen und Erlebnisse anzuzeigen. Zuvor waren lange Namen abgeschnitten und nicht vollständig sichtbar, sodass Benutzende dreifach klicken mussten, um den gesamten Text auszuwählen und den vollständigen Namen anzuzeigen. Die Aktualisierung stellt sicher, dass vollständige Zielgruppen- und Erlebnisnamen sichtbar sind, sodass Benutzende Aktivitätskonfigurationen leichter identifizieren und überprüfen können. (TGT-53323)
-
-+++
-
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **VEC-Änderungen werden nicht auf Sites widergespiegelt, die Shadow DOM (Salesforce Lightning Web Components) verwenden.** Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem in Adobe Target vorgenommene Änderungen (z. B. Farbänderungen in CTA) nicht gespeichert oder auf der Live-Site für Salesforce-basierte Sites, die Lightning Web Components (LWC) verwenden, wiedergegeben wurden. Der CMS akzeptierte keine Aktualisierungen von Target-Aktivitäten, und dieses Problem trat in A/B-Tests und anderen Aktivitätstypen durchgängig auf. (TGT-54059)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **Direkte Angebotsänderungen im Erlebnis werden nicht gespeichert**<br> Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem Änderungen an direkten Angeboten innerhalb eines Aktivitätserlebnisses nicht gespeichert wurden. Zuvor, als Benutzer ein Direktangebot öffneten, Änderungen vornahmen und speicherten, schienen die Änderungen zunächst widergespiegelt, gingen aber beim erneuten Öffnen des Angebots verloren. Die Korrektur stellt sicher, dass Änderungen an direkten Angeboten ordnungsgemäß gespeichert werden und beim erneuten Öffnen des Angebots beibehalten werden. | TGT-54653 |
+| Implementierung | **Im Bildschirm „Implementierung“ einen Umschalter für die Flimmerverwaltung hinzufügen**<br> Zum Bildschirm [!UICONTROL Implementierung] wurde ein neuer Umschalter hinzugefügt, um die Aktivierung der Einstellung für die Flimmerverwaltung zu steuern. Mit diesem Umschalter können Administratoren die Flimmerverwaltung direkt im Bildschirm Implementierung konfigurieren. | TGT-52247 |
+| Überblick | **Vollständigen Namen der Zielgruppe und des Erlebnisses auf der Seite „Überblick“ anzeigen**<br> Diese Verbesserung aktualisiert die Seite [!UICONTROL Übersicht], um den vollständigen Namen der Zielgruppen und Erlebnisse anzuzeigen. Zuvor waren lange Namen abgeschnitten und nicht vollständig sichtbar, sodass Benutzende dreifach klicken mussten, um den gesamten Text auszuwählen und den vollständigen Namen anzuzeigen. Die Aktualisierung stellt sicher, dass vollständige Zielgruppen- und Erlebnisnamen sichtbar sind, sodass Benutzende Aktivitätskonfigurationen leichter identifizieren und überprüfen können. | TGT-53323 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **VEC-Änderungen werden nicht auf Sites angezeigt, die Shadow DOM (Salesforce Lightning Web Components) verwenden.**<br> Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem in Adobe Target vorgenommene Änderungen (z. B. Farbänderungen von CTA) nicht auf der Live-Site für Salesforce-basierte Sites, die Lightning Web Components (LWC) verwenden, gespeichert oder widergespiegelt wurden. Der CMS akzeptierte keine Aktualisierungen von Target-Aktivitäten, und dieses Problem trat in A/B-Tests und anderen Aktivitätstypen durchgängig auf. | TGT-54059 |
 
 ### [!DNL Target Standard/Premium] 26.3.1 (3. März 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **Benutzerdefinierter Code geht verloren, wenn er auf zusätzliche Ansichten angewendet wird.** Diese Fehlerbehebung behebt ein Problem, bei dem benutzerdefinierter Code, der auf eine Ansicht angewendet wurde, verloren ging, wenn benutzerdefinierter Code zu einer zusätzlichen Ansicht hinzugefügt und angewendet wurde. Wenn Benutzende zuvor benutzerdefinierten Code auf mehrere Ansichten in einer Aktivität angewendet haben, verschwindet der zuvor angewendete benutzerdefinierte Code. Durch die Korrektur wird sichergestellt, dass benutzerdefinierter Code in allen Ansichten beim Anwenden von Änderungen an zusätzlichen Ansichten ordnungsgemäß beibehalten wird. (TGT-54230)
-
-+++
-
-**Kriterien**
-
-+++Details anzeigen
-
-* **Profilparameter &#39;In Between&#39;-Regel wird nicht in Kriterien gespeichert.** Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem Kriterienregeln, die den Operator **In Between** für Profilparameter verwenden, nicht korrekt gespeichert wurden. Wenn Benutzende zuvor eine Regel mit dem Operator &quot;**zwischen** konfiguriert und Werte für den Bereich eingegeben haben, schienen die Kriterien erfolgreich gespeichert zu werden, aber die Regel verschwand beim erneuten Öffnen oder Bearbeiten der Kriterien. Die Korrektur stellt sicher, dass **In-Between**-Regeln ordnungsgemäß gespeichert werden und bestehen bleiben, wenn Kriterien erneut geöffnet werden. (TGT-54498)
-
-+++
-
-**Insights**
-
-+++Details anzeigen
-
-* **Ändern der Position der Insights-Seite nach allen Aktivitäten.** Die Position **Insights** wurde aktualisiert, um in der Navigation nach der Seite **Alle**&quot; anzuzeigen. Die Seite „Alle Aktivitäten“ ist jetzt die Standardseite des Target-Programms. (TGT-54672)
-
-+++
-
-**Navigation**
-
-+++Details anzeigen
-
-* **Linke Navigation ausblendbar machen.** Die linke Navigation ist jetzt für alle Registerkarten ausblendbar und erweiterbar. In ausgeblendetem Zustand werden Symbole mit QuickInfos angezeigt. Nach dem Erweitern werden sowohl Symbole als auch Text angezeigt. Diese Verbesserung bietet Benutzenden bei Bedarf mehr Platz auf dem Bildschirm und ermöglicht gleichzeitig einen schnellen Zugriff auf Navigationsoptionen. (TGT-54608)
-
-+++
-
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **Standardwert für experienceEditorType ist „visual“, wenn das Backend null zurückgibt.** Diese Fehlerbehebung behebt ein Problem, bei dem der `experienceEditorType`-Wert in einigen Szenarien als null zurückgegeben wurde, was zu unbeabsichtigtem Verhalten in der Benutzeroberfläche führte, in der der Editor-Typ nicht ordnungsgemäß initialisiert wurde. (TGT-54690)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **Benutzerdefinierter Code ging bei der Anwendung auf zusätzliche Ansichten verloren**<br> Diese Fehlerbehebung behebt ein Problem, bei dem benutzerdefinierter Code, der auf eine Ansicht angewendet wurde, beim Hinzufügen und Anwenden von benutzerdefiniertem Code zu einer zusätzlichen Ansicht verloren ging. Wenn Benutzende zuvor benutzerdefinierten Code auf mehrere Ansichten in einer Aktivität angewendet haben, verschwindet der zuvor angewendete benutzerdefinierte Code. Durch die Korrektur wird sichergestellt, dass benutzerdefinierter Code in allen Ansichten beim Anwenden von Änderungen an zusätzlichen Ansichten ordnungsgemäß beibehalten wird. | TGT-54230 |
+| Kriterien | **Profilparameter &#39;In Between&#39;-Regel wird nicht in Kriterien gespeichert**<br> Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem Kriterienregeln, die den Operator **In Between** für Profilparameter verwenden, nicht korrekt gespeichert wurden. Wenn Benutzende zuvor eine Regel mit dem Operator **zwischen** konfiguriert und Bereichswerte eingegeben haben, schienen die Kriterien erfolgreich gespeichert zu werden, aber die Regel verschwand beim erneuten Öffnen oder Bearbeiten der Kriterien. Die Fehlerbehebung stellt sicher, dass **Regeln zwischen** ordnungsgemäß gespeichert werden und bestehen bleiben, wenn Kriterien erneut geöffnet werden. | TGT-54498 |
+| Erkenntnisse | **Position der Insights-Seite nach allen Aktivitäten ändern**<br> Die Position der **Insights-Seite** wurde aktualisiert, um nach der Seite **Alle Aktivitäten** in der Navigation angezeigt zu werden. Die Seite „Alle Aktivitäten“ ist jetzt die Standardseite des Target-Programms. | TGT-54672 |
+| Navigation | **Die linke Navigation ausblendbar machen**<br> Die linke Navigation ist jetzt ausblendbar und kann für alle Registerkarten erweitert werden. In ausgeblendetem Zustand werden Symbole mit QuickInfos angezeigt. Nach dem Erweitern werden sowohl Symbole als auch Text angezeigt. Diese Verbesserung bietet Benutzenden bei Bedarf mehr Platz auf dem Bildschirm und ermöglicht gleichzeitig einen schnellen Zugriff auf Navigationsoptionen. | TGT-54608 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Standard-ExperienceEditorType auf „Visual“, wenn das Backend null zurückgibt**<br> Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem der Wert `experienceEditorType` in einigen Szenarien als null zurückgegeben wurde, was zu unbeabsichtigtem Verhalten in der Benutzeroberfläche führte, in der der Editor-Typ nicht ordnungsgemäß initialisiert wurde. | TGT-54690 |
 
 ### [!DNL Target Standard/Premium] 26.2.2 (16. Februar 2026)
 
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **Bilder können nicht zu Aktivitäten hinzugefügt werden - unbekannter Fehler.** Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem Benutzende beim Versuch, Bilder in -Aktivitäten hinzuzufügen oder zu ersetzen, auf den Fehler „Unbekannter Fehler“ gestoßen sind. Das Problem stand im Zusammenhang mit Scene7-URL-Synchronisierungs- und Authentifizierungsfehlern. Durch die Korrektur wird sichergestellt, dass Bilder im Visual Experience Composer korrekt hinzugefügt und ersetzt werden können. (TGT-54137)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Visual Experience Composer] (VEC) | **Bilder können nicht zu Aktivitäten hinzugefügt werden - Unbekannter Fehler**<br> Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem Benutzende beim Versuch, Bilder in Aktivitäten hinzuzufügen oder zu ersetzen, auf einen „unbekannten Fehler“ gestoßen sind. Das Problem stand im Zusammenhang mit Scene7-URL-Synchronisierungs- und Authentifizierungsfehlern. Durch die Korrektur wird sichergestellt, dass Bilder im Visual Experience Composer korrekt hinzugefügt und ersetzt werden können. | TGT-54137 |
 
 ### [!DNL Target Standard/Premium] 26.2.1 (8. Februar 2026)
 
-**Eigenschaften**
-
-+++Details anzeigen
-
-* **Eigenschafts-Token wird nach dem Entfernen nicht automatisch erneut hinzugefügt.** Diese Fehlerbehebung behebt ein Problem, bei dem Eigenschafts-Token, die von Benutzenden deaktiviert wurden, beim Bearbeiten einer Aktivität automatisch erneut hinzugefügt wurden. Wenn Benutzende eine automatisch erkannte Eigenschaft entfernt und zwischen Schritten navigiert haben, hat das System die entfernte Eigenschaft zuvor ohne Warnhinweis oder Eingabeaufforderung wieder eingeführt, was dazu führte, dass Aktivitäten für unerwartete Eigenschaften aktiviert wurden. Die Aktualisierung stellt sicher, dass ein Eigenschafts-Token nach dem Entfernen bei allen nachfolgenden Bearbeitungen und Navigationsvorgängen entfernt bleibt. (TGT-54040)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Eigenschaften | **Eigenschafts-Token wird nach dem Entfernen nicht automatisch erneut hinzugefügt**<br> Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem Eigenschafts-Token, die von Benutzenden deaktiviert wurden, beim Bearbeiten einer Aktivität automatisch erneut hinzugefügt wurden. Wenn Benutzende eine automatisch erkannte Eigenschaft entfernt und zwischen Schritten navigiert haben, hat das System die entfernte Eigenschaft zuvor ohne Warnhinweis oder Eingabeaufforderung wieder eingeführt, was dazu führte, dass Aktivitäten für unerwartete Eigenschaften aktiviert wurden. Die Aktualisierung stellt sicher, dass ein Eigenschafts-Token nach dem Entfernen bei allen nachfolgenden Bearbeitungen und Navigationsvorgängen entfernt bleibt. | TGT-54040 |
 
 ### [!DNL Target Standard/Premium] 26.1.2 (30. Januar 2026)
 
-**Adobe Target Insights-Dashboard**
+<table>
+<thead>
+<tr>
+<th>[!BADGE NEU]{type=Positive} <strong>Adobe Target Insights-Dashboard</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>Adobe Target enthält jetzt ein neues Insights-Dashboard, das einen Überblick darüber bietet, wie Ihr Unternehmen Target zum Experimentieren und Personalisieren verwendet. Das Dashboard enthält Schlüsselmetriken wie Live-Aktivitäten, Live-Aktivitäten und geänderte Aktivitäten, abgeschlossene Aktivitäten, veröffentlichte Aktivitäten und A/B-Test-Aktivitäten. Verwenden Sie die Zeitbereichsauswahl, um Trends über verschiedene Zeiträume zu untersuchen, einschließlich einer Zusammenfassungsansicht für 2025. Dieses Dashboard bleibt als fortlaufende Möglichkeit zur Verfolgung von Akzeptanz und Aktivitäten im Zeitverlauf verfügbar.</p>
+<p>Siehe <a href="/help/main/c-activities/insights-dashboard.md">Adobe Target Insights-Dashboard</a></p>
+</td>
+</tr>
+</tbody>
+</table>
 
-+++Details anzeigen
-
-Adobe Target enthält jetzt ein neues Insights-Dashboard, das einen Überblick darüber bietet, wie Ihr Unternehmen Target zum Experimentieren und Personalisieren verwendet. Das Dashboard enthält Schlüsselmetriken wie Live-Aktivitäten, Live-Aktivitäten und geänderte Aktivitäten, abgeschlossene Aktivitäten, veröffentlichte Aktivitäten und A/B-Test-Aktivitäten. Verwenden Sie die Zeitbereichsauswahl, um Trends über verschiedene Zeiträume zu untersuchen, einschließlich einer Zusammenfassungsansicht für 2025. Dieses Dashboard bleibt als fortlaufende Möglichkeit zur Verfolgung von Akzeptanz und Aktivitäten im Zeitverlauf verfügbar.
-
-Siehe [Adobe Target Insights-Dashboard](/help/main/c-activities/insights-dashboard.md)
-+++
-
-**Administration**
-
-+++Details anzeigen
-
-* **Auf die Zulassungsliste gesetzt URLs-Verwaltungsfunktion.** Im Abschnitt „Administration“ wurde eine neue Verwaltungsfunktion &quot;[!UICONTROL &#x200B; URLs] hinzugefügt, um zulässige Muster für Remote-Angebots-URLs zu verwalten. Diese Funktion bietet die Möglichkeit, URLs in einer Tabelle anzuzeigen, URLs zu suchen und zu filtern, über das modale Dialogfeld neue URLs hinzuzufügen und URLs mit Bestätigung zu löschen. Mit dieser Funktion können Kunden steuern, welche URLs für Remote-Angebote verwendet werden können. Dies verbessert die Sicherheit und Compliance. (TGT-54486)
-
-+++
-
-**Insights**
-
-+++Details anzeigen
-
-* **Unterstützung für das Filtern nach createdAt und modifiedAt in GraphQL.** Die GraphQL-API unterstützt jetzt das Filtern von Aktivitäten nach `createdAt` und `modifiedAt` Datumsfeldern. Diese Verbesserung ermöglicht eine genaue Filterung in der Target-Benutzeroberfläche, reduziert die Client-seitige Datenverarbeitung und eliminiert die Notwendigkeit, mehrere API-Aufrufe zum Abrufen gefilterter Aktivitätsdaten zu verwenden. (TGT-54499)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Administration | **Verwaltung von URLs**<br> Im Abschnitt [!UICONTROL Verwaltung] wurde eine neue Verwaltungsfunktion für &quot;Auf die Zulassungsliste gesetzt URLs“ hinzugefügt, um zulässige Muster für Remote-Angebots-URLs zu verwalten. Diese Funktion bietet die Möglichkeit, URLs in einer Tabelle anzuzeigen, URLs zu suchen und zu filtern, über das modale Dialogfeld neue URLs hinzuzufügen und URLs mit Bestätigung zu löschen. Mit dieser Funktion können Kunden steuern, welche URLs für Remote-Angebote verwendet werden können. Dies verbessert die Sicherheit und Compliance. | TGT-54486 |
+| Erkenntnisse | **Unterstützung für die Filterung nach createdAt und modifiedAt in GraphQL**<br> Unterstützung für die Filterung von Aktivitäten nach den Datumsfeldern `createdAt` und `modifiedAt` wurde zur GraphQL-API hinzugefügt. Diese Verbesserung ermöglicht eine genaue Filterung in der Target-Benutzeroberfläche, reduziert die Client-seitige Datenverarbeitung und eliminiert die Notwendigkeit, mehrere API-Aufrufe zum Abrufen gefilterter Aktivitätsdaten zu verwenden. | TGT-54499 |
 
 
 ### [!DNL Target Standard/Premium] 26.1.1 (18. Januar 2026)
 
-**Aktivitäten**
-
-+++Details anzeigen
-
-* **Aktivität kann nicht kopiert werden - ungültige Benutzereingabe.** Es wurde ein Problem behoben, das dazu führte, dass beim Kopieren einer Aktivität der nicht hilfreiche Fehler „Ungültige Benutzereingabe“ angezeigt wurde. Zuvor wurden beim Duplizieren einer Aktivität die Workspace-spezifischen Eigenschaftszuweisungen nicht beibehalten, sodass das Backend die Speicheranfrage ablehnt, da für die ABA-Aktivität mindestens eine Eigenschaft erforderlich ist, die zu einem nicht standardmäßigen Workspace gehört. Diese Diskrepanz hat einen allgemeinen Fehler in der Benutzeroberfläche ausgelöst, sodass Benutzende ohne Anleitung bleiben. Durch die Korrektur wird sichergestellt, dass Arbeitsbereichszuweisungen bei Kopiervorgängen korrekt beibehalten werden, sodass Benutzende die kopierte Aktivität speichern können, ohne Änderungen vorzunehmen, und keine irreführenden Validierungsfehler auftreten. (TGT-54282)
-* **Aktivieren der Workspace-Spalte im Angebot des Web-Editors.** Dieses Update behebt Verwirrung bei Kunden, die durch Angebote aus der [!UICONTROL Standard-Workspace] verursacht wird, die in anderen Arbeitsbereichen im Web-Editor angezeigt werden. Obwohl dieses Verhalten wie vorgesehen funktioniert, werden [!UICONTROL Standard-Workspace]-Angebote absichtlich in allen Arbeitsbereichen angezeigt. Kundinnen und Kunden berichteten, dass die Benutzeroberfläche den Ursprung des Arbeitsbereichs nicht klar gemacht hat, insbesondere beim Erstellen von Aktivitäten in einem nicht standardmäßigen Arbeitsbereich wie „Genehmigende Personen“. Zur besseren Übersichtlichkeit wurde die Spalte [!UICONTROL Workspace] jetzt in der Angebotsliste des Web-Editors aktiviert, sodass Benutzende einfach erkennen können, zu welchem Arbeitsbereich die einzelnen Angebote gehören, und eine Fehlinterpretation der angezeigten zusätzlichen Angebote vermieden werden kann. (TGT-54138)
-* **Links mit target=„_blank“ werden in einer neuen Registerkarte geöffnet.** Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem erstellte Websites, die Links mit ~target=„_blank“~ enthalten, beim Klicken im Modus [!UICONTROL Durchsuchen“ in einer neuen Browser-Registerkarte geöffnet, wodurch das In-Editor-Vorschauerlebnis gestört &#x200B;]. Das Verhalten trat auf, weil die nativen Link-Attribute der erstellten Seite nicht von der eingefügten JavaScript der Erweiterung abgefangen wurden, anders als in der alten Benutzeroberfläche, in der Ankerelemente transformiert und ihre Ziele überschrieben wurden, um die Navigation im Editor zu behalten. Die Aktualisierung stellt sicher, dass Links, die ~target=„_blank“~ verwenden, jetzt im Web-Editor ordnungsgemäß verarbeitet werden, sodass externe Registerkarten beim Authoring nicht mehr geöffnet werden. (TGT-54134)
-* **Eigenschaftenwarnung aufheben.** Dieses Update enthält eine visuelle Warnung, die Benutzerinnen und Benutzer deutlich informiert, wenn sie die Auswahl einer automatisch erkannten Eigenschaft im Aktivitätseditor aufheben. Zuvor gab das Entfernen einer automatisch erkannten Eigenschaft keinen Hinweis darauf, dass die Eigenschaft dauerhaft gelöscht würde, was zu einem versehentlichen Verlust der Targeting-Konfiguration führen könnte. Durch die Korrektur wird ein Warnsymbol hinzugefügt, das dem Verhalten in der veralteten Benutzeroberfläche entspricht und Benutzer darüber informiert, dass durch Deaktivieren der Eigenschaft diese aus der Aktivität entfernt wird. (TGT-54121)
-* **[!UICONTROL Arbeitsbereiche] Dropdown-Liste ist im Abschnitt [!UICONTROL Benutzer] auf 20 beschränkt** Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem im Dropdown[!UICONTROL Arbeitsbereiche] im Abschnitt [!UICONTROL Administration] > [!UICONTROL Benutzer] nur 20 Arbeitsbereiche angezeigt wurden, selbst wenn ein Benutzer Zugriff auf viele weitere hatte. Der zugrunde liegende GraphQL-Aufruf für `licenseGroups` war ebenfalls auf 20 Ergebnisse beschränkt, was dazu führte, dass die Benutzeroberfläche eine unvollständige Liste anzeigte, obwohl die Benutzenden Zugriff auf mehr Arbeitsbereiche im Unternehmen hatten. Durch das Update wird diese feste Grenze entfernt, sodass der vollständige Satz verfügbarer Arbeitsbereiche jetzt zurückgegeben und korrekt angezeigt wird. (TGT-53820)
-* **Es wurde ein Problem behoben, bei dem die Spalte „Arbeitsbereich“ im modalen Angebotsmodul nicht angezeigt wurde.** Es wurde ein Problem behoben, bei dem das Modal „Angebote“ die Spalte „Arbeitsbereich“ in der aktualisierten Benutzeroberfläche nicht anzeigte. Dies führte zu Verwirrung bei den Kunden, da Angebote aus [!UICONTROL Standard-Workspace] neben Angeboten aus dem ausgewählten Arbeitsbereich ohne Angabe ihrer Herkunft angezeigt wurden. Die Spalte Arbeitsbereich ist jetzt aktiviert, sodass Kunden eindeutig identifizieren können, zu welchem Arbeitsbereich die einzelnen Angebote gehören. (TGT-52320)
-
-+++
-
-**Eigenschaften**
-
-+++Details anzeigen
-
-* **Die Aktivitätsbearbeitung sollte keine automatisch erkannte Eigenschaft hinzufügen, wenn sie bereits entfernt wurde.** Diese Fehlerbehebung behebt ein Problem, bei dem durch die Bearbeitung einer Aktivität automatisch eine zuvor entfernte automatisch erkannte Eigenschaft wieder eingeführt wird. Beim erneuten Öffnen einer Aktivität zur Bearbeitung hat das System die entfernte Eigenschaft fälschlicherweise wiederhergestellt, was zu inkonsistentem Verhalten und Verwirrung in der [!UICONTROL Eigenschaftenliste“ &#x200B;]. Die Aktualisierung stellt sicher, dass eine automatisch erkannte Eigenschaft nach dem Entfernen bei allen nachfolgenden Bearbeitungen entfernt bleibt und nicht wieder angezeigt wird, es sei denn, die Benutzerin oder der Benutzer fügt sie explizit wieder hinzu. (TGT-54182)
-* **Fügen Sie keine automatisch erkannten Eigenschaften hinzu, wenn sie bereits entfernt wurden.** Diese Fehlerbehebung stellt sicher, dass eine Benutzerin oder ein Benutzer, die bzw. der manuell eine automatisch erkannte Eigenschaft aus einer Aktivität entfernt hat, diese bei der nachfolgenden Navigation im Aktivitätseditor nicht mehr wieder einführt. Wenn ein(e) Benutzende(r) zuvor die Auswahl einer automatisch erkannten Eigenschaft aufgehoben, zum Schritt [!UICONTROL Targeting] verschoben und dann zu [!UICONTROL Erlebnisse] zurückgekehrt hat, füllt der Editor die entfernte Eigenschaft erneut auf der Grundlage der automatisch erkannten Liste, die im Statusbereich des Aktivitätseditors gespeichert ist. Die aktualisierte Logik vergleicht jetzt die automatisch erkannten Eigenschaften mit den aktuellen Eigenschaften im Bereich ~ActivityState~ und verhindert, dass automatisch erkannte Eigenschaften, die der Benutzer bereits entfernt hat, erneut hinzugefügt werden. Dies führt zu einem konsistenten Verhalten über alle Schritte hinweg und respektiert die Benutzerabsicht. (TGT-54181)
-* **Fügen Sie automatisch erkannten Text zur Eigenschaftenliste hinzu.** Diese Verbesserung aktualisiert die [!UICONTROL Eigenschaftenliste], um alle Eigenschaften, die automatisch vom System erkannt wurden, deutlich zu kennzeichnen. Wenn eine automatisch erkannte Eigenschaft auch in der für den Benutzer sichtbaren [!UICONTROL Eigenschaftenliste] vorhanden ist, wird jetzt neben ihrem Namen der Text „(Automatisch erkannt)“ angezeigt, wobei der im Status ~ActivityEditorSlice~ gespeicherte Wert verwendet wird. Dies spiegelt das Verhalten der alten Benutzeroberfläche wider und hilft Benutzenden, einfach zwischen manuell ausgewählten Eigenschaften und den automatisch identifizierten Eigenschaften zu unterscheiden. (TGT-54120)
-* **Fügen Sie automatisch erkannte [!UICONTROL Eigenschaften] in den Status hinzu.** Diese Aktualisierung stellt sicher, dass ~ Status „ActivityEditorSlice.ExperienceEditor~&quot; durchgängig eine aktuelle Liste aller automatisch erkannten Eigenschafts-IDs verwaltet, die vom Web-Editor in die Registerkarte „Aktivität“ [!UICONTROL Erlebnisse] übergeben werden. Jedes Mal, wenn der/die Benutzende zur Registerkarte [!UICONTROL Erlebnisse] navigiert, wird der Status mit allen neu erkannten Eigenschaften aktualisiert, wobei Duplikate vermieden werden, sodass ein genaues Tracking und ein zuverlässiges nachgelagertes Verhalten gewährleistet sind. (TGT-54119)
-
-+++
-
-**Recommendations**
-
-+++Details anzeigen
-
-* **[!UICONTROL Umgebung] Dropdown-Liste zeigt nur 100 Ergebnisse an.** Mit dieser Korrektur wird eine Einschränkung behoben, bei der Kunden mit mehr als 100 Umgebungen nur die ersten 100 Einträge in der Dropdown-Liste [!UICONTROL Umgebung] in [!UICONTROL Recommendations] sehen konnten. Die zugrunde liegende GraphQL-Abfrage ~getEnvironmentsV2~) wurde mit einer hartcodierten Seitengröße von 100 paginiert, wodurch die Benutzeroberfläche auch dann nur eine Teilliste anzeigte, wenn zusätzliche Seiten verfügbar waren. Für Kunden mit mehr als 100 Umgebungen führte dieses Problem zu fehlenden Optionen und einer unvollständigen Auswahl. Durch die Aktualisierung wird das Limit erhöht, sodass alle Umgebungen zurückgegeben und angezeigt werden. So wird unabhängig von der Anzahl der Umgebungen eine vollständige Sichtbarkeit sichergestellt. (TGT-53903)
-
-+++
-
-**Berichte**
-
-+++Details anzeigen
-
-* **Es wurde ein Problem behoben, bei dem der [!UICONTROL Berichte]-Pfeil nicht eindeutig erweiterbare Spalten anzeigte.** Es wurde ein Problem behoben, bei dem die Berichtstabelle nicht eindeutig zeigte, dass zusätzliche Spalten in der aktualisierten Benutzeroberfläche erweitert werden konnten. Dem Pfeil [!UICONTROL Berichte] neben den Spaltenüberschriften wurde eine QuickInfo hinzugefügt, die verschwindet, damit Kunden verstehen, dass mehr Spalten verfügbar sind. (TGT-53479)
-
-+++
-
-**Ansichten**
-
-+++Details anzeigen
-
-* **Auf Ansichten angewendete Änderungen können nicht gelöscht werden.** Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem Benutzende Änderungen innerhalb einer Aktivität nur löschen konnten, wenn die Änderung zuvor erneut auf zusätzliche Ansichten angewendet wurde. Beim Bearbeiten einer Aktivität (z. B. der Aktivitäts-ID 302467) hatte der Versuch, eine Änderung zu löschen, keinerlei Wirkung, weshalb die Benutzer keine unerwünschten Änderungen entfernen konnten. Nachdem eine Änderung jedoch mit „Auf weitere Ansichten anwenden“ erneut angewendet und einem `Page Load`-Ereignis zugewiesen wurde, funktionierte der Löschvorgang plötzlich wie erwartet. (TGT-54088)
-
-+++
-
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **[!UICONTROL Experience Fragment] Name wurde in der neuen VEC-Benutzeroberfläche abgeschnitten** (TGT-54312)
-* **Verwendung von [!UICONTROL Erweiterte Einstellungen] für [!UICONTROL Umsatz] Metrik nicht möglich** Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem beim Konfigurieren von [!UICONTROL Erweiterte Einstellungen] für die Metrik [!UICONTROL Umsatz] in [!UICONTROL Ziele und Einstellungen] ein 403-Fehler „Zugriff verweigert“ auftrat. Das Problem trat beim Hinzufügen einer Abhängigkeitsbedingung auf, die mit dem primären Ziel verknüpft war. Das Backend benötigte fälschlicherweise die Berechtigung zum Bearbeiten selbst für Benutzer, die bereits über ausreichende Berechtigungen zum Erstellen und Bearbeiten von Aktivitäten verfügten. Daher ist das Speichern der Aktivität trotz gültiger Konfiguration fehlgeschlagen. Durch die Aktualisierung wird die Berechtigungsprüfung korrigiert, sodass Benutzende mit geeignetem Zugriff erfolgreich Abhängigkeiten von Umsatzmetriken hinzufügen können, ohne einen Fehler wegen verbotener Ressourcen auszulösen. (TGT-54092)
-* **Es wurde ein Problem behoben, bei dem die Schaltfläche Hinzufügen nicht auf ausgewählte Bilder angewendet wurde.** Es wurde ein Problem behoben, das Kunden daran hinderte, bestimmte Bilder hinzuzufügen, wenn sie ein Bild im Prozess zum Erstellen von Aktivitäten auswählen oder aktualisieren wollten. Wenn Kunden nach bestimmten Assets suchten, z. B. nach Bildern, die bei der Suche nach „ipp“ zurückgegeben wurden, wurde durch Klicken auf die Schaltfläche [!UICONTROL Hinzufügen] das ausgewählte Bild nicht übernommen und es wurde keine Änderung erstellt. Die Auswahl anderer Bilder, z. B. `Homepage-banner-1-moz.jpg`, funktionierte weiterhin wie erwartet. Diese Aktualisierung stellt sicher, dass alle gültigen Bilder in der aktualisierten Benutzeroberfläche konsistent angewendet werden können. (TGT-53610)
-* **Es wurde ein Problem behoben, bei dem beim Löschen einer URL-Bedingung die Konfiguration der Zielmetrik zurückgesetzt wurde.** Es wurde ein Problem behoben, bei dem das Entfernen einer einzelnen URL-Bedingung in der [!UICONTROL Ziel]-Metrik dazu führte, dass die gesamte Konfiguration in der aktualisierten Benutzeroberfläche zurückgesetzt wurde. Als Kundinnen und Kunden versuchten, eine gespeicherte URL-Bedingung unter [!UICONTROL Konversion] > [!UICONTROL Seite angezeigt] zu löschen, wechselte der Zieltyp unerwartet zu [!UICONTROL Eine Mbox angezeigt] und alle zuvor konfigurierten Einstellungen wurden entfernt. Durch diese Aktualisierung wird sichergestellt, dass nur die ausgewählte URL-Bedingung gelöscht wird und alle verbleibenden Zieleinstellungen erhalten bleiben. (TGT-53271)
-* **Es wurde ein Problem behoben, bei dem die Suche nicht durch Unterordner führte.** Es wurde ein Problem behoben, bei dem bei der Suche nach Angeboten keine Ergebnisse aus Unterordnern in der aktualisierten Benutzeroberfläche zurückgegeben wurden. Kunden konnten ein Angebot nur finden, wenn sie manuell zu dem Ordner navigiert sind, in dem es gespeichert war, wodurch das Suchverhalten nicht mit den API-Funktionen konsistent war. Die Suche unterstützt jetzt das rekursive Durchsuchen von Ordnern, damit Kunden Angebote finden können, ohne jeden Ordner einzeln öffnen zu müssen. (TGT-51954)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| Aktivitäten | **Aktivität kann nicht kopiert werden - ungültige Benutzereingabe**<br> Es wurde ein Problem behoben, durch das beim Kopieren einer Aktivität der Fehler „Ungültige Benutzereingabe“ angezeigt wurde. Zuvor wurden beim Duplizieren einer Aktivität die Workspace-spezifischen Eigenschaftszuweisungen nicht beibehalten, sodass das Backend die Speicheranfrage ablehnt, da für die ABA-Aktivität mindestens eine Eigenschaft erforderlich ist, die zu einem nicht standardmäßigen Workspace gehört. Diese Diskrepanz hat einen allgemeinen Fehler in der Benutzeroberfläche ausgelöst, sodass Benutzende ohne Anleitung bleiben. Durch die Korrektur wird sichergestellt, dass Arbeitsbereichszuweisungen bei Kopiervorgängen korrekt beibehalten werden, sodass Benutzende die kopierte Aktivität speichern können, ohne Änderungen vorzunehmen, und keine irreführenden Validierungsfehler auftreten. | TGT-54282 |
+| Aktivitäten | **Workspace-Spalte im Web-Editor-Angebot aktivieren**<br> Mit dieser Aktualisierung wird der Verwirrung von Kunden begegnet, die dadurch verursacht wird, dass Angebote der [!UICONTROL Standard-Workspace] in anderen Arbeitsbereichen des Web-Editors angezeigt werden. Obwohl dieses Verhalten wie vorgesehen funktioniert, werden [!UICONTROL Standardangebote für Workspace] absichtlich in allen Arbeitsbereichen angezeigt. Kunden berichteten, dass die Benutzeroberfläche den Ursprung des Arbeitsbereichs nicht klar gemacht hat, insbesondere beim Erstellen von Aktivitäten in einem nicht standardmäßigen Arbeitsbereich wie „Genehmigende Personen“. Zur besseren Übersichtlichkeit wurde die Spalte [!UICONTROL Workspace] jetzt in der Angebotsliste des Web-Editors aktiviert, sodass Benutzende einfach erkennen können, zu welchem Arbeitsbereich die einzelnen Angebote gehören, und eine Fehlinterpretation der angezeigten zusätzlichen Angebote vermieden werden kann. | TGT-54138 |
+| Aktivitäten | **Links mit target=„_blank“ werden in einer neuen Registerkarte geöffnet**<br> Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem erstellte Websites, die Links mit ~target=„_blank“~ enthalten, sich beim Klicken im [!UICONTROL Durchsuchen]-Modus in einer neuen Browser-Registerkarte öffnen würden, was das Editor-interne Vorschauerlebnis stört. Das Verhalten trat auf, weil die nativen Link-Attribute der erstellten Seite nicht von der eingefügten JavaScript der Erweiterung abgefangen wurden, anders als in der alten Benutzeroberfläche, in der Ankerelemente transformiert und ihre Ziele überschrieben wurden, um die Navigation im Editor zu behalten. Die Aktualisierung stellt sicher, dass Links, die ~target=„_blank“~ verwenden, jetzt im Web-Editor ordnungsgemäß verarbeitet werden, sodass sie keine externen Registerkarten mehr während des Authorings öffnen. | TGT-54134 |
+| Aktivitäten | **Warnung zur Aufhebung der Auswahl einer Eigenschaft**<br> Mit diesem Update wird eine visuelle Warnung eingeführt, die Benutzerinnen und Benutzer deutlich informiert, wenn sie die Auswahl einer automatisch erkannten Eigenschaft im Aktivitätseditor aufheben. Zuvor gab das Entfernen einer automatisch erkannten Eigenschaft keinen Hinweis darauf, dass die Eigenschaft dauerhaft gelöscht würde, was zu einem versehentlichen Verlust der Targeting-Konfiguration führen könnte. Durch die Korrektur wird ein Warnsymbol hinzugefügt, das dem Verhalten in der veralteten Benutzeroberfläche entspricht und Benutzer darüber informiert, dass durch Deaktivieren der Eigenschaft diese aus der Aktivität entfernt wird. | TGT-54121 |
+| Aktivitäten | Die Dropdown-Liste **[!UICONTROL Arbeitsbereiche] ist im Abschnitt [!UICONTROL Benutzer] auf 20 beschränkt**<br> Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem in der Dropdown-Liste [!UICONTROL Arbeitsbereiche] im Abschnitt [!UICONTROL Administration] > [!UICONTROL Benutzer] nur 20 Arbeitsbereiche angezeigt wurden, selbst wenn ein Benutzer Zugriff auf viele weitere Arbeitsbereiche hatte. Der zugrunde liegende GraphQL-Aufruf für `licenseGroups` war ebenfalls auf 20 Ergebnisse beschränkt, was dazu führte, dass die Benutzeroberfläche eine unvollständige Liste anzeigte, obwohl die Benutzerin oder der Benutzer Zugriff auf mehr Arbeitsbereiche in der Organisation hatte. Durch das Update wird diese feste Grenze entfernt, sodass der vollständige Satz verfügbarer Arbeitsbereiche jetzt zurückgegeben und korrekt angezeigt wird. | TGT-53820 |
+| Aktivitäten | **Es wurde ein Problem behoben, bei dem das Modal „Angebote“ die Spalte „Arbeitsbereich“ nicht anzeigte.**<br> Es wurde ein Problem behoben, bei dem das Modal „Angebote“ die Spalte „Arbeitsbereich“ in der aktualisierten Benutzeroberfläche nicht anzeigte. Dies führte zu Verwirrung bei den Kunden, da Angebote aus der [!UICONTROL Standard-Workspace] neben Angeboten aus dem ausgewählten Arbeitsbereich ohne Angabe ihrer Herkunft angezeigt wurden. Die Spalte Arbeitsbereich ist jetzt aktiviert, sodass Kunden eindeutig identifizieren können, zu welchem Arbeitsbereich die einzelnen Angebote gehören. | TGT-52320 |
+| Eigenschaften | **Die Aktivitätsbearbeitung sollte keine automatisch erkannte Eigenschaft hinzufügen, wenn sie bereits entfernt wurde**<br> Diese Fehlerbehebung behebt ein Problem, bei dem durch die Bearbeitung einer Aktivität automatisch eine automatisch erkannte Eigenschaft wieder eingeführt wird, die der Benutzer zuvor entfernt hatte. Beim erneuten Öffnen einer Aktivität zur Bearbeitung hat das System die entfernte Eigenschaft fälschlicherweise wiederhergestellt, was zu inkonsistentem Verhalten und Verwirrung in der Liste [!UICONTROL Eigenschaften] geführt hat. Die Aktualisierung stellt sicher, dass eine automatisch erkannte Eigenschaft nach dem Entfernen bei allen nachfolgenden Bearbeitungen entfernt bleibt und nicht wieder angezeigt wird, es sei denn, die Benutzerin oder der Benutzer fügt sie explizit wieder hinzu. | TGT-54182 |
+| Eigenschaften | **Automatisch erkannte Eigenschaften nicht hinzufügen, wenn sie bereits entfernt wurden**<br> Mit dieser Fehlerbehebung wird sichergestellt, dass eine automatisch erkannte Eigenschaft, die ein Benutzer manuell aus einer Aktivität entfernt hat, bei der nachfolgenden Navigation im Aktivitätseditor nicht mehr erneut eingeführt wird. Wenn ein(e) Benutzende(r) zuvor die Auswahl einer automatisch erkannten Eigenschaft aufgehoben, zum Schritt [!UICONTROL Targeting] verschoben und dann zu [!UICONTROL Erlebnisse] zurückgekehrt hat, befüllt der Editor die entfernte Eigenschaft erneut auf der Grundlage der automatisch erkannten Liste, die im Statusbereich des Aktivitäts-Editors gespeichert ist. Die aktualisierte Logik vergleicht jetzt die automatisch erkannten Eigenschaften mit den aktuellen Eigenschaften im ~ActivityState~-Bereich und verhindert, dass automatisch erkannte Eigenschaften, die der Benutzer bereits entfernt hat, erneut hinzugefügt werden. Dies führt zu einem konsistenten Verhalten über alle Schritte hinweg und respektiert die Benutzerabsicht. | TGT-54181 |
+| Eigenschaften | **Automatisch erkannten Text zur Eigenschaftenliste hinzufügen**<br> Diese Verbesserung aktualisiert die [!UICONTROL Eigenschaftenliste], um jede Eigenschaft, die automatisch vom System erkannt wurde, eindeutig zu kennzeichnen. Wenn eine automatisch erkannte Eigenschaft auch in der für den Benutzer sichtbaren [!UICONTROL Eigenschaftenliste] vorhanden ist, wird jetzt neben ihrem Namen der Text „(Automatisch erkannt)“ angezeigt, wobei der im Status ~ActivityEditorSlice~ gespeicherte Wert verwendet wird. Dies spiegelt das Verhalten der alten Benutzeroberfläche wider und hilft Benutzenden, einfach zwischen manuell ausgewählten Eigenschaften und den automatisch identifizierten Eigenschaften zu unterscheiden. | TGT-54120 |
+| Eigenschaften | **Automatisch erkannte [!UICONTROL Eigenschaften] in den Status einfügen**<br> Diese Aktualisierung stellt sicher, dass der Status ~ActivityEditorSlice.ExperienceEditor~ eine stets aktuelle Liste aller automatisch erkannten Eigenschafts-IDs verwaltet, die vom Web-Editor in die Registerkarte [!UICONTROL Erlebnisse] der Aktivität übergeben werden. Jedes Mal, wenn der/die Benutzende zur Registerkarte [!UICONTROL Erlebnisse] navigiert, wird der Status mit allen neu erkannten Eigenschaften aktualisiert, wobei Duplikate vermieden werden, wodurch ein genaues Tracking und ein zuverlässiges nachgelagertes Verhalten sichergestellt sind. | TGT-54119 |
+| Recommendations | Die Dropdown-Liste **[!UICONTROL Umgebung] enthält nur 100 Ergebnisse**<br> Mit dieser Korrektur wird eine Einschränkung behoben, bei der Kunden mit mehr als 100 Umgebungen nur die ersten 100 Einträge in der Dropdown-Liste [!UICONTROL Umgebung] in [!UICONTROL Recommendations] sehen konnten. Die zugrunde liegende GraphQL-Abfrage (~getEnvironmentsV2~) wurde mit einer hartcodierten Seitengröße von 100 paginiert, was dazu führte, dass die Benutzeroberfläche auch dann nur eine Teilliste anzeigte, wenn zusätzliche Seiten verfügbar waren. Für Kunden mit mehr als 100 Umgebungen führte dieses Problem zu fehlenden Optionen und einer unvollständigen Auswahl. Durch die Aktualisierung wird das Limit erhöht, sodass alle Umgebungen zurückgegeben und angezeigt werden. So wird unabhängig von der Anzahl der Umgebungen eine vollständige Sichtbarkeit sichergestellt. | TGT-53903 |
+| Berichte | **Es wurde ein Problem behoben, bei dem der Pfeil [!UICONTROL Berichte] nicht eindeutig erweiterbare Spalten anzeigte**<br> Es wurde ein Problem behoben, bei dem die Berichtstabelle nicht eindeutig zeigte, dass zusätzliche Spalten in der aktualisierten Benutzeroberfläche erweitert werden konnten. Dem Pfeil [!UICONTROL Berichte] neben den Spaltenüberschriften wurde eine QuickInfo hinzugefügt, die verschwindet, damit Kunden verstehen, dass mehr Spalten verfügbar sind. | TGT-53479 |
+| Ansichten | **Auf Ansichten angewendete Änderungen können nicht gelöscht werden**<br> Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem Benutzende Änderungen innerhalb einer Aktivität nicht löschen konnten, es sei denn, die Änderung wurde zuerst auf zusätzliche Ansichten angewendet. Beim Bearbeiten einer Aktivität (z. B. der Aktivitäts-ID 302467) hatte der Versuch, eine Änderung zu löschen, keinerlei Wirkung, weshalb die Benutzer keine unerwünschten Änderungen entfernen konnten. Nachdem eine Änderung jedoch mit „Auf weitere Ansichten anwenden“ erneut angewendet und einem `Page Load`-Ereignis zugewiesen wurde, funktionierte der Löschvorgang plötzlich wie erwartet. | TGT-54088 |
+| [!UICONTROL Visual Experience Composer] (VEC) | Der Name von **[!UICONTROL Experience Fragment] wurde in der neuen VEC-Benutzeroberfläche abgeschnitten**<br> | TGT-54312 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Die [!UICONTROL erweiterten Einstellungen] für die Metrik [!UICONTROL Umsatz] können nicht verwendet werden**<br> Mit dieser Fehlerbehebung wird ein Problem behoben, bei dem beim Konfigurieren der [!UICONTROL erweiterten Einstellungen] für die Metrik [!UICONTROL Umsatz] in [!UICONTROL Ziele und Einstellungen] der Fehler „Zugriff verweigert“ aufgetreten ist. Das Problem trat beim Hinzufügen einer Abhängigkeitsbedingung auf, die mit dem primären Ziel verknüpft war. Das Backend benötigte fälschlicherweise die Berechtigung zum Bearbeiten selbst für Benutzer, die bereits über ausreichende Berechtigungen zum Erstellen und Bearbeiten von Aktivitäten verfügten. Daher ist das Speichern der Aktivität trotz gültiger Konfiguration fehlgeschlagen. Durch die Aktualisierung wird die Berechtigungsprüfung korrigiert, sodass Benutzende mit geeignetem Zugriff erfolgreich Abhängigkeiten von Umsatzmetriken hinzufügen können, ohne einen Fehler wegen verbotener Ressourcen auszulösen. | TGT-54092 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Es wurde ein Problem behoben, bei dem die Schaltfläche „Hinzufügen“ nicht für ausgewählte Bilder galt**<br> Es wurde ein Problem behoben, durch das Kunden beim Auswählen oder Aktualisieren eines Bildes im Prozess zum Erstellen einer Aktivität bestimmte Bilder nicht hinzufügen konnten. Wenn Kundinnen und Kunden nach bestimmten Assets suchen, z. B. nach Bildern, die bei der Suche nach „ipp“ zurückgegeben wurden, wurde durch Klicken auf die Schaltfläche [!UICONTROL Hinzufügen] das ausgewählte Bild nicht angewendet und es wurde keine Änderung erstellt. Die Auswahl anderer Bilder, z. B. `Homepage-banner-1-moz.jpg`, funktionierte weiterhin erwartungsgemäß. Diese Aktualisierung stellt sicher, dass alle gültigen Bilder in der aktualisierten Benutzeroberfläche konsistent angewendet werden können. | TGT-53610 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Es wurde ein Problem behoben, durch das beim Löschen einer URL-Bedingung die Konfiguration der Zielmetrik zurückgesetzt wurde**<br> Es wurde ein Problem behoben, durch das beim Entfernen einer einzelnen URL-Bedingung in der [!UICONTROL Ziel]-Metrik die gesamte Konfiguration in der aktualisierten Benutzeroberfläche zurückgesetzt wurde. Als Kundinnen und Kunden versuchten, eine gespeicherte URL-Bedingung unter [!UICONTROL Konversion] > [!UICONTROL Seite angezeigt] zu löschen, wechselte der Zieltyp unerwartet zu [!UICONTROL Eine Mbox angezeigt], und alle zuvor konfigurierten Einstellungen wurden entfernt. Durch diese Aktualisierung wird sichergestellt, dass nur die ausgewählte URL-Bedingung gelöscht wird und alle verbleibenden Zieleinstellungen erhalten bleiben. | TGT-53271 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Es wurde ein Problem behoben, bei dem die Suche nicht in Unterordnern erfolgte**<br> Es wurde ein Problem behoben, bei dem bei der Suche nach Angeboten keine Ergebnisse aus Unterordnern in der aktualisierten Benutzeroberfläche zurückgegeben wurden. Kunden konnten ein Angebot nur finden, wenn sie manuell zu dem Ordner navigiert sind, in dem es gespeichert war, wodurch das Suchverhalten nicht mit den API-Funktionen konsistent war. Die Suche unterstützt jetzt das rekursive Durchsuchen von Ordnern, damit Kunden Angebote finden können, ohne jeden Ordner einzeln öffnen zu müssen. | TGT-51954 |

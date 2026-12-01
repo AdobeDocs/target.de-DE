@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 4%
@@ -43,7 +43,7 @@ In Code-Angebotsordnern werden die Code-Angebote der Registerkarte [!UICONTROL C
 1. Klicken Sie auf **[!UICONTROL Angebote]** > **[!UICONTROL Angebote codieren]**.
 1. Klicken Sie auf **[!UICONTROL Ordner erstellen]**.
 
-![Angebotsseite](assets/offers-1.png)
+   ![Angebotsseite](assets/offers-1.png)
 
 1. Geben Sie einen Namen ein, der den Ordner beschreibt.
 1. (Bedingt) Wenn das Konto [Target Premium](/help/main/c-intro/intro.md#premium) ist und [Arbeitsbereiche](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC) verwendet, wählen Sie den Arbeitsbereich des Ordners aus.

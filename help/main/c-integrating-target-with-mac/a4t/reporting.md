@@ -1,7 +1,7 @@
 ---
 keywords: Analytics for Target;A4T;Analytics als Berichtsquelle;Analytics
 description: Erfahren Sie, wie Sie Analytics für [!DNL Target] (A4T) verwenden. A4T bietet Zugriff auf Analytics-Berichte für [!DNL Target] Aktivitäten, die Analytics-Metriken und Zielgruppensegmente verwenden.
-title: Wie verwende ich Reporting in A4T?
+title: A4T-Reporting
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate, Experienced
@@ -22,110 +22,136 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '1320'
-ht-degree: 40%
+source-wordcount: '1378'
+ht-degree: 14%
 ---
-# A4T-Reporting
+# A4T-Reporting {#a4t-reporting}
 
-Durch die Verwendung von [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe Target] (A4T) erhalten Sie Zugriff auf [!DNL Analytics] Berichte für Ihre [!DNL Target] Aktivitäten.
+>[!BEGINSHADEBOX]
 
-Sie können Berichte für Ihre Aktivitäten sowohl in [!DNL Analytics] als auch in [!DNL Target] anzeigen.
+**Auf dieser Seite:** Erfahren Sie, wie [!DNL Analytics for Target] (A4T)-Berichte in [!DNL Analytics] und [!DNL Target] funktionieren und wie Sie die Konfidenz für A4T-Aktivitäten offline berechnen können.
 
-Best Practices für das Reporting mit [!DNL Analytics] für [!DNL Target], [besuchen Sie diese Adobe Spark-Seite](https://spark.adobe.com/page/Lo3Spm4oBOvwF/).
+>[!ENDSHADEBOX]
+
+Die Verwendung von [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe Target] (A4T) bietet Zugriff auf [!DNL Analytics] Berichte für [!DNL Target] Aktivitäten. Die Berichte einer Aktivität können sowohl in [!DNL Analytics] als auch in [!DNL Target] angezeigt werden. Best Practices für das Reporting mit [!DNL Analytics] für [!DNL Target] finden Sie auf [dieser Adobe Express-Seite](https://express.adobe.com/page/Lo3Spm4oBOvwF/).
 
 ## Überblick {#section_035A62D65608423285D8A5A54731E2C5}
 
 Sowohl der [!DNL Analytics]- als auch der [!DNL Target]-Bericht messen Teilnehmer (die Personen, die an den Tests teilnehmen) und nicht Besucher der Website.
 
-Jedes Mal, wenn ein Besucher Aktivitätsinhalte auf der Seite sieht, führt [!DNL Target] einen direkten Server-zu-Server-Aufruf an [!DNL Analytics] durch, einschließlich der Aktivitäten und des Erlebnisses, die der Besucher gesehen hat. [!DNL Target] ruft [!DNL Analytics] auch auf, wenn die Konvertierung durchgeführt wird. [!DNL Analytics] fügt die Konversion als spezifisches neues [!DNL Analytics]-Ereignis mit dem Namen „Aktivitätskonversion“ hinzu, das zusammen mit anderen von [!DNL Analytics] erfassten Daten verfolgt wird.
+Jedes Mal, wenn ein Besucher Aktivitätsinhalte auf der Seite sieht, führt [!DNL Target] einen direkten Server-zu-Server-Aufruf an [!DNL Analytics] durch, einschließlich der Aktivitäten und des Erlebnisses, die der Besucher gesehen hat. [!DNL Target] ruft [!DNL Analytics] auch auf, wenn die Konvertierung durchgeführt wird. [!DNL Analytics] fügt die Konversion als spezifisches neues [!DNL Analytics]-Ereignis mit dem Namen „Aktivitätskonversion“ hinzu, das zusammen mit den anderen Daten verfolgt wird, die [!DNL Analytics] erfasst.
 
-Wenn der Vorgang [!UICONTROL Auswählen] verwendet wird und Sie *Eintritte* sortieren, werden in den Berichten nur Erlebnisse angezeigt, die während des ausgewählten Zeitraums Eintritte erhalten haben.
+Wenn der Vorgang **[!UICONTROL Auswählen]** verwendet wird und der Bericht nach *Eintritten* sortiert ist, werden in den Berichten nur die Erlebnisse angezeigt, die während des ausgewählten Zeitraums Eintritte erhalten haben.
 
 >[!NOTE]
 >
->Von [!DNL Target] unterstützte Berichte haben eine Latenz von vier Minuten. Bei Aktivitäten, die von A4T unterstützt werden, kann es sowohl in den [!DNL Target]- als auch in den [!DNL Analytics]-Berichten bis zu 24 Stunden nach dem ersten Speichern der Aktivität dauern, bis die Berichtsdaten nach Erlebnissen aufgeschlüsselt werden können. Die in den ersten 24 Stunden gesammelten Daten sind noch präzise und werden dem richtigen Erlebnis zugewiesen.
+>Von [!DNL Target] unterstützte Berichte haben eine Latenz von vier Minuten. Bei Aktivitäten, die von A4T unterstützt werden, kann es sowohl in den [!DNL Target]- als auch in den [!DNL Analytics]-Berichten bis zu 24 Stunden nach dem ersten Speichern der Aktivität dauern, bis die Berichtsdaten nach Erlebnissen aufgeschlüsselt werden können. Die in den ersten 24 Stunden erfassten Daten sind weiterhin korrekt und werden dem richtigen Erlebnis zugewiesen.
 
 ## Berichte in Analytics {#analytics}
 
-In [!DNL Analytics] sind mehrere Dimensionen und Metriken verfügbar, nachdem die A4T-Integration aktiviert wurde.
+Nachdem die A4T-Integration aktiviert wurde, stellt [!DNL Analytics] mehrere Dimensionen und Metriken für die A4T-Berichte bereit.
 
 ### Dimensionen
 
-* [!UICONTROL Analytics for Target] - Die übergeordnete ID, die durch die Integration übergeben wird. Das Format dieser Dimension ist `Activity ID:Experience ID:3rd ID`. Die folgenden Dimensionen sind Klassifizierungen dieser Dimension.
-* [!UICONTROL Target-Aktivitäten]
-* [!UICONTROL Target-Erlebnisse]
-* [!UICONTROL Target-Aktivität] > [!UICONTROL Erlebnis]
-* [!UICONTROL 3. ID] - kann ignoriert werden
+| Dimension | Beschreibung |
+|---|---|
+| **[!UICONTROL Analytics for Target]** | Die übergeordnete ID, die durch die Integration übergeben wird. Das Format dieser Dimension ist `Activity ID:Experience ID:3rd ID`. Die anderen Dimensionen sind Klassifizierungen dieser Dimension. |
+| **[!UICONTROL Target-Aktivitäten]** | Eine Klassifizierung der Dimension **[!UICONTROL Analytics for Target]**. |
+| **[!UICONTROL Target-Erlebnisse]** | Eine Klassifizierung der Dimension **[!UICONTROL Analytics for Target]**. |
+| **[!UICONTROL Target-Aktivität]** > **[!UICONTROL Erlebnis]** | Eine Klassifizierung der Dimension **[!UICONTROL Analytics for Target]**. |
+| **[!UICONTROL 3. ID]** | Kann ignoriert werden. |
 
 ### Metrik
 
-* [!UICONTROL Aktivitätsimpressionen] - stimmt mit der Zahl der [!UICONTROL Teilnehmer] im Bericht [!DNL Target] überein.
-* [!UICONTROL Aktivitätskonversionen] - Stimmt mit der Zahl [!UICONTROL Benutzerdefinierte Konversionen] im Bericht [!DNL Target] überein.
+| Metrik | Beschreibung |
+|---|---|
+| **[!UICONTROL Aktivitätsimpressionen]** | Stimmt mit der Zahl **[!UICONTROL Teilnehmer]** im Bericht [!DNL Target] überein. |
+| **[!UICONTROL Aktivitätskonversionen]** | Stimmt mit der **[!UICONTROL Zahl für benutzerdefinierte Konversionen]** im Bericht [!DNL Target] überein. |
 
-Verwenden Sie in [!DNL Analysis Workspace] das Bedienfeld [!UICONTROL Analytics for Target], um Ihre [!DNL Target] Aktivitäten und Erlebnisse mit Leichtigkeit zu analysieren. Weitere Informationen finden Sie unter Bedienfeld [Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/a4t-panel.html?lang=de) im *Handbuch der Analytics-Tools*.
+Verwenden Sie in [!DNL Analysis Workspace] das Bedienfeld **[!UICONTROL Analytics for Target]**, um [!DNL Target] Aktivitäten und Erlebnisse mit Leichtigkeit zu analysieren. Weitere Informationen finden Sie unter Bedienfeld [Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/a4t-panel.html?lang=de).
 
 >[!IMPORTANT]
 >
->Wenn Ihr [!UICONTROL Target-Aktivitäten]-Bericht in [!DNL Analytics] „Nicht angegeben“ auflistet, anstatt Ihre Aktivitäten aufzulisten, ist eine Aktualisierung Ihres bereitgestellten Kontos erforderlich. Wenden Sie sich an den Kundendienst, um dieses Problem zu beheben.
+>Wenn der Bericht **[!UICONTROL Zielaktivitäten]** in [!DNL Analytics] „Nicht angegeben“ auflistet, anstatt die Aktivitäten aufzulisten, ist eine Aktualisierung des bereitgestellten Kontos erforderlich. Wenden Sie sich an die Kundenunterstützung, um dieses Problem zu beheben.
 
-Detaillierte Informationen und Beispiele finden Sie im Tutorial [Analytics und Target: Best Practices für Analysen](https://spark.adobe.com/page/Lo3Spm4oBOvwF/) von Adobe Experience League.
+Detaillierte Informationen und Beispiele finden Sie im Tutorial [Analytics und Target: Best Practices für Analysen](https://express.adobe.com/page/Lo3Spm4oBOvwF/) von Adobe Experience League.
 
 ## Berichte in [!DNL Target] {#section_C0D1F17F88374B6690BF904D7B83B42E}
 
 Wenn [!DNL Analytics] als Berichtsquelle verwendet wird, zeigen Berichte in [!DNL Target] die von [!DNL Analytics] erfassten Daten an. Der Bericht unterscheidet sich geringfügig von anderen [!DNL Target] Berichten:
 
-* Die Liste [!UICONTROL Zielgruppen] zeigt die Zielgruppen an, die für Ihre [!DNL Analytics] Report Suite verfügbar sind.
-* Die Liste [!UICONTROL Metrik] zeigt alle Metriken an, die über [!DNL Analytics] verfügbar sind.
+* Die Liste **[!UICONTROL Zielgruppen]** zeigt die Zielgruppen, die für die Report Suite [!DNL Analytics] verfügbar sind.
+* Die Liste **[!UICONTROL Metrik]** zeigt alle Metriken an, die über [!DNL Analytics] verfügbar sind, einschließlich benutzerdefinierter oder berechneter Metriken, die in [!DNL Analytics] erstellt wurden.
+* Jede Zahl, die steigt, wird im Bericht als positiv angezeigt, auch wenn eine Erhöhung unerwünscht ist. Obwohl beispielsweise eine niedrigere Absprungrate das Ziel ist, wird eine höhere Absprungrate als Gewinner mit der höchsten Steigerung angezeigt. Beachten Sie diese und ähnliche Metriken sowie die Frage, ob eine Erhöhung oder Verringerung vorzuziehen ist, wenn Sie Entscheidungen auf der Grundlage der Berichte treffen.
 
-  Alle Metriken sind verfügbar, einschließlich benutzerdefinierter oder berechneter Metriken, die in [!DNL Analytics] integriert sind.
-
-  Erhöhte Zahlen werden im Bericht als positiv angezeigt, auch wenn eine Erhöhung unerwünscht ist. Beispiel: Obwohl Sie eine geringere Absprungrate wünschen, wird die höhere Absprungrate als Gewinner mit der höchsten Steigerung angezeigt. Wenn Sie Entscheidungen auf Basis Ihrer Berichte treffen, müssen Sie auf diese und ähnliche Metriken achten und darauf, ob Sie diese Zahlen senken oder erhöhen möchten.
-
-Sie können die Metrik oder Zielgruppe auf den Bericht in [!DNL Target] anwenden, nachdem die Aktivität gestartet wurde oder sogar nachdem der Test abgeschlossen ist. Sie müssen nicht genau wissen, was Sie im Voraus messen möchten.
-
-Klicken Sie, um den vollständigen Bericht [!DNL Analytics] direkt von der Seite mit dem Aktivitätsbericht anzuzeigen.
+Eine Metrik oder eine Zielgruppe kann auf den Bericht in [!DNL Target] angewendet werden, nachdem die Aktivität gestartet wurde oder sogar nachdem der Test abgeschlossen ist. Es ist nicht notwendig, im Voraus genau zu wissen, was zu messen ist. Der vollständige Bericht [!DNL Analytics] kann direkt von der Seite mit dem Aktivitätsbericht aus eingesehen werden.
 
 ## Aktivitätserstellung {#section_311586E3FF5541E7A91D1A3CE5F9ACE3}
 
-Während der Erstellung einer Aktivität müssen Sie auf der Seite [!UICONTROL Einstellungen] ein spezifisches Ziel für diese Aktivität angeben. Dieses Ziel wird zur Standardmetrik für den Bericht und wird immer als erste Option in der Metrikauswahl aufgeführt. Sie können keine Segmente für die Berichterstellung auswählen, wie Sie es für eine reguläre Target-Aktivität tun würden. Ein Test mit [!DNL Analytics] verwendet [!DNL Adobe Analytics] Segmente anstelle von [!DNL Target] Zielgruppen.
+Bei der Erstellung einer Aktivität muss auf der Seite **[!UICONTROL Einstellungen]** ein Ziel für die Aktivität angegeben werden. Dieses Ziel wird zur Standardmetrik für den Bericht und wird immer als erste Option in der Metrikauswahl aufgeführt. Segmente für das Reporting können nicht wie in einer regulären [!DNL Target]-Aktivität ausgewählt werden, da ein Test mit [!DNL Analytics] [!DNL Adobe Analytics] Segmente anstelle von [!DNL Target] Zielgruppen verwendet. Eine vollständige Anleitung finden Sie unter [Erstellen einer Aktivität, die Analytics als Berichtsquelle verwendet](/help/main/c-integrating-target-with-mac/a4t/campaign-creation.md).
 
-## Durchführen von Offline-Berechnungen für Analytics for Adobe Target (A4T) {#section_B34BD016C8274C97AC9564F426B9607E}
+## Offline-Konfidenzberechnungen {#section_B34BD016C8274C97AC9564F426B9607E}
 
-Sie können mithilfe der Excel-Datei [!DNL Target] [Konfidenzrechner abschließen](/help/main/assets/complete_confidence_calculator.xlsx) Offline-Berechnungen für Konfidenz- und Konfidenzintervalle für A4T durchführen, dies erfordert jedoch einen Schritt mit Datenexporten in [!DNL Analytics].
+Die Konfidenz- und Konfidenzintervalle für A4T können offline mit der Excel-Datei [!DNL Target] [Complete Confidence Calculator](/help/main/assets/complete_confidence_calculator.xlsx) berechnet werden. Die Berechnung erfordert einen Datenexport aus [!DNL Analytics].
 
-Für A4T verwenden wir eine t-test[&#128279;](https://en.wikipedia.org/wiki/Welch%27s_t-test){target=_blank}-Berechnung von Welch für kontinuierliche Variablen (anstelle binärer Metriken). In Analytics werden Besucher immer verfolgt und jede durchgeführte Aktion wird gezählt. Wenn ein Besucher mehrfach einkauft oder eine Erfolgsmetrik mehrfach besucht, werden diese zusätzlichen Treffer also gezählt. Daher ist die Metrik eine kontinuierliche Variable. Zur Berechnung des t-Tests von Welch wird die „Summe der Quadrate“ benötigt, um die Varianz zu berechnen, die im Nenner der t-Statistik verwendet wird. [Statistische Berechnungen in A/Bn-Tests](/help/main/c-reports/statistical-methodology/statistical-calculations.md) erläutern die Details der verwendeten mathematischen Formeln. Die Summe der Quadrate kann von [!DNL Analytics] abgerufen werden. Zum Abrufen der Summe aus Quadratdaten müssen Sie für einen Testzeitraum einen Export auf Besucherebene für die zu optimierende Metrik durchführen.
+### Wie die Konfidenz berechnet wird {#offline-concept}
 
-Wenn Sie beispielsweise die Anzeige von Seitenansichten pro Besucher optimieren, exportieren Sie ein Beispiel der Gesamtzahl der Seitenansichten pro Besucher für einen bestimmten Zeitraum, vielleicht für einige Tage (nur einige Tausend Datenpunkte). Anschließend quadrieren Sie die einzelnen Werte und bilden die Summe der Gesamtwerte (die Reihenfolge der Vorgänge muss hier unbedingt beachtet werden). Dieser „Quadratsummen“-Wert wird anschließend im Complete Confidence Calculator verwendet. Verwenden Sie für diese Werte den Bereich „Umsatz“ dieses Arbeitsblatts.
+Für A4T wird eine t-test[&#128279;](https://en.wikipedia.org/wiki/Welch%27s_t-test){target=_blank}-Berechnung von Welch für kontinuierliche Variablen (anstelle binärer Metriken) verwendet. In [!DNL Analytics] wird ein Besucher immer verfolgt, und jede ausgeführte Aktion wird gezählt. Wenn ein Besucher also mehrmals kauft oder eine Erfolgsmetrik mehrmals erreicht, werden die zusätzlichen Treffer gezählt. Daher ist die Metrik eine kontinuierliche Variable.
 
-**So verwenden Sie die [!DNL Analytics]-Datenexportfunktion:**
+Zur Berechnung des t-Tests von Welch wird die „Summe der Quadrate“ benötigt, um die Varianz zu berechnen, die im Nenner der t-Statistik verwendet wird. [Statistische Berechnungen in A/Bn-Tests](/help/main/c-reports/statistical-methodology/statistical-calculations.md) erläutern die Details der verwendeten mathematischen Formeln. Die Summe der Quadrate kann von [!DNL Analytics] abgerufen werden. Um die Summe der Quadratdaten abzurufen, ist für die Metrik, die optimiert wird, ein Export auf Besucherebene für einen Beispielzeitraum erforderlich.
+
+Bei der Optimierung von Seitenansichten pro Besucher wird beispielsweise ein Beispiel der Gesamtzahl der Seitenansichten pro Besucher für einen bestimmten Zeitraum, vielleicht für einige Tage, exportiert (es sind nur einige tausend Datenpunkte erforderlich). Quadrieren Sie dann jeden Wert und addieren Sie die Summen (die Reihenfolge der Vorgänge ist hier entscheidend). Dieser „Quadratsummen“-Wert wird anschließend im Complete Confidence Calculator verwendet. Verwenden Sie für diese Werte den Bereich „Umsatz“ dieses Arbeitsblatts.
+
+### Exportieren von Daten auf Besucherebene {#export-visitor-data}
+
+In den folgenden Schritten wird die Datenexportfunktion [!DNL Analytics] verwendet, um die Daten auf Besucherebene anzufordern.
 
 1. Melden Sie sich bei [!DNL Adobe Analytics] an.
-1. Klicken Sie auf **[!UICONTROL Werkzeuge]** > **[!UICONTROL Data Warehouse]**.
-1. Füllen Sie auf der Registerkarte **[!UICONTROL Data Warehouse-Anforderung]** die Felder aus.
 
-   Weitere Informationen zu den einzelnen Feldern finden Sie unter „Data Warehouse-Beschreibungen“ in [Data Warehouse](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse.html?lang=de).
+1. Klicken Sie auf **[!UICONTROL Werkzeuge]** > **[!UICONTROL Data Warehouse]**.
+
+1. Füllen Sie auf der Registerkarte **[!UICONTROL Data Warehouse-Anforderung]** die Felder aus. Weitere Informationen zu den einzelnen Feldern finden Sie unter „Data Warehouse-Beschreibungen“ in [Data Warehouse](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse.html?lang=de).
+
+   +++ Data Warehouse-Anfragefelder
 
    | Feld | Anleitung |
-   |--- |--- |
-   | Anforderungsname | Geben Sie einen Namen für Ihre Anforderung ein. |
-   | Berichtsdatum | Geben Sie einen Zeitraum und eine Granularität an.<br>Es hat sich bewährt, für die erste Anforderung maximal eine Stunde oder einen Tag mit Daten auszuwählen.  Die Verarbeitung von Data Warehouse-Dateien dauert umso länger, je länger der angeforderte Zeitraum ist. Daher ist es immer am besten, zunächst Daten für einen kleineren Zeitraum anzufordern, um sicherzustellen, dass die Datei das erwartete Ergebnis zurückgibt. Rufen Sie anschließend Request Manager auf, duplizieren Sie die Anforderung und fragen Sie beim zweiten Durchlauf mehr Daten an. Wenn Sie die Granularität auf einen anderen Wert als „Keine“ umschalten, wird die Dateigröße ebenfalls drastisch erhöht.<br>![Data Warehouse](/help/main/c-reports/assets/datawarehouse.png) |
-   | Verfügbare Segmente | Wenden Sie bei Bedarf ein Segment an. |
-   | Aufschlüsselung | Wählen Sie die gewünschten Dimensionen aus: Standard ist vorkonfiguriert (OOTB), während „Benutzerdefiniert“ eVars und Props enthält. Es wird empfohlen, „Besucher-ID“ zu verwenden, wenn Informationen auf Besucher-ID-Ebene erforderlich sind, und nicht „Experience Cloud-Besucher-ID“.<ul><li>Die Besucher-ID ist die finale ID, die von Analytics verwendet wird. Sie lautet entweder AID (wenn es sich um einen bestehenden Kunden handelt) oder MID (wenn der Kunde neu ist oder nach dem Start des MC-Besucher-ID-Diensts Cookies gelöscht hat).</li><li>Die Experience Cloud-Besucher-ID wird nur für Kunden festgelegt, die neu sind oder nach dem Start des MC-Besucher-ID-Service Cookies gelöscht haben.</li></ul> |
-   | Metriken | Wählen Sie die gewünschten Metriken aus. Die Standardeinstellung lautet OOTB, während die benutzerdefinierte Einstellung benutzerdefinierte Ereignisse einschließt. |
-   | Berichtvorschau | Überprüfen Sie vor dem Planen des Berichts Ihre Einstellungen.<br>![Data Warehouse 2](/help/main/c-reports/assets/datawarehouse2.png) |
-   | Auslieferung planen | Geben Sie eine E-Mail-Adresse ein, an die die Datei gesendet werden soll, benennen Sie die Datei und wählen Sie dann [!UICONTROL Sofort senden].<br>Hinweis: Die Datei kann über FTP unter [!UICONTROL Erweiterte Versandoptionen]<br>![Versand planen](/help/main/c-reports/assets/datawarehouse3.png) versendet werden. |
+   |---|---|
+   | **[!UICONTROL Anforderungsname]** | Geben Sie einen Namen für die Anfrage an. |
+   | **[!UICONTROL Berichtsdatum]** | Geben Sie einen Zeitraum und eine Granularität an. |
+   | **[!UICONTROL Verfügbare Segmente]** | Wenden Sie bei Bedarf ein Segment an. |
+   | **[!UICONTROL Aufschlüsselung]** | Wählen Sie die gewünschten Dimensionen aus. Standard ist vorkonfiguriert (OOTB), während benutzerdefiniert eVars und Props umfasst. |
+   | **[!UICONTROL Metriken]** | Wählen Sie die gewünschten Metriken aus. Die Standardeinstellung lautet OOTB, während die benutzerdefinierte Einstellung benutzerdefinierte Ereignisse einschließt. |
+   | **[!UICONTROL Berichtsvorschau]** | Überprüfen Sie die Einstellungen, bevor Sie den Bericht planen. |
+   | **[!UICONTROL Bereitstellung planen]** | Geben Sie eine E-Mail-Adresse ein, an den die Datei gesendet wird. Benennen Sie die Datei und wählen Sie dann **[!UICONTROL Sofort senden]** aus. |
+
+   **[!UICONTROL Berichtsdatum]**: Es empfiehlt sich, für die erste Anfrage maximal eine Stunde oder einen Tag mit Daten auszuwählen. Die Verarbeitung von Data Warehouse-Dateien dauert umso länger, je länger der angeforderte Zeitraum ist. Daher empfiehlt es sich immer, zunächst einen kleinen Zeitraum mit Daten anzufordern, um sicherzustellen, dass die Datei das erwartete Ergebnis zurückgibt. Gehen Sie dann zum Anforderungs-Manager, duplizieren Sie die Anforderung und fragen Sie beim zweiten Mal nach weiteren Daten. Wenn die Granularität auf einen anderen Wert als „Keine“ umgeschaltet wird, wird die Dateigröße ebenfalls drastisch erhöht.
+
+   ![Data Warehouse](/help/main/c-reports/assets/datawarehouse.png)
+
+   **[!UICONTROL Aufschlüsselungen]**: Es wird empfohlen, „Besucher-ID“ zu verwenden, wenn Informationen auf Besucher-ID-Ebene erforderlich sind, und nicht „Experience Cloud-Besucher-ID“.
+
+   * Besucher-ID ist die endgültige ID, die von [!DNL Analytics] verwendet wird. Hierbei handelt es sich entweder um AID (wenn der Kunde veraltet ist) oder MID (wenn der Kunde neu ist oder die Cookies seit dem Start des MC Besucher ID-Service gelöscht hat).
+   * Die Experience Cloud-Besucher-ID wird nur für Kunden festgelegt, die neu sind oder die Cookies seit dem Start des MC Besucher-ID-Service gelöscht haben.
+
+   **[!UICONTROL Berichtsvorschau]**:
+
+   ![Data Warehouse 2](/help/main/c-reports/assets/datawarehouse2.png)
+
+   **[!UICONTROL Versand planen]**: Die Datei kann über FTP unter **[!UICONTROL Erweiterte Versandoptionen]** bereitgestellt werden.
+
+   ![Bereitstellung planen](/help/main/c-reports/assets/datawarehouse3.png)
+
+   +++
 
 1. Klicken Sie auf **[!UICONTROL Diesen Bericht anfordern]**.
 
-   Die Dateibereitstellung kann je nach Umfang der angeforderten Daten bis zu 72 Stunden in Anspruch nehmen. Sie können den Fortschritt Ihrer Anforderung jederzeit überprüfen, indem Sie auf [!UICONTROL Werkzeuge] > [!UICONTROL Data Warehouse] > [!UICONTROL Request Manager] klicken.
-
-   Wenn Sie Daten erneut anfordern möchten, die Sie in der Vergangenheit angefordert haben, können Sie bei Bedarf eine alte Anfrage vom [!UICONTROL Anforderungs-Manager] duplizieren.
+   Die Dateibereitstellung kann je nach Umfang der angeforderten Daten bis zu 72 Stunden in Anspruch nehmen. Der Fortschritt der Anfrage kann jederzeit durch Klicken auf **[!UICONTROL Tools]** > **[!UICONTROL Data Warehouse]** > **[!UICONTROL Anforderungs-Manager]** überprüft werden. Um Daten erneut anzufordern, die in der Vergangenheit angefordert wurden, duplizieren Sie die alte Anfrage vom **[!UICONTROL Anforderungs-Manager]**.
 
 Weitere Informationen über [!DNL Data Warehouse] finden Sie in der [!DNL Analytics]-Hilfsdokumentation unter den folgenden Links:
 
-* [Data Warehouse-Anfrage erstellen](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/t-dw-create-request.html?lang=de)
+* [Erstellen einer Data Warehouse-Anforderung](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/t-dw-create-request.html?lang=de)
 * [Best Practices für Data Warehouse](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse-bp.html?lang=de)
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-reporting.md}}

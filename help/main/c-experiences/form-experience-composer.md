@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -100,7 +100,7 @@ Verwenden Sie diese Optionen, um Inhalte bereitzustellen, die bereits in [!DNL T
   1. Wählen Sie das Bild aus und klicken Sie dann auf **[!UICONTROL Links bearbeiten]**.
   1. Geben Sie die URL ein oder wählen Sie die Seite der Site aus und klicken Sie dann auf **[!UICONTROL Aktualisieren]**.
 
-* **[!UICONTROL Experience Fragment ändern]**: Wählen Sie ein Experience Fragment aus. Siehe [Experience Fragments](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+* **[!UICONTROL Experience Fragment ändern]**: Wählen Sie ein Experience Fragment aus. Siehe [Experience Fragments](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
 * **[!UICONTROL Inhaltsfragment ändern]**: Wählen Sie ein Inhaltsfragment aus. Siehe [Inhaltsfragmente](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md).
 * **[!UICONTROL Umleitungsangebot ändern]**: Wählen Sie ein vorhandenes Umleitungsangebot aus. Siehe [Umleitungsangebote erstellen](/help/main/c-experiences/c-manage-content/offer-redirect.md).
 * **[!UICONTROL Remote-Angebot ändern]**: Wählen Sie ein vorhandenes Remote-Angebot aus. Siehe [Remote-Angebote erstellen](/help/main/c-experiences/c-manage-content/about-remote-offers.md).

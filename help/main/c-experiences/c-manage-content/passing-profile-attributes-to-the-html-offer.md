@@ -1,7 +1,7 @@
 ---
 keywords: dynamische Daten;Assets;Daten;Angebote;personalisierte Angebote;persönliche Angebote;Token ersetzen
-description: Erfahren Sie, wie Sie in [!DNL Adobe Target] dynamische Daten an Angebote übergeben.
-title: Wie übergebe ich dynamische Daten in Angebote?
+description: Erfahren Sie, wie Sie Besucher- und Aktivitätsinformationen in Angeboten mit dynamischen Werten anzeigen, die [!DNL Adobe Target] Server-seitig ersetzt.
+title: Übergeben dynamischer Daten in Angebote
 feature: Experiences and Offers
 role: User, Developer
 level: Intermediate
@@ -23,33 +23,49 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '548'
-ht-degree: 55%
+source-wordcount: '587'
+ht-degree: 12%
 ---
-# Übergeben dynamischer Daten in Angebote
+# Übergeben dynamischer Daten in Angebote {#pass-dynamic-data}
 
-Sie können Besucherinformationen, die im Profil [!DNL Adobe Target] gespeichert sind, dynamisch anzeigen. Ebenso können Aktivitätsinformationen (wie der Name der Aktivität oder der Name des Erlebnisses) auch verwendet werden, um ein einzelnes Angebot zu erstellen, das personalisierte Inhalte dynamisch basierend auf den Interessen des Besuchers, dem vergangenem Verhalten und Gesamtprofil zurückgibt.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Besucher- und Aktivitätsinformationen in Angeboten mit dynamischen Werten anzeigen können, die [!DNL Adobe Target] Server-seitig ersetzt.
+
+>[!ENDSHADEBOX]
+
+In Angeboten können Besucherinformationen angezeigt werden, die im Profil [!DNL Adobe Target] gespeichert sind. Aktivitätsinformationen wie der Name der Aktivität oder des Erlebnisses können auf die gleiche Weise verwendet werden. Ein einzelnes Angebot gibt dann personalisierte Inhalte zurück, die auf den Interessen, dem früheren Verhalten und dem Gesamtprofil jedes Besuchers basieren.
+
+Voreinstellungen, Verhalten und Status eines Besuchers können im Profil gespeichert werden, sodass die Nachricht bei den nächsten Besuchen wiederholt werden kann. Dynamische Angebote können auch skaliert werden: Ein einzelnes Angebot innerhalb einer Aktivität zeigt personalisierte Nachrichten für alle Besucher an. Wenn sich die Absicht eines Besuchers ändert, spiegelt der Inhalt der Website diese Änderungen automatisch wider.
 
 ## Business Cases
 
-* Fördern Sie ein Angebot mit Rabatt, um das zuletzt gekaufte Produkt „erneut aufzufüllen“ oder „nachzufüllen“. Anstatt ein separates Angebot für jedes Element in Ihrem Katalog zu erstellen, können Sie ein Angebot mit dynamischem Text erstellen, das das „zuletzt gekaufte Produkt“ aus dem Profil liest und einen Link im Angebot anzeigt.
-* Ein Besucher gelangt über `keyword=world` `cup` auf Ihre Landingpage. Der Begriff *World cup* wird im Angebot angezeigt.
-* Personalisieren Sie ein Recommendations-Label mit Informationen wie (1) dem letzten Artikel, der zum Warenkorb eines Besuchers hinzugefügt wurde (Nike Air Max 1000s), (2) der Farbpräferenz des Besuchers (schwarz) und (3) der bevorzugten Nicht-Schuh-Kategorie des Besuchers (Hoodies). Beispiel: „Ergänzen Sie Ihre ‚Nike Air Max 1000s‘ mit diesen coolen ‚schwarzen‘ Hoodies!“
-
-## Technische Vorteile
-
-Da besucherspezifische Voreinstellungen, Verhaltensweisen und Status im Besucherprofil gespeichert werden können, können Sie diese Nachricht bei den nächsten Besuchen wiederholen. Dynamische Angebote ermöglichen eine größere Reichweite, da Sie ein einzelnes Angebot innerhalb einer Aktivität einrichten können, das personalisierte Nachrichten für alle Besucher anzeigt. Wenn sich die Absicht des Benutzers ändert, werden die Änderungen automatisch in Ihre Website-Inhalte übernommen.
+* Fördern Sie ein Angebot mit Rabatt, um das zuletzt gekaufte Produkt „erneut aufzufüllen“ oder „nachzufüllen“. Anstelle eines separaten Angebots für jedes Element im Katalog liest ein Angebot mit dynamischem Text das „zuletzt gekaufte Produkt“ aus dem Profil und zeigt einen Link im Angebot an.
+* Ein Besucher kommt auf der Landingpage mit `keyword=world cup` an. Das Angebot zeigt die Bezeichnung *Weltmeisterschaft*.
+* Personalisieren Sie ein Recommendations-Label mit Informationen wie (1) dem letzten Artikel, der zum Warenkorb des Besuchers hinzugefügt wurde (Nike Air Max 1000s), (2) der Farbpräferenz des Besuchers (schwarz) und (3) der bevorzugten Nicht-Schuh-Kategorie des Besuchers (Hoodies). Beispiel: „Ergänzen Sie Ihre ‚Nike Air Max 1000s‘ mit diesen coolen ‚schwarzen‘ Hoodies!“
 
 ## Beispiel
 
-* `mboxCreate("landingpage"`, `"profile.keyword=World Cup");`
+Bei at.js 2.x wird der Profilparameter in der Seitenladeanforderung mit [targetPageParams()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html?lang=de) übergeben:
+
+```javascript
+targetPageParams = function() {
+  return {
+    "profile.keyword": "World Cup"
+  };
+};
+```
+
+Das Angebot verwendet dann den Parameter :
 
 * HTML-Angebotscode: `Get your ${profile.keyword} information here!`
-* Besucher sieht: Hier erhalten Sie Ihre WM-Infos!
+* Text für den Besucher angezeigt: Holen Sie sich Ihre WM-Informationen hier!
 
-Bei folgenden Werten ist eine Tokenersetzung möglich:
+## Verfügbare Werte für Token-Ersatz {#token-values}
+
+Die folgenden Werte können durch ihren Inhalt in einem Angebot ersetzt werden:
 
 | Wert | Beispiele |
 |--- |--- |
@@ -57,47 +73,59 @@ Bei folgenden Werten ist eine Tokenersetzung möglich:
 | Skript-Profilparameter | `${user.lifetimeSpend}` |
 | mbox-Parameter | `${mbox.favoriteColor}` |
 | Kampagneninformationen | `${campaign.name}`, `${campaign.recipe.name}`, `${campaign.id}`, `${campaign.recipe.id}`, und `${campaign.recipe.trafficType}` |
-| Unique Visitor-ID | `${user.pcId}` |
+| Unique Visitor ID | `${user.pcId}` |
 | Eindeutige Sitzungs-ID | `${user.sessionId}` |
-| Erste Sitzung des Besuchers (TRUE oder FALSE) | `${user.isFirstSession}` |
+| Erste Sitzung des Besuchers (true oder false) | `${user.isFirstSession}` |
 | Vergangenes Verhalten | `${user.endpoint.lastPurchasedEntity}`, `${user.endpoint.lastViewedEntity}`, `${user.endpoint.mostViewedEntity}`, `${user.endpoint.categoryAffinity}` |
 
-Informationen in der Konsole zum Debugging, wie `${campaign.name}`, `${campaign.id}`, `${campaign.recipe.name}`, `${campaign.recipe.id}`, `${offer.name}`, `${offer.id}`, `${campaign.name}`
+Zu Debugging-Zwecken können Informationen wie `${campaign.name}`, `${campaign.id}`, `${campaign.recipe.name}`, `${campaign.recipe.id}`, `${offer.name}` und `${offer.id}` in der Konsole protokolliert werden.
 
-Weitere Beispiele für [!DNL Recommendations]-Designs finden Sie unter [Designübersicht](/help/main/c-recommendations/c-design-overview/design-overview.md).
+Informationen zu [!DNL Recommendations] Designs finden Sie in den zusätzlichen Beispielen in [Designübersicht](/help/main/c-recommendations/c-design-overview/design-overview.md).
 
 ## Implementierung
 
-Verwenden Sie für Profilparameter, die an eine Mbox übergeben werden, die Syntax:
+Profilparameter, die an eine Mbox übergeben werden, verwenden die folgende Syntax:
 
-`${profile.parameter}`
+```text
+${profile.parameter}
+```
 
-Verwenden Sie für in einem Profilskript erstellte Profilparameter die Syntax :
+In einem Profilskript erstellte Profilparameter verwenden die folgende Syntax:
 
-`${user.parameter}`
+```text
+${user.parameter}
+```
 
-Bei Verwendung dynamischer Attribute in einem [!DNL Recommendations]-Design müssen Sie einen umgekehrten Schrägstrich ( \ ) vor dem Dollarzeichen ( $ ) einfügen, damit der dynamische Wert ordnungsgemäß gerendert wird:
+In einem [!DNL Recommendations]-Design wird ein dynamisches Attribut nur mit einem umgekehrten Schrägstrich ( \ ) vor dem Dollarzeichen ( $ ) korrekt dargestellt:
 
-`\${user.endpoint.lastViewedEntity}`
+```text
+\${user.endpoint.lastViewedEntity}
+```
 
-Da diese Variablen serverseitig durch den entsprechenden Wert ersetzt werden, werden für eine ordnungsgemäße Anzeige weder Anführungszeichen noch weiteres JavaScript benötigt.
+Diese Variablen werden auf der Serverseite durch ihren Wert ersetzt, sodass die Anzeige keine Anführungszeichen oder andere JavaScript erfordert.
 
-Standardwerte können auch für Werte angegeben werden, die für Angebote verfügbar gemacht werden sollen. Die Syntax lautet wie folgt:
+Werte, die Angeboten bereitgestellt werden, können auch einen Standardwert mit der folgenden Syntax aufweisen:
 
-`${user.testAttribute default="All Items!"}`
+```text
+${user.testAttribute default="All Items!"}
+```
 
-Wenn `testAttribute` nicht vorhanden oder leer ist, „Alle Elemente!“ wird ausgeschrieben. Wenn ein leerer Attributwert gültig ist und Sie ihn ausschreiben möchten, anstatt den Standardwert anzuzeigen, können Sie Folgendes verwenden:
+Wenn `testAttribute` nicht vorhanden oder leer ist, „Alle Elemente!“ wird ausgeschrieben. Wenn ein leerer Attributwert gültig ist und anstelle des Standardwerts ausgeschrieben werden muss, verwenden Sie:
 
-`${user.testAttribute default="All Items!" show_blank="true"}`
+```text
+${user.testAttribute default="All Items!" show_blank="true"}
+```
 
-Sie können auch einen Escape und Unescape für anzuzeigende Werte durchführen. Wenn Ihr Wert beispielsweise über ein Apostroph verfügt, können Sie den Wert mit Escape-Zeichen versehen, damit der JavaScript auf der Seite nicht beschädigt wird. (Angebote werden in JavaScript geschrieben, deshalb könnte ein Apostroph mit einem einfachen Anführungszeichen verwechselt werden.) Beispiel:
+Angezeigte Werte können auch maskiert oder maskiert werden. Beispielsweise kann ein Wert mit einem Apostroph mit Escape-Zeichen versehen werden, damit der JavaScript auf der Seite nicht beschädigt wird: Angebote werden in JavaScript geschrieben, sodass ein einzelnes Apostroph mit einem Zitat verwechselt werden kann. Beispiel:
 
-`${user.encodedValue encode="unescape"}`
+```text
+${user.encodedValue encode="unescape"}
+```
 
-`${user.unencodedValue encode="escape"}`
+```text
+${user.unencodedValue encode="escape"}
+```
 
-Für Angebotsparameter (offer.name, offer.id), die im Inhalt eines Angebots verwendet werden:
-
-Wenn dieses Angebot eines von mehreren Angeboten ist, die für ein Erlebnis festgelegt wurden, wird der Wert des zuletzt hinzugefügten Angebots in den Parameterwert eingefügt. Das bedeutet, dass diese Parameter auf Erlebnisebene ausgewertet werden.
+Die im Inhalt eines Angebots verwendeten Angebotsparameter (`offer.name`, `offer.id`) werden auf Erlebnisebene ausgewertet. Wenn das Angebot eines von mehreren Angeboten ist, die für ein Erlebnis festgelegt wurden, übernimmt der Parameter den Wert des zuletzt hinzugefügten Angebots.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

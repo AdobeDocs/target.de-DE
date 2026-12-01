@@ -1,7 +1,7 @@
 ---
 keywords: FAQ; häufig gestellte Fragen; Analytics für Target; a4T; Metrik; Metrikdefinitionen
-description: Hier finden Sie Antworten auf Fragen zu Metrikdefinitionen und zur Verwendung von Analytics für [!DNL Target] (A4T). Mit A4T können Sie Analytics-Berichte mit Adobe-[!DNL Target]-Aktivitäten verwenden.
-title: Wo finde ich Informationen zu Metrikdefinitionen mit A4T?
+description: Hier finden Sie Antworten auf Fragen zu Metrikdefinitionen und zur Verwendung von Analytics für [!DNL Target] (A4T). A4T ermöglicht das Analytics-Reporting für [!DNL Target] Aktivitäten.
+title: Metrikdefinitionen – Häufig gestellte Fragen zu A4T
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate
@@ -18,46 +18,48 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '369'
-ht-degree: 34%
+source-wordcount: '361'
+ht-degree: 10%
 ---
-# Metrikdefinitionen – Häufig gestellte Fragen zu A4T
+# Metrikdefinitionen – Häufig gestellte Fragen zu A4T {#a4t-faq-metric-definition}
 
-Dieses Thema enthält Antworten auf Fragen, die häufig zu Metrikdefinitionen und zur Verwendung von [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe Target] (A4T) gestellt werden.
+>[!BEGINSHADEBOX]
 
-## Wie ist die Gültigkeit für eine Aktivitätszugehörigkeit? Wie lange nach dem Eintritt der Aktivität werden die Aktionen der Besucher in der Aktivität gezählt, wenn sie sie nicht erneut sehen? {#section_41B4958F33534E4B96DEE0C981227A79}
+**Auf dieser Seite:** Erfahren Sie die Antworten auf häufig gestellte Fragen zu Metrikdefinitionen, wenn [!DNL Analytics] als Berichtsquelle für [!DNL Target] (A4T) verwendet wird.
 
-+++Antwort
-Die Standardgültigkeit für die Aktivität beträgt 90 Tage nach der letzten Interaktion des Besuchers mit der Aktivität. Diese Einstellung kann bei Bedarf von ClientCare angepasst werden. Diese Einstellung gilt für alle Aktivitäten, daher sollte sie nicht nur für einen Fall angepasst werden.
+>[!ENDSHADEBOX]
+
+Diese Seite beantwortet häufig gestellte Fragen zu Metrikdefinitionen, wenn [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe Target] (A4T) verwendet wird.
+
++++ Ablauf der Mitgliedschaft in der Aktivität
+
+Die Standardgültigkeit für die Aktivität ist 90 Tage nach der letzten Interaktion eines Besuchers mit der Aktivität. Die Aktionen eines Besuchers werden bis dahin in der Aktivität gezählt, auch wenn der Besucher die Aktivität nicht erneut sieht. Diese Einstellung kann bei Bedarf von der Kundenunterstützung angepasst werden. Diese Einstellung gilt für alle Aktivitäten, daher sollte sie nicht nur für einen Fall angepasst werden.
 
 +++
 
-## Warum kann ich bei der Konfiguration meiner Zielmetriken nicht auf die erweiterten Einstellungen zugreifen? {#adv-settings}
++++ Erweiterte Einstellungen für Zielmetriken nicht zugänglich
 
-+++Antwort
-Die [!UICONTROL erweiterten Einstellungen] sind nicht für Aktivitäten verfügbar, die [!DNL Analytics] als Berichtsquelle (A4T) verwenden.
+Die **[!UICONTROL erweiterten Einstellungen]** sind nicht für Aktivitäten verfügbar, die [!DNL Analytics] als Berichtsquelle (A4T) verwenden.
 
-Für Aktivitäten, die A4T verwenden, verwendet die Zielmetrik immer die Einstellungen &quot;[!UICONTROL Anzahl erhöhen und Benutzer in Aktivität behalten]&quot; und &quot;[!UICONTROL Bei jeder Impression]&quot;. Diese Einstellungen sind *nicht* konfigurierbar.
+Für Aktivitäten, die A4T verwenden, verwendet die Zielmetrik immer die Einstellungen **[!UICONTROL Anzahl erhöhen und Benutzer in Aktivität behalten]** und **[!UICONTROL Bei jeder Impression]**. Diese Einstellungen sind *nicht* konfigurierbar.
 
-Für Nicht-A4T-Aktivitäten können Sie die [erweiterten Einstellungsoptionen](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B) verwenden, um zu verwalten, wie Sie den Erfolg messen. Zu den Optionen gehören das Hinzufügen von Abhängigkeiten, die Auswahl, ob der Benutzer in der Aktivität bleiben oder entfernt werden soll, und die Auswahl, ob die Metrik einmal pro Eintritt oder bei jeder Impression gezählt werden soll. Sie können auf die [!UICONTROL erweiterten Einstellungen] in einer Nicht-A4T-Aktivität zugreifen, indem Sie auf die vertikalen Auslassungszeichen > [!UICONTROL Erweiterte Einstellungen] klicken, wie unten dargestellt:
+Für Nicht-A4T-Aktivitäten verwalten die [erweiterten Einstellungsoptionen](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B), wie der Erfolg gemessen wird. Zu den Optionen gehören das Hinzufügen von Abhängigkeiten, die Auswahl, ob der Benutzer in der Aktivität bleiben oder entfernt werden soll, und die Auswahl, ob die Metrik einmal pro Eintritt oder bei jeder Impression gezählt werden soll. Die Optionen für die **[!UICONTROL erweiterten Einstellungen]** sind in einer Nicht-A4T-Aktivität verfügbar, indem Sie auf die vertikalen Auslassungszeichen > **[!UICONTROL Erweiterte Einstellungen]** klicken, wie unten dargestellt:
 
 ![Erweiterte Einstellungen](/help/main/c-activities/r-success-metrics/assets/advanced-settings.png)
 
 +++
 
-## Was sind berechnete Metriken und wie ersetzen sie die SiteCatalyst:Event-Mbox, die ich verwendet habe? {#section_D59F4719E6B94758A2187427C17F8EF3}
++++ Berechnete Metriken und die SiteCatalyst:Event-Mbox
 
-+++Antwort
-Mit errechneten Metriken können Sie benutzerdefinierte Metriken erstellen, die aus Segmenten oder mathematischen Berechnungen abgeleitet wurden. In der Vergangenheit hätten Sie vielleicht die `SiteCatlayst:Event` Mbox verwendet, in der `evar27=shoes` und das Ereignis `purchase` lauteten. Jetzt erstellen Sie ein Segment mit `evar27=shoes` und anschließend eine errechnete Metrik, in der das Ereignis mit dem übernommenen Segment `purchase` lautet. Diese Metriken können jederzeit erstellt werden, auch nachdem die Aktivität gestartet wurde. Anschließend können sie für jeden Bericht in Analytics verwendet werden.
+Berechnete Metriken erstellen benutzerdefinierte Metriken, die aus Segmenten oder mathematischen Berechnungen abgeleitet werden. In der Vergangenheit wurde die `SiteCatalyst:Event`-Mbox verwendet, wobei `evar27=shoes` und das Ereignis `purchase` ist. Jetzt wird ein Segment mit `evar27=shoes` erstellt und dann eine berechnete Metrik, wobei das Ereignis `purchase` ist, mit angewendetem Segment. Diese Metriken können jederzeit erstellt werden, auch nachdem die Aktivität gestartet wurde. Sie können dann für jeden Bericht in [!DNL Analytics] verwendet werden.
 
 +++
 
-## Ordnet A4T mehreren Kampagnen die Konversionen zu? {#section_7F15C727206440CD86B3A8CE77087DF9}
++++ Attribution von Konversionen auf mehrere Kampagnen
 
-+++Antwort
-Ja, mithilfe der Einstellung „Vollständige Zuordnung“.
+Ja, A4T schreibt Konversionen mehreren Kampagnen zu, wenn die Einstellung „Vollständige Zuordnung“ verwendet wird.
 
 +++
 

@@ -29,113 +29,95 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b608d181c660201f2c373ec8a1ac6e95be1be96c
+source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 39%
+source-wordcount: '673'
+ht-degree: 24%
 ---
 # [!DNL Target] Versionshinweise (aktuell)
 
-Informieren Sie sich über die neuesten Funktionen, Verbesserungen und Fehlerbehebungen in [!DNL Adobe Target]. Diese Versionshinweise enthalten auch Aktualisierungen für [!DNL Target] APIs, SDKs, die [!DNL Adobe Experience Platform Web SDK], at.js und ggf. andere Plattformkomponenten.
+Erkunden Sie die neuesten Funktionen, Verbesserungen und Fehlerbehebungen in [!DNL Adobe Target]. In diesen Versionshinweisen werden auch Aktualisierungen von [!DNL Target] APIs, SDKs, der [!DNL Adobe Experience Platform Web SDK], at.js und ggf. anderen Plattformkomponenten behandelt.
 
-(Die Nummern in Klammern dienen der internen Nutzung durch [!DNL Adobe].)
+Die Problemnummern, z. B. TGT-12345, dienen internen [!DNL Adobe]-Zwecken.
 
 ## [!DNL Target Standard/Premium] 26.11.1 (12. November 2026)
 
-**[!UICONTROL Aktivitäten]**
-
-+++Details anzeigen
-
-* **[!DNL Coworker]Einstiegspunkte wurden zur Liste Aktivitäten hinzugefügt**. Wenn Ihr Unternehmen Zugriff auf [!DNL Coworker] hat, enthält die Liste [!UICONTROL Aktivitäten] jetzt für jede Aktivität eine Schaltfläche **[!UICONTROL Live-]** überprüfen und ein Menü **[!UICONTROL Mitarbeiter fragen]**. Verwenden Sie sie, [!DNL Coworker] Ihre Live-Aktivitäten zu überprüfen oder Fragen zu einer bestimmten Aktivität zu beantworten. (TGT-56536)
-  [Weitere Informationen](../c-activities/activities.md#coworker)
-+++
-
+<table>
+<thead>
+<tr>
+<th><strong>Einstiegspunkte für Kollegen zur Aktivitätenliste hinzugefügt</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot or GIF of the Coworker entry points in the Activities list here, for example <p><img src="assets/do-not-localize/coworker-entry-points.gif"></p> -->
+<p>Wenn Ihre Organisation Zugriff auf [!DNL Coworker] hat, enthält die Liste <strong>Aktivitäten</strong> jetzt eine Schaltfläche <strong>Meine Live-Tests überprüfen</strong> und ein Menü <strong>Kollegen fragen</strong> für jede Aktivität. Verwenden Sie sie, damit [!DNL Coworker] Ihre Live-Aktivitäten überprüfen oder Fragen zu einer bestimmten Aktivität beantworten kann.</p>
+<p>Weitere Informationen finden Sie in der Liste <a href="../c-activities/activities.md#coworker">Aktivitäten</a>.</p>
+<p>Anfrage-Referenz: TGT-56536</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## [!DNL Target Standard/Premium] 26.10.2 (15. Oktober 2026)
 
-**[!UICONTROL Aktivitäten]**
+<table>
+<thead>
+<tr>
+<th><strong>Safari-Unterstützung zu Adobe Target hinzugefügt</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot or GIF of the Safari overlay in the VEC here, for example <p><img src="assets/do-not-localize/safari-support.gif"></p> -->
+<p>[!DNL Target] wird jetzt im Browser [!DNL Safari] unterstützt. Beachten Sie, dass Visual Experience Composer und [!DNL Enhanced Experience Composer] in [!DNL Safari] nicht unterstützt werden. Daher wird jetzt eine Überlagerung in [!DNL VEC] angezeigt, um Benutzende darüber zu informieren, dass sie zu [!DNL Chrome] wechseln müssen, um den Editor zu verwenden.</p>
+<p>Weitere Informationen finden Sie in den <a href="../c-experiences/c-visual-experience-composer/visual-experience-composer.md#browser-requirements">Browser-Anforderungen</a>.</p>
+<p>Anfrage-Referenz: TGT-55853</p>
+</td>
+</tr>
+</tbody>
+</table>
 
-+++Details anzeigen
-
-* **Falsche Zieleinstellungen in der Aktivitätsübersicht angezeigt**. Es wurde ein Problem behoben, bei dem die Zieleinstellungen, die auf der Seite **[!UICONTROL Übersicht]** einer Aktivität angezeigt wurden, falsch waren. Beispielsweise wurde `https://` zur Seiten-URL hinzugefügt und die Bedingung **[!UICONTROL URL enthält]** wurde nicht angezeigt, obwohl die tatsächliche Zielkonfiguration korrekt war. (TGT-56326)
-
-+++
-
-**[!UICONTROL Recommendations]**
-
-+++Details anzeigen
-
-* **Backup-Empfehlungen, die angezeigt werden, nachdem eine Promotion in einer Live-Aktivität aktualisiert wurde**. Es wurde ein Problem behoben, bei dem das Bearbeiten einer Promotion in einer Live [!DNL Recommendations]-Aktivität dazu führte, dass [!DNL Target] neue Promotion- und Empfehlungseinheiten erstellte, obwohl sich in ihrer Definition nichts änderte. (TGT-56369)
-
-+++
-
-**[!UICONTROL Berichte]**
-
-+++Details anzeigen
-
-* **Berichtvorgaben nach zwei Wochen gelöscht**. Es wurde ein Problem behoben, bei dem die Berichtsvoreinstellungen, die Benutzende für eine Aktivität gespeichert hatten, nach etwa zwei Wochen automatisch gelöscht wurden. (TGT-56374)
-
-+++
-
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **Safari-Unterstützung zu[!DNL Adobe Target]** hinzugefügt. [!DNL Target] wird jetzt im [!DNL Safari]-Browser unterstützt. Beachten Sie, dass Visual Experience Composer und [!DNL Enhanced Experience Composer] in [!DNL Safari] nicht unterstützt werden. Daher wird jetzt im [!DNL VEC] eine Überlagerung angezeigt, die Benutzer darüber informiert, dass sie zur Verwendung des Editors zu [!DNL Chrome] wechseln müssen. (TGT-55853)
-  [Weitere Informationen](../c-experiences/c-visual-experience-composer/visual-experience-composer.md#browser-requirements)
-+++
-
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Aktivitäten] | **Falsche Zieleinstellungen, die in der Aktivitätsübersicht angezeigt werden**<br> Es wurde ein Problem behoben, bei dem die Zieleinstellungen, die auf der Seite **[!UICONTROL Übersicht]** einer Aktivität angezeigt werden, falsch waren. Beispielsweise wurde `https://` zur Seiten-URL hinzugefügt und die Bedingung **[!UICONTROL URL enthält]** wurde nicht angezeigt, obwohl die tatsächliche Zielkonfiguration korrekt war. | TGT-56326 |
+| [!UICONTROL Recommendations] | **Sicherungsempfehlungen, die nach der Aktualisierung einer Promotion in einer Live-Aktivität angezeigt werden**<br> Es wurde ein Problem behoben, durch das die Bearbeitung einer Promotion in einer Live-Aktivität [!DNL Recommendations] dazu führte, dass [!DNL Target] neue Promotion- und Empfehlungseinheiten erstellte, auch wenn sich deren Definition nicht änderte. | TGT-56369 |
+| [!UICONTROL Berichte] | **Berichtsvoreinstellungen, die nach zwei Wochen gelöscht wurden**<br> Es wurde ein Problem behoben, bei dem die Berichtsvoreinstellungen, die Benutzer für eine Aktivität gespeichert haben, nach etwa zwei Wochen automatisch gelöscht wurden. | TGT-56374 |
 
 ## [!DNL Target Standard/Premium] 26.10.1 (13. Oktober 2026)
 
-**[!UICONTROL Analytics for Target]**
-
-+++Details anzeigen
-
-* **A4T-Reporting schlägt mit dem Fehler „Irgendetwas ist schiefgelaufen“**. Es wurde ein Problem behoben, bei dem bei [!DNL A4T] Aktivitäten mit einer neu hinzugefügten Report Suite im [!DNL Target] Bericht der Fehler „Etwas ist schiefgelaufen“ anstelle der Ergebnisse angezeigt wurde. Wenn Sie **[!UICONTROL In Analytics anzeigen]** klicken, wird auch die Meldung „Inkompatible Report Suite“ mit fehlenden [!DNL Analytics for Target] angezeigt. (TGT-56389)
-
-+++
-
-**[!UICONTROL Visual Experience Composer] (VEC)**
-
-+++Details anzeigen
-
-* **Raw-HTML wird anstelle des Angebotsnamens für [!DNL Experience Fragments] angezeigt, die über eine Mbox bereitgestellt werden**. Es wurde ein Problem behoben **[!UICONTROL bei dem im Bedienfeld]**&#x200B;Änderungen“ rohe HTML/Code anstelle des Angebotsnamens angezeigt wurde, wenn ein [!DNL Experience Fragment] über eine Mbox bereitgestellt wurde. (TGT-56241)
-
-+++
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Analytics for Target] | Das **A4T-Reporting schlägt mit dem Fehler „Etwas ist schiefgelaufen“ fehl**<br> Es wurde ein Problem behoben, bei dem bei [!DNL A4T] Aktivitäten mit einer neu hinzugefügten Report Suite im Bericht [!DNL Target] anstelle der Ergebnisse der Fehler „Etwas ist schiefgelaufen“ angezeigt wurde. Beim Klicken auf **[!UICONTROL In Analytics anzeigen]** wurde auch die Meldung „Inkompatible Report Suite“ angezeigt, der zufolge [!DNL Analytics for Target] Klassifizierungsinformationen fehlten. | TGT-56389 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Rohe HTML wird anstelle des Angebotsnamens für [!DNL Experience Fragments] angezeigt, die über eine Mbox bereitgestellt wurde**<br> Es wurde ein Problem behoben, bei dem im Bedienfeld **[!UICONTROL Änderungen]** rohe HTML/Code anstelle des Angebotsnamens angezeigt wurde, wenn eine [!DNL Experience Fragment] über eine Mbox bereitgestellt wurde. | TGT-56241 |
 
 ## Zeitkritische Updates, die Sie kennen sollten {#time-sensitive}
 
-[!BADGE Wichtig]{type=Informative}
+>[!IMPORTANT]
+>
+>Für zeitkritische Updates im Zusammenhang mit [!DNL Adobe Target] und Ihrer Implementierung bietet [!DNL Adobe] detaillierte Versionshinweise und Dokumentation über [!UICONTROL Experience League]. Sehen Sie sich die folgenden wichtigen Highlights an, die für Ihre Implementierung relevant sind.
 
-Für zeitkritische Updates im Zusammenhang mit der [!DNL Adobe Target] und Ihrer Implementierung bietet [!DNL Adobe] detaillierte Versionshinweise und Dokumentation über [!UICONTROL Experience League]. Im Folgenden finden Sie einige wichtige Highlights, die für Ihre Implementierung relevant sind:
+### Veraltungs-Umschalter für Benutzeroberflächenversion von [!DNL Target]
 
-### Veraltungs-Umschalter für [!DNL Target]-Benutzeroberfläche
+Weitere Informationen finden Sie unter Häufig gestellte Fragen zur Aktualisierung der [[!DNL Target] Benutzeroberfläche](/help/main/c-intro/updated-ui-faq.md).
 
-Weitere Informationen finden Sie unter [[!DNL Target] Häufig gestellte Fragen zur Benutzeroberflächen-Aktualisierung](/help/main/c-intro/updated-ui-faq.md).
-
-## Zusätzliche Versionshinweise und Versionsdetails
+## Zusätzliche Ressourcen
 
 | Ressource | Details |
-|--- |--- |
+|---|---|
 | [Versionshinweise: Adobe Target Platform Experience Web SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=de) | Details zu Änderungen in den einzelnen Versionen von Platform Web SDK. |
 | [„at.js“-Versionsdetails](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=de){target=_blank} | Details zu den Änderungen in den einzelnen Versionen der at.js-JavaScript-Bibliothek von [!DNL Adobe Target] |
-
-## Dokumentationsänderungen, historische Versionshinweise und Experience Cloud-Versionshinweise
-
-Neben den Hinweisen für jede Version bieten die folgenden Ressourcen zusätzliche Informationen:
-
-| Ressource | Details |
-|--- |--- |
-| [Dokumentationsänderungen](/help/main/r-release-notes/doc-change.md) | Enthält detaillierte Informationen zu Aktualisierungen dieses Benutzerhandbuchs, die nicht in diesen Versionshinweisen enthalten sind. |
-| [Versionshinweise für vorherige Versionen](/help/main/r-release-notes/release-notes-for-previous-releases.md). | Sehen Sie sich Informationen zu neuen Funktionen und Verbesserungen älterer Versionen von Target Standard und Target Premium an. |
-| [Versionshinweise zu Adobe Experience Cloud](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=de){target=_blank} | Sehen Sie sich die aktuellen Versionshinweise für die Adobe Experience Cloud-Lösungen an. |
+| [Dokumentationsänderungen](/help/main/r-release-notes/doc-change.md) | Detaillierte Informationen zu Aktualisierungen dieses Handbuchs, die nicht in diesen Versionshinweisen enthalten sind. |
+| [Versionshinweise für frühere Versionen](/help/main/r-release-notes/release-notes-for-previous-releases.md) | Informationen zu neuen Funktionen und Verbesserungen in früheren Versionen von Target Standard und Target Premium. |
+| [Versionshinweise zu Adobe Experience Cloud](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=de){target=_blank} | Aktuelle Versionshinweise für die Adobe Experience Cloud-Lösungen. |
 
 ## Vorabinformationen zu Versionen {#section_5D588F0415A2435B851A4D0113ACA3A0}
 
-Mit den folgenden Ressourcen können Sie sehen, was in der nächsten Target-Version zu finden ist.
+Mit den folgenden Ressourcen können Sie sehen, was in der nächsten [!DNL Target]-Version kommt.
 
 | Ressource | Details |
-|--- |--- |
+|---|---|
 | [Adobe Priority-Produktaktualisierung](https://www.adobe.com/de/subscription/priority-product-update.html){target=_blank} | Empfangen Sie vorab Benachrichtigungen über bevorstehende Produktverbesserungen an [!DNL Target] und anderen [!DNL Adobe Experience Cloud]-Lösungen. |
-| [Target-Versionshinweise – Vorabversion](/help/main/r-release-notes/target-release-notes.md){target=_blank} | Informationen zu den Target-Versionen des aktuellen Monats, einschließlich Informationen zu Vorabversionen. |
+| [Target-Versionshinweise – Vorabversion](/help/main/r-release-notes/target-release-notes.md){target=_blank} | Informationen zu den [!DNL Target]-Versionen des aktuellen Monats, einschließlich Informationen zur Vorabversion. |

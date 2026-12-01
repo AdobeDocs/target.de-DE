@@ -1,7 +1,7 @@
 ---
 keywords: Experience Cloud-Zielgruppen; Zielgruppen
 description: Erfahren Sie, wie Adobe Experience Cloud-Zielgruppen es Experience Cloud-Programmen ermöglichen, Informationen über Website-Besuchende mit anderen Adobe-Programmen zu kommunizieren und auszutauschen.
-title: Wie verwende ich Adobe Experience Cloud-Zielgruppen in Target?
+title: Experience Cloud Audiences
 feature: Integrations
 role: User, Admin
 level: Beginner, Intermediate
@@ -20,24 +20,30 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '120'
-ht-degree: 13%
+source-wordcount: '127'
+ht-degree: 14%
 ---
-# Experience Cloud Audiences
+# Experience Cloud Audiences {#experience-cloud-audiences}
 
-[!DNL Adobe Experience Cloud audiences] können [!DNL Experience Cloud] Anwendungen Informationen über Website-Besucher kommunizieren und freigeben, sodass von jeder Anwendung dieselben Daten verwendet werden können.
+>[!BEGINSHADEBOX]
 
-Weitere Informationen zu [Experience Cloud-Zielgruppen](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=de) (Zielgruppenbibliothek) finden Sie im *Handbuch zur Oberfläche und Administration von Experience Cloud*.
+**Auf dieser Seite:** Erfahren Sie, wie [!DNL Adobe Experience Cloud audiences] [!DNL Experience Cloud]-Anwendungen Informationen über Website-Besucher austauschen und sehen Sie sich das Video zur Integration von [!DNL Target] mit ihnen an.
 
-## Video: Integrieren von [!DNL Target] mit [!DNL Experience Cloud Audiences] (10:48)
+>[!ENDSHADEBOX]
 
-In diesem Video erfahren Sie, wie Sie:
+[!DNL Adobe Experience Cloud audiences] Ermöglicht es [!DNL Experience Cloud] Anwendungen, Informationen über Website-Besucher zu kommunizieren und freizugeben, sodass dieselben Daten von jeder Anwendung verwendet werden können.
 
-* Beschreiben der Erstellung und Verwendung von Audiences mit [!DNL Analytics] und [!DNL Audience Manager]
+Weitere Informationen finden Sie unter [Experience Cloud-Zielgruppen](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=de) (Zielgruppenbibliothek).
+
+## Video: Integrieren von [!DNL Target] mit [!DNL Experience Cloud Audiences] (10:48) {#video}
+
+Das Video behandelt die folgenden Lernziele:
+
+* Erstellung und Verwendung von Audiences mit [!DNL Analytics] und [!DNL Audience Manager] beschreiben
 * Beschreiben, wie Zielgruppen aus anderen [!DNL Adobe]-Lösungen importiert werden
-* Erkunden des Admin-Panels von [!DNL Adobe Experience Cloud] (AEC)
-* Auflisten der Anforderungen für [!DNL Experience Cloud] ID (ECID)
+* Erkunden des Administratorbereichs von [!DNL Adobe Experience Cloud] (AEC)
+* Anforderungen für [!DNL Experience Cloud]-ID (ECID) auflisten
 
 >[!VIDEO](https://video.tv.adobe.com/v/35152)
