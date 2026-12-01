@@ -303,6 +303,6 @@ In diesem Video erfahren Sie, wie Profilskripte erstellt und verwendet werden.
 * Verwenden des Menüs „Verfügbare Token“ für den Zugriff auf verfügbare Optionen
 * Aktivieren und Deaktivieren von Profilskripten
 
->[!VIDEO](https://video.tv.adobe.com/v/17394)
+>[!VIDEO](https://video.tv.adobe.com/v/3507914?captions=ger)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

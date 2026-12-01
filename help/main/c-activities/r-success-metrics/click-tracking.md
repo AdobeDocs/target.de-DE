@@ -152,6 +152,6 @@ In diesem Video sind Informationen zur Erstellung von Klick-Tracking-Erfolgsmetr
 * Verstehen und Erstellen der Metriken **[!UICONTROL Konversion]**, **[!UICONTROL Umsatz]** und **[!UICONTROL Interaktion]**
 * Erstellen einer Metrik mit Klick-Tracking
 
->[!VIDEO](https://video.tv.adobe.com/v/17380)
+>[!VIDEO](https://video.tv.adobe.com/v/3507822?captions=ger)
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-click-tracking.md}}
