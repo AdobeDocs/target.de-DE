@@ -73,9 +73,9 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 32d9f9b0ebb37f558bce5ea327eba5c7388cfd20
+source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
 workflow-type: tm+mt
-source-wordcount: '6542'
+source-wordcount: '6530'
 ht-degree: 4%
 ---
 # Versionshinweise für vorherige Versionen
@@ -94,12 +94,10 @@ Die Versionshinweise sind in absteigender Reihenfolge nach Monat und Jahr der Ve
 
 ## [!DNL Target Standard/Premium] 26.9.8 (30. September 2026)
 
-### Funktionen
-
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>Rechner für den Stichprobenumfang</strong><br/></th>
+<th><strong>Rechner für den Stichprobenumfang</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -116,7 +114,7 @@ Die Versionshinweise sind in absteigender Reihenfolge nach Monat und Jahr der Ve
 <table>
 <thead>
 <tr>
-<th>[!BADGE NEW]{type=positive} <strong>AI Insights</strong><br/></th>
+<th><strong>KI-Erkenntnisse</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -130,7 +128,6 @@ Die Versionshinweise sind in absteigender Reihenfolge nach Monat und Jahr der Ve
 </tbody>
 </table>
 
-### Verbesserungen
 
 | Bereich | Ändern | Fehler |
 |---|---|---|
@@ -152,8 +149,6 @@ Die Versionshinweise sind in absteigender Reihenfolge nach Monat und Jahr der Ve
 
 ## [!DNL Target Standard/Premium] 26.9.5 (21. September 2026)
 
-### Funktion
-
 <table>
 <thead>
 <tr>
@@ -170,8 +165,6 @@ Die Versionshinweise sind in absteigender Reihenfolge nach Monat und Jahr der Ve
 </tr>
 </tbody>
 </table>
-
-### Verbesserungen
 
 | Bereich | Ändern | Fehler |
 |---|---|---|
@@ -342,10 +335,10 @@ Die Versionshinweise sind in absteigender Reihenfolge nach Monat und Jahr der Ve
 |---|---|---|
 | Aktivitäten | **Unvollständige Aktivitäts-URL in [!UICONTROL Aktivitätsübersicht]**<br>Es wurde ein Problem behoben, bei dem in der [!UICONTROL Aktivitätsübersicht] nicht die vollständige URL für eine Aktivität angezeigt wurde. | TGT-54029 |
 | Aktivitäten | **Nicht lokalisiertes Datumsformat in Aktivitätsberichten**<br> Fehlerkorrektur: Das Datumsformat wurde auf der Registerkarte **[!UICONTROL Berichte]** nicht lokalisiert, wenn Sie eine Option **Letzte X Tage** aus der Dropdown-Liste **[!UICONTROL Vorgegebener Datumsbereich]** ausgewählt haben. | TGT-51637 |
-| Aktivitäten | **Die formularbasierte Aktivität kann mit bestimmten GB18030-Zeichen nicht am [!UICONTROL Speicherort]**<br> gespeichert werden. Es wurde ein Problem behoben, bei dem eine formularbasierte Aktivität nicht gespeichert werden konnte, wenn das Feld&#x200B;**[!UICONTROL &#x200B; Speicherort &#x200B;]**&#x200B;bestimmte GB18030-Zeichen enthielt. | TGT-46980 |
+| Aktivitäten | **Die formularbasierte Aktivität kann mit bestimmten GB18030-Zeichen nicht am [!UICONTROL Speicherort]**<br> gespeichert werden. Es wurde ein Problem behoben, bei dem eine formularbasierte Aktivität nicht gespeichert werden konnte, wenn das Feld**[!UICONTROL  Speicherort ]**bestimmte GB18030-Zeichen enthielt. | TGT-46980 |
 | [!UICONTROL Zielgruppen] | **Nicht lokalisierter Kalender im Zielgruppen-Fluss für vereinfachtes und traditionelles Chinesisch erstellen**<br> Es wurde ein Problem behoben, bei dem der Kalender in den Feldern **[!UICONTROL Start]** und **[!UICONTROL Ende]** der Attribute **[!UICONTROL Zeitrahmen]** während des Flusses „Zielgruppe erstellen“ nicht in den Gebietsschemata „Vereinfachtes Chinesisch“ (CHS) und „Traditionelles Chinesisch (CHT)“ lokalisiert wurde. | TGT-50619 |
 | [!UICONTROL Visual Experience Composer] (VEC) | **Nicht lokalisierte QuickInfos im aktualisierten Activity Builder**<br> Es wurden Lokalisierungsprobleme behoben, bei denen **[!UICONTROL Optimierungen]** und **[!UICONTROL Inhalts-QuickInfos]** in dem aktualisierten [!UICONTROL Visual Experience Composer]-Activity Builder nicht lokalisiert waren. | TGT-53721 |
-| [!UICONTROL Visual Experience Composer] (VEC) | **Nicht lokalisierte [!UICONTROL Alle Besucher] in [!UICONTROL Erlebniszielgruppen]**<br>Es wurde ein Problem behoben, bei dem die Zeichenfolge&#x200B;**[!UICONTROL &#x200B; Alle Besucher &#x200B;]**&#x200B;in&#x200B;**[!UICONTROL &#x200B; Erlebniszielgruppen &#x200B;]**&#x200B;in der linken Leiste nicht in [!UICONTROL Visual Experience Composer] lokalisiert war. | TGT-50086 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Nicht lokalisierte [!UICONTROL Alle Besucher] in [!UICONTROL Erlebniszielgruppen]**<br>Es wurde ein Problem behoben, bei dem die Zeichenfolge**[!UICONTROL  Alle Besucher ]**in**[!UICONTROL  Erlebniszielgruppen ]**in der linken Leiste nicht in [!UICONTROL Visual Experience Composer] lokalisiert war. | TGT-50086 |
 | [!UICONTROL Berichte] | **Nicht lokalisiertes Datumsformat im Fenster [!UICONTROL Vorgabe erstellen]**<br> Es wurde ein Problem behoben, bei dem das Datumsformat im Feld **[!UICONTROL Datumsbereich]** des Fensters **[!UICONTROL Vorgabe erstellen]** nicht lokalisiert war. | TGT-49239 |
 | Lokalisierung | **GB18030-Zeichen werden in mehreren Bereichen angezeigt**<br> Es wurden Probleme behoben, bei denen einige Zeichen des Bereichs für die private Verwendung fälschlicherweise als Briefe in der **[!UICONTROL Zielgruppen]**-Benutzeroberfläche, der **[!UICONTROL Administration]** > **[!UICONTROL Eigenschaften]**, der Konfiguration mobiler Viewports und von Popup-Benachrichtigungen angezeigt wurden. | TGT-49622, TGT-49623, TGT-49624 UND TGT-49625 |
 
@@ -439,9 +432,9 @@ Die Versionshinweise sind in absteigender Reihenfolge nach Monat und Jahr der Ve
 | Aktivitäten | **[!UICONTROL Automated Personalization]-Aktivitäten**<br> Es wurden Probleme mit der Benutzeroberfläche und dem Laden von Aktivitäten behoben, aufgrund derer Benutzer keine Automated Personalization-Aktivitäten zuverlässig erstellen, bearbeiten oder verwalten konnten. Dadurch wurden die Kampagneneinrichtung blockiert und Anwendungsfälle für die Personalisierung verzögert. | TGT-54421 |
 | Zielgruppen | **Zielgruppenname und -beschreibung, die beim Erstellen von Zielgruppen aus einer Aktivität sichtbar sind**<br> Es wurde ein Problem behoben, bei dem die Felder **[!UICONTROL Name]** und **[!UICONTROL Beschreibung]** der Zielgruppe beim Erstellen oder Bearbeiten einer Zielgruppe aus dem Aktivitätsfluss nicht deutlich hervorzuheben waren, im Vergleich zum Erstellen der Zielgruppe direkt unter **[!UICONTROL Zielgruppen]**. | TGT-54837 |
 | Erkenntnisse | **[!UICONTROL Live-Aktivitäten] zählen auf Insights**<br> Es wurde ein Problem behoben, bei dem die Metrik **[!UICONTROL Live-Aktivitäten]** im Insights-Dashboard eine höhere Gesamtzahl als die Anzahl der Aktivitäten zurückgab, die in **[!UICONTROL Alle Aktivitäten]** als live erschienen. | TGT-54788 |
-| Recommendations | **Lange ID-Listen in [!UICONTROL Globale Ausschlüsse]**<br>Es wurde ein Problem behoben, bei dem das Einfügen oder Eingeben einer langen Liste von IDs in&#x200B;**[!UICONTROL &#x200B; Globale Ausschlüsse &#x200B;]**&#x200B;in der aktualisierten Oberfläche im Vergleich zur veralteten Liste abgeschnitten werden konnte, was zu einer unvollständigen Ausschlussliste führte. | TGT-54422 |
+| Recommendations | **Lange ID-Listen in [!UICONTROL Globale Ausschlüsse]**<br>Es wurde ein Problem behoben, bei dem das Einfügen oder Eingeben einer langen Liste von IDs in**[!UICONTROL  Globale Ausschlüsse ]**in der aktualisierten Oberfläche im Vergleich zur veralteten Liste abgeschnitten werden konnte, was zu einer unvollständigen Ausschlussliste führte. | TGT-54422 |
 | [!UICONTROL Visual Experience Composer] (VEC) | **Statusanzeige von Enhanced Experience Composer (EEC) im [!UICONTROL Visual Experience Composer]**<br>Der EEC-Indikator gibt an, ob Enhanced Experience Composer aktiviert ist. Die Darstellung wurde überarbeitet, sodass sie nicht mehr einem interaktiven Umschalter ähnelt, da sie nur als nicht interaktive Statusanzeige dient. | TGT-54828 |
-| [!UICONTROL Visual Experience Composer] (VEC) | **Reduzierbare linke Leiste in [!UICONTROL Visual Experience Composer]**<br>Die linke Leiste kann jetzt reduziert werden, während eine Aktivität zur Bearbeitung geöffnet ist. Dadurch wird der Zugriff auf&#x200B;**[!UICONTROL &#x200B; Komponenten &#x200B;]**&#x200B;und&#x200B;**[!UICONTROL &#x200B; Eigenschaften &#x200B;]**&#x200B;für Aktivitäten verbessert, die mehrere Zielgruppen und Seiten enthalten, einschließlich auf kleineren Displays. | TGT-54269 |
+| [!UICONTROL Visual Experience Composer] (VEC) | **Reduzierbare linke Leiste in [!UICONTROL Visual Experience Composer]**<br>Die linke Leiste kann jetzt reduziert werden, während eine Aktivität zur Bearbeitung geöffnet ist. Dadurch wird der Zugriff auf**[!UICONTROL  Komponenten ]**und**[!UICONTROL  Eigenschaften ]**für Aktivitäten verbessert, die mehrere Zielgruppen und Seiten enthalten, einschließlich auf kleineren Displays. | TGT-54269 |
 
 ## [!DNL Target Standard/Premium] 26.3.7 (26. März 2026)
 
