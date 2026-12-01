@@ -151,6 +151,6 @@ In diesem Video werden die folgenden Themen gezeigt:
 * Erfahren Sie, wann der **[!UICONTROL formularbasierte Experience Composer]** anstelle des **[!UICONTROL Visual Experience Composer]** verwendet werden sollte.
 * Verwenden Sie Verfeinerungen, um einen Standort auszuwählen.
 
->[!VIDEO](https://video.tv.adobe.com/v/17390)
+>[!VIDEO](https://video.tv.adobe.com/v/3507887?captions=ger)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}
