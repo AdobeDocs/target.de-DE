@@ -3,6 +3,8 @@ keywords: Welcome Kit; Target Welcome Kit; Intro; Einführung; Erste Schritte
 description: Sie haben Ihre erste Aktivität in Adobe Target erstellt. Wie geht es weiter? In diesem Artikel finden Sie Links zu weiteren Ressourcen, Tutorials und Videoanleitungen.
 title: Wo finde ich weitere Ressourcen, um Target effektiver nutzen zu können?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 76bd62e6-07fa-40b9-9d81-529a825500fb
 TQID: 'https://experienceleague.adobe.com/gnPAfU7eUX1v-Ku2KYzbn4l1SNqdLLtwcnpbVbiyrQM'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '708'
 ht-degree: 77%
@@ -40,11 +42,11 @@ Wir haben die Grundlagen der Ausführung Ihrer ersten Aktivität behandelt. Wir 
 
 Im Übrigen haben Sie aber noch so viele Möglichkeiten, mehr über Tests, Personalisierung und die Verwendung von [!DNL Target] zu erfahren. Sehen Sie sich unten die Liste der Ressourcen an und beginnen Sie damit, das bisher Gelernte zu erweitern. Sehen Sie sich unsere Webinare an, lesen Sie den Adobe Target-Blog, nehmen Sie am Adobe Summit teil und werden Sie in der Online-Community von Adobe Target aktiv. Vergessen Sie nicht, dass wir immer hier sind, um Ihnen beim Start Ihres Programms zu helfen und es auf einen erfolgreichen Weg zu bringen. Sie können sich jederzeit an uns wenden.
 
-Wir haben Ihnen eine gut sortierte Liste nützlicher Informationen zusammengestellt, mit denen Sie noch mehr über Optimierung und Personalisierung mithilfe von [!DNL Target] erfahren.
+Wir haben Ihnen eine gut sortierte Liste nützlicher Informationen zusammengestellt, mit denen Sie noch mehr über Optimierung und Personalisierung mit [!DNL Target] erfahren.
 
 ## Links zu Ressourcen
 
-* **Einrichten von Adobe Target**: Informationen zum Verwalten von [!DNL Adobe Target], einschließlich Konfigurationseinstellungen für [!UICONTROL Visual Experience Composer] (VEC), Reporting, [!DNL Scene7], Implementierung, Hosts, Umgebungen, Antwort-Token und Benutzern. Siehe [Verwaltung von Target – Überblick](/help/main/administrating-target/administrating-target.md).
+* **Einrichten von Adobe Target**: Informationen zur Verwaltung von [!DNL Adobe Target], einschließlich der Konfigurationseinstellungen für den [!UICONTROL Visual Experience Composer] (VEC), der Berichterstellung, der Konfiguration von [!DNL Scene7], der Implementierung, Hosts, Umgebungen, Antwort-Token und Benutzern. Siehe [Verwaltung von Target – Überblick](/help/main/administrating-target/administrating-target.md).
 * **Adobe Target-Produktdokumentation**: Alles, was Sie über Adobe Target wissen müssen. Siehe [Adobe Target-Produktdokumentation](https://experienceleague.adobe.com/docs/target/using/target-home.html?lang=de).
 * **Dokumentation zur Adobe Target-API und zum Adobe Target-SDK**: Erfahren Sie hier, wie Sie [!DNL Target] in clientseitigen und serverseitigen Anwendungen, in mobilen Apps, auf IoT-Geräten und mehr implementieren. Erfahren Sie außerdem, wie Sie Ihre [!DNL Target]-Daten mit Lösungen von Drittanbietern austauschen. Siehe [Adobe Target-API – Überblick](/help/main/api/api-overview.md).
 * **Anleitung für Adobe Target-Aktivitäten**: Einführung in die verschiedenen Aktivitäten, die Sie in [!DNL Target] verwenden können. Siehe [Target-Aktivitätstypen](/help/main/c-activities/target-activities-guide.md).
@@ -68,3 +70,5 @@ Wir haben Ihnen eine gut sortierte Liste nützlicher Informationen zusammengeste
 * **Experience League**: Entdecken Sie Anleitungen, Veranstaltungen und Schulungen für einen besseren Start Ihres Geschäfts mit Erlebnissen. Treten Sie der Target-Community bei und finden Sie Antworten auf Ihre Fragen. Siehe [Adobe Experience League-Homepage](https://experienceleague.adobe.com/de?lang=de#home).
 * **Adobe Target-Zertifizierung**: Lassen Sie sich durch die neuen Adobe Target-Prüfungen als Adobe-Experte zertifizieren. Planen Sie hier Ihr Schulungen und Prüfungen. Siehe [Schulung und Zertifizierung](/help/main/c-intro/training-and-certification.md).
 * **Adobe Target-Versionshinweise**: Informationen zu den Funktionen, Verbesserungen und Fehlerbehebungen in jeder [!DNL Target Standard]- und [!DNL Target Premium]-Version. Sie finden hier auch Versionshinweise zu den APIs, SDKs und der JavaScript-Bibliothek (at.js) von Target sowie zu anderen Plattformänderungen. Siehe [Target-Versionshinweise (aktuell)](/help/main/r-release-notes/release-notes.md).
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-9.md}}

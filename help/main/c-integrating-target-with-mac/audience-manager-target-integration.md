@@ -1,8 +1,10 @@
 ---
 keywords: Segmente;Zielgruppen;AAM;Audience Manager;Adobe Audience Manager;integrieren;Integration
 description: Erfahren Sie, wie Sie mit der Target/Audience Manager-Integration Audience Manager (AAM)-Segmente an Adobe Target senden können.
-title: So integrieren Sie  [!DNL Target]  mit Adobe Audience Manager (AAM)
+title: Wie integriere ich [!DNL Target] mit Adobe Audience Manager (AAM)?
 feature: Integrations
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 6dd93d39-c4f6-4048-9433-76ddc6763bfd
 TQID: https://experienceleague.adobe.com/zypQwyOuzg2yHCl2SLKpUMtbYE6HIyrIeNGEROqghhs
 product_v2:
@@ -20,13 +22,11 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 75
+source-wordcount: '77'
 ht-degree: 0%
-
 ---
-
 # Integrieren von [!DNL Target] mit [!DNL Adobe Audience Manager] (AAM)
 
 Mit der [!DNL Target]/[!DNL Audience Manager]-Integration können Sie [!DNL Audience Manager] Segmente an [!DNL Target] senden.

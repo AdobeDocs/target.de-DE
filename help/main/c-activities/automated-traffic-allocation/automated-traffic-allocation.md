@@ -1,8 +1,10 @@
 ---
 keywords: Automatisierte Traffic-Zuordnung;Zielgruppenbestimmung;Anzahl inkrementieren und Benutzer in Aktivität halten;Traffic-Zuordnung;automatische Zuordnung;automatische Zuordnung
-description: Erfahren Sie, wie Sie eine Aktivität [!UICONTROL Automatische Zuordnung] in [!DNL Adobe Target] verwenden, die einen Gewinner aus zwei oder mehr Erlebnissen identifiziert und dem Gewinner automatisch mehr Traffic zuweist.
-title: Was ist eine Aktivität [!UICONTROL Automatische Zuordnung]?
+description: Erfahren Sie, wie Sie eine [!UICONTROL Aktivität zur automatischen Zuordnung] in [!DNL Adobe Target] verwenden, die einen Gewinner aus zwei oder mehr Erlebnissen identifiziert und dem Gewinner automatisch mehr Traffic zuweist.
+title: Was ist eine Aktivität vom Typ [!UICONTROL Automatische Zuordnung]?
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 2d1ddd71-2ca6-4f00-9d0c-eb25ede8fdb8
 TQID: 'https://experienceleague.adobe.com/V5ZS2vBGVilH0-4bacB4x7iQi8M6qroLe3R9LNMoVEc'
 product_v2:
@@ -27,24 +29,24 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '3662'
 ht-degree: 16%
 ---
-# Erste Schritte mit [!UICONTROL Automatische Zuordnung] {#auto-allocate-overview}
+# Erste Schritte mit der [!UICONTROL automatischen Zuordnung] {#auto-allocate-overview}
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie eine Aktivität **[!UICONTROL Automatische Zuordnung]** ein erfolgreichstes Erlebnis identifiziert und ihm Traffic zuordnet, wann er verwendet werden soll, wie der Algorithmus funktioniert und was Sie vor der Verwendung beachten müssen.
+**Auf dieser Seite:** Erfahren Sie, wie eine **[!UICONTROL Aktivität zur automatischen Zuordnung]** ein erfolgreichstes Erlebnis identifiziert und ihr Traffic neu zuordnet, wann sie verwendet werden soll, wie der Algorithmus funktioniert und was Sie vor der Verwendung beachten müssen.
 
 >[!ENDSHADEBOX]
 
 Eine Aktivität **[!UICONTROL Automatische Zuordnung]** in [!DNL Adobe Target] identifiziert einen Gewinner aus zwei oder mehr Erlebnissen und ordnet automatisch dem Gewinner mehr Traffic zu, um die Konversionen während der Fortführung des Tests und des Lernens zu erhöhen.
 
-Sie erstellen eine **[!UICONTROL Automatische Zuordnung]**-Aktivität mit dem Drei-Schritte-Workflow einer A/B-Aktivität: Wählen Sie die Option **[!UICONTROL Automatische Zuordnung zu bestem Erlebnis]** auf der Seite **[!UICONTROL Targeting]** (Schritt 2). Die Schritte finden Sie unter [Erstellen einer automatischen Zuordnungsaktivität](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md).
+Sie erstellen eine **[!UICONTROL Aktivität mit automatischer Zuordnung]** mit dem angeleiteten dreistufigen Workflow einer A/B-Aktivität: Wählen Sie die Option **[!UICONTROL Automatische Zuordnung für beste Erlebnisse]** auf der Seite **[!UICONTROL Targeting]** (Schritt 2). Die Schritte finden Sie unter [Erstellen einer automatischen Zuordnungsaktivität](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md).
 
-## Wozu dient [!UICONTROL Automatische Zuordnung] {#why-auto-allocate}
+## Warum [!UICONTROL Automatische Zuordnung] verwenden {#why-auto-allocate}
 
 Mit A/B-Standardtests sind Kosten verbunden. Sie müssen Traffic ausgeben, um die Leistung der einzelnen Erlebnisse zu messen, und die Traffic-Verteilung bleibt unverändert, selbst wenn einige Erlebnisse die anderen übertreffen. Die Stichprobengröße ist kompliziert zu bestimmen, die Aktivität muss ihren gesamten Verlauf durchlaufen, bevor Sie auf einen Gewinner reagieren können, und es besteht noch die Möglichkeit, dass der identifizierte Gewinner kein echter Gewinner ist.
 
@@ -60,30 +62,30 @@ Die wichtigsten Vorteile:
 * Findet einen statistisch signifikanten Gewinner schneller als einen manuellen A/B-Test.
 * Bietet eine höhere durchschnittliche Steigerung der Kampagnenaktivität als ein manueller A/B-Test.
 
-### Wie [!UICONTROL Automatische Zuordnung] einen Gewinner identifiziert {#true-winner}
+### So identifiziert [!UICONTROL die automatische Zuordnung] einen Gewinner {#true-winner}
 
-Ein normaler A/B-Test in [!DNL Target] vergleicht jeden Herausforderer nur mit der Kontrolle. Wenn beispielsweise eine Aktivität die Erlebnisse A, B, C und D aufweist, wobei A die Kontrolle ist, vergleicht der Test A mit B, A mit C und A mit D. Die meisten Produkte, einschließlich [!DNL Target], verwenden einen [Welchs t-Test](https://en.wikipedia.org/wiki/Welch%27s_t-test){target=_blank} für diese Vergleiche, um ein auf p-Werten basierendes Vertrauen zu erzeugen. [!DNL Target] führt jedoch nicht automatisch die impliziten Vergleiche (B versus C, B versus D und C versus D) durch, die erforderlich sind, um das „beste“ Erlebnis zu finden, sodass Sie die Ergebnisse manuell analysieren müssen.
+Ein normaler A/B-Test in [!DNL Target] vergleicht jeden Herausforderer nur mit der Kontrolle. Wenn beispielsweise eine Aktivität die Erlebnisse A, B, C und D aufweist, wobei A die Kontrolle ist, vergleicht der Test A mit B, A mit C und A mit D. Die meisten Produkte, einschließlich [!DNL Target], verwenden einen T-Test[&#128279;](https://en.wikipedia.org/wiki/Welch%27s_t-test){target=_blank} von Welch für diese Vergleiche, um eine auf p-Werten basierende Konfidenz zu erzeugen. [!DNL Target] führt jedoch nicht automatisch die impliziten Vergleiche (B versus C, B versus D und C versus D) durch, die erforderlich sind, um das „beste“ Erlebnis zu finden. Daher müssen Sie die Ergebnisse manuell analysieren.
 
 **[!UICONTROL Automatische Zuordnung]** entfernt diesen manuellen Schritt:
 
 * Sie führt alle impliziten Vergleiche über alle Erlebnisse hinweg durch und ergibt dann einen „wahren“ Gewinner. Es gibt in diesem Test keinen Bedarf für ein „Kontrollerlebnis“.
 * Sie ordnet Erlebnissen neue Besucher zu, bis sich das Konfidenzintervall des besten Erlebnisses nicht mit dem Konfidenzintervall eines anderen Erlebnisses überschneidet.
-* Sie verwendet Konfidenzintervalle, die auf der [Bernstein-Ungleichung](https://en.wikipedia.org/wiki/Bernstein_inequalities_%28probability_theory%29){target=_blank} basieren, die wiederholte Auswertungen ausgleicht, die normalerweise falsch-positive Ergebnisse produzieren würden.
+* Sie verwendet Konfidenzintervalle, die auf der [Bernstein-Ungleichung](https://en.wikipedia.org/wiki/Bernstein_inequalities_%28probability_theory%29){target=_blank} basieren. Dadurch werden wiederholte Auswertungen kompensiert, die normalerweise zu falsch positiven Ergebnissen führen würden.
 * Wenn er stoppt, gibt es - sofern keine wesentliche Zeitabhängigkeit zu den Besuchern besteht, die auf die Seite gelangen - eine Chance von mindestens 95 %, dass er ein Erlebnis zurückgibt, dessen wahre Antwort nicht schlechter als 1 % (relativ) kleiner ist als die wahre Antwort des erfolgreichsten Erlebnisses.
 
-## Verwendung von [!UICONTROL Automatische Zuordnung] {#when-to-use}
+## Wann die [!UICONTROL automatische Zuordnung] verwendet werden sollte {#when-to-use}
 
-Wählen Sie je nach **[!UICONTROL Aktivitäten]** Automatische Zuordnung **[!UICONTROL A/B]** und **&#x200B;**&#x200B;Automated Personalizationaus:
+Wählen Sie je nach Zielsetzung zwischen **[!UICONTROL automatischen Zuordnungs]**-, **[!UICONTROL A/B-Test]**- und **[!UICONTROL Automated Personalization]**-Aktivitäten:
 
 | Aktivität | Verwenden Sie sie, wenn | Unterschiede |
 |---|---|---|
 | **[!UICONTROL Automatische Zuordnung]** | Sie möchten Ihre Aktivität von Anfang an optimieren und die erfolgreichsten Erlebnisse so schnell wie möglich identifizieren. | Wenn Sie häufiger Erlebnisse mit hoher Performance bereitstellen, wird die Gesamtleistung der Aktivität gesteigert. |
-| [**[!UICONTROL A/B-Test]**](/help/main/c-activities/t-test-ab/test-ab.md#test-ab) | Sie möchten die Leistung aller Erlebnisse charakterisieren, bevor Sie Ihre Site optimieren. | Mit einem A/B-Test können Sie alle Ihre Erlebnisse nach Rang ordnen, während **[!UICONTROL Automatische Zuordnung]** die besten Ergebnisse findet, aber keine Unterscheidung zwischen den leistungsschwächeren gewährleistet. |
-| [**[!UICONTROL Automatisierte Personalisierung]**](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview) | Sie wünschen sich Optimierungsalgorithmen von höchster Komplexität, z. B. Modelle für maschinelles Lernen, die Prognosen basierend auf einzelnen Profilattributen erstellen. | **[!UICONTROL Automatische Zuordnung]** untersucht das aggregierte Verhalten von Erlebnissen (genau wie Standard-A/B-Tests) und unterscheidet nicht zwischen Besuchern. |
+| [**[!UICONTROL A/B-Test]**](/help/main/c-activities/t-test-ab/test-ab.md#test-ab) | Sie möchten die Leistung aller Erlebnisse charakterisieren, bevor Sie Ihre Site optimieren. | Mit einem A/B-Test können Sie alle Ihre Erlebnisse nach Rang ordnen. Die **[!UICONTROL automatische Zuordnung]** findet die besten, garantiert jedoch nicht die Unterscheidung zwischen den leistungsschwächeren Benutzern. |
+| [**[!UICONTROL Automatisierte Personalisierung]**](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview) | Sie wünschen sich Optimierungsalgorithmen von höchster Komplexität, z. B. Modelle für maschinelles Lernen, die Prognosen basierend auf einzelnen Profilattributen erstellen. | **[!UICONTROL Automatische Zuordnung]** betrachtet das aggregierte Verhalten von Erlebnissen (genau wie Standard-A/B-Tests) und unterscheidet nicht zwischen Besuchern. |
 
 ## Funktionsweise des Algorithmus {#how-it-works}
 
-Der Algorithmus der **[!UICONTROL automatischen Zuordnung]** ist ein [Multi-Armed-Bandit](https://en.wikipedia.org/wiki/Multi-armed_bandit){target=_blank}-Ansatz zur Optimierung, der entdeckendes Lernen und die Nutzung des Erlernten miteinander in Einklang bringt. Sie umfasst sowohl die gemessene Leistung (z. B. die Konversionsrate) als auch die Konfidenzintervalle der kumulativen Daten. Im Gegensatz zu einem standardmäßigen A/B-Test, bei dem der Traffic gleichmäßig auf die Erlebnisse aufgeteilt wird **[!UICONTROL ändert die]** Automatische Zuordnung“ die Traffic-Zuordnung über Erlebnisse hinweg:
+Der Algorithmus der **[!UICONTROL automatischen Zuordnung]** ist ein [mehrarmiger Bandit](https://en.wikipedia.org/wiki/Multi-armed_bandit){target=_blank}-Ansatz zur Optimierung, der entdeckendes Lernen und die Nutzung dieses Lernens in einem ausgewogenen Verhältnis zueinander setzt. Sie umfasst sowohl die gemessene Leistung (z. B. die Konversionsrate) als auch die Konfidenzintervalle der kumulativen Daten. Im Gegensatz zu einem standardmäßigen A/B-Test, bei dem der Traffic gleichmäßig auf die Erlebnisse aufgeteilt wird, ändert **[!UICONTROL die automatische Zuordnung]** die Traffic-Zuordnung über Erlebnisse hinweg:
 
 * 80 % der Besucher werden anhand der in diesem Abschnitt beschriebenen Logik zugeordnet.
 * 20 % der Besucher werden nach dem Zufallsprinzip allen Erlebnissen zugewiesen, um sich an das sich ändernde Besucherverhalten anzupassen.
@@ -105,27 +107,27 @@ Die Abbildung zeigt, wie sich der den einzelnen Erlebnissen zugeordnete Traffic 
 | ![Runde 2](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-2.png){width="200" zoomable="yes"} | **Runde 2**: 80 % des Traffics werden den Erlebnissen A und D zugewiesen (jeweils 40 %). 20 % des Traffics werden nach dem Zufallsprinzip zugeordnet, sodass die Erlebnisse A, B, C und D jeweils 5 % des Traffics erhalten. Während dieser Runde werden beim Erlebnis B gute Leistungen verzeichnet.<ul><li>Der Algorithmus wählt Erlebnis D aus, um in die nächste Runde zu wechseln, da er die höchste Konversionsrate hat (wie durch die vertikale Skala jeder Aktivität angegeben).</li><li>Außerdem wählt der Algorithmus auch das Erlebnis B für die nächste Runde aus, da es die höchste Obergrenze des Bernstein-95-%-Konfidenzintervalls der verbleibenden Erlebnisse erreicht hat.</li></ul>Die Erlebnisse D und B gelangen eine Runde weiter. |
 | ![Runde 3](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-3.png){width="200" zoomable="yes"} | **Runde 3**: 80 % des Traffics werden den Erlebnissen B und D zugewiesen (jeweils 40 %). 20 % des Traffics werden nach dem Zufallsprinzip zugeordnet, sodass die Erlebnisse A, B, C und D jeweils 5 % des Traffics erhalten. Während dieser Runde werden beim Erlebnis D weiterhin gute Leistungen verzeichnet und auch das Erlebnis C läuft gut.<ul><li>Der Algorithmus wählt Erlebnis D aus, um in die nächste Runde zu wechseln, da er die höchste Konversionsrate hat (wie durch die vertikale Skala jeder Aktivität angegeben).</li><li>Außerdem wählt der Algorithmus auch das Erlebnis C für die nächste Runde aus, da es die höchste Obergrenze des Bernstein-95-%-Konfidenzintervalls der verbleibenden Erlebnisse erreicht hat.</li></ul>Die Erlebnisse D und C gelangen eine Runde weiter. |
 | ![Runde 4](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-4.png){width="200" zoomable="yes"} | **Runde 4**: 80 % des Traffics werden den Erlebnissen C und D zugewiesen (jeweils 40 %). 20 % des Traffics werden nach dem Zufallsprinzip zugeordnet, sodass die Erlebnisse A, B, C und D jeweils 5 % des Traffics erhalten. Während dieser Runde werden beim Erlebnis C gute Leistungen verzeichnet.<ul><li>Der Algorithmus wählt Erlebnis C aus, um in die nächste Runde zu gelangen, da es die höchste Konversionsrate aufweist (wie durch die vertikale Skala jeder Aktivität angegeben).</li><li>Außerdem wählt der Algorithmus auch das Erlebnis D für die nächste Runde aus, da es die höchste Obergrenze des Bernstein-95-%-Konfidenzintervalls der verbleibenden Erlebnisse erreicht hat.</li></ul>Die Erlebnisse C und D gelangen eine Runde weiter. |
-| ![Runde n](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-n.png){width="200" zoomable="yes"} | **Round *n***: Im Laufe der Aktivität beginnt ein leistungsstarkes Erlebnis zu entstehen, und der Prozess wird fortgesetzt, bis es ein erfolgreichstes Erlebnis gibt. Wenn sich das Konfidenzintervall des Erlebnisses mit der höchsten Konversionsrate nicht mit dem Konfidenzintervall eines anderen Erlebnisses überschneidet, wird es als Gewinner gekennzeichnet. Auf [&#x200B; Seite der erfolgreichsten Aktivität und in der Liste &#x200B;](/help/main/c-activities/automated-traffic-allocation/determine-winner.md)Aktivität&#x200B;**[!UICONTROL &#x200B; wird &#x200B;]**&#x200B;Abzeichen angezeigt.<ul><li>Der Algorithmus erklärt das Erlebnis C zum klaren Gewinner.</li></ul>Zu diesem Zeitpunkt bedient der Algorithmus 80 % des Traffics zu Erlebnis C, während 20 % des Traffics weiterhin nach dem Zufallsprinzip für alle Erlebnisse (A, B, C und D) bereitgestellt werden. C erhält insgesamt 85 % des Traffics. Für den unwahrscheinlichen Fall, dass sich das Konfidenzintervall des Gewinners erneut überschneidet, kehrt der Algorithmus zum Verhalten von Runde 4 zurück <br>**Wichtig**: Wenn Sie zuvor manuell einen Gewinner ausgewählt haben, wäre es einfach, das falsche Erlebnis auszuwählen. Daher empfiehlt es sich unbedingt, so lange zu warten, bis der Algorithmus das „siegreiche“ Erlebnis ermittelt hat. |
+| ![Runde n](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-n.png){width="200" zoomable="yes"} | **Runde *n***: Im Verlauf der Aktivität beginnt ein Erlebnis mit hoher Leistung zu entstehen, und der Prozess wird fortgesetzt, bis ein erfolgreichstes Erlebnis verfügbar ist. Wenn sich das Konfidenzintervall des Erlebnisses mit der höchsten Konversionsrate nicht mit dem Konfidenzintervall eines anderen Erlebnisses überschneidet, wird es als Gewinner gekennzeichnet. Auf der Seite der erfolgreichsten Aktivität[&#128279;](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) und in der Liste&#x200B;**[!UICONTROL &#x200B; Aktivität &#x200B;]**&#x200B;wird ein Abzeichen angezeigt.<ul><li>Der Algorithmus erklärt das Erlebnis C zum klaren Gewinner.</li></ul>Zu diesem Zeitpunkt bedient der Algorithmus 80 % des Traffics zu Erlebnis C, während 20 % des Traffics weiterhin nach dem Zufallsprinzip für alle Erlebnisse (A, B, C und D) bereitgestellt werden. C erhält insgesamt 85 % des Traffics. Für den unwahrscheinlichen Fall, dass sich das Konfidenzintervall des Gewinners erneut überschneidet, kehrt der Algorithmus zum Verhalten von Runde 4 zurück.<br>**Wichtig**: Wenn Sie zuvor manuell einen Gewinner ausgewählt haben, können Sie einfach das falsche Erlebnis auswählen. Daher empfiehlt es sich unbedingt, so lange zu warten, bis der Algorithmus das „siegreiche“ Erlebnis ermittelt hat. |
 
 >[!NOTE]
 >
->Wenn eine Aktivität nur zwei Erlebnisse hat, erhalten beide Erlebnisse gleichen Traffic, bis [!DNL Target] mit 75 % Zuversicht ein erfolgreichstes Erlebnis findet. Zu diesem Zeitpunkt werden zwei Drittel des Traffics dem Gewinner und ein Drittel dem Verlierer zugewiesen. Wenn danach ein Erlebnis 95 % Vertrauen erreicht, werden 90 % des Traffics dem Gewinner und 10 % dem Verlierer zugewiesen. [!DNL Target] sendet immer etwas Traffic an das „Verlierer“-Erlebnis, um am Ende falsch positive Ergebnisse zu vermeiden (d. h., um eine gewisse Exploration aufrechtzuerhalten).
+>Wenn eine Aktivität nur zwei Erlebnisse hat, erhalten beide Erlebnisse gleichen Traffic, bis [!DNL Target] ein erfolgreichstes Erlebnis mit 75 % Zuversicht findet. Zu diesem Zeitpunkt werden zwei Drittel des Traffics dem Gewinner und ein Drittel dem Verlierer zugewiesen. Wenn danach ein Erlebnis 95 % Vertrauen erreicht, werden 90 % des Traffics dem Gewinner und 10 % dem Verlierer zugewiesen. [!DNL Target] sendet immer Traffic an das „Verlierererlebnis“, um am Ende falsch positive Ergebnisse zu vermeiden (d. h. um eine gewisse Exploration aufrechtzuerhalten).
 
-Nachdem eine Aktivität **[!UICONTROL Automatische Zuordnung]** aktiviert wurde, sind die folgenden Vorgänge in der [!DNL Target]-Benutzeroberfläche nicht zulässig:
+Nachdem eine Aktivität vom Typ **[!UICONTROL Automatische Zuordnung]** aktiviert wurde, sind die folgenden Vorgänge in der Benutzeroberfläche von [!DNL Target] nicht mehr zulässig:
 
-* Umschalten des **[!UICONTROL Traffic-]**) auf **[!UICONTROL Manuell]**.
+* Modus **[!UICONTROL Traffic-Zuordnung]** wird auf **[!UICONTROL Manuell]** umgeschaltet.
 * Ändern des Zielmetriktyps.
-* Ändern von Optionen im Bedienfeld **[!UICONTROL Erweiterte Einstellungen]**.
+* Optionen im Bedienfeld **[!UICONTROL Erweiterte Einstellungen]** werden geändert.
 
 Weitere Informationen finden Sie unter [Wie die automatische Zuordnung einen manuellen Test übertrifft](/help/main/c-activities/automated-traffic-allocation/faster-results-higher-revenue.md).
 
 ## Einschränkungen {#caveats}
 
-Beachten Sie bei der Arbeit mit „Automatische Zuordnung **[!UICONTROL die folgenden Informationen]**.
+Beachten Sie bei der Arbeit mit **[!UICONTROL automatisierter Zuordnung]** die folgenden Informationen.
 
 ### Es wird nur eine erweiterte Metrikeinstellung unterstützt
 
-Die **[!UICONTROL Automatische Zuordnung]** funktioniert mit nur einer erweiterten Metrikeinstellung: **[!UICONTROL Anzahl erhöhen und Benutzer in Aktivität halten]**. Die folgenden erweiterten Metrikeinstellungen werden nicht unterstützt: **[!UICONTROL Anzahl erhöhen]**, **[!UICONTROL Benutzer freigeben]**, **[!UICONTROL Erneuten Eintritt erlauben und Anzahl erhöhen]** und **[!UICONTROL Benutzer freigeben und bei erneuten Eintritt sperren]**.
+Die Funktion **[!UICONTROL Automatische Zuordnung]** funktioniert mit nur einer erweiterten Metrikeinstellung: **[!UICONTROL Anzahl erhöhen und Benutzer in Aktivität halten]**. Die folgenden erweiterten Metrikeinstellungen werden nicht unterstützt: **[!UICONTROL Anzahl inkrementieren]**, **[!UICONTROL Benutzer freigeben]**, **[!UICONTROL Erneuten Eintritt zulassen und Anzahl inkrementieren]** und **[!UICONTROL Benutzer und Bar von erneutem Eintritt freigeben]**.
 
 ### Häufig wiederkehrende Besucher können die Konversionsraten in die Höhe treiben {#return-visitors}
 
@@ -137,13 +139,13 @@ Wenn wiederkehrende Besucher zufällig verteilt werden, wird ihre Wirkung auf di
 
 ### Es wird zwischen leistungsstarken und nicht zwischen leistungsschwachen Unternehmen unterschieden
 
-**[!UICONTROL Automatische Zuordnung]** eignet sich gut zur Unterscheidung zwischen Erlebnissen mit hoher Leistung (und zur Ermittlung eines Gewinners). Es kann vorkommen, dass Sie nicht genügend zwischen den leistungsschwachen Erlebnissen unterscheiden.
+**[!UICONTROL Die automatische Zuordnung]** eignet sich gut zur Unterscheidung zwischen Erlebnissen mit hoher Leistung (und zur Ermittlung eines Gewinners). Es kann vorkommen, dass Sie nicht genügend zwischen den leistungsschwachen Erlebnissen unterscheiden.
 
 Wenn Sie eine statistisch signifikante Unterscheidung zwischen allen Erlebnissen vornehmen möchten, sollten Sie den manuellen Traffic-Zuordnungsmodus verwenden.
 
 ### Zeitkorrelierte Konversionsraten können die Zuordnung verfälschen
 
-Einige Faktoren, die bei einem standardmäßigen A/B-Test ignoriert werden können, da sie alle Erlebnisse gleichermaßen betreffen, können bei einer Aktivität **[!UICONTROL Automatische Zuordnung]** nicht ignoriert werden. Der Algorithmus ist gegenüber den beobachteten Konversionsraten empfindlich. Die folgenden Faktoren können sich ungleich auf die Erlebnisleistung auswirken:
+Einige Faktoren, die bei einem standardmäßigen A/B-Test ignoriert werden können, da sie alle Erlebnisse gleichermaßen betreffen, können bei einer **[!UICONTROL Aktivität mit automatisierter Zuordnung]** nicht ignoriert werden. Der Algorithmus ist gegenüber den beobachteten Konversionsraten empfindlich. Die folgenden Faktoren können sich ungleich auf die Erlebnisleistung auswirken:
 
 * Erlebnisse mit unterschiedlicher kontextueller Relevanz (Zeit, Ort, Geschlecht usw.).
 
@@ -153,7 +155,7 @@ Einige Faktoren, die bei einem standardmäßigen A/B-Test ignoriert werden könn
   * „Jump-start your Monday“ hat am Montag eine höhere Konversionsrate.
   * „Gear up for an East-Coast winter“ bietet höhere Konversionsraten an Ost- oder Winterstandorten.
 
-  Die Verwendung von Erlebnissen mit unterschiedlicher kontextueller Relevanz kann die Ergebnisse in einem **[!UICONTROL Automatische Zuordnung]**-Test stärker verfälschen als in einem A/B-Test, da der A/B-Test die Ergebnisse über einen längeren Zeitraum analysiert.
+  Die Verwendung von Erlebnissen mit unterschiedlicher kontextueller Relevanz kann die Ergebnisse in einem **[!UICONTROL Test zur automatischen Zuordnung]** stärker verfälschen als in einem A/B-Test, da der A/B-Test die Ergebnisse über einen längeren Zeitraum analysiert.
 
 * Erlebnisse mit variierenden Verzögerungen in der Konversion, möglicherweise aufgrund der Dringlichkeit der Nachricht.
 
@@ -161,11 +163,11 @@ Einige Faktoren, die bei einem standardmäßigen A/B-Test ignoriert werden könn
 
 ## Häufig gestellte Fragen {#faq}
 
-Konsultieren Sie bei der Arbeit mit Aktivitäten des Typs **[!UICONTROL Automatische Zuordnung]** die folgenden Fragen und Antworten.
+Konsultieren Sie bei der Arbeit mit **[!UICONTROL Aktivitäten mit automatisierter Zuordnung]** die folgenden Fragen und Antworten.
 
-+++ Unterstützt [!UICONTROL Analytics for Target] (A4T) [!UICONTROL automatische Zuordnung]-Aktivitäten?
++++ Unterstützt [!UICONTROL Analytics for Target] (A4T) [!UICONTROL Aktivitäten mit automatisierter Zuordnung]?
 
-Ja. Weitere Informationen finden Sie unter [A4T-Unterstützung für automatische Zuordnungs- und automatische Targeting-Aktivitäten](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md).
+Ja. Weitere Informationen finden Sie unter [A4T-Unterstützung für Aktivitäten der automatischen Zuordnung und des automatischen Targetings](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md).
 
 +++
 
@@ -181,7 +183,7 @@ Der Algorithmus garantiert eine Konfidenz von 95 % oder eine Falsch-Positiv-Rate
 
 +++
 
-+++ Wann beginnt [!UICONTROL Automatische Zuordnung] mit der Traffic-Zuordnung?
++++ Wann beginnt die automatische Zuordnung von [!UICONTROL Traffic]?
 
 Der Algorithmus setzt ein, nachdem sämtliche Erlebnisse in der Aktivität mindestens 1.000 Besucher und 50 Konversionen erreicht haben.
 
@@ -189,7 +191,7 @@ Der Algorithmus setzt ein, nachdem sämtliche Erlebnisse in der Aktivität minde
 
 +++ Wie aggressiv nutzt der Algorithmus aus?
 
-80 % des Traffics werden mit **[!UICONTROL Automatische Zuordnung]** und 20 % des Traffics wird nach dem Zufallsprinzip bereitgestellt. Wenn ein Gewinner ermittelt wurde, gehen 80 % des Traffics an ihn, während alle Erlebnisse im Rahmen der 20 % weiterhin Traffic erhalten, einschließlich des erfolgreichsten Erlebnisses.
+80 % des Traffics werden mit **[!UICONTROL automatischer Zuordnung]** bereitgestellt, und 20 % des Traffics werden nach dem Zufallsprinzip bereitgestellt. Wenn ein Gewinner ermittelt wurde, gehen 80 % des Traffics an ihn, während alle Erlebnisse im Rahmen der 20 % weiterhin Traffic erhalten, einschließlich des erfolgreichsten Erlebnisses.
 
 +++
 
@@ -205,72 +207,72 @@ Solange alle Erlebnisse, die optimiert werden, ähnlichen Verzögerungen ausgese
 
 +++
 
-+++ Wie unterscheidet sich [!UICONTROL Automatische Zuordnung] von [!UICONTROL Automated Personalization]?
++++ Wie unterscheidet sich [!UICONTROL die automatische Zuordnung] von [!UICONTROL Automated Personalization]?
 
 **[!UICONTROL Automated Personalization]** verwendet die Profilattribute jedes Besuchers, um das beste Erlebnis zu ermitteln. Auf diese Weise wird nicht nur die Aktivität für diesen Besucher optimiert, sondern auch personalisiert.
 
-**[!UICONTROL Automatische Zuordnung]** ist dagegen ein A/B-Test, der einen aggregierten Gewinner erzeugt (das beliebteste Erlebnis, aber nicht unbedingt das effektivste Erlebnis für jeden Besucher).
+Bei der **[!UICONTROL automatischen Zuordnung]** handelt es sich hingegen um einen A/B-Test, der einen aggregierten Gewinner erzeugt (das beliebteste Erlebnis, aber nicht unbedingt das effektivste Erlebnis für jeden Besucher).
 
 +++
 
 +++ Erhöhen wiederkehrende Besucher die Konversionsrate meiner Erfolgsmetrik?
 
-Ja, das können sie. Unter [Häufig wiederkehrende Besucher können die Konversionsraten in die Höhe treiben](#return-visitors) finden Sie eine Erklärung und erfahren, wie Sie diesen Effekt abschwächen können.
+Ja, das können sie. Unter [Häufig wiederkehrende Besucher können die Konversionsraten in die Höhe treiben](#return-visitors) finden Sie eine Erklärung und die Möglichkeit, diesen Effekt abzuschwächen.
 
 +++
 
-+++ Kann ich den Stichprobengrößenrechner mit „Automatische Zuordnung[!UICONTROL &#x200B; verwenden] um zu schätzen, wie lange die Aktivität dauert, um den Gewinner zu ermitteln?
++++ Kann ich den Stichprobengrößenrechner mit [!UICONTROL automatischer Zuordnung] verwenden, um zu schätzen, wie lange die Aktivität dauert, um den Gewinner zu ermitteln?
 
-Sie können den vorhandenen [!DNL Adobe Target] ([) verwenden](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) um eine Schätzung der Dauer des Tests zu erhalten. Wenden Sie wie bei herkömmlichen A/B-Tests die Bonferroni-Korrektur an, wenn Sie mehr als zwei Angebote oder mehr als eine Konversionsmetrik oder Hypothese testen. Dieser Rechner ist für herkömmliche A/B-Tests mit festem Horizont konzipiert und bietet nur eine Schätzung. Die Verwendung des Taschenrechners für eine Aktivität **[!UICONTROL Automatische Zuordnung]** ist optional, da **[!UICONTROL Automatische Zuordnung]** für Sie einen Gewinner bestimmt. Sie müssen keinen festen Zeitpunkt auswählen, um die Testergebnisse anzuzeigen. Die angegebenen Werte sind immer statistisch gültig.
+Sie können den vorhandenen [!DNL Adobe Target] [Rechner für den Stichprobenumfang](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) verwenden, um eine Schätzung der Dauer des Tests zu erhalten. Wenden Sie wie bei herkömmlichen A/B-Tests die Bonferroni-Korrektur an, wenn Sie mehr als zwei Angebote oder mehr als eine Konversionsmetrik oder Hypothese testen. Dieser Rechner ist für herkömmliche A/B-Tests mit festem Horizont konzipiert und bietet nur eine Schätzung. Die Verwendung des Taschenrechners für eine **[!UICONTROL Aktivität mit automatisierter Zuordnung]** ist optional, da **[!UICONTROL Automatische Zuordnung]** einen Gewinner für Sie bestimmt. Sie müssen keinen festen Zeitpunkt auswählen, um die Testergebnisse anzuzeigen. Die angegebenen Werte sind immer statistisch gültig.
 
-Interne [!DNL Adobe] haben Folgendes ergeben:
+Interne [!DNL Adobe] Experimente haben Folgendes ergeben:
 
-* Wenn Sie genau zwei Erlebnisse testen **[!UICONTROL findet die]** „Automatische Zuordnung“ schneller einen Gewinner als Tests mit festem Zeithorizont (d. h. den vom Stichprobengrößenrechner vorgeschlagenen Zeitrahmen), wenn der Leistungsunterschied zwischen Erlebnissen groß ist. Bei der **[!UICONTROL automatischen Zuordnung]** kann jedoch mehr Zeit erforderlich sein, um einen Gewinner zu ermitteln, wenn der Leistungsunterschied zwischen Erlebnissen gering ist. In diesen Fällen wären Fixed-Horizon-Tests in der Regel ohne ein statistisch signifikantes Ergebnis beendet worden.
-* Beim Testen von mehr als zwei Erlebnissen findet **[!UICONTROL Automatische Zuordnung]** schneller einen Gewinner als Tests mit festem Zeithorizont (d. h. der vom Stichprobengrößenrechner vorgeschlagene Zeitrahmen), wenn ein einzelnes Erlebnis alle anderen Erlebnisse deutlich übertrifft. Wenn zwei oder mehr Erlebnisse beide im Vergleich zu anderen Erlebnissen „gewinnen“, aber eng aufeinander abgestimmt sind, kann **[!UICONTROL Automatische Zuordnung]** zusätzliche Zeit erfordern, um zu ermitteln, welches Erlebnis besser ist. In diesen Fällen hätten Tests mit festem Zeithorizont normalerweise mit dem Schluss beendet, dass die „erfolgreichsten“ Erlebnisse besser waren als die Erlebnisse mit schlechterer Leistung, aber nicht herausgefunden, welches Erlebnis besser war.
+* Beim Testen von genau zwei Erlebnissen findet **[!UICONTROL die automatische Zuordnung]** schneller einen Gewinner als Tests mit festem Zeithorizont (d. h. den vom Rechner für den Stichprobenumfang vorgeschlagenen Zeitrahmen), wenn der Leistungsunterschied zwischen Erlebnissen groß ist. Für die **[!UICONTROL automatische Zuordnung]** ist jedoch möglicherweise zusätzliche Zeit erforderlich, um einen Gewinner zu ermitteln, wenn der Leistungsunterschied zwischen Erlebnissen gering ist. In diesen Fällen wären Fixed-Horizon-Tests in der Regel ohne ein statistisch signifikantes Ergebnis beendet worden.
+* Beim Testen von mehr als zwei Erlebnissen findet **[!UICONTROL die automatische Zuordnung]** schneller einen Gewinner als Tests mit festem Zeithorizont (d. h. den vom Rechner für den Stichprobenumfang vorgeschlagenen Zeitrahmen), wenn ein einzelnes Erlebnis alle anderen Erlebnisse deutlich übertrifft. Wenn zwei oder mehr Erlebnisse beide im Vergleich zu anderen Erlebnissen „gewinnen“, aber eng aufeinander abgestimmt sind, kann die **[!UICONTROL automatische Zuordnung]** zusätzliche Zeit erfordern, um festzustellen, welches Erlebnis besser ist. In diesen Fällen hätten Tests mit festem Zeithorizont normalerweise mit dem Schluss beendet, dass die „erfolgreichsten“ Erlebnisse besser waren als die Erlebnisse mit schlechterer Leistung, aber nicht herausgefunden, welches Erlebnis besser war.
 
 +++
 
-+++ Sollte ich ein Erlebnis mit unzureichender Leistung aus einer Aktivität [!UICONTROL Automatische Zuordnung] entfernen, um den Prozess der Gewinnerbestimmung zu beschleunigen?
++++ Sollte ich ein Erlebnis mit unzureichender Leistung aus einer [!UICONTROL Aktivität mit automatisierter Zuordnung] entfernen, um die Ermittlung eines Gewinners zu beschleunigen?
 
-Es gibt keinen wirklichen Grund, ein leistungsschwaches Erlebnis zu beseitigen. **[!UICONTROL Automatische Zuordnung]** stellt automatisch häufiger Erlebnisse mit hoher Leistung bereit und seltener Erlebnisse mit geringer Leistung. Ein hinter den Erwartungen zurückbleibendes Erlebnis wirkt sich nicht wesentlich auf die Geschwindigkeit aus, mit der ein Gewinner ermittelt wird.
+Es gibt keinen wirklichen Grund, ein leistungsschwaches Erlebnis zu beseitigen. **[!UICONTROL Die automatische Zuordnung]** liefert automatisch häufiger leistungsstarke Erlebnisse und seltener weniger leistungsstarke Erlebnisse. Ein hinter den Erwartungen zurückbleibendes Erlebnis wirkt sich nicht wesentlich auf die Geschwindigkeit aus, mit der ein Gewinner ermittelt wird.
 
 20 % der Besucher werden zufällig über alle Erlebnisse verteilt. Der Traffic, der einem Erlebnis mit schwacher Performance bereitgestellt wird, ist minimal (20 % geteilt durch die Anzahl der Erlebnisse).
 
 +++
 
-+++ Kann ich die Zielmetrik inmitten einer Aktivität mit automatisierter [!UICONTROL &#x200B; ändern]?
++++ Kann ich die Zielmetrik inmitten einer [!UICONTROL Aktivität mit automatisierter Zuordnung] ändern?
 
-[!DNL Adobe] empfiehlt nicht, die Zielmetrik inmitten einer Aktivität zu ändern. Obwohl es möglich ist, die Zielmetrik während einer Aktivität in der [!DNL Target]-Benutzeroberfläche zu ändern, sollten Sie immer eine neue Aktivität starten. [!DNL Adobe] garantiert nicht, was passiert, wenn Sie die Zielmetrik in einer Aktivität nach deren Ausführung ändern.
+[!DNL Adobe] rät davon ab, die Zielmetrik inmitten einer Aktivität zu ändern. Obwohl es möglich ist, die Zielmetrik während einer Aktivität in der Benutzeroberfläche von [!DNL Target] zu ändern, sollten Sie immer eine neue Aktivität starten. [!DNL Adobe] garantiert nicht, was passiert, wenn Sie die Zielmetrik in einer Aktivität nach deren Ausführung ändern.
 
-Diese Empfehlung gilt für **[!UICONTROL Automatische Zuordnung]**, **[!UICONTROL Automatisches Targeting]** und **[!UICONTROL Automated Personalization]**-Aktivitäten, die [!DNL Target] oder [!DNL Analytics] (A4T) als Berichtsquelle verwenden.
-
-+++
-
-+++ Kann ich die Berichtsquelle mittendrin durch eine Aktivität [!UICONTROL Automatische Zuordnung] ändern?
-
-[!DNL Adobe] empfiehlt nicht, die Berichtsquelle inmitten einer Aktivität zu ändern. Obwohl es möglich ist, die Berichtsquelle (von [!DNL Target] zu A4T oder umgekehrt) während einer Aktivität in der [!DNL Target]-Benutzeroberfläche zu ändern, sollten Sie immer eine neue Aktivität starten. [!DNL Adobe] garantiert nicht, was passiert, wenn Sie die Berichtsquelle in einer Aktivität ändern, nachdem sie ausgeführt wird.
-
-Diese Empfehlung gilt für **[!UICONTROL Automatische Zuordnung]**, **[!UICONTROL Automatisches Targeting]** und **[!UICONTROL Automated Personalization]**-Aktivitäten, die [!DNL Target] oder [!DNL Analytics] (A4T) als Berichtsquelle verwenden.
+Diese Empfehlung gilt für **[!UICONTROL Aktivitäten mit automatisierter Zuordnung]**, **[!UICONTROL automatischem Targeting]** und **[!UICONTROL Automated Personalization]**, die entweder [!DNL Target] oder [!DNL Analytics] (A4T) als Berichtsquelle verwenden.
 
 +++
 
-+++ Kann ich die Option [!UICONTROL Berichtsdaten zurücksetzen] während ich eine Aktivität [!UICONTROL Automatische Zuordnung] ausführe?
++++ Kann ich die Berichtsquelle mittendrin durch eine [!UICONTROL Aktivität mit automatisierter Zuordnung] ändern?
 
-Die Verwendung **[!UICONTROL Option „Berichtsdaten zurücksetzen]** für **[!UICONTROL automatische Zuordnung]**-Aktivitäten wird nicht empfohlen. Diese Option entfernt zwar die sichtbaren Berichtsdaten, nicht aber alle Trainingsdatensätze aus dem Modell **[!UICONTROL Automatische Zuordnung]**. Statt die Option **[!UICONTROL Berichtsdaten zurücksetzen]** zu verwenden, eine neue Aktivität erstellen und die ursprüngliche Aktivität deaktivieren. Diese Anleitung gilt auch für **[!UICONTROL Automatisches Targeting]** und **[!UICONTROL Automated Personalization]**-Aktivitäten.
+[!DNL Adobe] rät davon ab, die Berichtsquelle inmitten einer Aktivität zu ändern. Obwohl es möglich ist, die Berichtsquelle (von [!DNL Target] in A4T oder umgekehrt) während einer Aktivität in der Benutzeroberfläche von [!DNL Target] zu ändern, sollten Sie immer eine neue Aktivität starten. [!DNL Adobe] garantiert nicht, was passiert, wenn Sie die Berichtsquelle in einer Aktivität ändern, nachdem sie ausgeführt wird.
+
+Diese Empfehlung gilt für **[!UICONTROL Aktivitäten mit automatisierter Zuordnung]**, **[!UICONTROL automatischem Targeting]** und **[!UICONTROL Automated Personalization]**, die entweder [!DNL Target] oder [!DNL Analytics] (A4T) als Berichtsquelle verwenden.
 
 +++
 
-+++ Wie erstellt [!UICONTROL Automatische Zuordnung] Modelle in Bezug auf Umgebungen?
++++ Kann ich die Option [!UICONTROL Berichtsdaten zurücksetzen] während der Ausführung einer [!UICONTROL Aktivität zur automatischen Zuordnung] verwenden?
 
-**[!UICONTROL Automatische Zuordnung]** erstellt Modelle nur basierend auf dem Traffic- und Konversionsverhalten, das in der Standardumgebung aufgezeichnet wurde. Standardmäßig ist **[!UICONTROL Produktion]** die Standardumgebung, aber die Standardumgebung kann in [!DNL Target] geändert werden [Administration > Umgebungen](/help/main/administrating-target/environments.md).
+Die Verwendung der Option **[!UICONTROL Berichtsdaten zurücksetzen]** für **[!UICONTROL Aktivitäten mit automatischer Zuordnung]** wird nicht empfohlen. Diese Option entfernt zwar die sichtbaren Berichtsdaten, nicht aber alle Trainingsdatensätze aus dem Modell **[!UICONTROL Automatische Zuordnung]**. Statt die Option **[!UICONTROL Berichtsdaten zurücksetzen]** zu verwenden, erstellen Sie eine neue Aktivität und deaktivieren Sie die ursprüngliche Aktivität. Diese Anleitung gilt auch für **[!UICONTROL Aktivitäten mit automatischem Targeting]** und **[!UICONTROL Automated Personalization]**.
 
-Wenn ein Treffer in einer anderen (nicht standardmäßigen) Umgebung auftritt, wird der Traffic entsprechend dem beobachteten Konversionsverhalten in der Standardumgebung verteilt. Das Ergebnis dieses Treffers (Konversion oder Nicht-Konversion) wird zu Berichtszwecken aufgezeichnet, aber im Modell **[!UICONTROL Automatische Zuordnung]** nicht berücksichtigt.
++++
+
++++ Wie erstellt [!UICONTROL die automatische Zuordnung] Modelle in Bezug auf Umgebungen?
+
+**[!UICONTROL Die automatische Zuordnung]** erstellt Modelle nur auf der Grundlage des Traffics und des Konversionsverhaltens, die in der Standardumgebung aufgezeichnet wurden. Standardmäßig ist **[!UICONTROL Produktion]** die Standardumgebung, aber die Standardumgebung kann in [!DNL Target] ([Administration > Umgebungen](/help/main/administrating-target/environments.md)) geändert werden.
+
+Wenn ein Treffer in einer anderen (nicht standardmäßigen) Umgebung auftritt, wird der Traffic entsprechend dem beobachteten Konversionsverhalten in der Standardumgebung verteilt. Das Ergebnis dieses Treffers (Konversion oder Nicht-Konversion) wird zu Berichtszwecken aufgezeichnet, wird jedoch im Modell **[!UICONTROL Automatische Zuordnung]** nicht berücksichtigt.
 
 Bei Auswahl einer anderen Umgebung zeigt der Bericht den Traffic und die Konversionen für diese Umgebung an. Die standardmäßig ausgewählte Umgebung für einen Bericht ist die Standardeinstellung für das gesamte Konto. Die Standardumgebung kann nicht für jede Aktivität festgelegt werden.
 
 +++
 
-+++ Kann mit [!UICONTROL &#x200B; Aktivität Automatische Zuordnung &#x200B;] Lookback-Fenster während eines Tests angepasst werden, um Veränderungen im Zeitverlauf zu berücksichtigen?
++++ Kann mit der Aktivität [!UICONTROL Automatische Zuordnung] das Lookback-Fenster während eines Tests angepasst werden, um Veränderungen im Zeitverlauf zu berücksichtigen?
 
 Kann die Aktivität beispielsweise den Monat Dezember heranziehen, um zu entscheiden, wie der Traffic zugeordnet werden soll, anstatt sich die Besucherdaten vom September anzusehen (als der Test begann)?
 
@@ -278,9 +280,9 @@ Nein. **[!UICONTROL Automatische Zuordnung]** berücksichtigt die Leistung der g
 
 +++
 
-+++ Wird [!UICONTROL Automatische Zuordnung] einem wiederkehrenden Besucher das erfolgreichste Erlebnis angezeigt, wenn sich das erfolgreichste Erlebnis von dem unterscheidet, das der Besucher bei der Qualifizierung für die Aktivität gesehen hat?
++++ Zeigt [!UICONTROL Automatische Zuordnung] einem wiederkehrenden Besucher das erfolgreichste Erlebnis, wenn sich das erfolgreichste Erlebnis von dem unterscheidet, das der Besucher bei der Qualifizierung für die Aktivität gesehen hat?
 
-**[!UICONTROL Automatische Zuordnung]** verwendet Sticky Decisioning aus denselben Gründen, aus denen **[!UICONTROL A/B-Test]**-Aktivitäten persistent sind. Die Traffic-Zuordnung funktioniert nur für neue Besucher.
+**[!UICONTROL Die automatische Zuordnung]** verwendet Sticky Decisioning aus denselben Gründen, aus denen **[!UICONTROL A/B-Test]**-Aktivitäten persistent sind. Die Traffic-Zuordnung funktioniert nur für neue Besucher.
 
 +++
 
@@ -301,9 +303,11 @@ In diesem Video sind Informationen zur Einrichtung der Traffic-Zuordnung enthalt
 
 ### Erstellen von A/B-Tests (8:36) ![Tutorial-Badge](/help/main/assets/tutorial.png)
 
-In diesem Video wird gezeigt, wie mithilfe des geleiteten Target-Arbeitsablaufs mit drei Schritten ein A/B-Test erstellt wird. **[!UICONTROL Automatische Zuordnung]** wird ab 4:45 Uhr besprochen.
+In diesem Video wird gezeigt, wie mithilfe des geleiteten Target-Arbeitsablaufs mit drei Schritten ein A/B-Test erstellt wird. Die automatische Zuordnung **[!UICONTROL 1 wird ab 4:45 Uhr besprochen.]**
 
 * Erstellen einer A/B-Aktivität in [!DNL Adobe Target]
 * Zuordnen von Traffic mithilfe einer manuellen Aufteilung oder automatischen Traffic-Zuordnung
 
 >[!VIDEO](https://video.tv.adobe.com/v/30169?captions=ger)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-automated-traffic-allocation.md}}

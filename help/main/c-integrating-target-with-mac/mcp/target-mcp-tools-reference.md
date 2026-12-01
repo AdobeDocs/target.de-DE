@@ -5,7 +5,6 @@ title: Adobe Target MCP Server Tools-Referenz
 description: Vollständiger Parameterverweis für alle Tools, die vom Adobe Target MCP-Server bereitgestellt werden, einschließlich Lese- und Schreibvorgängen.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: Developer, User
 level: Intermediate, Experienced
 product_v2:
@@ -24,18 +23,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
 workflow-type: tm+mt
-source-wordcount: '3805'
+source-wordcount: '3804'
 ht-degree: 14%
 ---
-# [!DNL Adobe Target] MCP Server Tools-Referenz {#target-mcp-tools-reference}
+# Referenz zu [!DNL Adobe Target] MCP-Server-Tools {#target-mcp-tools-reference}
 
 >[!AVAILABILITY]
 >
->Der [!DNL Adobe Target] MCP-Server steht allen Kunden in **Public Beta** zur Verfügung. Es wird derzeit in **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** und **ChatGPT** unterstützt.
+>Der MCP-Server [!DNL Adobe Target] steht allen Kunden in **Public Beta** zur Verfügung. Es wird derzeit in **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** und **ChatGPT** unterstützt.
 
-Diese Seite ist eine vollständige Referenz für alle Tools, die vom [!DNL Adobe Target] MCP-Server verfügbar gemacht werden. Für jedes Tool finden Sie eine Beschreibung, Parameterdetails, einen Rückgabewert und eine Beispielaufforderung in natürlicher Sprache. Anweisungen zum Setup und Anwendungsfälle finden Sie unter [Erste Schritte](target-mcp-get-started.md) und [Anwendungsfälle und exemplarische Vorgehensweisen](target-mcp-use-cases.md).
+Diese Seite ist eine vollständige Referenz für alle Tools, die vom MCP-Server [!DNL Adobe Target] verfügbar gemacht werden. Für jedes Tool finden Sie eine Beschreibung, Parameterdetails, einen Rückgabewert und eine Beispielaufforderung in natürlicher Sprache. Einrichtungsanweisungen und Anwendungsfälle finden Sie unter [Erste Schritte](target-mcp-get-started.md) und [Anwendungsfälle und exemplarische Vorgehensweisen](target-mcp-use-cases.md).
 
 >[!IMPORTANT]
 >
@@ -47,11 +46,11 @@ Diese Seite ist eine vollständige Referenz für alle Tools, die vom [!DNL Adobe
 
 ## Voraussetzungen {#tools-prerequisites}
 
-Ihre [!DNL Adobe Target] bestimmt, welche Tools Ihnen zur Verfügung stehen:
+Ihre Rolle [!DNL Adobe Target] bestimmt, welche Tools Ihnen zur Verfügung stehen:
 
 * **Beobachterrolle** oder höher: Zugriff auf alle schreibgeschützten Tools
-* **Editor** Rolle oder höher: Zugriff auf Lese- und Schreib-Tools (Erstellen, Aktualisieren)
-* **Genehmiger** Rolle: Zugriff auf alle Tools, einschließlich Aktivierung und Deaktivierung
+* **Editor**-Rolle oder höher: Zugriff auf Lese- und Schreib-Tools (Erstellen, Aktualisieren)
+* Rolle **Genehmiger**: Zugriff auf alle Tools, einschließlich Aktivierung und Deaktivierung
 
 Vollständige Setup-Anweisungen finden Sie unter [Erste Schritte](target-mcp-get-started.md).
 
@@ -59,7 +58,7 @@ Vollständige Setup-Anweisungen finden Sie unter [Erste Schritte](target-mcp-get
 
 >[!NOTE]
 >
->Lese- und Schreibvorgänge haben unterschiedliche Bereiche. `get_activity` ruft Aktivitäten aller Typen ab (A/B-Tests, Erlebnis-Targeting, Automated Personalization, automatische Zuordnung, Multivarianz-Tests, Empfehlungen). `update_activity` unterstützt A/B-Tests, Erlebnis-Targeting und Automated Personalization. Automatische Zuordnungs-, Multivarianz-Test- und Recommendations-Aktivitäten sind über den MCP-Server schreibgeschützt.
+>Lese- und Schreibvorgänge haben unterschiedliche Bereiche. `get_activity` ruft Aktivitäten aller Typen ab (A/B-Tests, Erlebnis-Targeting, Automated Personalization, automatische Zuordnung, Multivarianz-Tests, Empfehlungen). `update_activity` unterstützt A/B-Tests, Erlebnis-Targeting und Automated Personalization. Die Aktivitäten „Automatische Zuordnung“, „Multivariate Tests“ und „Recommendations“ sind über den MCP-Server schreibgeschützt.
 
 | Funktion | A/B-Test | Erlebnis-Targeting | Automated Personalization | Automatische Zuordnung | Multivarianz-Test | Recommendations |
 |---|---|---|---|---|---|---|
@@ -74,11 +73,11 @@ Vollständige Setup-Anweisungen finden Sie unter [Erste Schritte](target-mcp-get
 
 +++Aktivitäten auflisten
 
-**tool:** `list_target_activities`
+**Tool:** `list_target_activities`
 
-Auflisten [!DNL Adobe Target] Aktivitäten mit Server-seitiger Filterung und Sortierung.
+[!DNL Adobe Target] Aktivitäten mit Server-seitiger Filterung und Sortierung auflisten.
 
-Ruft eine paginierte Liste von Aktivitäten ab. Alle Filter werden Server-seitig von der [!DNL Target] Admin-API angewendet. Der Server gibt maximal 200 Aktivitäten pro Seite zurück.
+Ruft eine paginierte Liste von Aktivitäten ab. Alle Filter werden Server-seitig von der Admin-API [!DNL Target] angewendet. Der Server gibt maximal 200 Aktivitäten pro Seite zurück.
 
 | Parameter | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
@@ -86,7 +85,7 @@ Ruft eine paginierte Liste von Aktivitäten ab. Alle Filter werden Server-seitig
 | `offset` | Ganzzahl | Nein | Anzahl der für die Paginierung zu überspringenden Aktivitäten |
 | `sort_by` | string | Nein | Feld zum Sortieren nach. Präfix mit `-` für absteigende Reihenfolge (z. B. `-modifiedAt`). Optionen: `id`, `name`, `state`, `priority`, `startsAt`, `endsAt`, `lifetimeStart`, `lifetimeEnd`, `createdAt`, `createdBy`, `modifiedAt`, `modifiedBy`, `type`, `thirdPartyId` |
 | `state` | string | Nein | Nach Aktivitätsstatus filtern: `approved` (live/aktiv), `deactivated` (inaktiv), `paused`, `saved` (Entwurf) |
-| `activity_type` | string | Nein | Filtern nach Typ: `ab` (A/B-Test), `xt` (Erlebnis-Targeting), `abt` (Automated Personalization), `auto_allocate` (automatische Zuordnung), `mvt` (Multivarianz-Test), `recs` (Recommendations) |
+| `activity_type` | string | Nein | Filtern nach Typ: `ab` (A/B-Test), `xt` (Erlebnis-Targeting), `abt` (Automated Personalization), `auto_allocate` (automatische Zuordnung), `mvt` (Multivarianz-Test), `recs` (Empfehlungen) |
 | `name_contains` | string | Nein | Filtern Sie Aktivitäten, deren Name diese Zeichenfolge enthält (ignoriert Groß-/Kleinschreibung). |
 | `starts_after` | string | Nein | ISO 8601-Datum — Aktivitäten, die nach diesem Datum beginnen |
 | `starts_before` | string | Nein | ISO 8601-Datum — Aktivitäten, die vor diesem Datum beginnen |
@@ -101,15 +100,15 @@ Ruft eine paginierte Liste von Aktivitäten ab. Alle Filter werden Server-seitig
 | `offer_id` | string | Nein | Nach Angebots-ID filtern |
 | `view_id` | string | Nein | Nach SPA-Ansicht-ID filtern |
 
-**Gibt** JSON-Objekt mit `activities` (Liste der Objekte einschließlich `id`, `name`, `state`, `type`, `priority`, `modifiedAt`, `startsAt`, `endsAt`) und `total` (Gesamtanzahl, kann die zurückgegebene Seitengröße überschreiten) zurück.
+**Gibt zurück:** JSON-Objekt mit `activities` (Liste der Objekte einschließlich `id`, `name`, `state`, `type`, `priority`, `modifiedAt`, `startsAt`, `endsAt`) und `total` (Gesamtanzahl, kann die zurückgegebene Seitengröße überschreiten).
 
-**Beispielaufforderung:** „Listet alle aktiven A/B-Tests auf, sortiert nach der letzten Änderung.“
+**Beispielaufforderung:** „Listet alle aktiven A/B-Tests auf, sortiert nach der zuletzt geänderten Sortierung.“
 
 +++
 
 +++Abrufen einer Aktivität
 
-**tool:** `get_activity`
+**Tool:** `get_activity`
 
 Hier erhalten Sie detaillierte Informationen zu Aktivitäten beliebigen Typs.
 
@@ -119,15 +118,15 @@ Ruft die vollständige Konfiguration einer bestimmten Aktivität ab und erkennt 
 |---|---|---|---|
 | `activity_id` | Ganzzahl | Ja | Die eindeutige Kennung der Aktivität |
 
-**Rückgabe** Vollständige Aktivitätsdetails einschließlich Metadaten (Name, Status, Priorität, Daten), Erlebnisse, Standorte und Angebote, Ziele und Metriken sowie Zielgruppenbestimmungsregeln.
+**Gibt zurück:** Vollständige Aktivitätsdetails einschließlich Metadaten (Name, Status, Priorität, Daten), Erlebnisse, Standorte und Angebote, Ziele und Metriken sowie Zielgruppenbestimmungsregeln.
 
-**Beispiel-Eingabeaufforderung:** „Abrufen von Details zur 12345“
+**Beispielaufforderung:** „Details für Aktivitäts-12345 abrufen“
 
 +++
 
 +++Erstellen einer A/B-Aktivität
 
-**tool:** `create_ab_activity`
+**Tool:** `create_ab_activity`
 
 Erstellen Sie eine neue A/B-Test -Aktivität.
 
@@ -146,7 +145,7 @@ Erstellt einen neuen A/B-Test mit der angegebenen Konfiguration, einschließlich
 | `audiences` | Array | Nein | Konfigurationen der Zielgruppe |
 | `workspace_id` | string | Nein | Workspace-ID für die Aktivität |
 
-**Gibt zurück** Das erstellte Aktivitätsobjekt mit der zugewiesenen ID.
+**Gibt zurück:** Das erstellte Aktivitätsobjekt mit der zugewiesenen ID.
 
 **Beispielaufforderung:** „Erstellen Sie einen A/B-Test namens „Homepage Hero Test“ mit zwei Erlebnissen, indem Sie verschiedene Hero-Bilder auf der homepage-hero mbox testen.“
 
@@ -154,7 +153,7 @@ Erstellt einen neuen A/B-Test mit der angegebenen Konfiguration, einschließlich
 
 +++Erstellen einer Erlebnis-Targeting-Aktivität
 
-**tool:** `create_xt_activity`
+**Tool:** `create_xt_activity`
 
 Erstellen Sie eine neue Experience Targeting-(XT)-Aktivität.
 
@@ -172,7 +171,7 @@ Erstellt eine XT-Aktivität, die basierend auf Targeting-Regeln verschiedene Erl
 | `goals` | Objekt | Nein | Primäre und sekundäre Zielmetriken |
 | `workspace_id` | string | Nein | Workspace-ID für die Aktivität |
 
-**Gibt zurück** Das erstellte Aktivitätsobjekt mit der zugewiesenen ID.
+**Gibt zurück:** Das erstellte Aktivitätsobjekt mit der zugewiesenen ID.
 
 **Beispielaufforderung:** „Erstellen Sie eine Experience Targeting-Aktivität namens „Geo Personalization&quot;, die Besuchern aus verschiedenen Regionen unterschiedliche Inhalte anzeigt.“
 
@@ -180,26 +179,26 @@ Erstellt eine XT-Aktivität, die basierend auf Targeting-Regeln verschiedene Erl
 
 +++Aktualisieren einer Aktivität
 
-**tool:** `update_activity`
+**Tool:** `update_activity`
 
 Aktualisieren vorhandener A/B-Tests, Erlebnis-Targeting- oder Automated Personalization-Aktivitäten
 
-Verwendet ein Lese-/Schreibmuster: ruft den aktuellen Status ab, führt Ihre Änderungen zusammen, validiert und sendet die Aktualisierung. Unterstützt A/B-Test-, Erlebnis-Targeting- und Automated Personalization-Aktivitäten; automatische Zuordnungs-, Multivarianz-Test- und Recommendations-Aktivitäten sind schreibgeschützt. Die strukturierten `goal`-, `audience_ids`- und `additional_metrics` werden nur für A/B-Tests und Experience Targeting unterstützt. Automated Personalization-Aktivitäten akzeptieren Aktualisierungen über die reine Feldzusammenführung.
+Verwendet ein Lese-/Schreibmuster: ruft den aktuellen Status ab, führt Ihre Änderungen zusammen, validiert und sendet die Aktualisierung. Unterstützt A/B-Test-, Erlebnis-Targeting- und Automated Personalization-Aktivitäten; Aktivitäten für automatische Zuordnung, Multivarianz-Tests und Recommendations sind schreibgeschützt. Die strukturierten Parameter `goal`, `audience_ids` und `additional_metrics` werden nur für A/B-Tests und Erlebnis-Targeting unterstützt. Automated Personalization-Aktivitäten akzeptieren Aktualisierungen für die reine Feldzusammenführung.
 
 | Parameter | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
 | `activity_id` | Ganzzahl | Ja | Die eindeutige Kennung der zu aktualisierenden Aktivität |
 | `activity` | Objekt | Ja | Zu aktualisierende Felder (Name, Priorität, Erlebnisse, Standorte, Ziele usw.) |
 
-**Gibt zurück** Das aktualisierte Aktivitätsobjekt.
+**Gibt zurück:** Das aktualisierte Aktivitätsobjekt.
 
-**Beispiel-Eingabeaufforderung:** „Aktualisieren Sie die 12345, um die Traffic-Zuordnung auf 70/30 zu ändern.“
+**Beispielaufforderung:** „Aktualisieren Sie die Aktivitätszuordnung, um die Traffic-Zuordnung auf 12345/30 zu ändern.“
 
 +++
 
 +++Aktivitätsplanung aktualisieren
 
-**tool:** `update_activity_schedule`
+**Tool:** `update_activity_schedule`
 
 Start- und Enddatum der Aktivität aktualisieren
 
@@ -211,7 +210,7 @@ Aktualisiert den Zeitplan einer Aktivität ohne Änderung der anderen Einstellun
 | `starts_at` | string | Nein | Neues Startdatum (ISO 8601) |
 | `ends_at` | string | Nein | Neues Enddatum (ISO 8601) |
 
-**Gibt zurück** Bestätigung der Zeitplanaktualisierung.
+**Gibt zurück:** Bestätigung der Zeitplanaktualisierung.
 
 **Beispiel-Eingabeaufforderung:** „Aktualisieren Sie den Zeitplan für die A/B-Aktivitäts-12345, die vom 1. Mai bis zum 31. Mai ausgeführt werden soll.“
 
@@ -219,7 +218,7 @@ Aktualisiert den Zeitplan einer Aktivität ohne Änderung der anderen Einstellun
 
 +++Aktivitätsstatus ändern
 
-**tool:** `update_activity_state`
+**Tool:** `update_activity_state`
 
 Aktivitätsstatus ändern (aktivieren, deaktivieren oder pausieren).
 
@@ -228,15 +227,15 @@ Aktivitätsstatus ändern (aktivieren, deaktivieren oder pausieren).
 | `activity_id` | Ganzzahl | Ja | Die eindeutige Kennung der Aktivität |
 | `state` | string | Ja | Neuer Status: `approved` (live/aktiv), `deactivated` (inaktiv), `paused` oder `saved` (Entwurf) |
 
-**Gibt zurück** Der aktualisierte Aktivitätsstatus.
+**Gibt zurück:** Der aktualisierte Aktivitätsstatus.
 
-**Beispielaufforderung:** „Aktivitäts-12345 aktivieren“ oder „Homepage-Heldentest anhalten“.
+**Beispielaufforderung:** „Aktivitätstest aktivieren12345 oder „Homepage-Heldentest anhalten“.
 
 +++
 
 +++Eine Aktivität umbenennen
 
-**tool:** `update_activity_name`
+**Tool:** `update_activity_name`
 
 Eine Aktivität umbenennen.
 
@@ -247,7 +246,7 @@ Aktualisiert nur den Namen, ohne die vollständige Konfiguration zu ändern.
 | `activity_id` | Ganzzahl | Ja | Die eindeutige Kennung der Aktivität |
 | `name` | string | Ja | Neuer Aktivitätsname |
 
-**Gibt zurück** Das aktualisierte Aktivitätsobjekt.
+**Gibt zurück:** Das aktualisierte Aktivitätsobjekt.
 
 **Beispielaufforderung:** „Benennen Sie die Aktivität 12345 in „Heldentest der Sommerkampagne“ um.“
 
@@ -255,7 +254,7 @@ Aktualisiert nur den Namen, ohne die vollständige Konfiguration zu ändern.
 
 +++Aktivitätspriorität ändern
 
-**tool:** `update_activity_priority`
+**Tool:** `update_activity_priority`
 
 Ändern der Aktivitätspriorität.
 
@@ -266,7 +265,7 @@ Aktivitäten mit höherer Priorität haben Vorrang, wenn mehrere Aktivitäten au
 | `activity_id` | Ganzzahl | Ja | Die eindeutige Kennung der Aktivität |
 | `priority` | Ganzzahl | Ja | Neuer Prioritätswert (0-999; höher = höhere Priorität) |
 
-**Gibt zurück** Das aktualisierte Aktivitätsobjekt.
+**Gibt zurück:** Das aktualisierte Aktivitätsobjekt.
 
 **Beispielaufforderung:** „Legen Sie die Priorität der Aktivität 12345 auf 100 fest.“
 
@@ -274,7 +273,7 @@ Aktivitäten mit höherer Priorität haben Vorrang, wenn mehrere Aktivitäten au
 
 +++Hinzufügen einer Variante zu einer Aktivität
 
-**tool:** `add_activity_variant`
+**Tool:** `add_activity_variant`
 
 Hinzufügen eines neuen Erlebnisses/einer neuen Variante zu einer Aktivität.
 
@@ -291,15 +290,15 @@ Hinzufügen eines neuen Erlebnisses/einer neuen Variante zu einer Aktivität.
 | `audience_id` | Ganzzahl | Nein | Zielgruppen-ID für die Variante (XT-Aktivitäten) |
 | `modifications` | Array | Nein | (VEC) Liste der CSS-Selektor-basierten Änderungen |
 
-**Gibt zurück** Das aktualisierte Aktivitätsobjekt.
+**Gibt zurück:** Das aktualisierte Aktivitätsobjekt.
 
-**Beispielaufforderung:** „Fügen Sie 12345 mithilfe von 67890 eine neue Variante mit dem Namen „Feiertagsthema“ zur A/B-Aktivität hinzu.“
+**Beispielaufforderung:** „Fügen Sie einer A/B-Aktivität 12345 Verwendung von 67890 eine neue Variante mit dem Namen „Feiertagsthema“ hinzu.“
 
 +++
 
 +++Traffic-Aufteilung aktualisieren
 
-**tool:** `update_traffic_split`
+**Tool:** `update_traffic_split`
 
 Aktualisieren der Traffic-Zuordnung zu Varianten.
 
@@ -308,18 +307,18 @@ Die Prozentsätze müssen genau 100 betragen.
 | Parameter | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
 | `activity_id` | Ganzzahl | Ja | Die ID der zu ändernden Aktivität |
-| `activity_type` | string | Ja | Aktivitätstyp: `ab` oder `abt` (XT wird nicht unterstützt — Zielgruppen-spezifisch) |
+| `activity_type` | string | Ja | Aktivitätstyp: `ab` oder `abt` (XT wird nicht unterstützt — Zielgruppe ausgewählt) |
 | `splits` | Objekt | Ja | Name des Wörterbuchzuordnungserlebnisses zu Prozentsatz. Muss alle Erlebnisse enthalten und Summe auf 100 |
 
-**Gibt zurück** Das aktualisierte Aktivitätsobjekt.
+**Gibt zurück:** Das aktualisierte Aktivitätsobjekt.
 
-**Beispielaufforderung:** „Ändern Sie die Traffic-Aufteilung für Aktivitäts-12345 in 70 % Kontrolle und 30 % Variante A.“
+**Beispielaufforderung:** „Ändern Sie die Traffic-Aufteilung für Aktivität 12345 in 70 % Kontrolle und 30 % Variante A.“
 
 +++
 
 +++Variantenangebot ändern
 
-**tool:** `update_variant_offer`
+**Tool:** `update_variant_offer`
 
 Ändert das Angebot für eine bestimmte Variante.
 
@@ -334,7 +333,7 @@ Funktioniert sowohl für formularbasierte Aktivitäten (mit `offer_id`) als auch
 | `offer_content` | string | Nein | (Formularbasiert) HTML-Inhalte für ein neues Inline-Angebot |
 | `modifications` | Array | Nein | (VEC) Neue Liste der CSS-selektorbasierten Änderungen |
 
-**Gibt zurück** Das aktualisierte Aktivitätsobjekt.
+**Gibt zurück:** Das aktualisierte Aktivitätsobjekt.
 
 **Beispielaufforderung:** „Aktualisieren Sie das Erlebnis „Variante A“ in Activity 12345, um 99999 zu verwenden.“
 
@@ -342,7 +341,7 @@ Funktioniert sowohl für formularbasierte Aktivitäten (mit `offer_id`) als auch
 
 +++Entfernen einer Variante aus einer Aktivität
 
-**tool:** `remove_activity_variant`
+**Tool:** `remove_activity_variant`
 
 Erlebnis/Variante aus einer Aktivität entfernen
 
@@ -354,9 +353,9 @@ Entfernt das Erlebnis, bereinigt verwaiste Optionen und gleicht den Traffic glei
 | `activity_type` | string | Ja | Aktivitätstyp: `ab`, `xt` oder `abt` |
 | `variant_name` | string | Ja | Name des zu entfernenden Erlebnisses/der zu entfernenden Variante |
 
-**Gibt zurück** Das aktualisierte Aktivitätsobjekt.
+**Gibt zurück:** Das aktualisierte Aktivitätsobjekt.
 
-**Beispielaufforderung:** „Entfernen des Erlebnisses „Testvariante“ aus der A/B-12345.“
+**Beispielaufforderung:** „Entfernen Sie die Testvariante aus der A/B-Aktivitäts-12345.“
 
 +++
 
@@ -364,9 +363,9 @@ Entfernt das Erlebnis, bereinigt verwaiste Optionen und gleicht den Traffic glei
 
 +++Angebote auflisten
 
-**tool:** `list_target_offers`
+**Tool:** `list_target_offers`
 
-Auflisten aller Angebote in Ihrem [!DNL Target].
+Auflisten aller Angebote in Ihrem [!DNL Target]-Mandanten.
 
 Ruft eine paginierte Liste von Inhaltsangeboten mit optionaler Filterung ab.
 
@@ -377,7 +376,7 @@ Ruft eine paginierte Liste von Inhaltsangeboten mit optionaler Filterung ab.
 | `type` | string | Nein | Filtern nach Angebotstyp: `content` (HTML), `json` oder `redirect` |
 | `name` | string | Nein | Nach Angebotsnamen filtern (teilweise Übereinstimmung) |
 
-**Gibt** JSON-Objekt mit `offers` (Liste der Objekte einschließlich `id`, `name`, `type`, `content`, `modifiedAt`) und `total` zurück.
+**Gibt zurück:** JSON-Objekt mit `offers` (Liste der Objekte einschließlich `id`, `name`, `type`, `content`, `modifiedAt`) und `total`.
 
 **Beispielaufforderung:** „Alle JSON-Angebote auflisten“
 
@@ -385,7 +384,7 @@ Ruft eine paginierte Liste von Inhaltsangeboten mit optionaler Filterung ab.
 
 +++Angebot abrufen
 
-**tool:** `get_target_offer`
+**Tool:** `get_target_offer`
 
 Erhalten Sie detaillierte Informationen zu einem bestimmten Angebot.
 
@@ -393,15 +392,15 @@ Erhalten Sie detaillierte Informationen zu einem bestimmten Angebot.
 |---|---|---|---|
 | `offer_id` | Ganzzahl | Ja | Die eindeutige Kennung des Angebots |
 
-**Rückgabe** Vollständige Angebotsdetails, einschließlich `id`, `name`, `type`, `content`, `workspace` und `modifiedAt`.
+**Gibt zurück:** Alle Angebotsdetails, einschließlich `id`, `name`, `type`, `content`, `workspace` und `modifiedAt`.
 
-**Beispiel-Eingabeaufforderung:** „Abrufen von Details zur 67890“
+**Beispiel-Eingabeaufforderung:** „Details zur 67890 abrufen“
 
 +++
 
 +++Erstellen eines HTML-Angebots
 
-**tool:** `create_target_offer`
+**Tool:** `create_target_offer`
 
 Erstellen Sie ein neues HTML-Inhaltsangebot.
 
@@ -411,7 +410,7 @@ Erstellen Sie ein neues HTML-Inhaltsangebot.
 | `content` | string | Ja | HTML oder Textinhalt für das Angebot |
 | `workspace_id` | string | Nein | Workspace-ID für das Angebot |
 
-**Gibt zurück** Das erstellte Angebot mit der zugewiesenen ID.
+**Gibt zurück:** Das erstellte Angebot mit der zugewiesenen ID.
 
 **Beispiel-Eingabeaufforderung:** „Erstellen Sie ein HTML-Angebot mit dem Namen „Banner für den Sommerverkauf“ und einem Werbebanner.“
 
@@ -419,7 +418,7 @@ Erstellen Sie ein neues HTML-Inhaltsangebot.
 
 +++Erstellen eines JSON-Angebots
 
-**tool:** `create_target_json_offer`
+**Tool:** `create_target_json_offer`
 
 Erstellen Sie ein neues JSON-Angebot für die Bereitstellung strukturierter Daten.
 
@@ -429,7 +428,7 @@ Erstellen Sie ein neues JSON-Angebot für die Bereitstellung strukturierter Date
 | `content` | Objekt | Ja | JSON-Inhalt des Angebots |
 | `workspace_id` | string | Nein | Workspace-ID für das Angebot |
 
-**Gibt zurück** Das erstellte Angebot mit der zugewiesenen ID.
+**Gibt zurück:** Das erstellte Angebot mit der zugewiesenen ID.
 
 **Beispielaufforderung:** „Erstellen Sie ein JSON-Angebot mit dem Namen „Feature Flags Config“ und Umschalter für Funktionen.“
 
@@ -437,7 +436,7 @@ Erstellen Sie ein neues JSON-Angebot für die Bereitstellung strukturierter Date
 
 +++Aktualisieren eines Angebots
 
-**tool:** `update_target_offer`
+**Tool:** `update_target_offer`
 
 Vorhandenes Angebot aktualisieren.
 
@@ -447,9 +446,9 @@ Vorhandenes Angebot aktualisieren.
 | `name` | string | Nein | Aktualisierter Angebotsname |
 | `content` | Zeichenfolge oder Objekt | Nein | Aktualisierter Angebotsinhalt |
 
-**Gibt zurück** Das aktualisierte Angebotsobjekt.
+**Gibt zurück:** Das aktualisierte Angebotsobjekt.
 
-**Beispielaufforderung:** „Aktualisieren der 67890 mit neuen Werbeinhalten.“
+**Beispielaufforderung:** „67890 mit neuem Werbeinhalt aktualisieren“
 
 +++
 
@@ -457,24 +456,24 @@ Vorhandenes Angebot aktualisieren.
 
 +++Audiences auflisten
 
-**tool:** `list_target_audiences`
+**Tool:** `list_target_audiences`
 
-Auflisten aller Zielgruppen in Ihrem [!DNL Target].
+Auflisten aller Zielgruppen in Ihrem [!DNL Target]-Mandanten.
 
 | Parameter | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
 | `limit` | Ganzzahl | Nein | Maximale Anzahl an zurückzugebenden Zielgruppen |
 | `offset` | Ganzzahl | Nein | Anzahl der Zielgruppen, die für die Paginierung übersprungen werden sollen |
 
-**Gibt** JSON-Objekt mit `audiences` (Liste der Objekte einschließlich `id`, `name`, `description`, `origin`, `modifiedAt`) und `total` zurück.
+**Gibt zurück:** JSON-Objekt mit `audiences` (Liste der Objekte einschließlich `id`, `name`, `description`, `origin`, `modifiedAt`) und `total`.
 
-**Beispielaufforderung:** „Listen Sie alle Zielgruppen auf.“
+**Beispielaufforderung:** „Listet alle Zielgruppen auf.“
 
 +++
 
 +++Abrufen einer Zielgruppe
 
-**tool:** `get_target_audience`
+**Tool:** `get_target_audience`
 
 Abrufen von Zielgruppendetails, einschließlich Zielgruppenbestimmungsregeln.
 
@@ -484,15 +483,15 @@ Ruft die vollständige Konfiguration einer bestimmten Zielgruppe ab, einschließ
 |---|---|---|---|
 | `audience_id` | Ganzzahl | Ja | Die eindeutige Kennung der Zielgruppe |
 
-**Rückgabe** Vollständige Zielgruppendetails, einschließlich `id`, `name`, `description`, `origin`, Zielgruppenbestimmungsregeln und der Anzahl der zugehörigen Aktivitäten.
+**Gibt zurück:** Vollständige Zielgruppendetails, einschließlich `id`, `name`, `description`, `origin`, Zielgruppenbestimmungsregeln und der Anzahl der zugehörigen Aktivitäten.
 
-**Beispielaufforderung:** „Abrufen von Details für Zielgruppen-12345 und Anzeigen der Zielgruppenbestimmungsregeln.“
+**Beispiel-Eingabeaufforderung:** „Abrufen von Details zur Zielgruppen-12345 und Anzeigen der Zielgruppenbestimmungsregeln“
 
 +++
 
 +++Erstellen von Zielgruppen
 
-**tool:** `create_target_audience`
+**Tool:** `create_target_audience`
 
 Erstellen Sie eine neue Audience mit Zielgruppenbestimmungsregeln.
 
@@ -503,9 +502,9 @@ Erstellen Sie eine neue Audience mit Zielgruppenbestimmungsregeln.
 | `targetRule` | Objekt | Nein | Zielgruppenbestimmungsregeln (Geografie, Browser, benutzerdefinierte Attribute usw.) |
 | `workspace_id` | string | Nein | Workspace-ID für die Zielgruppe |
 
-**Gibt zurück** Die erstellte Zielgruppe mit der zugewiesenen ID.
+**Gibt zurück:** Die erstellte Zielgruppe mit der zugewiesenen ID.
 
-**Beispielaufforderung:** „Erstellen Sie eine Zielgruppe namens „Mobile Besucher aus Kalifornien“, die auf mobile Benutzer in Kalifornien abzielt.“
+**Beispielaufforderung:** „Erstellen Sie eine Audience mit dem Namen „Mobile Visitors from California“, die auf mobile Benutzende in Kalifornien abzielt.“
 
 +++
 
@@ -513,9 +512,9 @@ Erstellen Sie eine neue Audience mit Zielgruppenbestimmungsregeln.
 
 +++Mboxes auflisten
 
-**tool:** `list_target_mboxes`
+**Tool:** `list_target_mboxes`
 
-Auflisten aller Mboxes in Ihrem [!DNL Target].
+Auflisten aller Mboxes in Ihrem [!DNL Target]-Mandanten.
 
 | Parameter | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
@@ -524,15 +523,15 @@ Auflisten aller Mboxes in Ihrem [!DNL Target].
 | `name` | string | Nein | Nach Mbox-Namen filtern (teilweise Übereinstimmung) |
 | `status` | string | Nein | Filtern nach Status |
 
-**Gibt** JSON-Objekt mit `mboxes` (Liste der Objekte einschließlich `name`, `status`, `lastRequestTime`) und `total` zurück.
+**Gibt zurück:** JSON-Objekt mit `mboxes` (Liste der Objekte einschließlich `name`, `status`, `lastRequestTime`) und `total`.
 
-**Beispielaufforderung:** „Alle Mboxes auflisten, die &#39;Homepage&#39; enthalten.“
+**Beispielaufforderung:** „Listet alle Mboxes auf, die &#39;Homepage&#39; enthalten.“
 
 +++
 
 +++Abrufen einer Mbox
 
-**tool:** `get_target_mbox`
+**Tool:** `get_target_mbox`
 
 Abrufen detaillierter Informationen zu einer bestimmten Mbox.
 
@@ -540,7 +539,7 @@ Abrufen detaillierter Informationen zu einer bestimmten Mbox.
 |---|---|---|---|
 | `mbox_name` | string | Ja | Der Name der Mbox |
 
-**Gibt** Mbox-Details zurück, einschließlich `name`, `status` und Liste der Aktivitäten, die die Mbox verwenden.
+**Gibt zurück:** Mbox-Details einschließlich `name`, `status` und Liste der Aktivitäten, die die Mbox verwenden.
 
 **Beispielaufforderung:** „Details für mbox &#39;homepage-hero&#39; abrufen“.
 
@@ -548,13 +547,13 @@ Abrufen detaillierter Informationen zu einer bestimmten Mbox.
 
 +++Mbox-Profilattribute auflisten
 
-**tool:** `list_target_mbox_profile_attributes`
+**Tool:** `list_target_mbox_profile_attributes`
 
 Listet alle für die Zielgruppenbestimmung verfügbaren Mbox-Profilattribute auf.
 
 Keine Parameter erforderlich.
 
-**Gibt** JSON-Array von Profilattributobjekten zurück.
+**Gibt zurück:** JSON-Array von Profilattributobjekten.
 
 **Beispielaufforderung:** „Welche Profilattribute sind für die Zielgruppenbestimmung verfügbar?“
 
@@ -564,17 +563,17 @@ Keine Parameter erforderlich.
 
 +++Eigenschaften der Liste
 
-**tool:** `list_target_properties`
+**Tool:** `list_target_properties`
 
-Listet alle Eigenschaften in Ihrem [!DNL Target] auf.
+Auflisten aller Eigenschaften in Ihrem [!DNL Target]-Mandanten.
 
 Eigenschaften organisieren Aktivitäten und steuern den Zugriff.
 
 Keine Parameter erforderlich.
 
-**Gibt** Liste der Eigenschaftenobjekte einschließlich `id`, `name`, `description` und `channel` zurück.
+**Gibt zurück:** Liste der Eigenschaftsobjekte, einschließlich `id`, `name`, `description` und `channel`.
 
-**Beispielaufforderung:** „Alle Target-Eigenschaften auflisten“.
+**Beispielaufforderung:** „Alle Target-Eigenschaften auflisten“
 
 +++
 
@@ -582,7 +581,7 @@ Keine Parameter erforderlich.
 
 +++Abrufen eines Berichts zur Aktivitätsleistung
 
-**tool:** `get_activity_performance_report`
+**Tool:** `get_activity_performance_report`
 
 Rufen Sie einen Leistungsbericht für eine Aktivität beliebigen Typs ab.
 
@@ -591,17 +590,17 @@ Ruft Konversionsraten, Steigerung und Konfidenzniveaus ab. Unterstützt A/B-Test
 | Parameter | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
 | `activity_id` | Ganzzahl | Ja | Die eindeutige Kennung der Aktivität |
-| `report_interval` | string | Nein | Zeitraum für den Bericht (z. B. `last7days`, `last30days` oder benutzerdefinierter Datumsbereich) |
+| `report_interval` | string | Nein | Zeitraum für den Bericht (z. B. `last7days`, `last30days` oder ein benutzerdefinierter Datumsbereich) |
 
-**Rückgaben:** Metriken auf Erlebnisebene (Besucher, Konversionen, Konversionsrate), Steigerungsberechnungen, statistische Konfidenzniveaus und Umsatzmetriken (falls konfiguriert).
+**Gibt zurück:** Metriken auf Erlebnisebene (Besucher, Konversionen, Konversionsrate), Steigerungsberechnungen, statistische Konfidenzniveaus und Umsatzmetriken (falls konfiguriert).
 
-**Beispielaufforderung:** „Anzeigen des Leistungsberichts zur 12345 der letzten 30 Tage“
+**Beispielaufforderung:** „Anzeigen des Leistungsberichts zur Aktivität 12345 der letzten 30 Tage“
 
 +++
 
 +++Abrufen eines Berichts zu Aktivitätsaufträgen
 
-**tool:** `get_activity_orders_report`
+**Tool:** `get_activity_orders_report`
 
 Abrufen eines Berichts zu Bestellungen/Umsatz für eine Aktivität beliebigen Typs.
 
@@ -612,15 +611,15 @@ Unterstützt A/B-Tests, Erlebnis-Targeting, Automated Personalization, automatis
 | `activity_id` | Ganzzahl | Ja | Die eindeutige Kennung der Aktivität |
 | `report_interval` | string | Nein | Zeitraum für den Bericht |
 
-**Rückgabe:** Anzahl der Bestellungen, Umsatz und durchschnittlicher Bestellwert nach Erlebnis.
+**Gibt zurück:** Anzahl der Bestellungen, Umsatz und durchschnittlichen Bestellwert nach Erlebnis.
 
-**Beispielaufforderung:** „Bericht zu Bestellungen für 12345 abrufen“
+**Beispielaufforderung:** „Bericht zu Bestellungen für Aktivität 12345 abrufen“
 
 +++
 
 +++Abrufen eines Leistungsberichts nach Aktivitätsname
 
-**tool:** `get_activity_report_by_name`
+**Tool:** `get_activity_report_by_name`
 
 Suchen Sie nach einer Aktivität anhand des Namens und rufen Sie ihren Leistungsbericht ab.
 
@@ -631,7 +630,7 @@ Nützlich, wenn Sie den Namen der Aktivität, aber nicht ihre ID kennen.
 | `activity_name` | string | Ja | Name der zu suchenden Aktivität |
 | `report_interval` | string | Nein | Zeitraum für den Bericht |
 
-**Gibt zurück** Aktivitätsdetails und Leistungsmetriken.
+**Gibt zurück:** Aktivitätsdetails und Leistungsmetriken.
 
 **Beispielaufforderung:** „Abrufen des Leistungsberichts für meine Aktivität „Startseiten-Heldentest“.“
 
@@ -639,18 +638,18 @@ Nützlich, wenn Sie den Namen der Aktivität, aber nicht ihre ID kennen.
 
 +++Abrufen eines Analytics for Target-(A4T)-Berichts
 
-**tool:** `get_a4t_report`
+**Tool:** `get_a4t_report`
 
-Abrufen eines Analytics for Target-(A4T)-Berichts für eine [!DNL Target].
+Abrufen eines Analytics for Target-(A4T)-Berichts für eine [!DNL Target]-Aktivität.
 
 Validiert die A4T-Konfiguration für die Aktivität und führt dann GraphQL-Abfragen für [!DNL Adobe Analytics] aus, um Analytics-seitige Metriken abzurufen. Nur für Aktivitäten verfügbar, für die A4T-Berichte konfiguriert sind.
 
 | Parameter | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
-| `activity_id` | Ganzzahl | Ja | Die eindeutige Kennung der [!DNL Target] Aktivität |
-| `report_interval` | string | Nein | Zeitraum für den Bericht (z. B. `last7days`, `last30days` oder benutzerdefinierter Datumsbereich) |
+| `activity_id` | Ganzzahl | Ja | Die eindeutige Kennung der Aktivität [!DNL Target] |
+| `report_interval` | string | Nein | Zeitraum für den Bericht (z. B. `last7days`, `last30days` oder ein benutzerdefinierter Datumsbereich) |
 
-**Gibt** Analytics-seitige Metriken für die Aktivität zurück, einschließlich Besucherzahlen, Konversionen, Umsatz und Steigerung nach Erlebnis, die direkt aus [!DNL Adobe Analytics] bezogen werden.
+**Gibt zurück:** Analytics-seitige Metriken für die Aktivität, einschließlich Besucherzahlen, Konversionen, Umsatz und Steigerung nach Erlebnis, die direkt von [!DNL Adobe Analytics] bezogen werden.
 
 **Beispielaufforderung:** „Ziehen Sie den A4T-Bericht für meinen Checkout-Optimierungstest ab und fassen Sie die Analytics-seitigen Konversionsdaten zusammen.“
 
@@ -660,21 +659,21 @@ Validiert die A4T-Konfiguration für die Aktivität und führt dann GraphQL-Abfr
 
 +++Vorschau einer Aktivität anzeigen
 
-**tool:** `preview_activity`
+**Tool:** `preview_activity`
 
-Generieren von Vorschau-URLs für die Browser-QA für eine [!DNL Target].
+Erzeugt Vorschau-URLs für die Browser-QA einer [!DNL Target]-Aktivität.
 
 Erstellt anklickbare Vorschau-Links, die die Anzeige bestimmter Erlebnisse erzwingen, und umgeht dabei die Zielgruppen-Targeting-Regeln. Funktioniert für A/B-, XT- und Automated Personalization-Aktivitäten.
 
 | Parameter | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
-| `activity_id` | Ganzzahl | Ja | Die [!DNL Target] Aktivitäts-ID für die Vorschau |
+| `activity_id` | Ganzzahl | Ja | Die [!DNL Target] Aktivitäts-ID, die in der Vorschau angezeigt werden soll |
 | `experience_index` | Ganzzahl | Nein | Auf 0 basierender Erlebnisindex. Wenn ausgelassen, werden URLs für alle Erlebnisse zurückgegeben. |
 | `url` | string | Nein | Seiten-URL für die Vorschau. Erforderlich für formularbasierte Aktivitäten. Für VEC-Aktivitäten überschreibt den erstellten Speicherort, sofern angegeben |
 
-**Gibt** Aktivitätsinformationen (Name, Typ, Status), Vorschau-URLs für jedes Erlebnis sowie Erlebnisnamen und -indizes zurück.
+**Gibt zurück:** Aktivitätsinformationen (Name, Typ, Status), Vorschau-URLs für jedes Erlebnis sowie Erlebnisnamen und -indizes.
 
-**Beispielaufforderung:** „Generieren Sie Vorschau-URLs für die 12345, damit ich jedes Erlebnis in meinem Browser testen kann.“
+**Beispielaufforderung:** „Generieren Sie Vorschau-URLs für die Aktivität 12345, damit ich jedes Erlebnis in meinem Browser testen kann.“
 
 +++
 
@@ -682,15 +681,15 @@ Erstellt anklickbare Vorschau-Links, die die Anzeige bestimmter Erlebnisse erzwi
 
 +++Auflisten von Antwort-Token
 
-**tool:** `list_target_response_tokens`
+**Tool:** `list_target_response_tokens`
 
-Auflisten aller Antwort-Token in Ihrem [!DNL Target].
+Auflisten aller Antwort-Token in Ihrem [!DNL Target]-Mandanten.
 
 Ruft alle konfigurierten Antwort-Token ab, sowohl integrierte als auch benutzerdefinierte.
 
 Keine Parameter erforderlich.
 
-**Gibt** JSON-Array von Antwort-Token-Objekten mit `name`-, `type`- und `enabled` zurück.
+**Gibt zurück:** JSON-Array von Antwort-Token-Objekten mit dem Status `name`, `type` und `enabled`.
 
 **Beispielaufforderung:** „Alle Antwort-Token auflisten“
 
@@ -698,16 +697,16 @@ Keine Parameter erforderlich.
 
 +++Erstellen eines Antwort-Tokens
 
-**tool:** `create_target_response_token`
+**Tool:** `create_target_response_token`
 
-Erstellen Sie ein neues benutzerdefiniertes Antwort-Token zum Erfassen zusätzlicher Daten in [!DNL Target].
+Erstellen Sie ein neues benutzerdefiniertes Antwort-Token zum Erfassen zusätzlicher Daten in [!DNL Target] Antworten.
 
 | Parameter | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
 | `token_name` | string | Ja | Name des Antwort-Tokens |
 | `token_type` | string | Ja | Typ des Tokens: `SCRIPT`, `ACTIVITY`, `MBOX`, `GEO` oder `CRS` |
 
-**Gibt zurück** Das erstellte Antwort-Token-Objekt.
+**Gibt zurück:** Das erstellte Antwort-Token-Objekt.
 
 **Beispielaufforderung:** „Erstellen Sie ein benutzerdefiniertes Antwort-Token namens „campaign_id“ vom Typ „ACTIVITY“.
 
@@ -717,7 +716,7 @@ Erstellen Sie ein neues benutzerdefiniertes Antwort-Token zum Erfassen zusätzli
 
 +++Auditprotokoll abrufen
 
-**tool:** `get_target_revisions`
+**Tool:** `get_target_revisions`
 
 Auditprotokoll für einen Ressourcentyp abrufen.
 
@@ -730,7 +729,7 @@ Ruft Änderungen an [!DNL Target] Ressourcen mit optionaler Filterung nach Autor
 | `limit` | Ganzzahl | Nein | Maximale Anzahl an zurückzugebenden Revisionen |
 | `offset` | Ganzzahl | Nein | Anzahl der Revisionen, die für die Paginierung übersprungen werden sollen |
 
-**Gibt**: Revisionsverlauf mit Zeitstempeln, Benutzern und Änderungsbeschreibungen zurück.
+**Gibt zurück:** Revisionsverlauf mit Zeitstempeln, Benutzern und Änderungsbeschreibungen.
 
 **Beispielaufforderung:** „Administratorprotokoll für Aktivitätsänderungen anzeigen“
 
@@ -738,7 +737,7 @@ Ruft Änderungen an [!DNL Target] Ressourcen mit optionaler Filterung nach Autor
 
 +++Abrufen von Revisionen für eine bestimmte Entität
 
-**tool:** `get_target_entity_revisions`
+**Tool:** `get_target_entity_revisions`
 
 Ruft alle Revisionen einer bestimmten Entität nach ID ab.
 
@@ -747,9 +746,9 @@ Ruft alle Revisionen einer bestimmten Entität nach ID ab.
 | `revision_resource_type` | string | Ja | Ressourcentyp: `activity`, `offer` oder `audience` |
 | `entity_id` | Ganzzahl | Ja | Die eindeutige Kennung der Entität |
 
-**Gibt** JSON-Array aller Revisionen für die angegebene Entität zurück.
+**Gibt zurück:** JSON-Array aller Revisionen für die angegebene Entität.
 
-**Beispiel-Eingabeaufforderung:** „Alle Änderungen anzeigen, die an Activity 12345 vorgenommen wurden.“
+**Beispiel-Eingabeaufforderung:** „Alle Änderungen anzeigen, die an der Aktivität 12345 vorgenommen wurden.“
 
 +++
 
@@ -757,15 +756,15 @@ Ruft alle Revisionen einer bestimmten Entität nach ID ab.
 
 +++Verfügbare Vorlagen auflisten
 
-**tool:** `list_target_templates`
+**Tool:** `list_target_templates`
 
 Listen Sie die verfügbaren MCP-Ressourcen und Vorlagen für die Erstellung von Aktivitäten und Angeboten auf.
 
 Keine Parameter erforderlich.
 
-**Gibt** JSON-Objekt zurück, das die verfügbaren Vorlagen und Ressourcen auflistet.
+**Gibt zurück:** JSON-Objekt mit einer Liste der verfügbaren Vorlagen und Ressourcen.
 
-**Beispielaufforderung:** „Welche Vorlagen sind für die Erstellung von Aktivitäten verfügbar?“
+**Beispielaufforderung:** „Welche Vorlagen sind für das Erstellen von Aktivitäten verfügbar?“
 
 +++
 
@@ -773,14 +772,14 @@ Keine Parameter erforderlich.
 
 >[!NOTE]
 >
->* Für Recommendations-Tools ist ein Recommendations-aktivierter Mandant mit **Target Premium**. Bei Nicht-Premium-Konten werden diese Tools nicht in der Toolliste des Clients angezeigt und die zugrunde liegende API gibt einen 403-Fehler zurück.
+>* Für Recommendations-Tools ist ein für Recommendations aktivierter Mandant mit **Target Premium** erforderlich. Bei Nicht-Premium-Konten werden diese Tools nicht in der Toolliste des Clients angezeigt und die zugrunde liegende API gibt einen 403-Fehler zurück.
 >* Diese Tools unterstützen Vorgänge zum Auflisten, Abrufen, Erstellen und Aktualisieren von Kriterien, Sammlungen, Designs, Promotions und Ausschlüssen. Löschvorgänge werden nicht über den MCP-Server verfügbar gemacht.
 
 +++Kriterien
 
 **Tools:** `list_target_criteria`, `get_target_criteria`, `list_target_criteria_by_type`, `get_target_criteria_by_type`, `create_target_criteria`, `update_target_criteria`
 
-Kriterien sind Regeln, die basierend auf einem vorab festgelegten Satz von Besucherverhalten bestimmen, welche Elemente empfohlen werden sollen. Die Kriterien sind in 9 Familien unterteilt: `category`, `custom`, `item`, `cart`, `popularity`, `profileattribute`, `recent`, `sequence`, `userhistory`.
+Kriterien sind Regeln, die basierend auf einem vorab festgelegten Satz von Besucherverhalten bestimmen, welche Elemente empfohlen werden sollen. Die Kriterien sind in 9 typisierte Familien unterteilt: `category`, `custom`, `item`, `cart`, `popularity`, `profileattribute`, `recent`, `sequence`, `userhistory`.
 
 | Parameter | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
@@ -795,9 +794,9 @@ Kriterien sind Regeln, die basierend auf einem vorab festgelegten Satz von Besuc
 | `configuration` | Objekt | Ja (erstellen/aktualisieren) | Einschlussregeln, Attributgewichtung, Preisfilter und andere familienspezifische Einstellungen |
 | `daysCount` | string | Variiert | Berücksichtigter historischer Zeitraum (z. B. `ONE_DAY` bis `TWO_MONTHS`) |
 
-`list_target_criteria` und `get_target_criteria` geben minimale Metadaten mit familienübergreifenden Kriterien zurück (`id`, `name`, `criteriaTitle`, `criteriaGroup`). Verwenden Sie `list_target_criteria_by_type` / `get_target_criteria_by_type` (oder `create_target_criteria` / `update_target_criteria`) mit einem `criteria_type`, um mit der vollständigen, typspezifischen Konfiguration zu arbeiten. Die Feldanforderungen sind je nach Familie unterschiedlich - siehe [!DNL Adobe] [Recommendations-API-Referenz](https://developer.adobe.com/target/administer/recommendations-api/){target="_blank"} für das vollständige Schema pro Typ.
+`list_target_criteria` und `get_target_criteria` geben minimale, familienübergreifende Kriterienmetadaten zurück (`id`, `name`, `criteriaTitle`, `criteriaGroup`). Verwenden Sie `list_target_criteria_by_type` / `get_target_criteria_by_type` (oder `create_target_criteria` / `update_target_criteria`) mit einem `criteria_type`, um mit der vollständigen, typspezifischen Konfiguration zu arbeiten. Die Feldanforderungen sind je nach Familie unterschiedlich - siehe [!DNL Adobe] [Recommendations-API-Referenz](https://developer.adobe.com/target/administer/recommendations-api/){target="_blank"} für das vollständige Schema pro Typ.
 
-**Gibt zurück** Das Kriterienobjekt oder eine paginierte Liste mit `offset`, `limit`, `total` und `list`.
+**Gibt zurück:** Das Kriterienobjekt oder eine paginierte Liste mit `offset`, `limit`, `total` und `list`.
 
 **Beispielaufforderung:** „Listet alle in diesem Konto konfigurierten Recommendations-Kriterien auf und fasst die verwendeten Algorithmustypen zusammen.“
 
@@ -817,7 +816,7 @@ Sammlungen gruppieren Katalogentitäten nach übereinstimmenden Regeln zur Verwe
 | `description` | string | Nein | Beschreibung der Sammlung (max. 1000 Zeichen) |
 | `rules` | Array | Ja | 1-1000 Regeln (`attribute` + Operator/Operand), die die Katalogmitgliedschaft bestimmen |
 
-**Gibt zurück** Das Sammlungsobjekt, einschließlich `id`, `name`, `description`, `rules` und zuletzt geänderter Metadaten.
+**Gibt zurück:** Das Sammlungsobjekt, einschließlich `id`, `name`, `description`, `rules` und zuletzt geänderter Metadaten.
 
 **Beispielaufforderung:** „Welche Sammlungen habe ich und nach welchen Katalogattributen filtern sie?“
 
@@ -838,7 +837,7 @@ Designs sind Velocity- oder HTML-Vorlagen, die steuern, wie empfohlene Entitäte
 | `script` | string | Ja | Geschwindigkeitsvorlage, die auf mindestens ein Entitätsobjekt verweist (max. 65.000 Zeichen) |
 | `type` | string | Nein | Inhaltstyp des Skripts: `HTML`, `JSON` oder `OTHER` (Standard) |
 
-**Gibt zurück** Das Design-Objekt, einschließlich `id`, `name`, `script` und `type`.
+**Gibt zurück:** Das Design-Objekt, einschließlich `id`, `name`, `script` und `type`.
 
 **Beispielaufforderung:** „Welche Designs und Sammlungen habe ich für Recommendations konfiguriert?“
 
@@ -860,12 +859,12 @@ Promotions zwingen bestimmte Entitäten zu Recommendations-Ergebnissen, wobei si
 | `attribute` | string | Nein | Name des Profilattributs, anwendbar, wenn `key` `PROFILE_ATTRIBUTE` ist |
 | `schedule` | Objekt | Nein | Start-/Endzeitfenster, in dem die Promotion gilt |
 | `order` | Objekt | Nein | Bestellkonfiguration für hochgestufte Entitäten |
-| `configuration` | Objekt | Nein | Sammlungsreferenz für die hochgestuften Elemente (wird verwendet, wenn `rules` leer ist) |
+| `configuration` | Objekt | Nein | Sammlungsreferenz für die hochgestuften Elemente (verwendet, wenn `rules` leer ist) |
 | `rules` | Array | Nein | Einschlussregeln, die bestimmen, welche Entitäten gefördert werden sollen |
 
-**Gibt zurück** Das Objekt der Promotion.
+**Gibt zurück:** Das Promotion-Objekt.
 
-**Beispiel-Eingabeaufforderung:** „Erstellen Sie eine externe Promotion, die bis Ende August die Sammlung „Backpacking-Zelte“ enthält.“
+**Beispielaufforderung:** „Erstellen Sie eine externe Promotion, die bis Ende August die Sammlung „Backpacking-Zelte“ enthält.“
 
 +++
 
@@ -882,9 +881,9 @@ Ausschlüsse entfernen übereinstimmende Entitäten aus den Empfehlungen. Aussch
 | `description` | string | Nein | Beschreibung des Ausschlusses (max. 1000 Zeichen) |
 | `rule` | Objekt | Nein | Eine einzelne Regel (`attribute` + Operator/Operand), die auszuschließende Entitäten identifiziert |
 
-**Gibt zurück** Das Ausschlussobjekt.
+**Gibt zurück:** Das Ausschlussobjekt.
 
-**Beispielaufforderung:** „Sind derzeit alle kontoweiten Ausschlüsse konfiguriert, und wornach werden sie gefiltert?“
+**Beispielaufforderung:** „Sind derzeit alle kontoweiten Ausschlüsse konfiguriert und nach was filtern sie?“
 
 +++
 
@@ -898,9 +897,9 @@ Schreibgeschützte Tools zur Überprüfung des Produkt-/Inhaltskatalogs für Rec
 |---|---|---|---|
 | `catalog_entity_id` | string | Ja (GET) | Die Katalogentitäts-ID (z. B. SKU) |
 | `environment_id` | string | Nein | Umgebung zum Suchen der Entität in |
-| `query` | Objekt | Ja (Suche) | Ein `meta` Block (erfordert `environmentId`, optionale `displayFields`) plus ein `query` Block (`simple` oder `compound`); einfache Abfragen verwenden `queryFields`, ein `operator` (`eq`, `lt`, `gt`, `le`, `ge`, `contains`) und ein `matchValue` |
+| `query` | Objekt | Ja (Suche) | Ein `meta`-Block (erfordert `environmentId`, optional `displayFields`) plus einen `query`-Block (`simple` oder `compound`); einfache Abfragen verwenden `queryFields`, ein `operator` (`eq`, `lt`, `gt`, `le`, `ge`, `contains`) und ein `matchValue` |
 
-**Gibt zurück:** `get_target_entity` gibt die Katalogattribute der Entität zurück. `search_target_catalog` gibt Übereinstimmungen in einem `entities` Array zurück. Feldnamen in `query` müssen echte Katalogattribute sein, die für den Mandanten konfiguriert sind.
+**Gibt zurück:** `get_target_entity` Gibt die Katalogattribute der Entität zurück. `search_target_catalog` gibt Übereinstimmungen in einem `entities`-Array zurück. Feldnamen in `query` müssen echte Katalogattribute sein, die für den Mandanten konfiguriert sind.
 
 **Beispielaufforderung:** „Durchsuchen Sie den Katalog nach Produkten mit einem Bestand unter 1.000.“
 
@@ -927,4 +926,6 @@ Schreibgeschützte Tools zur Überprüfung des Produkt-/Inhaltskatalogs für Rec
 ## Verwandte Ressourcen {#tools-related}
 
 * [Arbeiten mit MCP-Clients](target-mcp.md)
-* [API-Referenz für [!DNL Adobe Target] Admin](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+* [[!DNL Adobe Target] Admin-API-Referenz](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}

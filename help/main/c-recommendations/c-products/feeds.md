@@ -1,9 +1,11 @@
 ---
 keywords: Recommendations-Feed;Feed;SAINT;FTP;SFTP;CSV;Klassifizierungen;Analytics-Klassifizierungen
-description: Erfahren Sie, wie -Feeds Entitäten mithilfe von CSV-Dateien, dem [!DNL Google Product Search]-Feed-Format und [!DNL Analytics] Produktklassifizierungen in [!DNL Adobe Target] [!DNL Recommendations] importieren.
+description: Erfahren Sie, wie -Feeds Entitäten mithilfe von CSV-Dateien, dem [!DNL Google Product Search]-Feed-Format und [!DNL Analytics]-Produktklassifizierungen in [!DNL Adobe Target] [!DNL Recommendations] importieren.
 title: Wie verwende ich [!UICONTROL Feeds] in [!DNL Target Recommendations]?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 7b336a9e-23f4-4b09-9c8f-b9cb68162b1b
 TQID: 'https://experienceleague.adobe.com/lXXX8XEXGtt1DDMI63Ck4AbCGDjzkxs60oW2nEnc0Go'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 22eb14463a76adc797e57420cac0f646be3d3f00
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2810'
 ht-degree: 25%
@@ -31,17 +33,17 @@ ht-degree: 25%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Feeds Entitäten in [!DNL Adobe Target Recommendations] importieren, welche Quelltypen verfügbar sind und wie Sie einen Feed erstellen und überwachen.
+**Auf dieser Seite:** Erfahren Sie, wie Feeds Entitäten in [!DNL Adobe Target Recommendations] importieren, welche Quelltypen verfügbar sind und wie Sie einen Feed erstellen und überwachen.
 
 >[!ENDSHADEBOX]
 
-Verwenden Sie Feeds, um Entitäten in [!DNL Adobe Target Recommendations] zu importieren. Entitäten können mithilfe von CSV-Dateien, dem [!DNL Google Product Search]-Feed-Format und [!DNL Adobe Analytics] Produktklassifizierungen gesendet werden.
+Mithilfe von Feeds können Entitäten in [!DNL Adobe Target Recommendations] importiert werden. Entitäten können mithilfe von CSV-Dateien, dem [!DNL Google Product Search]-Feed-Format und [!DNL Adobe Analytics] Produktklassifizierungen gesendet werden.
 
 ## Übersicht über Feeds {#concept_D1E9C7347C5D4583AA69B02E79607890}
 
 Mit Feeds können Sie [Entitäten](/help/main/c-recommendations/c-products/products.md) übergeben oder Ihre Mbox-Daten um Informationen erweitern, die entweder auf der Seite nicht verfügbar sind oder die nicht sicher sind, direkt von der Seite aus gesendet zu werden. Beispielsweise die Spanne, die Kosten der verkauften Waren (COGS) usw. Mit Feeds können Sie auch detaillierte Elementinformationen an [!DNL Recommendations] übergeben, z. B. Produkt-ID, Kategorie, Name, Nachricht und andere Attribute.
 
-Sie können auswählen, welche Spalten aus Ihrer [!DNL Target] Produktklassifizierungsdatei oder [!DNL Google Product Search] Datei an den [!DNL Recommendations]-Server gesendet werden sollen.
+Sie können auswählen, welche Spalten aus Ihrer [!DNL Target]-Produktklassifizierungsdatei oder [!DNL Google Product Search]-Datei an den [!DNL Recommendations]-Server gesendet werden sollen.
 
 Diese Daten zu jedem Element können dann verwendet werden, um:
 
@@ -50,32 +52,32 @@ Diese Daten zu jedem Element können dann verwendet werden, um:
 * Sortieren von Elementen in verschiedene Sammlungen
 * Ausschlüsse auf Empfehlungen anwenden
 
-Elementbeschreibungen können über Feeds oder Mboxes an [!DNL Target] übergeben werden. Wenn [!DNL Target] Daten sowohl mit einem Entitäts-Feed als auch mit einer Mbox erfasst, gewinnen die neuesten Daten. In der Regel stammen die aktuellen Daten von einer mbox, da sie häufiger angezeigt wird. Für den seltenen Fall, dass die Entitäts-Feed-Daten und die Mbox-Daten gleich aktuell sind, werden die Mbox-Daten verwendet.
+Elementbeschreibungen können mithilfe von Feeds oder Mboxes an [!DNL Target] übergeben werden. Wenn [!DNL Target] Daten sowohl mit einem Entitäts-Feed als auch mit einer Mbox erfasst, gewinnen die neuesten Daten. In der Regel stammen die aktuellen Daten von einer mbox, da sie häufiger angezeigt wird. Für den seltenen Fall, dass die Entitäts-Feed-Daten und die Mbox-Daten gleich aktuell sind, werden die Mbox-Daten verwendet.
 
 Hochgeladene Entitäten und Entitätsattribute laufen nach 61 Tagen ab. Das bedeutet:
 
 * Ihr Feed sollte mindestens monatlich ausgeführt werden, um sicherzustellen, dass Ihr Kataloginhalt nicht abläuft.
 
-* Wenn Sie ein Element aus Ihrer Feed-Datei entfernen, wird dieses Element nicht aus Ihrem Katalog entfernt. Um das Element aus dem Katalog zu entfernen, löschen Sie das Element manuell über die [!DNL Target]-Benutzeroberfläche oder API. Oder ändern Sie die Artikelattribute (z. B. Bestand), um sicherzustellen, dass der Artikel von der Berücksichtigung ausgeschlossen ist.
+* Wenn Sie ein Element aus Ihrer Feed-Datei entfernen, wird dieses Element nicht aus Ihrem Katalog entfernt. Um das Element aus dem Katalog zu entfernen, löschen Sie es manuell über die [!DNL Target]-Benutzeroberfläche oder -API. Oder ändern Sie die Artikelattribute (z. B. Bestand), um sicherzustellen, dass der Artikel von der Berücksichtigung ausgeschlossen ist.
 
 * Laden Sie mindestens alle 60 Tage Ihre Feed-Datei hoch, um eine Unterbrechung Ihrer Recommendations-Aktivitäten zu vermeiden. Wenn ein Element nicht mindestens einmal alle 60 Tage in einer Feed-Datei (oder einer anderen Methode zur Aktualisierung der Entität) enthalten ist, leitet [!DNL Target] ab, dass das Element nicht mehr relevant ist, und entfernt es aus dem Katalog.
 
 ### Liste der Nachrichtenquellen
 
-Die [!UICONTROL Feeds]-Liste (**[!UICONTROL Recommendations]** > **[!UICONTROL Feeds]**) enthält Informationen zu allen Feeds, die Sie erstellt haben. Sie enthält die folgenden Spalten:
+Die Liste [!UICONTROL Feeds] (**[!UICONTROL Recommendations]** > **[!UICONTROL Feeds]**) enthält Informationen zu allen Feeds, die Sie erstellt haben. Sie enthält die folgenden Spalten:
 
 | Spalte | Beschreibung |
 |---|---|
 | **Name** | Der Name des Feeds, der bei der Erstellung angegeben wurde. Um den Namen eines Feeds zu bearbeiten, müssen Sie den Feed bearbeiten. Wenn Sie den Feed unter dem neuen Namen speichern, wird der Feed aktualisiert. |
-| **Status** | Der aktuelle (Status[&#x200B; des &#x200B;](/help/main/c-recommendations/c-products/feeds.md#concept_E475986720D1400999868B3DFD14A7A0). |
+| **Status** | Der aktuelle [Status](/help/main/c-recommendations/c-products/feeds.md#concept_E475986720D1400999868B3DFD14A7A0) des Feeds. |
 | **Typ** | Zu den Typen gehören [CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF) und [Analytics Classifications](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A). |
 | **Elemente** | Zeigt die Anzahl der Elemente im Feed an. |
-| **Zeitplan** | Zeigt den Aktualisierungszeitplan für den Feed an: **[!UICONTROL täglich]**, **[!UICONTROL wöchentlich]**, **[!DNL Every 2 Weeks]** oder **[!UICONTROL Nie]**. |
+| **Zeitplan** | Zeigt den Aktualisierungsplan für den Feed an: **[!UICONTROL Täglich]**, **[!UICONTROL Wöchentlich]**, **[!DNL Every 2 Weeks]** oder **[!UICONTROL Nie]**. |
 | **Zuletzt aktualisiert** | Zeigt das Datum und die Uhrzeit der letzten Aktualisierung des Feeds sowie den Namen der Person an, die den Feed aktualisiert hat. |
 
-* Klicken Sie auf das **[!UICONTROL Tabelle anpassen]**-Symbol ( ![Symbol „Tabelle anpassen](/help/main/assets/icons/ColumnSetting.svg) ), um die anzuzeigenden Spalten auszuwählen oder die Auswahl aufzuheben.
-* Klicken Sie auf **[!UICONTROL Informations]**-Symbol ( ![Info-Symbol](/help/main/assets/icons/InfoOutline.svg) ), um eine Karte mit dem letzten Upload-Datum und der URL des Feeds anzuzeigen.
-* Klicken Sie auf das Symbol **[!UICONTROL Mehr Aktionen]** ( ![Symbol Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ), um auf die folgenden Aktionen zuzugreifen: **[!UICONTROL Deaktivieren]**, **[!DNL Edit]**, **[!UICONTROL Kopieren]** und **[!UICONTROL Löschen]**.
+* Klicken Sie auf das Symbol **[!UICONTROL Tabelle anpassen]** ( ![Symbol zum Anpassen der Tabelle](/help/main/assets/icons/ColumnSetting.svg) ), um die Spalten, die angezeigt werden sollen, auszuwählen oder deren Auswahl aufzuheben.
+* Klicken Sie auf das Symbol **[!UICONTROL Informationen]** ( ![Informationssymbol](/help/main/assets/icons/InfoOutline.svg) ), um eine Karte anzuzeigen, die das Datum des letzten Uploads und die URL des Feeds anzeigt.
+* Klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** ( ![Symbol für weitere Aktionen](/help/main/assets/icons/MoreSmallList.svg) ), um auf die folgenden Aktionen zuzugreifen: **[!UICONTROL Deaktivieren]**, **[!DNL Edit]**, **[!UICONTROL Kopieren]** und **[!UICONTROL Löschen]**.
 
 ## Source-Typen {#source-types}
 
@@ -83,9 +85,9 @@ In den folgenden Abschnitten werden die Quelltypen beschrieben, die Sie zum Send
 
 ### CSV {#section_65CC1148C7DD448FB213FDF499D35FCA}
 
-Sie können eine CSV-Datei mit dem [!DNL Adobe] proprietären CSV-Upload-Format erstellen. Die Datei enthält Anzeigeinformationen über die reservierten und benutzerspezifischen Attribute für Ihre Produkte. Ersetzen Sie zum Hochladen von für Ihre Implementierung spezifischen Attributen `CustomN` in der Kopfzeile durch den Namen des gewünschten Attributs. Im folgenden Beispiel wurde `entity.Custom1` ersetzt durch: `entity.availability`. Sie können die Datei anschließend per Massenvorgang auf den [!DNL Recommendations]-Server hochladen.
+Sie können eine CSV-Datei mit dem proprietären CSV-Upload-Format [!DNL Adobe] erstellen. Die Datei enthält Anzeigeinformationen über die reservierten und benutzerspezifischen Attribute für Ihre Produkte. Ersetzen Sie zum Hochladen von für Ihre Implementierung spezifischen Attributen `CustomN` in der Kopfzeile durch den Namen des gewünschten Attributs. Im folgenden Beispiel wurde `entity.Custom1` ersetzt durch: `entity.availability`. Sie können die Datei anschließend per Massenvorgang auf den [!DNL Recommendations]-Server hochladen.
 
-Die Verwendung des CSV-Formats hat gegenüber dem [!DNL Google]-Feed-Format die folgenden Vorteile:
+Die Verwendung des CSV-Formats hat die folgenden Vorteile gegenüber dem Feed-Format [!DNL Google]:
 
 * Das CSV-Format erfordert keine Feldzuordnungen.
 * Das CSV-Format unterstützt Attribute mit mehreren Werten (siehe Beispiel unten).
@@ -93,7 +95,7 @@ Die Verwendung des CSV-Formats hat gegenüber dem [!DNL Google]-Feed-Format die 
 
 Verwenden Sie die Bulk-Upload-Methode zum Senden von Anzeigeinformationen, wenn auf Ihrer Seite keine Mboxes vorhanden sind oder wenn Sie Ihre Anzeigeinformationen durch Elemente ergänzen möchten, die auf Ihrer Site nicht verfügbar sind. So können Sie z. B. Lagerbestandsinformationen versenden, die auf der Site nicht zur Verfügung stehen.
 
-Daten, die mit der CSV-Datei, dem Google-Produkt-Feed oder [!DNL Analytics] Produkt-Classification-Feed hochgeladen werden, überschreiben den vorhandenen Entitätsattributwert in der Datenbank. Wenn Sie Preisinformationen über Mbox-Anfragen und anschließend andere Preiswerte in einer Datei senden, überschreiben die Werte in der Datei die mittels Mbox-Anfrage festgelegten Werte. Eine Ausnahme bildet das Entitätsattribut `categoryId`, für das Kategoriewerte bis zu einer Längenbeschränkung von 250 Zeichen angehängt statt überschrieben werden.
+Daten, die mit der CSV-Datei, dem Google-Produkt-Feed oder dem [!DNL Analytics]-Produkt-Classification-Feed hochgeladen werden, überschreiben den vorhandenen Entitätsattributwert in der Datenbank. Wenn Sie Preisinformationen über Mbox-Anfragen und anschließend andere Preiswerte in einer Datei senden, überschreiben die Werte in der Datei die mittels Mbox-Anfrage festgelegten Werte. Eine Ausnahme bildet das Entitätsattribut `categoryId`, für das Kategoriewerte bis zu einer Längenbeschränkung von 250 Zeichen angehängt statt überschrieben werden.
 
 >[!IMPORTANT]
 >
@@ -135,22 +137,22 @@ na3457,RipCurl Watch with Black Dial,Watches & Sport,Cutting edge matte black wi
 
 >[!NOTE]
 >
->Sie müssen Ihre Daten nicht an [!DNL Google] senden. Sie können Ihre eigenen Daten importieren und Aktualisierungen planen, sofern die Datei die vordefinierten [!DNL Google] verwendet.
+>Sie müssen Ihre Daten nicht an [!DNL Google] senden. Sie können Ihre eigenen Daten importieren und Aktualisierungen planen, sofern die Datei die vordefinierten [!DNL Google] Attributnamen verwendet.
 
-Der [!DNL Google Product Search] Feed-Typ verwendet das [!DNL Google]-Format anstelle des [!DNL Adobe] proprietären CSV-Formats. Sie können ein vorhandenes [!DNL Google Product Feed] wiederverwenden, um Produktdaten in [!DNL Recommendations] zu importieren.
+Der Feed-Typ [!DNL Google Product Search] verwendet das Format [!DNL Google] anstelle des proprietären CSV-Formats [!DNL Adobe]. Sie können eine vorhandene [!DNL Google Product Feed] wiederverwenden, um Produktdaten in [!DNL Recommendations] zu importieren.
 
-[!DNL Recommendations] akzeptiert .xml-, .txt- und .tsv-Dateien, die der [!DNL Google]-Feed-Spezifikation entsprechen und die von [&#x200B; definierten (Attribute) &#x200B;](https://support.google.com/merchants/answer/188494?hl=en&topic=2473824&ctx=topic#US). Geben Sie die URL oder den FTP-Speicherort des Feeds an, damit der [!DNL Recommendations] die Datei abrufen und Ihren Katalog erstellen kann.
+[!DNL Recommendations] akzeptiert XML-, TXT- und TSV-Dateien, die der Feed-Spezifikation [!DNL Google] entsprechen und die von Google definierten [Attribute](https://support.google.com/merchants/answer/188494?hl=en&topic=2473824&ctx=topic#US) verwenden. Geben Sie die URL oder den FTP-Speicherort des Feeds an, damit der [!DNL Recommendations]-Server die Datei abrufen und Ihren Katalog erstellen kann.
 
-Beachten Sie, dass der Server, der den [!DNL Google]-Feed hostet, die POST-Methode zulassen muss.
+Beachten Sie, dass der Server, der den Feed [!DNL Google] hostet, die POST-Methode zulassen muss.
 
 Beachten Sie die folgenden Anforderungen und Einschränkungen:
 
 * Eine Mbox für Produktseiten ist weiterhin erforderlich, um Empfehlungen auf dieser Seite anzuzeigen oder Produktansichten für ansichtsbasierte Algorithmen zu verfolgen.
-* [!DNL Google]-Feeds unterstützen nicht mehrere Werte für ein benutzerdefiniertes Attribut.
+* [!DNL Google] Feeds unterstützen nicht mehrere Werte für ein benutzerdefiniertes Attribut.
 
 Der Feed wird ausgeführt, wenn Sie ihn speichern und aktivieren, und dann täglich eine Stunde später als die ursprüngliche Laufzeit.
 
-+++ Beispiel [!DNL Google Product Search] Feeds im .xml-Format
++++ Beispielfeed [!DNL Google Product Search] im .xml-Format
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?> 
@@ -219,7 +221,7 @@ Der Feed wird ausgeführt, wenn Sie ihn speichern und aktivieren, und dann tägl
 
 +++
 
-+++ Beispiel [!DNL Google Product Search] Feeds im .tsv-Format
++++ Beispielfeed [!DNL Google Product Search] im .tsv-Format
 
 ```
 id    title    description    link    price    condition    availability    image_link    tax    shipping_weight    shipping    google_product_category    product_type    item_group_id    color    size    gender    age_group    pattern    brand    gtin    mpn 
@@ -231,16 +233,16 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 ### [!DNL Analytics] Produktklassifizierungen {#section_79E430D2C75443BEBC9AA0916A337E0A}
 
-Die [!DNL Adobe Analytics] Produktklassifizierung ist die einzige Klassifizierung, die für Recommendations verfügbar ist. Weitere Informationen zu dieser Klassifizierungsdatei finden Sie unter [Über Klassifizierungen](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=de) im *Analytics-Komponenten* Handbuch. Es ist möglich, dass in Ihrer aktuellen Implementierung nicht alle Informationen verfügbar sind, die Sie für Recommendations benötigen. Befolgen Sie daher dieses Benutzerhandbuch, wenn Sie zu Ihrer Classifications-Datei hinzufügen möchten.
+Die [!DNL Adobe Analytics]-Produktklassifizierung ist die einzige für Recommendations verfügbare Klassifizierung. Weitere Informationen zu dieser Klassifizierungsdatei finden Sie unter [Informationen zu Klassifizierungen](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=de) im *Analytics-Komponenten*-Handbuch. Es ist möglich, dass in Ihrer aktuellen Implementierung nicht alle Informationen verfügbar sind, die Sie für Recommendations benötigen. Befolgen Sie daher dieses Benutzerhandbuch, wenn Sie zu Ihrer Classifications-Datei hinzufügen möchten.
 
 >[!IMPORTANT]
 >
->Bevor Sie Entitätsdaten mithilfe von [!DNL Analytics]-Produktklassifizierungen in [!DNL Recommendations] importieren, sollten Sie beachten, dass dies nicht die bevorzugte Methode ist.
+>Bevor Sie Entitätsdaten mithilfe von [!DNL Analytics]-Produktklassifizierungen in [!DNL Recommendations] importieren, beachten Sie, dass dies nicht die bevorzugte Methode ist.
 >
 > Beachten Sie die folgenden Einschränkungen:
 >
 >* Aktualisierungen an den Entitätsattributen umfassen eine zusätzliche Verzögerung von bis zu 24 Stunden.
->* [!DNL Target] unterstützt nur **[!UICONTROL Produktklassifizierungen]**. Die [!DNL Analytics] Produkt-SKU muss derselben Ebene wie die [!DNL Recommendations]-`entity.id` zugeordnet sein. Benutzerdefinierte [!DNL Analytics] können mithilfe von **[!UICONTROL Adobe Consulting Services]** erstellt werden. Wenden Sie sich bei Fragen an Ihren Kundenbetreuer.
+>* [!DNL Target] unterstützt nur **[!UICONTROL Produktklassifizierungen]**. Die [!DNL Analytics]-Produkt-SKU muss derselben Ebene wie die [!DNL Recommendations] `entity.id` zugeordnet sein. Benutzerdefinierte [!DNL Analytics] Klassifizierungen können mit **[!UICONTROL Adobe Consulting Services]** erstellt werden. Wenden Sie sich bei Fragen an Ihren Kundenbetreuer.
 
 ## Erstellen eines Feeds {#steps}
 
@@ -248,9 +250,9 @@ Erstellen Sie einen Feed, um Informationen über Ihre Produkte oder Services in 
 
 Die Quelle bestimmt, wo [!DNL Recommendations] die Entitätsdaten abruft, die Ihren Katalog erstellen.
 
-1. Klicken Sie in der [!DNL Target] auf **[!UICONTROL Recommendations]** > **[!UICONTROL Feeds]** > **[!UICONTROL Feed erstellen]**.
+1. Klicken Sie in der [!DNL Target]-Benutzeroberfläche auf **[!UICONTROL Recommendations]** > **[!UICONTROL Feeds]** > **[!UICONTROL Feed erstellen]**.
 
-   ![Erstellen einer Feed-Seite](../assets/feeds_1.png)
+   ![Feed-Seite erstellen](../assets/feeds_1.png)
 
 1. Geben Sie einen beschreibenden Namen für Ihren Feed an.
 
@@ -260,9 +262,9 @@ Die Quelle bestimmt, wo [!DNL Recommendations] die Entitätsdaten abruft, die Ih
    * **[!UICONTROL Google-Produkt-Feed]**
    * **[!UICONTROL Analytics-Klassifizierungen]**
 
-   Informationen zu den **[!UICONTROL CSV]**- und **[!UICONTROL Google-Produkt]** Feed-Typen finden Sie unter [Source-Typen](#source-types). Sie können auch [Modell-CSV-Handbuch herunterladen](/help/main/c-recommendations/c-products/assets/EntityFileUploadTemplate.csv), um den Feed korrekt zu formatieren.
+   Informationen zu den Feed-Typen **[!UICONTROL CSV]** und **[!UICONTROL Google-Produkt-Feed]** finden Sie unter [Source-Typen](#source-types). Sie können auch [ein Modell-CSV-Handbuch herunterladen](/help/main/c-recommendations/c-products/assets/EntityFileUploadTemplate.csv), um den Feed korrekt zu formatieren.
 
-   ![Erstellen einer Feed-Seite](../assets/feeds_2.png)
+   ![Feed-Seite erstellen](../assets/feeds_2.png)
 
 1. (Bedingt) Wenn Sie **[!UICONTROL CSV]** oder **[!UICONTROL Google-Produkt-Feed]** ausgewählt haben, geben Sie den Speicherort an, an dem der Feed aufgerufen werden kann.
 
@@ -272,19 +274,19 @@ Die Quelle bestimmt, wo [!DNL Recommendations] die Entitätsdaten abruft, die Ih
 
      * FTP und FTPS müssen für die Verwendung von passivem FTP eingestellt sein.
      * Konfigurieren Sie den Server für FTPS so, dass explizite FTPS-Verbindungen akzeptiert werden.
-     * Sie können manuell einen Port angeben, über den die Verbindung gestartet werden soll (z. B. `ftp://ftp.yoursite.com:2121`). Wenn Sie keinen Port angeben, wird der standardmäßige FTP- oder FTPS-Port verwendet.
+     * Sie können manuell einen Port angeben, über den die Verbindung initiiert werden soll (z. B. `ftp://ftp.yoursite.com:2121`). Wenn Sie keinen Port angeben, wird der standardmäßige FTP- oder FTPS-Port verwendet.
 
      +++
 
-   * **SFTP**: Geben Sie den Host-Namen oder die IP-Adresse Ihres SFTP-Servers sowie den Port (Standard: 22), den Benutzernamen, das Verzeichnis und den Dateinamen ein. Geben Sie zur Authentifizierung ein Passwort, einen privaten SSH-Schlüssel oder beides an.
+   * **SFTP**: Geben Sie den Hostnamen oder die IP-Adresse Ihres SFTP-Servers, den Port (Standard: 22), den Benutzernamen, das Verzeichnis und den Dateinamen ein. Geben Sie zur Authentifizierung ein Passwort, einen privaten SSH-Schlüssel oder beides an.
 
      +++ Unterstützte SFTP-Server-Einstellungen und Einschränkungen
 
      * Die Authentifizierung verwendet ein Passwort, einen privaten SSH-Schlüssel oder beides. Mindestens eine ist erforderlich.
-     * Der Kunde generiert das Schlüsselpaar und ist Eigentümer des Schlüsselpaars. Installieren Sie den öffentlichen Schlüssel in der `authorized_keys` der SFTP-Benutzenden und fügen Sie dann den privaten Schlüssel als PEM-Text in Target ein. Akzeptierte Schlüsseltypen sind RSA, Ed25519 und ECDSA im PEM (`-----BEGIN RSA PRIVATE KEY-----`)-, PKCS#8 (`-----BEGIN PRIVATE KEY-----`)- oder OpenSSH (`-----BEGIN OPENSSH PRIVATE KEY-----`)-Format.
+     * Der Kunde generiert das Schlüsselpaar und ist Eigentümer des Schlüsselpaars. Installieren Sie den öffentlichen Schlüssel in der Datei `authorized_keys` des SFTP-Benutzers und fügen Sie dann den privaten Schlüssel als PEM-Text in Target ein. Akzeptierte Schlüsseltypen sind RSA, Ed25519 und ECDSA im PEM- (`-----BEGIN RSA PRIVATE KEY-----`), PKCS#8- (`-----BEGIN PRIVATE KEY-----`) oder OpenSSH-Format (`-----BEGIN OPENSSH PRIVATE KEY-----`).
      * Passwortgeschützte private Schlüssel werden nicht unterstützt, ein Feed kann nicht mit einem gespeichert werden.
      * Target speichert den privaten Schlüssel verschlüsselt und zeigt ihn nicht mehr an. Um ihn zu drehen, bearbeiten Sie den Feed und geben Sie den neuen Schlüssel ein.
-     * Geben Sie einen einfachen Hostnamen oder eine IP-Adresse ohne `sftp://` Präfix, Port oder Pfad ein. Verwenden Sie das Feld Port für einen nicht standardmäßigen Port.
+     * Geben Sie einen einfachen Hostnamen oder eine IP-Adresse ohne `sftp://`-Präfix, -Port oder -Pfad ein. Verwenden Sie das Feld Port für einen nicht standardmäßigen Port.
      * Der Server-Hostschlüssel wird bei der ersten Verbindung akzeptiert, es ist kein Austausch von Fingerabdrücken mit Adobe erforderlich.
      * SFTP ist in der Target-Benutzeroberfläche und der Recommendations-API verfügbar, nicht aber in der Admin-Benutzeroberfläche von Legacy Recommendations Classic. Adobe hostet keinen SFTP-Endpunkt, sondern einen vom Kunden gehosteten Server.
      * Der SFTP-Server muss über das Internet erreichbar sein und eingehende Verbindungen von den Download-Adressen von Adobe Target zulassen.
@@ -295,22 +297,22 @@ Die Quelle bestimmt, wo [!DNL Recommendations] die Entitätsdaten abruft, die Ih
 
 1. (Bedingt) Wenn Sie **[!UICONTROL Analytics Classifications]** ausgewählt haben, wählen Sie die Report Suite aus der Dropdown-Liste aus.
 
-1. Klicken Sie auf **[!UICONTROL Weiter]**-Pfeil, um die **[!UICONTROL Zeitplan]**-Optionen anzuzeigen und eine Aktualisierungsoption auszuwählen:
+1. Klicken Sie auf den Pfeil **[!UICONTROL Weiter]**, um die **[!UICONTROL Zeitplan]**-Optionen anzuzeigen und eine Aktualisierungsoption auszuwählen:
 
    * **[!UICONTROL Täglich]**
    * **[!UICONTROL Wöchentlich]**
-   * **[!UICONTROL alle 2 Wochen]**
+   * **[!UICONTROL Alle 2 Wochen]**
    * **[!UICONTROL Nie]**: plant keine Aktualisierung. Wählen Sie diese Option aus, wenn Sie nicht möchten, dass dieser Feed ausgeführt wird.
 
-   ![Erstellen einer Feed-Seite](../assets/feeds_3.png)
+   ![Feed-Seite erstellen](../assets/feeds_3.png)
 
 1. Geben Sie die Zeit an, zu der Ihr Feed ausgeführt werden soll.
 
    Diese Option basiert auf der Zeitzone, die in Ihrem Browser verwendet wird. Wenn Sie einen Zeitpunkt in einer anderen Zeitzone verwenden möchten, müssen Sie diesen Zeitpunkt anhand Ihrer Zeitzone berechnen.
 
-1. Klicken Sie auf **[!UICONTROL Weiter]**-Pfeil, um die **[!UICONTROL Zuordnung]**-Optionen anzuzeigen, und geben Sie dann an, wie Sie Ihre Daten [!DNL Target] Definitionen zuordnen möchten.
+1. Klicken Sie auf den Pfeil **[!UICONTROL Weiter]**, um die **[!UICONTROL Zuordnungsoptionen]** anzuzeigen, und geben Sie dann an, wie Sie Ihre Daten [!DNL Target] Definitionen zuordnen möchten.
 
-   ![Erstellen einer Feed-Seite](../assets/feeds_4.png)
+   ![Feed-Seite erstellen](../assets/feeds_4.png)
 
 1. (Optional) Wenn der Feed einer Umgebung (Hostgruppe) zugeordnet werden soll, wählen Sie die Hostgruppe aus.
 
@@ -318,7 +320,7 @@ Die Quelle bestimmt, wo [!DNL Recommendations] die Entitätsdaten abruft, die Ih
 
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
 
-Nachdem Sie einen Feed erstellt oder bearbeitet haben, wird er sofort ausgeführt und dann entsprechend Ihren Einstellungen aktualisiert. Der Feed muss synchronisiert, verarbeitet und indiziert werden, bevor seine Daten verfügbar sind. Die Verarbeitung wird auch dann fortgesetzt, wenn Sie [!DNL Target] schließen, und Sie können den Fortschritt in der Liste **[!UICONTROL Feeds]** mit dem [Feed-Status](/help/main/c-recommendations/c-products/feeds.md#status) verfolgen.
+Nachdem Sie einen Feed erstellt oder bearbeitet haben, wird er sofort ausgeführt und dann entsprechend Ihren Einstellungen aktualisiert. Der Feed muss synchronisiert, verarbeitet und indiziert werden, bevor seine Daten verfügbar sind. Die Verarbeitung wird auch dann fortgesetzt, wenn [!DNL Target] geschlossen wird, und Sie können den Fortschritt in der Liste **[!UICONTROL Feeds]** mit dem Status [Feed](/help/main/c-recommendations/c-products/feeds.md#status) verfolgen.
 
 Während der Indizierung werden Produkte und Feed-Kopfzeilen vor den einzelnen Werten angezeigt, sodass Sie bereits nach Produkten suchen und Sammlungen, Ausschlüsse, Designs und Aktivitäten erstellen können.
 
@@ -334,16 +336,16 @@ Folgende Statusoptionen stehen für Feeds zur Verfügung:
 
 | Status | Beschreibung |
 |--- |--- |
-| **[!UICONTROL Synchronisieren]** | Feed-Einrichtungsdetails werden in [!DNL Target] gespeichert. |
-| **[!UICONTROL Synchronisierung fehlgeschlagen]** | Details zur Feed-Einrichtung konnten nicht in [!DNL Target] gespeichert werden. Erneut versuchen. |
-| **[!UICONTROL Kein Feed-Durchgang]** | Sie haben einen Feed erstellt, aber er wurde nicht geplant (die Häufigkeit ist auf „Niemals“ festgelegt). |
+| **[!UICONTROL Synchronisierung]** | Feed-Setup-Details werden in [!DNL Target] gespeichert. |
+| **[!UICONTROL Synchronisierung fehlgeschlagen]** | Feed-Setup-Details konnten nicht in [!DNL Target] gespeichert werden. Erneut versuchen. |
+| **[!UICONTROL Keine Feed-Ausführung]** | Sie haben einen Feed erstellt, aber er wurde nicht geplant (die Häufigkeit ist auf „Niemals“ festgelegt). |
 | Geplant am *Tag und Uhrzeit* | Der Feed wurde nicht ausgeführt, jedoch für eine bestimmte Uhrzeit an einem bestimmten Tag geplant. |
 | **[!UICONTROL Warten auf Download]** | [!DNL Target] bereitet den Download der Feed-Datei vor. |
-| **[!UICONTROL Herunterladen der Feed-Datei]** | [!DNL Target] lädt die Feeddatei herunter. |
+| **[!UICONTROL Feed-Datei wird heruntergeladen]** | [!DNL Target] lädt die Feeddatei herunter. |
 | **[!UICONTROL Elemente importieren]** | [!DNL Target] importiert Elemente aus der Feed-Datei. |
-| Feed erfolgreich importiert um *Zeit* | [!DNL Target] hat die Feed-Datei in sein Inhaltsbereitstellungssystem importiert. Änderungen an Elementattributen wurden im Inhaltsbereitstellungssystem vorgenommen und werden in Kürze in den bereitgestellten Empfehlungen berücksichtigt. Wenn die erwarteten Änderungen nicht angezeigt werden, versuchen Sie es erneut und aktualisieren Sie die Seite mit den Empfehlungen.<br>Hinweise:<ul><li>Wenn Änderungen an den Attributen eines Elements dazu führen, dass ein Element aus den Empfehlungen ausgeschlossen wird, wird der Ausschluss sofort angezeigt. Wenn ein Element neu hinzugefügt wird oder Änderungen an Attributen dazu führen, dass ein Element *nicht mehr* von den Empfehlungen ausgeschlossen wird, wird dies erst bei der nächsten Algorithmusaktualisierung angezeigt, die innerhalb von 24 Stunden erfolgt.</li><li>Wenn dieser Status angezeigt wird, werden Aktualisierungen möglicherweise noch nicht in der Benutzeroberfläche **[!UICONTROL Katalogsuche]** angezeigt. In Katalogsuche wird ein separater Status **[!UICONTROL , der]**, wann der durchsuchbare Katalog zuletzt aktualisiert wurde.</li></ul> |
+| Feed erfolgreich importiert um *Zeit* | [!DNL Target] hat die Feed-Datei in sein Inhaltsbereitstellungssystem importiert. Änderungen an Elementattributen wurden im Inhaltsbereitstellungssystem vorgenommen und werden in Kürze in den bereitgestellten Empfehlungen berücksichtigt. Wenn die erwarteten Änderungen nicht angezeigt werden, versuchen Sie es erneut und aktualisieren Sie die Seite mit den Empfehlungen.<br>Hinweise:<ul><li>Wenn Änderungen an den Attributen eines Elements dazu führen, dass ein Element aus den Empfehlungen ausgeschlossen wird, wird der Ausschluss sofort angezeigt. Wenn ein Element neu hinzugefügt wird oder Änderungen an Attributen dazu führen, dass ein Element nicht mehr ** von den Empfehlungen ausgeschlossen wird, wird es erst bei der nächsten Algorithmusaktualisierung angezeigt, die innerhalb von 24 Stunden erfolgt.</li><li>Wenn dieser Status angezeigt wird, werden Aktualisierungen möglicherweise noch nicht in der Benutzeroberfläche der **[!UICONTROL Katalogsuche]** angezeigt. In **[!UICONTROL Katalogsuche]** wird ein separater Status aufgeführt, der angibt, wann der durchsuchbare Katalog zuletzt aktualisiert wurde.</li></ul> |
 | Partieller Import fehlgeschlagen | Nicht alle Zeilen der Feed-Datei wurden hochgeladen. Siehe [Partieller Import fehlgeschlagen](#partial-import-failed). |
-| **[!UICONTROL Index konnte nicht erstellt werden]** | Die Index-Operation ist fehlgeschlagen. Erneut versuchen. |
+| **[!UICONTROL Fehler beim Indizieren]** | Die Index-Operation ist fehlgeschlagen. Erneut versuchen. |
 | **[!UICONTROL Server nicht gefunden]** | FTP-, SFTP- oder URL-Speicherorte sind ungültig oder anderweitig nicht erreichbar. |
 
 #### Partieller Import fehlgeschlagen {#partial-import-failed}
@@ -358,7 +360,7 @@ Das folgende Szenario zeigt, warum ein partieller Feed-Import auftreten kann:
 * Sie erwarten einige dieser 20 Produkte bei der Lieferung einer Aktivität, aber es passiert nicht.
 * Der Feed, den Sie hochgeladen haben, enthält die Produktdetails für die betreffenden Produkte, sie werden jedoch nicht im Backend angezeigt, wenn Sie die Abfrage über die Entitäts-API durchführen. Dies zeigt, dass sie sich nicht im Backend befinden.
 
-Möchten Sie einen Feed aktualisieren (beispielsweise, um Änderungen an der Feedkonfigurierung oder -datei vorzunehmen), öffnen Sie den Feed, nehmen Sie die gewünschten Änderungen vor und klicken Sie auf **[!UICONTROL Speichern]**. Hochgeladene Entitäten laufen nach 61 Tagen ab. Siehe den Hinweis in [Feeds - Übersicht](#concept_D1E9C7347C5D4583AA69B02E79607890) für die Upload-Häufigkeit.
+Möchten Sie einen Feed aktualisieren (beispielsweise, um Änderungen an der Feedkonfigurierung oder -datei vorzunehmen), öffnen Sie den Feed, nehmen Sie die gewünschten Änderungen vor und klicken Sie auf **[!UICONTROL Speichern]**. Hochgeladene Entitäten laufen nach 61 Tagen ab. Siehe den Hinweis in der [Übersicht über Feeds](#concept_D1E9C7347C5D4583AA69B02E79607890) für die Upload-Häufigkeit.
 
 ### Feed-Statusindikatoren {#section_3C8A236C5CB84C769A9E9E36B8BFABA4}
 
@@ -412,3 +414,5 @@ Dieses Video enthält die folgenden Informationen:
 >[!VIDEO](https://video.tv.adobe.com/v/33907?captions=ger)
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-feeds.md}}

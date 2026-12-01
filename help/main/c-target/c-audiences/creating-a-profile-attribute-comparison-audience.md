@@ -3,6 +3,8 @@ keywords: Zielgruppe; Tendenz; Profilattribut; Vergleichen; Vergleich; Zielgrupp
 description: Erfahren Sie, wie Sie eine Zielgruppe definieren, um zwei Profilattribute zu vergleichen.
 title: Kann ich zwei Profilattribute zur Verwendung in Zielgruppen vergleichen?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 033e90f1-5a05-4fce-a520-68826860a908
 TQID: https://experienceleague.adobe.com/ri17ME4xHa-HoBjcwOg4fnG7QwIoy2r9Pa3-tB-ECJ8
 product_v2:
@@ -18,16 +20,14 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 444
+source-wordcount: '444'
 ht-degree: 55%
-
 ---
-
 # Erstellen einer Zielgruppe zum Profilattributvergleich
 
-Definieren Sie eine Zielgruppe in [!DNL Adobe Target], um zwei Profilattribute für Ihre [Zielgruppenbibliothek](/help/main/c-target/c-audiences/audiences.md) oder in einer [&#x200B; Zielgruppe zu vergleichen](/help/main/c-target/creating-activity-only-audience.md). Definieren Sie über Operatoren wie „größer als“, „kleiner als“ oder „gleich“ eine Zielgruppe, um die Werte zweier verschiedener Profilattribute dynamisch miteinander zu vergleichen.
+Definieren Sie eine Zielgruppe in [!DNL Adobe Target], um zwei Profilattribute für Ihre [Zielgruppenbibliothek](/help/main/c-target/c-audiences/audiences.md) oder eine [reine Aktivitätszielgruppe](/help/main/c-target/creating-activity-only-audience.md) zu vergleichen. Definieren Sie über Operatoren wie „größer als“, „kleiner als“ oder „gleich“ eine Zielgruppe, um die Werte zweier verschiedener Profilattribute dynamisch miteinander zu vergleichen.
 
 >[!NOTE]
 >
@@ -35,20 +35,20 @@ Definieren Sie eine Zielgruppe in [!DNL Adobe Target], um zwei Profilattribute f
 
 ## Überblick {#section_303CBC78194D49A2A004945D425441E1}
 
-Zielgruppen werden durch Regeln definiert, die bestimmen, wer in eine [!DNL Target]-Aktivität eingeschlossen und wer davon ausgeschlossen wird. Eine Zielgruppendefinition kann mehrere Regeln enthalten, wobei die einzelnen Regeln wiederum mehrere Parameter aufweisen können. Wenn eine der eingeschlossenen Regeln die Kategorie [!UICONTROL Besucherprofil] verwendet, können Sie eine Regel definieren, die auf dem spezifischen Wert eines Besucherprofilattributs basiert, oder den Wert dieses Attributs mit einem anderen Besucherprofilattribut vergleichen.
+Zielgruppen werden durch Regeln definiert, die bestimmen, wer in eine [!DNL Target]-Aktivität eingeschlossen und wer davon ausgeschlossen wird. Eine Zielgruppendefinition kann mehrere Regeln enthalten, wobei die einzelnen Regeln wiederum mehrere Parameter aufweisen können. Wenn eine der eingeschlossenen Regeln die Kategorie [!UICONTROL Besucherprofil] verwendet, können Sie eine Regel basierend auf dem spezifischen Wert eines Besucherprofilattributs definieren oder den Wert dieses Attributs mit einem anderen Besucherprofilattribut vergleichen.
 
-Nehmen wir beispielsweise an, Sie arbeiten für ein Möbelunternehmen und haben zwei Tendenzwerte für Kunden in [!DNL Target] hochgeladen:
+Nehmen wir beispielsweise an, Sie arbeiten für ein Möbelunternehmen und haben zwei Kundentendenzwerte in [!DNL Target] hochgeladen:
 
 * Wahrscheinlichkeit, in den nächsten 90 Tagen Esszimmermöbel zu kaufen
 * Wahrscheinlichkeit, in den nächsten 90 Tagen Wohnzimmermöbel zu kaufen
 
-Sie könnten eine Zielgruppe erstellen, die dadurch definiert ist, dass die Neigung zum Kauf von Esszimmermöbeln größer als die Neigung zum Kauf von Wohnzimmermöbeln ist. [!DNL Target] würden dann die Tendenz-Scores des Esszimmers und des Wohnzimmers für einen bestimmten Besucher dynamisch vergleichen, um zu bestimmen, ob dieser Besucher für diese Zielgruppe geeignet ist.
+Sie könnten eine Zielgruppe erstellen, die dadurch definiert ist, dass die Neigung zum Kauf von Esszimmermöbeln größer als die Neigung zum Kauf von Wohnzimmermöbeln ist. [!DNL Target] vergleicht dann dynamisch die Tendenzwerte für das Esszimmer und das Wohnzimmer für einen bestimmten Besucher, um festzustellen, ob dieser Besucher für diese Zielgruppe geeignet ist.
 
 Weitere Informationen finden Sie unter [Verfahren für die Datenübernahme in Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank}.
 
 ## Erstellen einer Zielgruppe zum Profilattributvergleich {#section_7A62FD47D5C74C3EBC3417ACDBB85013}
 
-1. Klicken Sie **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
+1. Klicken Sie auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
 1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
 1. Ziehen Sie **[!UICONTROL Besucherprofil]** per Drag-and-Drop in den Audience Builder-Bereich.
 1. Wählen Sie in der Dropdownliste **[!UICONTROL Besucherprofil]** ein Attribut aus:
@@ -80,3 +80,5 @@ Weitere Informationen finden Sie unter [Verfahren für die Datenübernahme in Ta
 Das folgende Video enthält weitere Informationen sowie ein Szenario, in dem Sie diese Funktion einsetzen könnten:
 
 >[!VIDEO](https://video.tv.adobe.com/v/328066?captions=ger)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-creating-a-profile-attribute-comparison-audience.md}}

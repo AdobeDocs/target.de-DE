@@ -1,8 +1,10 @@
 ---
 keywords: Visual Experience Composer;Best Practices für Visual Experience Composer;Einschränkungen von Visual Experience Composer;Nachteile von Visual Experience Composer;Best Practices für VEC;VEC
-description: Erfahren Sie mehr über Best Practices, damit Ihre Erlebnisse bei der Verwendung von [!UICONTROL Visual Experience Composer] (VEC) wie erwartet funktionieren.
-title: Was sind [!UICONTROL Visual Experience Composer] Best Practices und Einschränkungen?
+description: Lernen Sie die Best Practices kennen, die sicherstellen, dass Ihre Erlebnisse bei Verwendung des [!UICONTROL Visual Experience Composer] (VEC) wie erwartet funktionieren.
+title: Was sind die Best Practices und Einschränkungen von [!UICONTROL Visual Experience Composer]?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: cf51bfec-d7fa-4ec1-a5dc-35edefefd3e4
 TQID: 'https://experienceleague.adobe.com/upZDSyuS9VqUmYskNXrlYazhwRHmZGBpSR-cR-qliRs'
 product_v2:
@@ -27,55 +29,55 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '2420'
 ht-degree: 7%
 ---
-# [!UICONTROL Visual Experience Composer] Best Practices und Einschränkungen {#vec-best-practices}
+# [!UICONTROL Best Practices und Einschränkungen von Visual Experience Composer] {#vec-best-practices}
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie mehr über die Best Practices, Einschränkungen und Einschränkungen, die Sie beim Erstellen von Erlebnissen im **[!UICONTROL Visual Experience Composer]** (VEC) beachten sollten.
+**Auf dieser Seite:** Lernen Sie die Best Practices, Einschränkungen und Einschränkungen kennen, die Sie beim Erstellen von Erlebnissen im **[!UICONTROL Visual Experience Composer]** (VEC) beachten sollten.
 
 >[!ENDSHADEBOX]
 
-Das Befolgen dieser Verfahren hilft Erlebnissen, die in der Funktion [!DNL Adobe Target]Visual **[!UICONTROL Composer]** (VEC) erstellt wurden, wie gewünscht. Die Einschränkungen beschreiben Verhaltensweisen, die häufige Probleme verursachen können. Ihre Kenntnis hilft daher, Probleme zu vermeiden und die Leistung aufrecht zu erhalten.
+Das Befolgen dieser Best Practices hilft bei der beabsichtigten Verwendung der in der [!DNL Adobe Target] **[!UICONTROL Funktion von Visual Experience Composer]** (VEC) erstellten Erlebnisse. Die Einschränkungen beschreiben Verhaltensweisen, die häufige Probleme verursachen können. Ihre Kenntnis hilft daher, Probleme zu vermeiden und die Leistung aufrecht zu erhalten.
 
 ## Best Practices {#best-practices}
 
 Die folgenden Verfahren gelten für die Verwendung von VEC.
 
-### Aktivieren des [!UICONTROL Enhanced Experience Composer] {#enable-eec}
+### [!UICONTROL Enhanced Experience Composer aktivieren] {#enable-eec}
 
-Der **[!UICONTROL Enhanced Experience Composer]** kann auf Kontoebene aktiviert werden, wodurch er für alle im Konto erstellten Aktivitäten oder für einzelne Aktivitäten aktiviert wird.
+Der **[!UICONTROL Enhanced Experience Composer]** kann auf Kontoebene aktiviert werden, wodurch er für alle im Konto erstellten Aktivitäten aktiviert wird, oder auf individueller Aktivitätsebene.
 
-* **Kontoebene:** Klicken Sie auf **[!UICONTROL Administration]** > **[!UICONTROL Visual Experience Composer]** und schalten Sie dann **[!UICONTROL Enhanced Experience Composer aktivieren]** in die Position Ein um.
-* **Aktivitätsebene:** Klicken Sie beim Erstellen einer Aktivität im **[!UICONTROL Visual Experience Composer]** auf **[!UICONTROL Konfigurieren]** > **[!UICONTROL Seitenbereitstellung]** und schalten Sie dann **[!UICONTROL Enhanced Experience Composer aktivieren]** in die Position Ein um.
+* **Kontoebene:** Klicken Sie auf **[!UICONTROL Administration]** > **[!UICONTROL Visual Experience Composer]** und schalten Sie dann **[!UICONTROL Enhanced Experience Composer aktivieren]** in die Position „Ein“ um.
+* **Aktivitätsebene:** Klicken Sie beim Erstellen einer Aktivität im **[!UICONTROL Visual Experience Composer]** auf **[!UICONTROL Konfigurieren]** > **[!UICONTROL Seitenbereitstellung]** und schalten Sie dann den Umschalter **[!UICONTROL Enhanced Experience Composer aktivieren]** in die Position „Ein“ um.
 
 ### Seiteneinrichtung und Laden
 
 +++ Platzieren Sie die at.js-Referenz oben im Abschnitt `<head>` der Seite.
 
-Wenn auch der **[!UICONTROL Besucher-API-]**) verwendet wird, platzieren Sie das Besucher-API-Skript über at.js.
+Wenn auch der **[!UICONTROL Besucher-API-Dienst]** verwendet wird, platzieren Sie das Besucher-API-Skript über at.js.
 
 +++
 
-+++ Zulassungsliste von IP-Adressen, wenn [!UICONTROL Enhanced Experience Composer] nicht auf sicheren Seiten der Site geladen wird.
++++ Zulassungsliste der IP-Adressen, wenn der [!UICONTROL Enhanced Experience Composer] nicht auf sicheren Seiten der Site geladen wird.
 
-Durch die Zulassungsauflistung der IP-Adressen der [!DNL Adobe]-Server, die für den **[!UICONTROL Enhanced Experience Composer]**-Proxy verwendet werden, werden Ladeprobleme behoben. Diese IP-Adressen sind nur für die Bearbeitung von Aktivitäten erforderlich. Besucherinnen und Besucher der Website benötigen sie nicht. Die IP-Adressen sind unter [Der EEC lädt keine interne QA-URL, auf die über öffentliche IP nicht zugegriffen werden kann](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses) in *Fehlerbehebung bei Problemen mit Enhanced Experience Composer* aufgeführt.
+Durch die Zulassungsauflistung der IP-Adressen der [!DNL Adobe] Server, die für den **[!UICONTROL Enhanced Experience Composer]**-Proxy verwendet werden, werden Ladeprobleme behoben. Diese IP-Adressen sind nur für die Bearbeitung von Aktivitäten erforderlich. Besucherinnen und Besucher der Website benötigen sie nicht. Die IP-Adressen sind in [aufgelistet. Der EEC lädt keine interne QA-URL, auf die über öffentliche IP nicht zugegriffen werden kann](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses), in *Fehlerbehebung bei Problemen mit Enhanced Experience Composer*.
 
 +++
 
 +++ Verwenden Sie das Base-Tag auf der Website nicht, um URLs und Links aufzulösen.
 
-VEC, einschließlich des **[!UICONTROL Enhanced Experience Composer]**, manipuliert die Website im Hintergrund über einen Proxy-Server, der alle Link-URLs aktualisiert, damit sie im Proxy funktionieren. Wenn ein Basis-Tag hinzugefügt wird, löst der Browser diese URLs erneut auf, sodass sie beschädigt erscheinen.
+Der VEC, einschließlich des **[!UICONTROL Enhanced Experience Composer]**, bearbeitet die Website im Hintergrund über einen Proxy-Server, der alle Link-URLs aktualisiert, damit sie im Proxy funktionieren. Wenn ein Basis-Tag hinzugefügt wird, löst der Browser diese URLs erneut auf, sodass sie beschädigt erscheinen.
 
 +++
 
 +++ Verwenden Sie nicht die Variablen `top` oder `self` im JavaScript-Code.
 
-Wenn der **[!UICONTROL Enhanced Experience Composer]** aktiviert ist, werden die Werte der `top`- und `self`-Variablen aktualisiert, um iframe-Busting zu deaktivieren. Verwenden Sie einen X-Frame-Options-Header, um iframe-Busting anstelle von benutzerdefiniertem JavaScript-Code hinzuzufügen.
+Wenn der **[!UICONTROL Enhanced Experience Composer]** aktiviert ist, werden die Werte der Variablen `top` und `self` aktualisiert, um iFrame-Busting zu deaktivieren. Verwenden Sie einen X-Frame-Options-Header, um iframe-Busting anstelle von benutzerdefiniertem JavaScript-Code hinzuzufügen.
 
 +++
 
@@ -121,13 +123,13 @@ Alles, was sich unmittelbar im Body-Element befindet, sollte eine eindeutige ID 
 
 +++ Verwenden Sie beschreibende CSS-Klassennamen.
 
-Beschreibende Klassennamen machen es einfach, die Klassen zu identifizieren, wenn CSS-Klassen im **[!UICONTROL Visual Experience Composer) bearbeitet]**. Dadurch wird sichergestellt, dass die richtigen CSS-Klassen bearbeitet werden und die Seiten erwartungsgemäß angezeigt werden.
+Beschreibende Klassennamen erleichtern die Identifizierung der Klassen, wenn CSS-Klassen im **[!UICONTROL Visual Experience Composer]** bearbeitet werden. Dadurch wird sichergestellt, dass die richtigen CSS-Klassen bearbeitet werden und die Seiten erwartungsgemäß angezeigt werden.
 
 +++
 
-+++ Verwenden Sie beim Ausblenden oder Entfernen von Elementen nicht die `!important` CSS-Eigenschaft.
++++ Verwenden Sie beim Ausblenden oder Entfernen von Elementen nicht die CSS-Eigenschaft `!important`.
 
-Wenn die `!important` CSS-Eigenschaft vorhanden ist, überschreiben die CSS-Regeln der Site die Änderungen, die `target.js` während des Versands vornimmt.
+Wenn die CSS-Eigenschaft `!important` vorhanden ist, überschreiben die CSS-Regeln der Site die Änderungen, die `target.js` während des Versands vornimmt.
 
 +++
 
@@ -139,7 +141,7 @@ Wenn die `!important` CSS-Eigenschaft vorhanden ist, überschreiben die CSS-Rege
 
 +++ Minimieren Sie die Verwendung von iFrames.
 
-Durch die Minimierung von iFrames wird die Seiten- und Testverwaltung vereinfacht. Der **[!UICONTROL Visual Experience Composer]** kann einige Aktionen innerhalb eines iFrames anwenden, aber einige Aktionen, wie z. B. die Größenanpassung, funktionieren nicht richtig. Seiten, die mehrere iFrames verwenden, sind schwer zu verwalten und ihre Größe zu ändern, sodass das Testen von iFrame-lastigen Seiten Probleme verursachen kann.
+Durch die Minimierung von iFrames wird die Seiten- und Testverwaltung vereinfacht. Der **[!UICONTROL Visual Experience Composer]** kann einige Aktionen innerhalb eines iFrames anwenden, aber einige Aktionen, wie z. B. das Ändern der Größe, funktionieren nicht richtig. Seiten, die mehrere iFrames verwenden, sind schwer zu verwalten und ihre Größe zu ändern, sodass das Testen von iFrame-lastigen Seiten Probleme verursachen kann.
 
 +++
 
@@ -206,7 +208,7 @@ Jede Änderung erstellt ein neues Element in VEC. Mit der zweiten Aktion wird El
 
 Wenn ein Element mit Text und einer separaten Aktion hinzugefügt wird und dieses Element dann mit einem anderen Text bearbeitet, zeigt der Code-Editor beide Aktionen als separate Elemente an. Die Bearbeitung erstellt ein neues Element, das das ursprüngliche ändert und den bearbeiteten Text enthält. Wenn das ursprüngliche Element dann gelöscht wird, kann der bearbeitete Text das zu ändernde Element nicht finden und wird nicht angezeigt. Das zweite Element verbleibt in der Liste der Elemente, hat jedoch keine Auswirkungen auf die Seite, da das geänderte Element nicht mehr vorhanden ist.
 
-Siehe [Element-Selektoren, die im **[!UICONTROL Visual Experience Composer“ verwendet &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/vec-selectors.md#vec-selectors).
+Siehe [Elementauswahlen, die im **[!UICONTROL Visual Experience Composer]**](/help/main/c-experiences/c-visual-experience-composer/vec-selectors.md#vec-selectors) verwendet werden.
 
 +++
 
@@ -219,20 +221,20 @@ Die Tags `<strong>` und `<em>` können zu unerwarteten Ergebnissen führen.
 
 +++
 
-+++ Schließen Sie keine `mboxCreate` in Skripte ein.
++++ `mboxCreate` nicht in Skripte einschließen.
 
-`mboxCreate` verwendet `document.write`, daher wird das Einschließen in Skripte nicht empfohlen. Verwenden Sie `mboxDefine` und `mboxUpdate` für denselben Zweck.
+`mboxCreate` verwendet `document.write`, daher wird das Einschließen in Skripte nicht empfohlen. `mboxDefine` und `mboxUpdate` für denselben Zweck verwenden.
 
 +++
 
-+++ Aktualisieren Sie ein HTML-Snippet nicht mit [!DNL Target], wenn das Snippet JavaScript-Code für seine Initialisierung erfordert.
++++ Aktualisieren Sie kein HTML-Snippet mit [!DNL Target], wenn das Snippet JavaScript-Code für seine Initialisierung erfordert.
 
 Wenn eine Aktion (HTML bearbeiten) für Seitenkomponenten wie Schieberegler und Karussells ausgeführt wird, kann der Versand fehlerhaft aussehen. Der VEC führt die Aktion durch, nachdem JavaScript die Seitenkomponente instanziiert hat. Wenn der Seiteninhalt für Besuchende bereitgestellt wird, wird die Aktion jedoch angewendet, bevor die Komponente instanziiert wird. Je nach dem Skript, das die Komponente auf der Seite definiert, kann es daher sein, dass die Funktionalität der Komponente bei der Bereitstellung beeinträchtigt ist oder nicht.
 
 Ein Versandtest, der beim ersten Mal funktioniert, garantiert nicht, dass der Versand weiterhin funktioniert, da eine Racebedingung vorliegen kann:
 
 * Wenn eine Wettlaufsituation vorliegt, funktioniert die Bereitstellung gelegentlich.
-* Wenn keine Wettlaufbedingung vorliegt, funktioniert die Lieferung immer.
+* Wenn es keine Wettlaufbedingung gibt, funktioniert die Lieferung immer.
 
 Testen Sie die Seite mehrmals, um sicherzustellen, dass der Versand erwartungsgemäß funktioniert.
 
@@ -242,7 +244,7 @@ Testen Sie die Seite mehrmals, um sicherzustellen, dass der Versand erwartungsge
 
 Die folgenden Einschränkungen gelten für die Verwendung des **[!UICONTROL Visual Experience Composer]** zum Entwerfen einer Aktivität.
 
-+++ Die [!UICONTROL Verschieben]-Funktion unterstützt keinen z-Index.
++++ Die Funktion [!UICONTROL Verschieben] unterstützt keinen z-Index.
 
 Ohne Z-Indexfunktion kann ein verschobenes Element nicht über einem anderen Element platziert werden. Weitere Details finden Sie unter [Einschränkungen](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#section_F33C2EA27F2E417AA036BC199DD6C721).
 
@@ -281,13 +283,13 @@ Wenn die Seite beispielsweise den folgenden Code enthält:
 </div>
 ```
 
-Das äußere div-Element sollte in einem Erlebnis nicht ausgewählt werden, da die auf der Seite hartcodierte Mbox weiterhin einen Aufruf an [!DNL Target] ausführt und eine Antwort erhält. Diese Antwort beeinträchtigt die für das größere Seitenelement vorgesehene Antwort.
+Das äußere div sollte in einem Erlebnis nicht ausgewählt werden, da die auf der Seite hartcodierte Mbox weiterhin einen Aufruf an [!DNL Target] ausführt und eine Antwort erhält. Diese Antwort beeinträchtigt die für das größere Seitenelement vorgesehene Antwort.
 
 +++
 
 +++ Proxy-IP-Adressen können in der Umgebung des Kunden blockiert werden.
 
-Wenn der **[!UICONTROL Enhanced Experience Composer]** auf einer Nicht-Live-Site wie einer Staging-Umgebung verwendet wird, können Zeitüberschreitungen und Fehler bei Zugriff verweigert auftreten, wenn die Site die Proxy-IP-Adressen blockiert.
+Wenn der **[!UICONTROL Enhanced Experience Composer]** auf einer Nicht-Live-Site verwendet wird, wie z. B. in einer Staging-Umgebung, können Zeitüberschreitungen und Fehler bei der Zugriffsverweigerung auftreten, wenn die Site die Proxy-IP-Adressen blockiert.
 
 +++
 
@@ -297,11 +299,11 @@ Die folgenden Einschränkungen gelten für die Arbeit mit VEC.
 
 ### Seitenanforderungen
 
-+++ Handhabung der VEC-Kompatibilität mit [!DNL Chrome] Änderungen der Erweiterungsrichtlinie.
++++ VEC-Kompatibilität mit Änderungen der [!DNL Chrome]-Erweiterungsrichtlinie handhaben.
 
-Unter den aktualisierten [V3-Manifestrichtlinien in Google Chrome](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3){target=_blank} können Erweiterungen das Original-DOM nicht mehr ändern, bevor der Browser es analysiert. Daher können bestimmte Sicherheitsskripte, wie z. B. iframe-Busting-Implementierungen, das Laden von Seiten im VEC blockieren.
+Unter den aktualisierten [V3-Manifestrichtlinien in Google Chrome](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3){target=_blank} können Erweiterungen das Original-DOM nicht mehr ändern, bevor es vom Browser analysiert wird. Daher können bestimmte Sicherheitsskripte, wie z. B. iframe-Busting-Implementierungen, das Laden von Seiten im VEC blockieren.
 
-Um die Kompatibilität zu gewährleisten, deaktivieren Sie diese Skripte bedingt, wenn die Seite innerhalb des [!DNL Target] iFrames geladen wird. Dies kann sicher geschehen, indem Sie prüfen, ob das `window.adobeVecExtension` vorhanden ist, das beim Laden des VEC injiziert [!DNL Target].
+Um die Kompatibilität zu gewährleisten, deaktivieren Sie diese Skripte bedingt, wenn die Seite innerhalb des [!DNL Target]-iframes geladen wird. Dies kann sicher durchgeführt werden, indem überprüft wird, ob das Objekt `window.adobeVecExtension` vorhanden ist, das von [!DNL Target] eingefügt wird, während der VEC geladen wird.
 
 Die folgenden Code-Snippets sind Beispiele für iframe-Busting-Code, der verhindern kann, dass eine Web-Seite im VEC geladen wird:
 
@@ -327,7 +329,7 @@ Einige Websites entfernen URL-Parameter von ihren Seiten, der VEC erfordert dies
 
 +++ Wenn ein Skript als Teil von HTML verwendet wird, deklarieren Sie alle Variablen und Funktionen, auf die von außerhalb unter dem Fensternamespace zugegriffen wird.
 
-Das Skript wird im Gültigkeitsbereich von `target.js` ausgeführt, nachdem die Seite geladen wurde, sodass keine Variable oder Funktion, die lokal deklariert ist, von außerhalb des Skriptblocks zugänglich ist.
+Das Skript wird im Bereich `target.js` ausgeführt, nachdem die Seite geladen wurde, sodass keine Variable oder Funktion, die lokal deklariert ist, von außerhalb des Skriptblocks zugänglich ist.
 
 *Falsch:*
 
@@ -353,9 +355,9 @@ Das Skript wird im Gültigkeitsbereich von `target.js` ausgeführt, nachdem die 
 
 +++
 
-+++ Die `customCode` Aktion in VEC funktioniert nicht mit [!DNL Internet Explorer] 8.
++++ Die Aktion `customCode` in VEC funktioniert nicht mit [!DNL Internet Explorer] 8.
 
-`target.js` unterstützt diese Aktion in IE8 aufgrund von IE8-Einschränkungen beim Umgang mit Skriptinhalten nicht. Wenn die Seite jQuery enthält und jQuery global für das Fensterobjekt verfügbar gemacht wird, können `target.js` die `customCode` Aktion bereitstellen. Stellen Sie sicher, dass `window.jQuery` und `window.jQuery.fn.prepend` definiert sind.
+`target.js` unterstützt diese Aktion in IE8 aufgrund von IE8-Einschränkungen beim Umgang mit Skriptinhalten nicht. Wenn die Seite jQuery enthält und jQuery global für das Fensterobjekt verfügbar gemacht wird, kann `target.js` als Problemumgehung die Aktion `customCode` bereitstellen. Stellen Sie sicher, dass `window.jQuery` und `window.jQuery.fn.prepend` definiert sind.
 
 +++
 
@@ -363,7 +365,7 @@ Das Skript wird im Gültigkeitsbereich von `target.js` ausgeführt, nachdem die 
 
 **Ein Element kann nicht aus einem Container verschoben werden, auf den eine CSS-Eigenschaft folgt.**
 
-+++ Das [!UICONTROL Button]-Element kann nicht zum Neuanordnen ausgewählt werden.
++++ Das Element [!UICONTROL Schaltfläche] kann zum Neuanordnen nicht ausgewählt werden.
 
 **[!UICONTROL Button]**-Elemente können nicht direkt zum Neuanordnen ausgewählt werden. Um die Neuanordnung zu ermöglichen, platzieren Sie die Schaltflächen in einem größeren Container.
 
@@ -377,13 +379,13 @@ Wenn ein Element an eine andere Position verschoben wurde und der übergeordnete
 
 +++ Auf Mboxes stehen lediglich Tauschangebote zur Verfügung.
 
-Aktionen wie **[!UICONTROL Klasse bearbeiten]** und **[!UICONTROL Neu anordnen]** sind in einer Mbox nicht zulässig.
+Aktionen wie **[!UICONTROL Klasse bearbeiten]** und **[!UICONTROL Neu anordnen]** sind innerhalb einer Mbox nicht zulässig.
 
 +++
 
 ### Bilder
 
-+++ Die [!UICONTROL Bild ändern]-Aktion funktioniert nicht für ein Bild in einem Karussell.
++++ Die Aktion [!UICONTROL Bild ändern] funktioniert nicht bei einem Bild in einem Karussell.
 
 Wenn die Seite beispielsweise ein Karussell mit sechs Bildern enthält und ein Bild durch das zweite Bild des Karussells getauscht werden soll, funktioniert die Aktion **[!UICONTROL Bild ändern]** nicht.
 
@@ -397,15 +399,15 @@ Wenn ein Bild in einem Mbox-Element ausgetauscht und dann die Größe entspreche
 
 +++
 
-+++ Nachdem ein Bild getauscht wurde, kann [!UICONTROL &#x200B; Aktion &#x200B;]Bearbeiten“ nicht mehr ausgewählt werden.
++++ Nachdem ein Bild getauscht wurde, kann die Aktion [!UICONTROL Bearbeiten] nicht mehr ausgewählt werden.
 
 Nachdem das Bild getauscht wurde, kann die Scene7-URL nicht mehr bearbeitet werden.
 
 +++
 
-+++ Durch das Einfügen eines Bildes aus der [!UICONTROL Content]-Bibliothek (Scene7) und das Bearbeiten des HTMLS wird die Bild-URL beschädigt.
++++ Durch das Einfügen eines Bildes aus der [!UICONTROL Inhaltsbibliothek] (Scene7) und das Bearbeiten des HTMLS wird die Bild-URL beschädigt.
 
-Fügen Sie ein Ankerelement im `customHeaderMessage` div mit Platzhaltertext hinzu:
+Fügen Sie ein Ankerelement innerhalb des `customHeaderMessage`-div mit einem Platzhaltertext hinzu:
 
 ```html
 <a href="#">
@@ -438,7 +440,7 @@ Zum Beispiel funktioniert Klick-Tracking nicht, wenn das Element JavaScript enth
 
 +++ Klick-Tracking wird nur auf der Seite unterstützt, auf der Erlebnisse erstellt werden, oder auf einer Weiterleitungsseite.
 
-Obwohl **[!UICONTROL Durchsuchen]**-Modus für Klick-Tracking in VEC verfügbar ist, kann **[!UICONTROL Durchsuchen]**-Modus nicht zum Hinzufügen von Klick-Tracking auf einer Seite verwendet werden.
+Obwohl der Modus **[!UICONTROL Durchsuchen]** für Klick-Tracking in VEC verfügbar ist, kann der Modus **[!UICONTROL Durchsuchen]** nicht zum Hinzufügen von Klick-Tracking auf einer Seite verwendet werden.
 
 +++
 
@@ -447,3 +449,5 @@ Obwohl **[!UICONTROL Durchsuchen]**-Modus für Klick-Tracking in VEC verfügbar 
 Beispiel: Video, Audio-Tags, Einbetten, iFrames und Frames.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-experience-composer-best-practices.md}}

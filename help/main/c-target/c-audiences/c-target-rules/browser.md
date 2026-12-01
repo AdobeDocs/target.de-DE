@@ -1,8 +1,10 @@
 ---
 keywords: Browseroptionen; Typ; Browsertyp; Browsersprache; Sprache; Version; Browserversion
-description: Erfahren Sie, wie Sie Zielgruppen in erstellen [!DNL Adobe Target]  um Benutzende anzusprechen, die beim Besuch Ihrer Seite einen bestimmten Browser oder bestimmte Browser-Optionen verwenden.
+description: Erfahren Sie, wie Sie in [!DNL Adobe Target] Zielgruppen erstellen, um Benutzende anzusprechen, die beim Besuch Ihrer Seite einen bestimmten Browser oder bestimmte Browser-Optionen verwenden.
 title: Kann ich Besuchende nach Browser-Typ auswählen?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 8420bbe3-b58a-4ddb-89bb-0265dab6b5fc
 TQID: https://experienceleague.adobe.com/D7cLw1OVT61u8SgkjpzEvWylcX1uz14Ia4rf8jAJyXs
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1116
+source-wordcount: '1117'
 ht-degree: 35%
-
 ---
-
 # [!UICONTROL Browser]
 
 Sie können Benutzer, die einen speziellen Browser oder spezielle Browseroptionen beim Besuch Ihrer Seite verwenden, als Ziel auswählen.
@@ -38,40 +38,40 @@ Die folgenden Browser können als Ziel ausgewählt werden:
 
 >[!IMPORTANT]
 >
->Ab [!DNL Target] Standard/Premium 24.3.1 (4. bis 6. März 2024) wurden integrierte Zielgruppen, die mithilfe der Target-Benutzeroberfläche erstellt wurden, wie `Browser:iPad` und `Browser:iPhone`, aktualisiert, um eine ordnungsgemäße Zielgruppenbestimmung für [!DNL iPad] und [!DNL iPhone] mithilfe von `profile.mobile.deviceVendor`, `profile.mobile.isMobilePhone` und `profile.mobile.isTablet` durchzuführen.
+>Seit Einführung von [!DNL Target] Standard/Premium 24.3.1 (4.-6. März 2024) wurden integrierte Zielgruppen, die mit der Target-Benutzeroberfläche erstellt wurden, wie z. B. `Browser:iPad` und `Browser:iPhone`, aktualisiert, um eine ordnungsgemäße Zielgruppenbestimmung für [!DNL iPad] und [!DNL iPhone] mit `profile.mobile.deviceVendor`, `profile.mobile.isMobilePhone` und `profile.mobile.isTablet` durchzuführen.
 >
->Diese Aktualisierung erfordert keine Maßnahmen auf Kundenseite. Die Beschriftungen in der [!DNL Target]-Benutzeroberfläche werden in Zukunft geändert und in den [[!DNL Target] Versionshinweisen (aktuell) angekündigt](/help/main/r-release-notes/release-notes.md) sobald diese Änderungen vorgenommen werden.
+>Diese Aktualisierung erfordert keine Maßnahmen auf Kundenseite. Die Beschriftungen in der [!DNL Target]-Benutzeroberfläche werden in Zukunft geändert und in den [[!DNL Target] Versionshinweisen (aktuell)](/help/main/r-release-notes/release-notes.md) angekündigt, sobald diese Änderungen vorgenommen werden.
 >
->Informationen zu Problemumgehungseinstellungen finden Sie [Aktualisierungen für [!DNL iPad] und [!DNL iPhone] in [!UICONTROL Browser] Zielgruppenattribute (30. April 2024)](#updates) unten.
+>Informationen zu Problemumgehungseinstellungen finden Sie unten unter [Aktualisierungen für [!DNL iPad] und [!DNL iPhone] in [!UICONTROL Browser]-Zielgruppenattributen (30. April 2024)](#updates).
 
 Es gibt zwei Möglichkeiten, Browser auszurichten:
 
-* **Vordefinierte Zielgruppe:** Verwenden Sie diesen Typ, wenn Sie nur Besucher ansprechen möchten, die für den Besuch auf Ihrer Site einen speziellen Browser verwenden. Wenn Sie beispielsweise eine [!DNL Chrome] anbieten, richten Sie sich an nur [!DNL Chrome] Benutzer.
+* **Vordefinierte Zielgruppe:** Verwenden Sie diesen Typ, wenn Sie nur Besucher ansprechen möchten, die für den Besuch auf Ihrer Site einen speziellen Browser verwenden. Wenn Sie beispielsweise eine Erweiterung [!DNL Chrome] anbieten, richten Sie sich an nur [!DNL Chrome] Benutzende.
 
-   1. Wählen Sie beim Einrichten Ihrer Aktivität den Browser aus der Dropdown-Liste aus.
+  1. Wählen Sie beim Einrichten Ihrer Aktivität den Browser aus der Dropdown-Liste aus.
 
-      Diese Option richtet die Aktivität nur auf Besucher aus, die den angegebenen Browser verwenden.
+     Diese Option richtet die Aktivität nur auf Besucher aus, die den angegebenen Browser verwenden.
 
-      ![Target für Chrome-Benutzer](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
+     ![Chrome-Zielbenutzer](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
 
 * **Benutzerdefinierte Browser-Zielgruppenregel:** Mit einer benutzerdefinierten Zielgruppe können Sie mehrere Browser als Ziel auswählen oder Regeln oder Ausschlüsse für bestimmte Browser, Browser-Versionen oder Browser-Sprachen einrichten. Diese Funktion bietet eine erhebliche Flexibilität beim Targeting von Aktivitäten auf der Grundlage von Browser-Attributen.
 
-   1. Klicken Sie in der [!DNL Target] auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
-   1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
-   1. Ziehen Sie **[!UICONTROL Browser]** per Drag-and-Drop in Audience Builder.
+  1. Klicken Sie in der [!DNL Target]-Benutzeroberfläche auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
+  1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
+  1. Ziehen Sie **[!UICONTROL Browser]** per Drag-and-Drop in den Audience Builder.
 
-      ![Regeln > Browser](assets/target_browser.png)
+     ![Regeln > Browser](assets/target_browser.png)
 
-   1. Klicken Sie auf **[!UICONTROL Auswählen]** und wählen Sie anschließend eine der folgenden Optionen aus:
+  1. Klicken Sie auf **[!UICONTROL Auswählen]** und wählen Sie anschließend eine der folgenden Optionen aus:
 
-      * **Typ:** Schließen Sie einen bestimmten Browser ein oder aus. Weitere Informationen finden Sie unter [Typ](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56).
-      * **Sprache:** Sie können bestimmte Browser, die bestimmte Sprachen verwenden sollen, als Ziel auswählen oder ausschließen. Weitere Informationen finden Sie unter [Sprache](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1).
-      * **Version:** Schließen Sie bestimmte Browserversionen ein oder aus. Weitere Informationen finden Sie unter [Version](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF).
+     * **Typ:** Schließen Sie einen bestimmten Browser ein oder aus. Weitere Informationen finden Sie unter [Typ](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56).
+     * **Sprache:** Wählen Sie bestimmte Browser, die bestimmte Sprachen verwenden sollen, aus oder schließen Sie sie aus. Weitere Informationen finden Sie unter [Sprache](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1).
+     * **Version:** Schließen Sie bestimmte Browserversionen ein oder aus. Weitere Informationen finden Sie unter [Version](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF).
 
-   1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
-   1. Klicken Sie auf **[!UICONTROL Fertig]**.
+  1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
+  1. Klicken Sie auf **[!UICONTROL Fertig]**.
 
-  Das folgende Beispiel zeigt eine Zielgruppe, die [!DNL Microsoft Edge] Benutzer der Versionen 91 oder 92 enthält:
+  Das folgende Beispiel zeigt eine Zielgruppe, die [!DNL Microsoft Edge] Benutzer in den Versionen 91 oder 92 enthält:
 
   ![Target Edge 91 oder 92](assets/target_edge.png)
 
@@ -100,7 +100,7 @@ In Fällen, in denen die Sprache wichtiger als der Standort ist, bietet das Ein-
 
 Wählen Sie **[!UICONTROL Sprache]** aus und entscheiden Sie dann, ob gleich oder nicht gleich.
 
-* [!UICONTROL Gleich]: Die ausgewählten Browser-Sprachen als Ziel auswählen.
+* [!UICONTROL Gleich]: Wählen Sie die ausgewählten Browser-Sprachen aus.
 * [!UICONTROL Ist nicht gleich]: Ausgewählte Browser-Sprachen ausschließen.
 
 Wählen Sie eine oder mehrere Sprachen aus. Mehrfachoptionen sind mit einem ODER verbunden.
@@ -121,7 +121,7 @@ Folgende Browsersprachen können als Ziel ein- oder ausgeschlossen werden.
 
 Schließen Sie bestimmte Browserversionen als Ziel ein oder aus.
 
-Wenn Ihre Seite beispielsweise in [!DNL Internet Explorer] Version 11 oder früher nicht korrekt angezeigt wird, können Sie eine Zielgruppe erstellen, die diese Versionen ausschließt. In diesem Fall würden Sie eine Regel einrichten, bei der der Browser-Typ [!DNL Internet Explorer] ist, und eine zweite Regel hinzufügen, bei der die Version kleiner oder gleich 11 ist.
+Wenn Ihre Seite beispielsweise in [!DNL Internet Explorer] Version 11 oder früher nicht korrekt angezeigt wird, können Sie eine Zielgruppe erstellen, die diese Versionen ausschließt. In diesem Fall würden Sie eine Regel einrichten, bei der der Browser-Typ [!DNL Internet Explorer] entspricht, und eine zweite Regel hinzufügen, bei der die Version kleiner oder gleich 11 ist.
 
 Wählen Sie **[!UICONTROL Version]** und anschließend einen Betreiber aus:
 
@@ -147,49 +147,49 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 
 ## Aktualisierungen für [!DNL iPad] und [!DNL iPhone] in [!UICONTROL Browser]-Zielgruppenattributen (30. April 2024) {#updates}
 
-[!DNL Adobe Target] können Sie [auf eines von mehreren Kategorieattributen ansprechen](/help/main/c-target/c-audiences/c-target-rules/target-rules.md) einschließlich Benutzerinnen und Benutzer, die beim Besuch Ihrer Seite eine bestimmte Browser- oder Browser-Option verwenden.
+Mit [!DNL Adobe Target] können Sie [&#x200B; für eines von mehreren Kategorieattributen &#x200B;](/help/main/c-target/c-audiences/c-target-rules/target-rules.md) auswählen, einschließlich von Benutzern, die beim Besuch Ihrer Seite eine bestimmte Browser- oder Browser-Option verwenden.
 
-Seit Einführung von [!DNL Target] Standard/Premium 24.3.1 (4.-6. März 2024) wurden integrierte Zielgruppen, die mithilfe der Target-Benutzeroberfläche erstellt wurden (z. B. `Browser:iPad` und `Browser:iPhone`), aktualisiert, um eine ordnungsgemäße Zielgruppenbestimmung für [!DNL iPad] und [!DNL iPhone] mithilfe von `profile.mobile.deviceVendor`, `profile.mobile.isMobilePhone` und `profile.mobile.isTablet` durchzuführen.
+Seit Einführung von [!DNL Target] Standard/Premium 24.3.1 (4.-6. März 2024) wurden integrierte Zielgruppen, die mit der Target-Benutzeroberfläche erstellt wurden, wie z. B. `Browser:iPad` und `Browser:iPhone`, aktualisiert, um eine ordnungsgemäße Zielgruppenbestimmung für [!DNL iPad] und [!DNL iPhone] mit `profile.mobile.deviceVendor`, `profile.mobile.isMobilePhone` und `profile.mobile.isTablet` durchzuführen.
 
-Integrierte Zielgruppen, die mit der [!DNL Target]-Benutzeroberfläche erstellt wurden, wie z. B. `Browser:iPad` und `Browser:iPhone`, werden automatisch in die neue Zielgruppendefinition verschoben und erfordern keine Aktion seitens der Kunden. In Zukunft sollten Sie jedoch die Einstellungen verwenden [wie unten beschrieben](#ui).
+Integrierte Zielgruppen, die mit der Benutzeroberfläche von [!DNL Target] erstellt wurden, wie z. B. `Browser:iPad` und `Browser:iPhone`, werden automatisch in die neue Zielgruppendefinition verschoben und erfordern keine Aktion seitens der Kundinnen und Kunden. In Zukunft sollten Sie jedoch die unten beschriebenen Einstellungen [&#x200B; verwenden](#ui).
 
-Wenn Sie `user.browserType` in Profilskripten verwenden, um zu überprüfen, ob es sich um einen [!DNL iPhone] oder einen [!DNL iPad] handelt (z. B. `user.browserType == 'iphone'` oder `user.browserType != 'ipad'`), sollten diese Profilskripte vor dem 30. April 2024 wie [&#x200B; unten &#x200B;](#profile-scripts) geändert werden, um sicherzustellen, dass diese Zielgruppen weiterhin wie erwartet funktionieren.
+Wenn Sie `user.browserType` in Profilskripten verwenden, um zu überprüfen, ob es sich um [!DNL iPhone] oder [!DNL iPad] handelt (z. B. `user.browserType == 'iphone'` oder `user.browserType != 'ipad'`), sollten diese Profilskripte vor dem 30. April 2024 wie unten [angewiesen](#profile-scripts) geändert werden, um sicherzustellen, dass diese Zielgruppen weiterhin wie erwartet funktionieren.
 
-JavaScript-Zielgruppen sind ältere Zielgruppen, die [!DNL Target] verwenden, welche in der [!DNL Target Classic]-Benutzeroberfläche veraltet sind. Diese Zielgruppen können nur über die API geändert werden. Kunden dürfen diese Zielgruppen nur aktualisieren, wenn sie weiterhin ältere Zielgruppen in -Aktivitäten verwenden.
+JavaScript-Zielgruppen sind veraltete Zielgruppen, die [!DNL Target] Ausdrücke verwenden, welche in der Benutzeroberfläche von [!DNL Target Classic] veraltet sind. Diese Zielgruppen können nur über die API geändert werden. Kunden dürfen diese Zielgruppen nur aktualisieren, wenn sie weiterhin ältere Zielgruppen in -Aktivitäten verwenden.
 
 ### Zielgruppen, die mithilfe der [!DNL Target]-Benutzeroberfläche erstellt wurden {#ui}
 
 Die folgenden Einstellungen können in Zukunft verwendet werden:
 
-* **Für Browser-Übereinstimmungen[!DNL Apple]**: [!UICONTROL Mobil] > [!UICONTROL Geräteanbieter] [!UICONTROL stimmt überein]&#x200B;[!DNL Apple]
+* **Für Browser-Übereinstimmungen[!DNL Apple]**: [!UICONTROL Mobile] > [!UICONTROL Geräteanbieter] [!UICONTROL Stimmt überein] [!DNL Apple]
 
   ![Apple](/help/main/r-release-notes/assets/apple.png)
 
-* **Bei Browser-Übereinstimmungen mit Tablet**: [!UICONTROL Mobil] > [!UICONTROL ist Tablet] > [!UICONTROL true]
+* **Für Browser stimmt überein mit Tablet**: [!UICONTROL Mobile] > [!UICONTROL ist Tablet] > [!UICONTROL true]
 
   ![Mobil ist Tablet](/help/main/r-release-notes/assets/is-tablet.png)
 
-* **Bei Browser-Übereinstimmungen mit iPad**: [!UICONTROL Mobile] > [!UICONTROL Device Marketing Name] [!UICONTROL stimmt überein] [!DNL iPad] mit einem Und-Container mit [!UICONTROL Mobile] > [!UICONTROL Is Tablet] [!DNL true]
+* **Für Browser stimmt überein mit iPad**: [!UICONTROL Mobile] > [!UICONTROL Gerätemarketing-Name] [!UICONTROL stimmt überein mit] [!DNL iPad] mit einem Und-Container mit [!UICONTROL Mobile] > [!UICONTROL Ist Tablet] ist [!DNL true]
 
   ![iPad](/help/main/r-release-notes/assets/ipad.png)
 
-* **Bei Browser-Übereinstimmungen mit iPhone**: [!UICONTROL Mobile] > [!UICONTROL Device Marketing Name] [!UICONTROL stimmt überein] [!DNL iPhone] mit einem Und-Container mit [!UICONTROL Mobile] > [!UICONTROL Ist Mobiltelefon] [!DNL true]
+* **Für Browser stimmt überein mit iPhone**: [!UICONTROL Mobile] > [!UICONTROL Geräte-Marketing-Name] [!UICONTROL stimmt überein mit] [!DNL iPhone] mit einem Und-Container mit [!UICONTROL Mobile] > [!UICONTROL Ist Mobiltelefon] ist [!DNL true]
 
   ![iPhone](/help/main/r-release-notes/assets/iphone.png)
 
 Es gibt viele andere mögliche Einstellungen, die verwendet werden können, zum Beispiel wenn Bedingungen negiert werden. Beispiele für negierte Bedingungen könnten wie folgt aussehen:
 
-* **Für Browser stimmt nicht mit iPhone überein**: [!UICONTROL Mobile] > [!UICONTROL Geräteanbieter] [!UICONTROL stimmt nicht überein] [!UICONTROL Apple] mit einem ODER-Container mit [!UICONTROL Mobile] > [!UICONTROL Ist Mobiltelefon] [!UICONTROL false]
+* **Für Browser stimmt nicht mit iPhone überein**: [!UICONTROL Mobile] > [!UICONTROL Geräteanbieter] [!UICONTROL stimmt nicht überein mit] [!UICONTROL Apple] mit einem ODER-Container mit [!UICONTROL Mobile] > [!UICONTROL Ist Mobiltelefon] ist [!UICONTROL falsch]
 
   ![Kein Mobiltelefon](/help/main/r-release-notes/assets/mobile-phone-false.png)
 
-* **Für Browser stimmt nicht mit iPad überein**: [!UICONTROL Mobile] > [!UICONTROL Geräteanbieter] [!UICONTROL stimmt nicht überein] [!UICONTROL Apple] mit einem ODER-Container mit [!UICONTROL Mobile] > [!UICONTROL Is Tablet] [!UICONTROL &#x200B; false].
+* **Für Browser stimmt nicht mit iPad überein**: [!UICONTROL Mobile] > [!UICONTROL Geräteanbieter] [!UICONTROL stimmt nicht überein mit] [!UICONTROL Apple] mit einem ODER-Container mit [!UICONTROL Mobile] > [!UICONTROL Ist Tablet] ist [!UICONTROL falsch].
 
   ![Nicht Tablet](/help/main/r-release-notes/assets/tablet-false.png)
 
 ### Zielgruppen, die mithilfe von Profilskripten erstellt wurden {#profile-scripts}
 
-Wenn Sie `user.browserType` in veralteten [!DNL Target Classic]-Zielgruppen oder in Profilskripten verwenden, sollten die Änderungen Folgendes umfassen:
+Wenn Sie `user.browserType` in veralteten [!DNL Target Classic] Zielgruppen oder in Profilskripten verwenden, sollten die Änderungen Folgendes umfassen:
 
 * **BrowserType ist iPhone**:
 
@@ -230,3 +230,5 @@ Wenn Sie `user.browserType` in veralteten [!DNL Target Classic]-Zielgruppen oder
   Mit:
 
   `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-browser.md}}

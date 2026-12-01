@@ -1,8 +1,10 @@
 ---
 keywords: Affinität; Kategorieaffinität
-description: Erfahren Sie mehr über die Kategorieaffinität in  [!DNL Adobe Target] , die automatisch Kategorien erfasst, die ein Benutzer besucht, und dann die Affinität des Benutzers für die Kategorie berechnet, damit sie zielgerichtet und segmentiert werden kann.
+description: Erfahren Sie mehr über die Kategorieaffinität in [!DNL Adobe Target], die automatisch Kategorien erfasst, die ein Benutzer besucht, und dann die Affinität des Benutzers für die Kategorie berechnet, damit sie zielgerichtet und segmentiert werden kann.
 title: Was ist Kategorieaffinität?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 9478a7fb-e4b5-46d9-be73-b72cb99c3e5e
 TQID: https://experienceleague.adobe.com/B5H-MhD005gmDbRErDOmfifwk-WIsOubWUYpQagRKgU
 product_v2:
@@ -14,20 +16,18 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 880
+source-wordcount: '881'
 ht-degree: 57%
-
 ---
-
 # Kategorieaffinität
 
-Die Funktion zur Kategorieaffinität in [!DNL Adobe Target] erfasst automatisch die Kategorien auf Ihrer Site, die eine Benutzerin oder ein Benutzer besucht, und berechnet dann die Affinität für jede Kategorie, damit sie zielgerichtet eingesetzt und segmentiert werden kann. Mit der Kategorieaffinität können Sie sicherstellen, dass Inhalte auf Besuchende ausgerichtet sind, die am ehesten auf diese Informationen reagieren.
+Die Funktion für die Kategorieaffinität in [!DNL Adobe Target] erfasst automatisch die Kategorien auf Ihrer Site, die ein Benutzer besucht, und berechnet dann die Affinität des Benutzers für jede Kategorie, damit sie zielgerichtet eingesetzt und segmentiert werden kann. Mit der Kategorieaffinität können Sie sicherstellen, dass Inhalte auf Besuchende ausgerichtet sind, die am ehesten auf diese Informationen reagieren.
 
 ## Übergeben von Kategorieaffinitätsinformationen an [!DNL Target] {#section_B0C8E46EEBAC4549AD90352A47787D04}
 
-Wenn ein Benutzer Ihre Site besucht, werden besucherspezifische Profilparameter in der [!DNL Target]-Datenbank aufgezeichnet. Diese Daten sind an das Cookie des Benutzers gebunden. Ein nützlicher Parameter ist `user.categoryId`, ein mbox-Parameter, der auf einer Produktseite zugewiesen wird. Wenn der Besucher weiter auf der Site surft oder für eine andere Sitzung zurückkehrt, können die Produktkategorien aufgezeichnet werden, die sich ein bestimmter Benutzer ansieht. Sie können Kategorieinformationen auch aufzeichnen, indem Sie sie als Mbox-Parameter `user.categoryId` in einer beliebigen Mbox (einschließlich einer verschachtelten Mbox), als URL-Parameter `user.categoryId` oder in [!DNL Target] Seitenparametern mit einer globalen Mbox übergeben. Weitere Informationen erhalten Sie von Ihrem Kundenbetreuer.
+Wenn ein Benutzer Ihre Site besucht, werden besucherspezifische Profilparameter in der [!DNL Target]-Datenbank aufgezeichnet. Diese Daten sind an das Cookie des Benutzers gebunden. Ein nützlicher Parameter ist `user.categoryId`, ein Mbox-Parameter, der auf einer Produktseite zugewiesen wird. Wenn der Besucher weiter auf der Site surft oder für eine andere Sitzung zurückkehrt, können die Produktkategorien aufgezeichnet werden, die sich ein bestimmter Benutzer ansieht. Sie können Kategorieinformationen auch aufzeichnen, indem Sie sie als Mbox-Parameter `user.categoryId` in einer beliebigen Mbox (einschließlich einer verschachtelten Mbox), als URL-Parameter `user.categoryId` oder in [!DNL Target] Seitenparametern mit einer globalen Mbox übergeben. Weitere Informationen erhalten Sie von Ihrem Kundenbetreuer.
 
 Trennen Sie Kategorien durch ein Komma, um ein Element in mehrere Kategorien einzubeziehen. Beispiel:
 
@@ -39,7 +39,7 @@ Sie können `user.categoryAffinities[]` in einem Profilskript verwenden, um ein 
 
 >[!IMPORTANT]
 >
->Das `user.categoryId` Attribut, das für den Kategorieaffinitätsalgorithmus verwendet wird, unterscheidet sich von dem `entity.categoryId` Attribut, das für die Produkt- und Inhaltsempfehlungen der [!DNL Adobe Target Recommendations] verwendet wird. `user.categoryId` ist erforderlich, um die bevorzugte Kategorie eines Benutzers zu verfolgen. `entity.categoryId` ist erforderlich, um Empfehlungen auf der Basis der Kategorie der aktuellen Seite oder des aktuellen Elements zu erhalten. Übergeben Sie beide Werte an [!DNL Target], wenn Sie beide Funktionen verwenden möchten.
+>Das für den Kategorieaffinitätsalgorithmus verwendete `user.categoryId`-Attribut unterscheidet sich von dem `entity.categoryId`-Attribut, das für die Produkt- und Inhaltsempfehlungen von [!DNL Adobe Target Recommendations] verwendet wird. `user.categoryId` ist erforderlich, um die bevorzugte Kategorie eines Benutzers zu verfolgen. `entity.categoryId` ist erforderlich, um Empfehlungen auf der Basis der Kategorie der aktuellen Seite oder des aktuellen Elements zu erhalten. Übergeben Sie beide Werte an [!DNL Target], wenn Sie beide Funktionen verwenden möchten.
 
 ## Business Case für Kategorieaffinität {#section_D6FF913E88E6486B8FBCE117CA8B253B}
 
@@ -62,7 +62,7 @@ Der Algorithmus für die Kategorieaffinität funktioniert wie folgt:
 
 >[!NOTE]
 >
->Wenn mehrere Kategorien innerhalb eines einzelnen Mbox-Aufrufs übergeben werden, ist die Reihenfolge der Kategorien in `categoryAffinities` nicht garantiert. Eine beliebige Kategorie wird zuerst aufgezeichnet und erhält den Score 10.
+>Wenn innerhalb eines einzelnen Mbox-Aufrufs mehrere Kategorien übergeben werden, ist die Reihenfolge der Kategorien in `categoryAffinities` nicht garantiert. Eine beliebige Kategorie wird zuerst aufgezeichnet und erhält den Score 10.
 
 ### Beispiel: Kategorieaffinitäts-Algorithmus
 
@@ -114,7 +114,7 @@ Die folgenden Abschnitte enthalten Informationen zur Verwendung einer Kategoriea
 
 ### Zielgruppe zur Verwendung der Kategorieaffinität erstellen {#section_A27C600BBA664FE7A74F8FE076B78F40}
 
-1. Klicken Sie in **[!UICONTROL Liste]** Zielgruppen“ auf **[!UICONTROL Zielgruppe erstellen]**.
+1. Klicken Sie in der Liste **[!UICONTROL Zielgruppen]** auf **[!UICONTROL Zielgruppe erstellen]**.
 
    Oder
 
@@ -153,3 +153,5 @@ Die folgenden Abschnitte enthalten Informationen zur Verwendung einer Kategoriea
 ### Verwenden der Kategorieaffinitätszielgruppe in einer Aktivität {#section_91526B942D1B4AEBB8FCDF4EBFF931CF}
 
 Sie können Zielgruppen mit Kategorieaffinität in jeder Aktivität verwenden. Wählen Sie während des angeleiteten dreistufigen Workflows im Schritt [!UICONTROL Target] die gewünschte Zielgruppe aus.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-category-affinity.md}}

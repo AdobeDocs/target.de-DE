@@ -1,9 +1,11 @@
 ---
 keywords: Automated Personalization;App;Vorschau;Erlebnis ausschließen
-description: Erfahren Sie, wie Sie in einer [!UICONTROL Automated Personalization] (AP)-Aktivität mit dem [!UICONTROL Visual Experience Composer] (VEC) eine Vorschau der einzelnen Erlebnisse anzeigen können.
+description: Erfahren Sie, wie Sie mit dem [!UICONTROL Visual Experience Composer] (VEC) jedes Erlebnis in einer [!UICONTROL Automated Personalization] (AP)-Aktivität in der Vorschau anzeigen können.
 title: Wie kann ich eine Vorschau von [!UICONTROL Automated Personalization]-Erlebnissen in VEC anzeigen?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: b346e9cb-f4db-4777-8671-cf714bed465a
 TQID: 'https://experienceleague.adobe.com/wkD1Z3b72D9Wm31yKFvSKJDNUeyHjKL0tzkeah7teQQ'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '275'
 ht-degree: 7%
@@ -29,28 +31,30 @@ ht-degree: 7%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie die einzelnen Erlebnisse einer **[!UICONTROL Automated Personalization]**-Aktivität in **[!UICONTROL Visual Experience Composer]** in der Vorschau anzeigen und Erlebnisse ausschließen oder einschließen.
+**Auf dieser Seite:** Erfahren Sie, wie Sie die einzelnen Erlebnisse einer **[!UICONTROL Automated Personalization]**-Aktivität im **[!UICONTROL Visual Experience Composer]** in der Vorschau anzeigen und Erlebnisse ausschließen oder einschließen können.
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target] **[!UICONTROL Automated Personalization]** (AP)-Aktivitäten vergleichen mehrere Angebote auf einer Seite. Daher ist es hilfreich, bei jedem Erlebnis eine Vorschau der Seite anzuzeigen. Die Vorschau zeigt, wie die Angebote in den einzelnen Erlebnissen kombiniert werden, sodass Sie entscheiden können, ob Sie sie beibehalten oder ausschließen möchten.
+[!DNL Adobe Target] **[!UICONTROL Automated Personalization]** (AP)-Aktivitäten vergleichen mehrere Angebote auf einer Seite, daher ist es hilfreich, bei jedem Erlebnis eine Vorschau der Seite anzuzeigen. Die Vorschau zeigt, wie die Angebote in den einzelnen Erlebnissen kombiniert werden, sodass Sie entscheiden können, ob Sie sie beibehalten oder ausschließen möchten.
 
 1. Klicken Sie im **[!UICONTROL Visual Experience Composer]** (VEC) auf **[!UICONTROL Vorschau]**.
 
-   ![Vorschau anzeigen](../assets/ap_preview_1.png)
+   ![Vorschausymbol anzeigen](../assets/ap_preview_1.png)
 
-1. Klicken Sie auf **[!UICONTROL Erlebnisse anzeigen]** (![Symbol „Erlebnisse anzeigen](/help/main/assets/icons/WebPages.svg)), um die Liste aller Erlebnisse im linken Rahmen anzuzeigen.
+1. Klicken Sie auf das Symbol **[!UICONTROL Erlebnisse anzeigen]** (![Erlebnisse anzeigen](/help/main/assets/icons/WebPages.svg)), um die Liste aller Erlebnisse im linken Frame anzuzeigen.
 
    ![Symbol „Erlebnisse anzeigen“](../assets/ap_preview_2.png)
 
 1. Klicken Sie auf ein bestimmtes Erlebnis in der Liste, um dieses Erlebnis anzuzeigen.
 
-1. (Optional) Um Erlebnisse auszuschließen oder einzuschließen, klicken Sie auf das Symbol **[!UICONTROL Inhalt verwalten]** (![Symbol „Inhalt verwalten](/help/main/assets/icons/Experience.svg)), um das Dialogfeld **[!UICONTROL Inhalt verwalten]** anzuzeigen.
+1. (Optional) Um Erlebnisse auszuschließen oder einzuschließen, klicken Sie auf das Symbol **[!UICONTROL Inhalt verwalten]** (![Symbol „Inhalt verwalten“](/help/main/assets/icons/Experience.svg)), um das Dialogfeld **[!UICONTROL Inhalt verwalten]** anzuzeigen.
 
    ![Symbol „Erlebnisse anzeigen“](../assets/ap_preview_3.png)
 
 1. Sie können Erlebnisse ausschließen, die widersprüchliche Varianten aufweisen oder optisch nicht ansprechend wirken. Führen Sie dann einen der folgenden Schritte aus:
 
-   * Um ein Erlebnis auszuschließen, klicken Sie auf das Symbol **[!UICONTROL Mehr Aktionen]** (Symbol ![Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg)) neben dem Erlebnis und dann auf **[!UICONTROL Ausschließen]**.
+   * Um ein Erlebnis auszuschließen, klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** (![Symbol für weitere Aktionen](/help/main/assets/icons/MoreSmallList.svg)) neben dem Erlebnis und dann auf **[!UICONTROL Ausschließen]**.
    * Um mehrere Erlebnisse auszuschließen, aktivieren Sie die Kontrollkästchen für die Erlebnisse und klicken Sie dann auf **[!UICONTROL Ausschließen]**.
    * Um mehrere ausgeschlossene Erlebnisse einzuschließen, aktivieren Sie die Kontrollkästchen für die Erlebnisse und klicken Sie dann auf **[!UICONTROL Einschließen]**.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-preview-experiences.md}}

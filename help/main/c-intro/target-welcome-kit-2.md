@@ -3,6 +3,8 @@ keywords: Welcome Kit; Target Welcome Kit; Intro; Einführung; Erste Schritte
 description: Hier erhalten Sie einen Überblick über Adobe Target. Sie erfahren, welche Aktivitäten, Kanäle und Integrationen es gibt, wie die Lösung implementiert wird und vieles mehr.
 title: Wo finde ich eine übersichtliche Einführung in Target?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 19238d4c-b7e1-418d-96e5-c46a3769f7bf
 TQID: 'https://experienceleague.adobe.com/nPXW07lMjkfeUeuElqoTVYd7-JG7N7uVVZ-m9cOKE8w'
 product_v2:
@@ -49,7 +51,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2620'
 ht-degree: 72%
@@ -60,7 +62,7 @@ Bevor Sie mit [!DNL Adobe Target] beginnen, sollten Sie sich in dieser Übersich
 
 ## Funktionen und Aktivitäten
 
-Tests und Personalisierung sind die beiden übergeordneten Funktionen von , die Sie bei der Erstellung einer „Aktivität“ in [!DNL Target] verwenden [!DNL Target]. Möglicherweise wird der Begriff „Test“ synonym mit „Optimierung“ und „Personalisierung“ verwendet, und diese beiden Begriffe sind wiederum ein Synonym für „Targeting“.
+Tests und Personalisierung sind die beiden übergeordneten Funktionen von [!DNL Target], die Sie beim Erstellen einer „Aktivität“ in [!DNL Target] verwenden können. Möglicherweise wird der Begriff „Test“ synonym mit „Optimierung“ und „Personalisierung“ verwendet, und diese beiden Begriffe sind wiederum ein Synonym für „Targeting“.
 
 In einer Testaktivität vergleichen Sie eine Varianz eines digitalen Erlebnisses mit einer oder mehreren anderen Varianzen, um festzustellen, welche dieser Varianzen die meisten Besucher zur gewünschten Aktion veranlasst. [!DNL Target] bietet die folgenden Testfunktionen: A/B-Tests, Multivariate Testing (MVT) und automatische Zuordnung.
 
@@ -74,7 +76,7 @@ Weitere Informationen zu diesen Funktionen, deren Anwendungsbereichen und deren 
 | Automatische Zuordnung | Identifizieren Sie mit dieser Funktion das beste Erlebnis aus zwei oder mehr Erlebnissen und ordnen Sie dem Gewinner automatisch mehr Traffic zu, um die Konversionen während der Fortführung des Tests und des maschinellen Lernens zu steigern. Diese Funktion greift auf die künstliche Intelligenz von [!DNL Adobe Adobe AI] zurück. [Mehr Info](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md). |
 | Automatisches Targeting<br>(Premium) | Nutzen Sie Adobe AI in [!DNL Target], um für jeden Besucher aus mehreren Erlebnissen das beste zu ermitteln und bereitzustellen - auf der Grundlage seines individuellen Kundenprofils und des Verhaltens früherer Besucher mit ähnlichen Profilen. Automatisches Targeting ermöglicht Personalisierung in jedem Maßstab. [Mehr Info](/help/main/c-activities/auto-target/auto-target-to-optimize.md). |
 | Automated Personalization<br>(Premium) | Nutzen Sie die fortschrittlichen Machine Learning-Algorithmen und die Automatisierung von [!DNL Adobe Adobe AI], um verschiedene Kombinationen aus Bildern, Kopien und anderen Elementen in einem Angebot zu prüfen und für jeden Besucher die beste Kombination hinsichtlich der Erreichung Ihrer Geschäftsziele bereitzustellen (z. B. mehr Konversionen oder höhere Umsätze pro Besucher). [Mehr Info](/help/main/c-activities/t-automated-personalization/automated-personalization.md). |
-| Erlebnis-Targeting (XT) | Stellen Sie einer bestimmten Zielgruppe Inhalte auf Basis benutzerdefinierter Regeln und Kriterien bereit. **[!UICONTROL Erlebnis-Targeting]** ist nützlich für die Ausrichtung bestimmter Erlebnisse oder Inhalte an einer bestimmten Zielgruppe, wenn Sie wissen, dass eine Zielgruppe nützlich ist, und genau wissen, welche Erlebnisse bei ihr Anklang finden. [Mehr Info](/help/main/c-activities/t-experience-target/experience-target.md). |
+| Erlebnis-Targeting (XT) | Stellen Sie einer bestimmten Zielgruppe Inhalte auf Basis benutzerdefinierter Regeln und Kriterien bereit. In dem Wissen, dass Ihre Zielgruppen für Sie wertvoll sind, ist **[!UICONTROL Erlebnis-Targeting]** extrem hilfreich für die Ausrichtung bestimmter Erlebnisse oder Inhalte an bestimmten Zielgruppen. Sie entwickeln dabei ein Gespür dafür, welche Erlebnisse bei welchen Zielgruppen Anklang finden. [Mehr Info](/help/main/c-activities/t-experience-target/experience-target.md). |
 | Multivariate Testing (MVT) | Vergleichen Sie alle möglichen Kombinationen der verschiedenen Elemente auf Ihrer Seite oder in Ihrem digitalen Erlebnis – z. B. drei verschiedene Hintergrundbilder, zwei Varianzen einer Kopie und zwei verschiedene Schaltflächenfarben. MVT ermittelt, welche Kombination bei einer bestimmten Zielgruppe am besten funktioniert und welche Elemente sich am meisten auf das Ergebnis auswirken. [Mehr Info](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md). |
 | Recommendations<br>(Premium) | Verwenden Sie Adobe AI, um automatisch Produkte oder Inhalte vorzuschlagen, die Ihre Kunden aufgrund ihrer vorherigen Aktivität und die anderer Kunden interessieren könnten. [Mehr Info](/help/main/c-recommendations/recommendations.md). |
 
@@ -91,11 +93,11 @@ Mit [!DNL Target] können Sie digitale Erlebnisse praktisch überall testen und 
 
 ## Implementierungen
 
-Viele von Ihnen möchten möglicherweise [!DNL Target] zum Testen und Personalisieren vieler verschiedener digitaler Touchpoints verwenden, darunter herkömmliche Websites, Websites und Apps für Mobilgeräte, aber auch Touchpoints, für die kein Browser zur Verfügung steht oder kein JavaScript-Code verwendet wird. In einigen Fällen fordern interne oder externe Richtlinien zusätzliche Kontroll- und Sicherheitsstufen. Eventuell verwenden Sie auch Prozesse, die aus Leistungsgründen auf einem Backend-Server ausgeführt werden müssen. Diese Vielzahl an Einsatzmöglichkeiten unterstützt [!DNL Target] durch verschiedene Implementierungsmöglichkeiten: clientseitig, serverseitig oder als Hybridlösung.
+Möglicherweise möchten Sie [!DNL Target] zum Testen und Personalisieren vieler verschiedener digitaler Touchpoints verwenden, darunter herkömmliche Websites, Websites und Apps für Mobilgeräte, aber auch Touchpoints, für die kein Browser zur Verfügung steht oder kein JavaScript-Code verwendet wird. In einigen Fällen fordern interne oder externe Richtlinien zusätzliche Kontroll- und Sicherheitsstufen. Eventuell verwenden Sie auch Prozesse, die aus Leistungsgründen auf einem Backend-Server ausgeführt werden müssen. Diese Vielzahl an Einsatzmöglichkeiten unterstützt [!DNL Target] durch verschiedene Implementierungsmöglichkeiten: clientseitig, serverseitig oder als Hybridlösung.
 
 | Implementierungstyp | Details |
 | --- | --- |
-| Clientseitig | Bei dieser Implementierung von [!DNL Target] stellt [!DNL Target] die mit einer Aktivität verbundenen Erlebnisse direkt auf dem Client-Browser bereit. Der Browser entscheidet, welches Erlebnis angezeigt werden soll, und zeigt es an. Bei der clientseitigen Implementierung können Sie einen WYSIWYG-Editor, **[!UICONTROL Visual Experience Composer]** (VEC) oder eine nicht visuelle Schnittstelle, den **[!UICONTROL formularbasierten Experience Composer]**, zur Erstellung Ihrer Test- und Personalisierungserlebnisse verwenden. [Mehr Info](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=de){target=_blank}. |
+| Clientseitig | Bei dieser Implementierung von [!DNL Target] stellt [!DNL Target] die mit einer Aktivität verbundenen Erlebnisse direkt auf dem Client-Browser bereit. Der Browser entscheidet, welches Erlebnis angezeigt werden soll, und zeigt es an. Bei der clientseitigen Implementierung können Sie einen WYSIWYG-Editor, den **[!UICONTROL Visual Experience Composer]** (VEC) oder eine nicht visuelle Schnittstelle, den **[!UICONTROL formularbasierten Experience Composer]**, zur Erstellung Ihrer Test- und Personalisierungserlebnisse verwenden. [Mehr Info](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=de){target=_blank}. |
 | Serverseitig | Bei der serverseitigen Implementierung von [!DNL Target] fordert ein Client-Gerät über Ihren Server ein Erlebnis an. Diese Anforderung sendet der Server an [!DNL Target], und [!DNL Target] sendet die Antwort an den Server zurück. Ihr Server entscheidet dann, welches Erlebnis zum Rendern an das Client-Gerät gesendet werden soll. Das Erlebnis muss nicht in einem Browser angezeigt werden. Es kann auch in einer E-Mail oder an einem Kiosk, über einen Sprachassistenten oder über ein anderes nicht visuelles Erlebnis oder nicht browserbasiertes Gerät angezeigt werden. Da sich Ihr Server zwischen dem Client und [!DNL Target] befindet, ist diese Art der Implementierung auch dann optimal, wenn Sie mehr Kontrolle und Sicherheit benötigen oder komplexe Backend-Prozesse haben, die auf Ihrem Server ausgeführt werden sollen. [Mehr Info](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=de){target=_blank}. |
 | Hybridimplementierung | Bei dieser Art der Implementierung wählen Sie je nach Anwendungsfall den geeignetsten Implementierungsansatz. Beispielsweise können Sie für einen A/B-Test eines Angebots in einem Hero Banner auf der Homepage eine clientseitige Implementierung verwenden, parallel dazu aber auch eine serverseitige Implementierung, um die internen Suchergebnisse zu bestimmen, die in einem Client-Browser angezeigt werden, die Erlebnisse, die ein Smart Car-Dashboard rendert, oder Sprachantworten, die von einem Sprachassistenten zurückgegeben werden. |
 
@@ -113,13 +115,13 @@ In [!DNL Target] können Sie Personalisierungs- und Optimierungsaktivitäten ers
 
 ## Tools zum Erstellen von Aktivitäten
 
-[!DNL Target] stellt drei wichtige Tools zur Einrichtung Ihrer Test- und Personalisierungsaktivitäten bereit: [!UICONTROL Visual Experience Composer] (VEC), den [!UICONTROL formularbasierten Experience Composer] und den [!UICONTROL Visual Experience Composer für Einzelseiten-Apps (SPA)]. Beide führen Sie in drei Schritten durch den Einrichtungsprozess der Aktivität: Definieren der Erlebnisse, Auswählen oder Definieren der Zielgruppen und Auswählen der primären und der sekundären Erfolgsmetrik, mit denen Sie die Ergebnisse Ihrer Aktivität messen.
+[!DNL Target] bietet Ihnen drei wichtige Möglichkeiten zum Einrichten Ihrer Test- und Personalisierungsaktivitäten: den [!UICONTROL Visual Experience Composer] (VEC), den [!UICONTROL formularbasierten Experience Composer] und den [!UICONTROL Visual Experience Composer für Einzelseiten-Apps (SPA)]. Beide führen Sie in drei Schritten durch den Einrichtungsprozess der Aktivität: Definieren der Erlebnisse, Auswählen oder Definieren der Zielgruppen und Auswählen der primären und der sekundären Erfolgsmetrik, mit denen Sie die Ergebnisse Ihrer Aktivität messen.
 
 | Tool | Details |
 | --- | --- |
 | [!UICONTROL Visual Experience Composer] (VEC) | Eine WYSIWYG-Benutzeroberfläche, mit der Sie personalisierte Erlebnisse und Angebote im Kontext der Website ganz einfach erstellen und testen können. Sie können Erlebnisse und Angebote für [!DNL Target]-Aktivitäten erstellen, indem Sie das Layout und den Inhalt einer Webseite (oder eines Angebots) bzw. einer mobilen Webseite per Drag &amp; Drop austauschen und verändern. [Mehr Info](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md). |
 | [!UICONTROL Form-Based Experience Composer] | Eine nicht visuelle Benutzeroberfläche zur Erstellung von Erlebnissen und Angeboten. Diese Erlebnisse können in A/B-Tests sowie in Erlebnis-Targeting-, Automated Personalization- und Recommendations-Aktivitäten genutzt werden, wenn der Visual Experience Composer nicht verfügbar oder unpraktisch in der Anwendung ist. So können Sie den formularbasierten Composer beispielsweise verwenden, um Erlebnisse und Angebote für E-Mails, Kiosks und Sprachassistenten zu erstellen. [Mehr Info](/help/main/c-experiences/form-experience-composer.md). |
-| [!UICONTROL Visual Experience Composer für Einzelseiten-Apps (SPAs)] | VEC für SPAs ermöglicht es Marketing-Experten, für SPAs selbst Tests zu erstellen und Inhalt zu personalisieren, ohne von der kontinuierlichen Weiterentwicklung abhängig zu sein. Mit VEC können Sie A/B-Test- und Erlebnis-Targeting-Aktivitäten (XT-Aktivitäten) in beliebten Frameworks wie React und Angular erstellen. [Mehr Info](/help/main/c-experiences/spa-visual-experience-composer.md). |
+| [!UICONTROL Visual Experience Composer für Einzelseiten-Apps (SPA)] | VEC für SPAs ermöglicht es Marketing-Experten, für SPAs selbst Tests zu erstellen und Inhalt zu personalisieren, ohne von der kontinuierlichen Weiterentwicklung abhängig zu sein. Mit VEC können Sie A/B-Test- und Erlebnis-Targeting-Aktivitäten (XT-Aktivitäten) in beliebten Frameworks wie React und Angular erstellen. [Mehr Info](/help/main/c-experiences/spa-visual-experience-composer.md). |
 
 ## Governance und Kontrolle
 
@@ -129,7 +131,7 @@ mit [!UICONTROL Enterprise-Berechtigungen].
 | Tool | Details |
 | --- | --- |
 | [!UICONTROL Adobe Admin Console for Enterprise] | Fügen Sie Adobe Target Benutzer hinzu und weisen Sie ihnen über die Adobe Admin Console Berechtigungen zu. [Mehr Info](/help/main/administrating-target/c-user-management/c-user-management/user-management.md). |
-| [!UICONTROL Enterprise]Berechtigungen<br>(Premium) | Eine Möglichkeit zur Vergabe von unternehmensweiten Benutzerzugriffen auf [!DNL Target]. Sie können [!DNL Target] Benutzer hinzufügen, Berechtigungen auf Grundlage deren Rollen zuweisen und Workspaces für Teams basierend auf unterschiedlichen Abteilungen, globalen Standorten, Kanälen und anderen logischen Gruppierungen erstellen. Sie können Benutzern die Rollen „Beobachter“, „Bearbeiter“, „Publisher“ oder „Genehmiger“ zuweisen. [Mehr Info](/help/main/administrating-target/c-user-management/property-channel/property-channel.md). |
+| [!UICONTROL Enterprise-Berechtigung]s<br>(Premium) | Eine Möglichkeit zur Vergabe von unternehmensweiten Benutzerzugriffen auf [!DNL Target]. Sie können [!DNL Target] Benutzer hinzufügen, Berechtigungen auf Grundlage deren Rollen zuweisen und Workspaces für Teams basierend auf unterschiedlichen Abteilungen, globalen Standorten, Kanälen und anderen logischen Gruppierungen erstellen. Sie können Benutzern die Rollen „Beobachter“, „Bearbeiter“, „Publisher“ oder „Genehmiger“ zuweisen. [Mehr Info](/help/main/administrating-target/c-user-management/property-channel/property-channel.md). |
 
 ## Integrationen
 
@@ -139,7 +141,7 @@ Integrationen können nützlich sein, um Ihnen Zugriff auf die in diesen Systeme
 | Integration | Details |
 | --- | --- |
 | Adobe Experience Cloud | [!DNL Target] verfügt über Integrationen mit anderen [!DNL Adobe Experience Cloud]-Lösungen, durch die Erlebnisse in jedem Maßstab personalisiert werden können. Nutzen Sie die Leistungsstärke von [!DNL Target] zusammen mit [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md), [Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md), [Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md), [Adobe Audience Manager](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md) (AAM) und [Adobe Experience Manager](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md) (AEM). |
-| Target-APIs (Premium) | [!UICONTROL Target] bietet mehr als 40 APIs, die Sie zur Integration von Adobe Target in Erst-, Zweit- und Drittanbietersysteme verwenden können. [Mehr Info](/help/main/api/api-overview.md). |
+| Target-APIs (Premium) | [!UICONTROL Target] bietet mehr als 40 APIs, die Sie zur Integration von Adobe Target mit Erst-, Zweit- und Drittanbietersystemen verwenden können. [Mehr Info](/help/main/api/api-overview.md). |
 
 ## Bitte beachten Sie
 
@@ -165,3 +167,5 @@ Berücksichtigen Sie die folgenden Erfahrungswerte, bevor Sie zum nächsten Kapi
 * Angenommen, wir wissen, warum etwas funktioniert oder nicht funktioniert. Vorausgesetzt, dass wir nichts testen müssen. Beispiel: Wir präsentieren unsere Hotelzimmer schon immer vom höchsten bis zum niedrigsten Preis.
 * Handeln wir nach Annahmen? Wir müssen das nicht testen, wir haben die Analyse überprüft. (Ja, aber Analysen sind nicht die ganze Wahrheit. Durch Tests könnten Sie mehr herausfinden.)
 * Oder haben Sie sich frei von Meinungen gemacht und denken allein an Optimierung? Wir testen alles.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-2.md}}

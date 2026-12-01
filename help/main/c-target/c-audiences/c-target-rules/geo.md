@@ -1,8 +1,10 @@
 ---
 keywords: Targeting; a4t;geo; geotargeting; Genauigkeit von Geotargeting; Land; Bundesland; Stadt; Postleitzahl; dma; Mobilnetzbetreiber; Stadtvorwahl; Regionalcode; Landesvorwahl; Metrocode; Profilskripts; Geotargeting Profilskripts; Geotargeting mobiler Geräte
-description: Erfahren Sie, wie Sie Zielgruppen in erstellen [!DNL Adobe Target]  um Benutzende basierend auf ihrer geografischen Position anzusprechen.
+description: Erfahren Sie, wie Sie in [!DNL Adobe Target] Zielgruppen erstellen, um Benutzer basierend auf ihrer geografischen Position anzusprechen.
 title: Kann ich Besuchende nach Standort auswählen?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 solution: Target,Analytics
 exl-id: e4a71a4d-e8f3-4f94-a1a7-fd250f4d5095
 TQID: https://experienceleague.adobe.com/1ksd0-jtTMia-wqAfr6SxPqGVgd9t17dKSEyYrfYp1U
@@ -19,29 +21,27 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1078
+source-wordcount: '1079'
 ht-degree: 40%
-
 ---
-
 # Geo
 
-Verwenden Sie Zielgruppen in [!DNL Adobe Target] , um Benutzer basierend auf ihrer geografischen Position anzusprechen.
+Verwenden Sie Zielgruppen in [!DNL Adobe Target], um Benutzer basierend auf ihrer geografischen Lage anzusprechen.
 
 Mit Geolokalisierungsparametern können Sie Aktivitäten und Erlebnisse basierend auf der Geografie Ihrer Besuchenden auswählen. Sie können Besucher anhand ihres Standortes (Land, Bundesland, Stadt, Postleitzahl, Breitengrad, Längengrad, DMA oder Mobilnetzbetreiber) ein- oder ausschließen. Diese Daten werden mit jeder [!DNL Target]-Anfrage gesendet und basieren auf der IP-Adresse des Besuchers. Diese Parameter können wie Targeting-Werte ausgewählt werden.
 
 ## Erstellen einer Zielgruppe mit Geo-Targeting {#section_49CBFFAAC8694C4AAD3DE4B2DB7B05DE}
 
-1. Klicken Sie in der [!DNL Target] auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
+1. Klicken Sie in der [!DNL Target]-Benutzeroberfläche auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
 1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
 1. Ziehen Sie **[!UICONTROL Geo]** per Drag-and-Drop in den Audience Builder-Bereich.
 
 1. Klicken Sie auf **[!UICONTROL Auswählen]** und wählen Sie anschließend eine der folgenden Optionen aus:
 
    * [!UICONTROL Land/Region]
-   * [!UICONTROL state]
+   * [!UICONTROL Bundesland]
    * [!UICONTROL Stadt]
    * [!UICONTROL Postleitzahl]
    * [!UICONTROL Längengrad]
@@ -51,7 +51,7 @@ Mit Geolokalisierungsparametern können Sie Aktivitäten und Erlebnisse basieren
 
    Die Geoinformationen eines Besuchers werden anhand der Ursprungs-IP-Adresse einer [!DNL Target]-Standortanfrage (mBox-Anfrage) bestimmt. Die IP-zu-Geo-Auflösung erfolgt beim ersten Aufruf einer neuen Sitzung. Das bedeutet: Wenn sich die IP-Adresse eines Besuchers während einer Besuchssitzung ändert, basieren die Geoinformationen weiterhin auf der IP-Adresse des ersten Aufrufs.
 
-   Für [!UICONTROL Mobilnetzbetreiber] verwendet [!DNL Target] die IP-Adressregistrierungsdaten (wer Eigentümer des Blocks von IP-Adressen ist), um den entsprechenden Mobilnetzbetreiber mithilfe von [Länder-Codes (MCC) und Mobilfunknetzcodes (MNC)) zu ermitteln](https://www.mcc-mnc.com).
+   Für [!UICONTROL Mobilnetzbetreiber] verwendet [!DNL Target] die IP-Adressregistrierungsdaten (der Eigentümer des Blocks von IP-Adressen ist), um den entsprechenden Mobilnetzbetreiber mithilfe von [Ländercodes für Mobilgeräte (MCC) und Mobilfunknetzcodes (MNC)](https://www.mcc-mnc.com) zu ermitteln.
 
 1. Geben Sie einen Operator und den entsprechenden Wert an.
 1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
@@ -135,14 +135,14 @@ Die folgenden Fragen werden häufig zum Geo-Targeting gestellt:
 ### Wie funktioniert Geotargeting für Mobilgeräte?
 
 +++Details anzeigen
-Die meisten Benutzer mobiler Geräte greifen über WLAN auf Inhalte zu, was bedeutet, dass das IP-basierte Geotargeting von [!DNL Target] genauso präzise ist wie auf einem Desktop. Funkzellenbasierte Verbindungen können ungenauer sein, da die IP-Adresse des Besuchers auf der Funkzelle basiert, bei der das Signal erfasst wird. Einige Probleme mit der geografischen Lage auf Mobilgeräten können mithilfe der [Geolocation-API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API) gelöst werden.
+Die meisten Benutzer von Mobilgeräten greifen über WLAN auf Inhalte zu, was bedeutet, dass das IP-basierte Geotargeting von [!DNL Target] genauso präzise ist wie auf einem Desktop. Funkzellenbasierte Verbindungen können ungenauer sein, da die IP-Adresse des Besuchers auf der Funkzelle basiert, bei der das Signal erfasst wird. Einige Probleme mit der geografischen Lage auf Mobilgeräten können mithilfe der [Geolocation-API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API) gelöst werden.
 
 +++
 
 ### Wie behandelt die Geo-Funktion Besucher von AOL?
 
 +++Details anzeigen
-Aufgrund der Art und Weise, wie AOL seinen Traffic weiterleitet, können [!DNL Target] ihn nur auf Länderebene ansprechen. So richtet sich beispielsweise eine an Frankreich gerichtete Kampagne erfolgreich an AOL-Nutzer in Frankreich. Doch eine auf Paris ausgerichtete Kampagne richtet sich nicht erfolgreich an alle Pariser Nutzer. Wenn Sie Ihr Targeting speziell auf AOL-Benutzer ausrichten möchten, können Sie das Feld Region auf „aol“ einstellen. Sie können Ihr Targeting auf AOL-Benutzer in den USA ausrichten, indem Sie zwei Targeting-Bedingungen festlegen - das Land muss genau mit „USA“ und die Region genau mit „aol“ übereinstimmen.
+Aufgrund der Art und Weise, wie AOL seinen Traffic weiterleitet, kann [!DNL Target] ihn nur auf Länderebene ansprechen. So richtet sich beispielsweise eine an Frankreich gerichtete Kampagne erfolgreich an AOL-Nutzer in Frankreich. Doch eine auf Paris ausgerichtete Kampagne richtet sich nicht erfolgreich an alle Pariser Nutzer. Wenn Sie Ihr Targeting speziell auf AOL-Benutzer ausrichten möchten, können Sie das Feld Region auf „aol“ einstellen. Sie können Ihr Targeting auf AOL-Benutzer in den USA ausrichten, indem Sie zwei Targeting-Bedingungen festlegen - das Land muss genau mit „USA“ und die Region genau mit „aol“ übereinstimmen.
 
 +++
 
@@ -161,7 +161,7 @@ Aufgrund der Art und Weise, wie AOL seinen Traffic weiterleitet, können [!DNL T
 ### Wie kann ich meine Aktivitäten als Benutzer von einem anderen Standort testen?
 
 +++Details anzeigen
-* **at.js 1.*x***: Sie können Ihre IP-Adresse mit einer IP-Adresse eines anderen Speicherorts überschreiben und den `mboxOverride.browserIp url`-Parameter verwenden. Wenn sich Ihr Unternehmen beispielsweise in Großbritannien befindet, Ihre globale Kampagne jedoch auf Besucher in Auckland, Neuseeland, ausgerichtet ist, verwenden Sie diesen URL-Stil unter der Annahme, dass `60.234.0.39` eine IP-Adresse in Auckland ist:
+* **at.js 1.*x***: Sie können Ihre IP-Adresse mit einer IP-Adresse eines anderen Speicherorts überschreiben und den Parameter `mboxOverride.browserIp url` verwenden. Wenn sich Ihr Unternehmen beispielsweise in Großbritannien befindet, Ihre globale Kampagne jedoch auf Besucher in Auckland, Neuseeland, ausgerichtet ist, verwenden Sie diesen URL-Stil unter der Annahme, dass `60.234.0.39` eine IP-Adresse in Auckland ist:
 
   `https://www.mycompany.com?mboxOverride.browserIp=60.234.0.39`
 
@@ -171,7 +171,7 @@ Aufgrund der Art und Weise, wie AOL seinen Traffic weiterleitet, können [!DNL T
   >
   >`mboxOverride.browserIp` wird nur in at.js 1.*x* unterstützt. Diese Funktion wird in at.js 2.*x* nicht unterstützt.
 
-* **at.js 2.*x***: Um Ihre IP-Adresse mit at.js 2.*x* zu überschreiben, installieren Sie eine Browser-Erweiterung/-Plug-in (z. B. den Header „X-Forwarded-For“ für Chrome oder Firefox). Mit dieser Erweiterung können Sie die Kopfzeile „x-forwarded-for“ in Ihren Seitenanfragen übergeben.
+* **at.js 2.*x***: Um Ihre IP-Adresse mit at.js 2.*x* zu überschreiben, installieren Sie eine Browser-Erweiterung/-Plug-in (z. B. die Kopfzeile „X-Forwarded-For“ für Chrome oder Firefox). Mit dieser Erweiterung können Sie die Kopfzeile „x-forwarded-for“ in Ihren Seitenanfragen übergeben.
 
 +++
 
@@ -182,7 +182,7 @@ Puerto Rico, Hongkong und andere Gebiete werden als separate Länderwerte verarb
 
 +++
 
-### Erfasst (und speichert) [!DNL Target] Informationen wie Postleitzahl, wenn die Aktivität auf Funktionen zum Targeting von Orten abzielt?
+### Erfasst (und speichert) [!DNL Target] Informationen wie Postleitzahl, wenn die Aktivität auf Funktionen zum Targeting von geografischen Orten abzielt?
 
 +++Details anzeigen
 Nein, [!DNL Target] verwendet Geodaten nur während der Sitzung, dann werden die Daten verworfen.
@@ -197,3 +197,5 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Festlegen von Zielgruppenkategorien
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}

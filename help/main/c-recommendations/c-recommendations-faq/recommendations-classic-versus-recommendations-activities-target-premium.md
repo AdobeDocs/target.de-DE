@@ -4,6 +4,8 @@ description: Informationen zu den Unterschieden zwischen den herkömmlichen Reco
 title: Was ist der Unterschied zwischen Recommendations Classic und Recommendations in [!DNL Target] Premium?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 07548155-9548-4870-b886-6cb4ff37a0bd
 TQID: 'https://experienceleague.adobe.com/EoTkyY0kOwRKT52WIwOuTCoUziIJOnNtTo6llsTNpsM'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '629'
 ht-degree: 19%
@@ -37,7 +39,7 @@ ht-degree: 19%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie sich [!DNL Recommendations Classic] von [!DNL Recommendations] Aktivitäten in [!DNL Target Premium] unterscheidet, um zwischen ihnen zu wählen.
+**Auf dieser Seite:** Erfahren Sie, wie sich [!DNL Recommendations Classic] von [!DNL Recommendations] Aktivitäten in [!DNL Target Premium] unterscheidet, um zwischen ihnen zu wählen.
 
 >[!ENDSHADEBOX]
 
@@ -45,31 +47,31 @@ ht-degree: 19%
 >
 >[!DNL Recommendations] Activities sind als Teil der [!DNL Target Premium]-Lösung verfügbar. Sie sind in [!DNL Target Standard] nicht ohne [!DNL Target Premium]-Lizenz verfügbar.
 
-Im klassischen [!DNL Recommendations]-Produkt wurden Empfehlungen durch Erstellen einer Datenerfassungs-Mbox auf einer Seite und anschließendes Hinzufügen einer Anzeige-Mbox an einem bestimmten Ort auf der Seite angezeigt. Die [!DNL Recommendations] in [!DNL Target Premium] erfasst Besucherinformationen und erstellt die Recommendations an jeder beliebigen Stelle auf der Seite, ohne Mbox für jeden Ort, an dem Produkte oder Inhalte empfohlen werden. Eine JavaScript-Referenz in der Kopfzeile der Seite ermöglicht Empfehlungen an jeder beliebigen Stelle auf der Seite. Diese Referenz übergibt Schlüssel wie die `entity.id`- und `entity.categoryId` an die globale [!DNL Target]-Mbox.
+Im klassischen [!DNL Recommendations]-Produkt wurden Empfehlungen durch Erstellen einer Datenerfassungs-Mbox auf einer Seite und anschließendes Hinzufügen einer Anzeige-Mbox an einem bestimmten Ort auf der Seite angezeigt. Die Aktivität [!DNL Recommendations] in [!DNL Target Premium] erfasst Besucherinformationen und erstellt die Recommendations an jeder beliebigen Stelle auf der Seite, ohne Mbox für jeden Ort, an dem Produkte oder Inhalte empfohlen werden. Eine JavaScript-Referenz in der Kopfzeile der Seite ermöglicht Empfehlungen an jeder beliebigen Stelle auf der Seite. Diese Referenz übergibt Schlüssel wie die Schlüssel `entity.id` und `entity.categoryId` an die globale [!DNL Target]-Mbox.
 
 [!DNL Recommendations Classic] erscheint als eigene Karte in der [!DNL Experience Cloud]-Benutzeroberfläche. Eine [!DNL Recommendations]-Aktivität steht im [!DNL Target Premium]-Workflow zur Verfügung.
 
-[!DNL Recommendations Classic]-Benutzer können weiterhin ihre [!DNL Recommendations]-Mboxes in [!DNL Target Recommendations] verwenden. Die klassischen und [!DNL Target] Ansätze können auch kombiniert werden, indem die Mboxes beibehalten und der JavaScript-Code in der Kopfzeile verwendet wird, um [!DNL Recommendations] Funktionalität für die anderen Seitenelemente zu aktivieren. Um jedoch die volle [!DNL Target] zu erhalten, möchten [!DNL Recommendations Classic] Benutzer möglicherweise die alte Mbox löschen und verlassen sich ausschließlich auf [!DNL Target Recommendations].
+[!DNL Recommendations Classic]-Benutzer können weiterhin ihre [!DNL Recommendations]-Mboxes in [!DNL Target Recommendations] verwenden. Die klassischen Ansätze und [!DNL Target] können auch kombiniert werden, indem die Mboxes beibehalten und der JavaScript-Code in der Kopfzeile verwendet wird, um die [!DNL Recommendations]-Funktion für die anderen Elemente auf der Seite zu aktivieren. Um die volle [!DNL Target]-Funktionalität zu erhalten, möchten [!DNL Recommendations Classic]-Benutzer möglicherweise die alte Mbox löschen und verlassen sich ausschließlich auf [!DNL Target Recommendations].
 
-Die [!DNL Recommendations] Aktivität in [!DNL Target] verbessert die [!DNL Recommendations Classic] in den folgenden Hauptbereichen.
+Die Aktivität [!DNL Recommendations] in [!DNL Target] verbessert sich gegenüber [!DNL Recommendations Classic] in den folgenden Hauptbereichen.
 
 ## Empfehlungen als Angebot {#recs-as-offer}
 
-Recommendations können in [!UICONTROL A/B-Test]-Aktivitäten (einschließlich [!UICONTROL Automatische Zuordnung] und [!UICONTROL Automatisches Targeting]) und [!UICONTROL Erlebnis-Targeting] (XT) enthalten sein. Dies ermöglicht unter anderem das Testen und Targeting von Recommendations und Nicht-Recommendations-Inhalten innerhalb derselben Aktivität. Weitere Informationen finden Sie unter [Empfehlungen als Angebot](/help/main/c-recommendations/recommendations-as-an-offer.md).
+Recommendations können in [!UICONTROL A/B-Tests] (einschließlich [!UICONTROL der automatischen Zuordnungs-] und [!UICONTROL der automatischen Targeting]) und [!UICONTROL Erlebnis-Targeting] (XT) eingeschlossen werden. Dies ermöglicht unter anderem das Testen und Targeting von Recommendations und Nicht-Recommendations-Inhalten innerhalb derselben Aktivität. Weitere Informationen finden Sie unter [Empfehlungen als Angebot](/help/main/c-recommendations/recommendations-as-an-offer.md).
 
 ## Kriterien {#criteria-comparison}
 
-[!DNL Target Recommendations] umfasst eine Kriterienbibliothek mit vorkonfigurierten Regeln und Konfigurationen. [!DNL Recommendations Classic] wurde jede Empfehlung manuell erstellt, indem ein Formular ausgefüllt und aus einer großen Liste von Regeln ausgewählt wurde. Wenn eine [!DNL Recommendations] erstellt wird, wird ein vorkonfigurierter Kriteriensatz ausgewählt. Benutzerdefinierte Empfehlungen können weiterhin erstellt werden, aber die Kriterienbibliothek enthält viele der gängigsten Konfigurationen, die vorkonfiguriert wurden, um den Prozess zu vereinfachen, und in denen die Sprache verwendet wird, die von Personen verstanden wird. Die vorkonfigurierten Kriterien können unverändert verwendet oder kopiert und bearbeitet werden, um spezifischen Anforderungen gerecht zu werden.
+[!DNL Target Recommendations] enthält eine Kriterienbibliothek mit vorkonfigurierten Regelsätzen und Konfigurationen. In [!DNL Recommendations Classic] wurde jede Empfehlung manuell erstellt, indem ein Formular ausgefüllt und aus einer großen Liste von Regeln ausgewählt wurde. Wenn eine [!DNL Recommendations]-Aktivität erstellt wird, wird ein vorkonfigurierter Kriteriensatz ausgewählt. Benutzerdefinierte Empfehlungen können weiterhin erstellt werden, aber die Kriterienbibliothek enthält viele der gängigsten Konfigurationen, die vorkonfiguriert wurden, um den Prozess zu vereinfachen, und in denen die Sprache verwendet wird, die von Personen verstanden wird. Die vorkonfigurierten Kriterien können unverändert verwendet oder kopiert und bearbeitet werden, um spezifischen Anforderungen gerecht zu werden.
 
-![Folie mit einer Kriterienkarte, „Up-Sell“, mit der Sprache, die die Leute verstehen, den Regeln und der Logik und der Konfiguration](assets/overview_criteria.png)
+![Folie mit einer Kriterienkarte, „Up-Sell“, mit der Sprache, die von den Leuten verstanden wird, den Regeln und der Logik sowie der Konfiguration mit der Bezeichnung](assets/overview_criteria.png)
 
-Kriterien werden nach vertikalen Märkten, Seitentypen und Implementierung vorkonfiguriert. Beispielsweise können die Kriterien, die für die vertikale Einzelhandelsseite gelten, zur Verwendung auf einer Produktseite gefunden werden, auf der Produkte aus einer bestimmten Kategorie angezeigt werden (wie durch den `entity.categoryID`-Parameter definiert).
+Kriterien werden nach vertikalen Märkten, Seitentypen und Implementierung vorkonfiguriert. Die Kriterien, die für die vertikale Einzelhandelsseite gelten, können beispielsweise auf einer Produktseite gefunden werden, auf der Produkte aus einer bestimmten Kategorie angezeigt werden (wie durch den Parameter `entity.categoryID` definiert).
 
 Weitere Informationen zur Verwendung und Erstellung von Kriterien finden Sie unter [Kriterien](/help/main/c-recommendations/c-algorithms/algorithms.md).
 
 ## Workflow {#workflow-comparison}
 
-Der [!DNL Recommendations]-Workflow wird vereinfacht. Anstelle von komplizierten Formularen führt ein visueller Workflow durch die folgenden Schritte:
+Der Workflow [!DNL Recommendations] ist vereinfacht. Anstelle von komplizierten Formularen führt ein visueller Workflow durch die folgenden Schritte:
 
 1. die Kriterien auszuwählen,
 1. Wählen Sie ein vorkonfiguriertes [Design](/help/main/c-recommendations/c-design-overview/create-design.md#create-design) aus.
@@ -81,11 +83,12 @@ Empfehlungen können nach dem Einrichten in der Vorschau angezeigt werden. Alle 
 
 ## Targeting {#targeting-comparison}
 
-[!DNL Recommendations Classic] hatte sechs Targeting-Optionen. [!DNL Recommendations] -Aktivitäten nutzen die gesamte Palette der [!DNL Target] Targeting-Optionen. Eine Zielgruppe wird mithilfe von [!DNL Target] oder anderen [!DNL Adobe Experience Cloud] Zielgruppen (wie [!DNL Audience Manager] und [!DNL Analytics]) definiert. Der Prozentsatz der Aktivitätseinsteiger, die die einzelnen Designs sehen, und der Prozentsatz, der das Steuerelement sieht, werden dann ausgewählt.
+[!DNL Recommendations Classic] hatte sechs Zielgruppenbestimmungsoptionen. [!DNL Recommendations] Aktivitäten nutzen den gesamten Bereich von [!DNL Target] Targeting-Optionen. Eine Zielgruppe wird mithilfe von [!DNL Target] oder anderen [!DNL Adobe Experience Cloud] Zielgruppen (z. B. [!DNL Audience Manager] und [!DNL Analytics]) definiert. Der Prozentsatz der Aktivitätseinsteiger, die die einzelnen Designs sehen, und der Prozentsatz, der das Steuerelement sieht, werden dann ausgewählt.
 
-![Flussdiagramm mit der Zielgruppe „Alle Besucher“, den Up-Sell-Kriterien, drei Designs mit jeweils 30 % Traffic und der Kontrollgruppe „Keine Empfehlung“](assets/overview_targeting.png)
+![Flussdiagramm mit der Zielgruppe „Alle Besucher“, den Upsell-Kriterien, drei Designs mit jeweils 30 % Traffic und der Kontrollgruppe „Keine Empfehlung“](assets/overview_targeting.png)
 
 ## Berichterstellung {#reporting-comparison}
 
-[!DNL Target] bietet [!DNL Recommendations] eine verbesserte Berichterstellung, die die Funktionen von [!DNL Target] und [!DNL Experience Cloud] nutzt. Anstatt nur die Steigerung anzuzeigen, die [!DNL Recommendations] im Vergleich zu den Ergebnissen ohne Steigerung bietet, enthalten die Berichte vollständige Informationen über die [!DNL Recommendations].
+In [!DNL Target] bietet [!DNL Recommendations] ein verbessertes Reporting, das die Funktionen von [!DNL Target] und [!DNL Experience Cloud] nutzt. Anstatt nur die Steigerung anzuzeigen, die [!DNL Recommendations] im Vergleich zu den Ergebnissen ohne sie bietet, enthalten die Berichte vollständige Informationen zur Aktivität [!DNL Recommendations].
 
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-classic-versus-recommendations-activities-target-premium.md}}

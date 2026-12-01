@@ -3,6 +3,8 @@ keywords: SPA VEC;React;Angular;react.js;SPA Visual Experience Composer;Optionen
 description: Erfahren Sie, wie Sie mit dem SPA VEC in Adobe [!DNL Target] selbst Tests erstellen und Inhalte in SPAs personalisieren können, ohne von der kontinuierlichen Entwicklung abhängig zu sein.
 title: Wie verwende ich die Single Page App Visual Experience Composer (SPA VEC)?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Experienced
 exl-id: fd3dcfaa-e5c6-45a1-8229-9c206562e5b0
 TQID: 'https://experienceleague.adobe.com/SilMhoqEp7o5GvyO2vzBt83e8EmiULUvo14Y-E-PcJA'
 product_v2:
@@ -37,20 +39,20 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '3960'
 ht-degree: 55%
 ---
 # Visual Experience Composer (VEC) für Einzelseiten-Apps (SPAs)
 
-[!DNL Adobe Target] bietet [!UICONTROL Visual Experience Composer] (VEC) Marketing-Experten die Möglichkeit, Aktivitäten zu erstellen und Erlebnisse zu personalisieren, die über die globale Mbox von Adobe Target dynamisch in herkömmlichen mehrseitigen Anwendungen bereitgestellt werden können. Dies beruht jedoch darauf, Angebote beim Laden der Seite oder über nachfolgende Serveraufrufe abzurufen, wodurch wie im Diagramm unten dargestellt Latenzzeiten entstehen. Dieser Ansatz funktioniert nicht gut mit Einzelseiten-Apps (SPAs), da dadurch die Benutzererfahrung und die Anwendungsleistung beeinträchtigt werden.
+In [!DNL Adobe Target] bietet [!UICONTROL Visual Experience Composer] (VEC) Marketing-Experten eine Do-it-yourself-Funktion zum Erstellen von Aktivitäten und Personalisieren von Erlebnissen, die über die globale Mbox von Adobe Target dynamisch in herkömmlichen mehrseitigen Anwendungen bereitgestellt werden können. Dies beruht jedoch darauf, Angebote beim Laden der Seite oder über nachfolgende Serveraufrufe abzurufen, wodurch wie im Diagramm unten dargestellt Latenzzeiten entstehen. Dieser Ansatz funktioniert nicht gut mit Einzelseiten-Apps (SPAs), da dadurch die Benutzererfahrung und die Anwendungsleistung beeinträchtigt werden.
 
 ![Herkömmlicher Lebenszyklus und SPA-Lebenszyklus](/help/main/c-experiences/assets/trad-vs-spa.png)
 
 Mit der neuesten Version bieten wir nun VEC für SPAs an. VEC für SPAs ermöglicht es Marketing-Experten, für SPAs selbst Tests zu erstellen und Inhalt zu personalisieren, ohne von der kontinuierlichen Weiterentwicklung abhängig zu sein. Mit VEC können Sie [A/B-Test](/help/main/c-activities/t-test-ab/test-ab.md)- und [Erlebnis-Targeting](/help/main/c-activities/t-experience-target/experience-target.md)-Aktivitäten (XT-Aktivitäten) in beliebten Frameworks wie React und Angular erstellen.
 
-## Adobe-[!DNL Target] und Einzelseitenanwendungen
+## Adobe [!DNL Target]-Ansichten und Einzelseitenanwendungen
 
 Adobe Target VEC für SPAs basiert auf einem neuen Konzept für Ansichten: Eine Ansicht entspricht einer logischen Gruppe visueller Elemente, aus denen sich ein SPA-Erlebnis zusammensetzt. Eine SPA kann also als eine Reihe von Ansichten anstelle von URLs betrachtet werden, die je nach Benutzerinteraktion aufgerufen werden. Eine Ansicht umfasst in der Regel eine ganze Site oder eine Gruppe visueller Elemente innerhalb einer Site.
 
@@ -76,7 +78,7 @@ Am Anfang dieses Abschnitts haben wir Ansichten als ganze Site oder sogar als ei
 
 Klicken Sie auf die Schaltfläche „Mehr laden“, um weitere Produkte auf der Site zu erkunden. In diesem Fall ändert sich die Website-URL nicht. Hier kann auch nur die zweite Zeile der oben gezeigten Produkte als Ansicht angesehen werden. Der Name der Ansicht könnte also „PRODUKTSEITE-2“ lauten.
 
-**link: [Checkout](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/checkout)**
+**Link: [Checkout](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/checkout)**
 
 ![Checkout-Seite](/help/main/c-experiences/assets/checkout.png)
 
@@ -86,7 +88,7 @@ Das Konzept Ansichten aber kann noch viel mehr ausgeweitet werden. Für Marketin
 
 Ihre Marketing-Experten können auch einen A/B-Test durchführen, um zu sehen, ob die Änderung der Farbe von Blau auf Rot nach Auswahl der Expresszustellung die Konversion im Vergleich zu gleichbleibend blauer Button-Farbe für beide Versandoptionen steigert.
 
-## Implementieren von Adobe-[!DNL Target]
+## Implementieren von Adobe-[!DNL Target] Ansichten
 
 Nachdem wir nun erklärt haben, was Adobe Target-Ansichten sind, können wir dieses Konzept in Target nutzen, um Marketern die Möglichkeit zu geben, mithilfe des VEC A/B- und XT-Tests in SPAs durchzuführen. Dies erfordert eine einmalige Einrichtung durch den Entwickler. Führen wir die Schritte zur Einrichtung durch.
 
@@ -96,25 +98,25 @@ Zunächst müssen wir at.js 2.x installieren. Diese Version von at.js wurde mit 
 
 ![Dialogfeld „Implementierungsdetails“](/help/main/c-experiences/assets/imp-200.png)
 
-Laden Sie at.js 2.x über die Adobe Target-Benutzeroberfläche unter [!UICONTROL Administration > Implementierung) &#x200B;]. at.js 2.x kann auch über Tags in [Adobe Experience Platform bereitgestellt &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html?lang=de){target=_blank}. Die Adobe Target-Erweiterungen sind jedoch derzeit nicht aktuell und werden nicht unterstützt.
+Laden Sie at.js 2.x über die Adobe Target-Benutzeroberfläche unter [!UICONTROL Administration > Implementierung] herunter. at.js 2.x kann auch über Tags in [Adobe Experience Platform](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html?lang=de){target=_blank} bereitgestellt werden. Die Adobe Target-Erweiterungen sind jedoch derzeit nicht aktuell und werden nicht unterstützt.
 
 +++
 
 +++ Implementieren der neuesten Funktion von at.js 2.x
 
-Implementieren Sie die neueste Funktion (triggerView[) von at.js 2.x &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-triggerview-atjs-2.html?lang=de){target=_blank} Ihren Sites.
+Implementieren Sie die neueste Funktion [triggerView()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-triggerview-atjs-2.html?lang=de){target=_blank} von at.js 2.x auf Ihren Sites.
 
-Nachdem Sie die Ansichten Ihrer SPA definiert haben, in denen Sie einen A/B- oder XT-Test ausführen möchten, implementieren Sie die `triggerView()`-Funktion von at.js 2.x mit den als Parameter übergebenen Ansichten. Dadurch können Marketing-Experten VEC zum Entwerfen und Ausführen der A/B- und XT-Tests für diese Ansichten verwenden. Wenn die `triggerView()`-Funktion für diese Ansichten nicht definiert wurde, erkennt VEC die Ansichten nicht, sodass Marketing-Experten den VEC nicht zum Entwerfen und Ausführen von A/B- und XT-Tests verwenden können.
+Nachdem Sie die Ansichten Ihrer SPA definiert haben, in denen Sie einen A/B- oder XT-Test ausführen möchten, implementieren Sie die Funktion `triggerView()` von at.js 2.x mit den als Parameter übergebenen Ansichten. Dadurch können Marketing-Experten VEC zum Entwerfen und Ausführen der A/B- und XT-Tests für diese Ansichten verwenden. Wenn die `triggerView()`-Funktion für diese Ansichten nicht definiert wurde, erkennt VEC die Ansichten nicht, sodass Marketing-Experten den VEC nicht zum Entwerfen und Ausführen von A/B- und XT-Tests verwenden können.
 
 **`adobe.target.triggerView(viewName, options)`**
 
 | Parameter | Typ | Erforderlich? | Validierung | Beschreibung |
 | --- | --- | --- | --- | --- |
-| viewName | Zeichenfolge | Ja | &#x200B;1. Keine nachfolgenden Leerzeichen.<br>2. Darf nicht leer sein.<br>3. Der Ansichtsname muss für alle Seiten eindeutig sein.<br>4. **Warnung:** Der Anzeigename sollte nicht mit „`/`“ beginnen oder enden. Dies liegt daran, dass der Kunde den Anzeigenamen im Allgemeinen aus dem URL-Pfad entnimmt. Für uns sind „Home“ und &quot;`/home`&quot; unterschiedlich.<br>5. **Warnung:** Dieselbe Ansicht sollte nicht mehrmals hintereinander mit der Option `{page: true}` ausgelöst werden. | Geben Sie eine beliebige Zeichenfolge als Namen für Ihre Ansicht an. Dieser Ansichtsname wird im Bedienfeld [!UICONTROL Änderungen] des VEC angezeigt, damit Marketer Aktionen erstellen und ihre A/B- und XT-Aktivitäten ausführen können. |
+| viewName | Zeichenfolge | Ja | &#x200B;1. Keine nachfolgenden Leerzeichen.<br>2. Darf nicht leer sein.<br>3. Der Ansichtsname muss für alle Seiten eindeutig sein.<br>4. **Warnung:** Der Anzeigename sollte nicht mit „`/`“ beginnen oder enden. Dies liegt daran, dass der Kunde den Anzeigenamen im Allgemeinen aus dem URL-Pfad entnimmt. Für uns sind „Home“ und &quot;`/home`&quot; unterschiedlich.<br>5. **Warnung:** Dieselbe Ansicht sollte nicht mehrmals hintereinander mit der Option `{page: true}` ausgelöst werden. | Geben Sie eine beliebige Zeichenfolge als Namen für Ihre Ansicht an. Dieser Ansichtsname wird im Bedienfeld [!UICONTROL Änderungen] des VEC angezeigt, damit Marketing-Fachleute Aktionen erstellen und ihre A/B- und XT-Aktivitäten ausführen können. |
 | options | Objekt | Nein |  |  |
-| Optionen > Seite | Boolesch | Nein |  | **TRUE**: Der Standardwert der Seite ist „wahr“. Bei der `page=true` werden Benachrichtigungen an die Edge-Server gesendet, um die Impressionsanzahl zu erhöhen.<br>**FALSE**: Bei der `page=false` werden keine Benachrichtigungen gesendet, um die Impressionsanzahl zu erhöhen. Dies sollte verwendet werden, wenn Sie nur eine Komponente auf einer Seite mit einem Angebot neu rendern möchten. |
+| Optionen > Seite | Boolesch | Nein |  | **TRUE**: Der Standardwert der Seite ist „wahr“. Ab `page=true` werden Benachrichtigungen an die Edge-Server gesendet, um die Impressionsanzahl zu erhöhen.<br>**FALSE**: Ab `page=false` werden keine Benachrichtigungen gesendet, um die Impressionsanzahl zu erhöhen. Dies sollte verwendet werden, wenn Sie nur eine Komponente auf einer Seite mit einem Angebot neu rendern möchten. |
 
-Sehen wir uns nun einige Beispiel-Anwendungsfälle zum Aufrufen der `triggerView()` in React für unsere hypothetische E-Commerce-SPA an:
+Sehen wir uns nun einige Beispiel-Anwendungsfälle zum Aufrufen der `triggerView()`-Funktion in React für unsere hypothetische E-Commerce-SPA an:
 
 **Link: [Startseite](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/)**
 
@@ -176,7 +178,7 @@ class Products extends Component {
 }
 ```
 
-**link: [Checkout](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/checkout)**
+**Link: [Checkout](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/checkout)**
 
 ![React-Checkout](/help/main/c-experiences/assets/react6.png)
 
@@ -229,7 +231,7 @@ Im Bedienfeld [Änderungen](/help/main/c-experiences/c-visual-experience-compose
 
 **Bedienfeld „Änderungen“**
 
-Das [!UICONTROL Änderungen]-Bedienfeld, wie unten gezeigt, erfasst die für eine bestimmte Ansicht erstellten Aktionen. Beachten Sie, dass alle Aktionen für eine Ansicht unter dieser Ansicht gruppiert werden.
+Das Bedienfeld [!UICONTROL Änderungen] erfasst wie unten dargestellt die für eine bestimmte Ansicht erstellten Aktionen. Beachten Sie, dass alle Aktionen für eine Ansicht unter dieser Ansicht gruppiert werden.
 
 **Aktionen**
 
@@ -243,7 +245,7 @@ Die einzelnen Aktionen sind in der folgenden Tabelle beschrieben:
 | --- | --- |
 | Informationen | Zeigt die Details der Aktion an. |
 | Bearbeiten | Ermöglicht die direkte Bearbeitung der Eigenschaften dieser Aktion. |
-| Klonen | Klonen Sie die Aktion in eine oder mehrere Ansichten, die im Bedienfeld [!UICONTROL Änderungen] vorhanden sind, oder in eine oder mehrere Ansichten, die Sie im VEC durchsucht und aufgerufen haben. Die Aktion muss nicht unbedingt im Bedienfeld [!UICONTROL Änderungen] vorhanden sein.<br>**Hinweis**: Nachdem ein Klonvorgang durchgeführt wurde, müssen Sie über [!UICONTROL Durchsuchen] zur Ansicht in VEC navigieren, um festzustellen, ob es sich bei der geklonten Aktion um einen gültigen Vorgang handelte. Wenn die Aktion nicht auf die Ansicht angewendet werden kann, wird ein Fehler angezeigt. |
+| Klonen | Klonen Sie die Aktion in eine oder mehrere Ansichten, die im Bedienfeld [!UICONTROL Änderungen] vorhanden sind, oder in eine oder mehrere Ansichten, die Sie im VEC durchsucht und aufgerufen haben. Die Aktion muss nicht unbedingt im Bedienfeld [!UICONTROL Änderungen] vorhanden sein.<br>**Hinweis**: Nachdem ein Klonvorgang durchgeführt wurde, müssen Sie über [!UICONTROL Durchsuchen] zur Ansicht im VEC navigieren, um zu sehen, ob die geklonte Aktion ein gültiger Vorgang war. Wenn die Aktion nicht auf die Ansicht angewendet werden kann, wird ein Fehler angezeigt. |
 | Verschieben | Hiermit wird die Aktion in ein Seitenladereignis oder eine andere Ansicht verschoben, die im Änderungs-Bedienfeld bereits vorhanden ist.<br>[!UICONTROL Seitenladeereignis] - Alle Aktionen, die dem Seitenladeereignis entsprechen, werden beim ersten Laden der Seite Ihrer Web-Anwendung angewendet.<br>**Hinweis** Nachdem ein Verschiebevorgang ausgeführt wurde, müssen Sie über Durchsuchen zur Ansicht im VEC navigieren, um festzustellen, ob es sich um einen gültigen Vorgang handelte. Wenn die Aktion nicht auf die Ansicht angewendet werden kann, wird ein Fehler angezeigt. |
 | Löschen | Löscht die Aktion. |
 
@@ -258,7 +260,7 @@ Sehen wir uns das obige Beispiel an, in dem wir eine Startansicht erstellt haben
 1. Die Farbe der Schaltflächen „Zum Einkaufswagen hinzufügen“ und „Gefällt mir“ in eine hellere blaue Farbe ändern. Dies sollte bei einem „Seitenladevorgang“ erfolgen, da wir Komponenten der Kopfzeile ändern.
 1. Die Bezeichnung von „Aktuellste Produkte 2019“ zu „Schärfste Produkte 2019“ und die Textfarbe in Violett ändern.
 
-Klicken Sie zum Ausführen dieser Ziele in VEC auf [!UICONTROL Erstellen] und wenden Sie diese Änderungen in der Startansicht an.
+Um diese Ziele auszuführen, klicken Sie in VEC auf [!UICONTROL Erstellen] und wenden Sie diese Änderungen in der Startansicht an.
 
 ![Beispiel 1](/help/main/c-experiences/assets/example1.png)
 
@@ -266,9 +268,9 @@ Klicken Sie zum Ausführen dieser Ziele in VEC auf [!UICONTROL Erstellen] und we
 
 Sehen wir uns das obige Beispiel an, in dem wir eine Ansicht „PRODUCTS-PAGE-2“ erstellt haben. Unser Ziel ist es, die Bezeichnung „Preis“ in „Verkaufspreis“ und die Farbe in Rot zu ändern.
 
-1. Klicken Sie [!UICONTROL Durchsuchen] und dann auf den Link [!UICONTROL Produkte] in der Kopfzeile.
-1. Klicken Sie [!UICONTROL Mehr laden] einmal, um zur zweiten Zeile mit Produkten zu gelangen.
-1. Klicken Sie [!UICONTROL Erstellen].
+1. Klicken Sie auf [!UICONTROL Durchsuchen] und dann auf den Link [!UICONTROL Produkte] in der Kopfzeile.
+1. Klicken Sie einmal auf [!UICONTROL Mehr laden], um zur zweiten Zeile mit Produkten zu gelangen.
+1. Klicken Sie auf [!UICONTROL Erstellen].
 1. Wenden Sie die Aktionen an, um die Textbeschriftung in „Verkaufspreis“ und die Farbe in Rot zu ändern.
 
 ![Beispiel 2](/help/main/c-experiences/assets/example2.png)
@@ -277,12 +279,12 @@ Sehen wir uns das obige Beispiel an, in dem wir eine Ansicht „PRODUCTS-PAGE-2�
 
 Schließlich können Ansichten, wie bereits erwähnt, auf granularer Ebene definiert werden. Ansichten können einen Status oder sogar eine Option in einem Optionsfeld sein. Zuvor haben wir die Ansichten CHECKOUT-EXPRESS und CHECKOUT-NORMAL erstellt. Unser Ziel ist es, die Schaltflächenfarbe für die CHECKOUT-EXPRESS-Ansicht in Rot zu ändern.
 
-1. Klicken Sie [!UICONTROL Durchsuchen].
+1. Klicken Sie auf [!UICONTROL Durchsuchen].
 1. Fügen Sie dem Warenkorb einige Produkte hinzu.
 1. Klicken Sie oben rechts auf das Warenkorbsymbol.
 1. Klicken Sie auf „Zur Kasse gehen“.
 1. Klicken Sie auf das Optionsfeld „Expresszustellung“.
-1. Klicken Sie [!UICONTROL Erstellen].
+1. Klicken Sie auf [!UICONTROL Erstellen].
 1. Ändern Sie die Schaltfläche von „Bezahlen“ in „Bestellung abschließen“ und die Farbe in Rot.
 
 ![Beispiel 3](/help/main/c-experiences/assets/example3.png)
@@ -301,7 +303,7 @@ Der typische Workflow von at.js 2.x besteht darin, dass beim Laden Ihrer Site al
 
 Angenommen, Sie sind ein Telekommunikationsunternehmen und verfügen über eine SPA, die at.js 2.x verwendet. Als Unternehmen möchten Sie die folgenden Ziele erreichen:
 
-* Für einen abgemeldeten oder anonymen Benutzer sollten Sie die neueste Unternehmensaktion anzeigen, z. B. ein Hero-Angebot „Erster Monat kostenlos“ auf `http://www.telecom.com/home`.
+* Für einen abgemeldeten oder anonymen Benutzer sollten Sie die neueste Unternehmensaktion anzeigen, z. B. ein Hero-Angebot „Erster Monat frei“ für `http://www.telecom.com/home`.
 * Für einen angemeldeten Benutzer sollte ein Upgrade-Angebot für Benutzer angezeigt werden, deren Verträge demnächst anstehen, z. B. „Sie haben Anspruch auf ein kostenloses Telefon!“ auf `http://www.telecom.com/loggedIn/home` anzeigen.
 
 Ihre Entwickler benennen die Ansichten und rufen `triggerView()` wie folgt auf:
@@ -313,8 +315,8 @@ Ihre Entwickler benennen die Ansichten und rufen `triggerView()` wie folgt auf:
 
 Anschließend führen Ihre Marketing-Experten die folgenden A/B-Aktivitäten über VEC aus:
 
-* A/B-Aktivität mit dem Angebot „Erster Monat frei“ für Zielgruppen mit dem Parameter &quot;`loggedIn= false`&quot;, die in `http://www.telecom.com/home` angezeigt werden sollen, wo der Ansichtsname „Abgemeldet Startseite“ lautet.
-* A/B-Aktivität mit der Option „Sie haben Anspruch auf ein kostenloses Telefon!“ Angebot für Zielgruppen mit dem Parameter &quot;`loggedIn=true`&quot;, das in `http://www.telecom.com/loggedIn/home` angezeigt werden soll, wobei der Name der Ansicht „Hero-Angebot angemeldet“ lautet.
+* A/B-Aktivität mit dem Angebot „Erster Monat frei“ für Zielgruppen mit dem Parameter &quot;`loggedIn= false`&quot;, die in `http://www.telecom.com/home` angezeigt werden sollen, wo der Ansichtsname auf der Startseite abgemeldet ist.
+* A/B-Aktivität mit der Option „Sie haben Anspruch auf ein kostenloses Telefon!“ Angebot für Zielgruppen mit dem Parameter &quot;`loggedIn=true`&quot;, das in `http://www.telecom.com/loggedIn/home` angezeigt werden soll, wobei der Name der Ansicht „Hero-Angebot angemeldet“ ist.
 
 Betrachten wir einmal diesen Benutzerablauf:
 
@@ -346,7 +348,7 @@ adobe.target.getOffers({
 });
 ```
 
-Übergeben Sie die Antwort von `getOffers()` an `applyOffers()`. Jetzt werden alle Ansichten und Aktionen, die mit „loggedIn = true“ verknüpft sind, den at.js-Cache aktualisieren.
+Übergeben Sie die Antwort von `getOffers()` an `applyOffers()`. Jetzt aktualisieren alle Ansichten und Aktionen, die mit „loggedIn = true“ verknüpft sind, den at.js-Cache.
 
 Mit anderen Worten: at.js 2.x unterstützt eine Methode zum Abrufen von Ansichten, Aktionen und Angeboten mit den aktuellsten Zielgruppendaten auf Anforderung.
 
@@ -366,7 +368,7 @@ Ja, at.js 2.x unterstützt A4T für SPA über die `triggerView()`-Funktion, wenn
 | 6 | Target-Daten werden über die SDID mit Analytics-Daten abgeglichen und im Analytics-Berichtspeicher abgelegt. Analysedaten können dann über A4T-Berichte sowohl in Analytics als auch in Target angezeigt werden. |
 
 >[!NOTE]
->Wenn Sie nicht jedes Mal Benachrichtigungen zur Impressionszählung an Adobe Analytics senden möchten, wenn eine Ansicht ausgelöst wird, übergeben Sie `{page: false}` an die `triggerView()` , damit die Impressionszählung nicht erhöht wird, wenn eine Ansicht mehrmals für eine Komponente ausgelöst wird, die ständig neu gerendert wird. Beispiel:
+>Wenn Sie nicht jedes Mal Benachrichtigungen zur Impressionszählung an Adobe Analytics senden möchten, wenn eine Ansicht ausgelöst wird, übergeben Sie `{page: false}` an die Funktion `triggerView()`, damit die Impressionszählung nicht erhöht wird, wenn eine Ansicht mehrmals für eine Komponente ausgelöst wird, die ständig neu gerendert wird. Beispiel:
 >
 >`adobe.target.triggerView("PRODUCTS-PAGE-2", {page:false})`
 
@@ -375,7 +377,7 @@ Ja, at.js 2.x unterstützt A4T für SPA über die `triggerView()`-Funktion, wenn
 | Aktivitätstyp | Unterstützt? |
 | --- | --- |
 | [A/B-Test](/help/main/c-activities/t-test-ab/test-ab.md) | Ja |
-| [Recommendations als Angebot](/help/main/c-recommendations/recommendations-as-an-offer.md)<br> in A/B-Test- und Erlebnis-Targeting-Aktivitäten (XT) | Ja |
+| [Recommendations als Angebot](/help/main/c-recommendations/recommendations-as-an-offer.md)<br>in A/B-Test- und Erlebnis-Targeting(XT)-Aktivitäten | Ja |
 | [Automatische Zuordnung](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | Ja |
 | [Erlebnis-Targeting](/help/main/c-activities/t-experience-target/experience-target.md) | Ja |
 | [Multivarianz-Test](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | Nein |
@@ -383,9 +385,9 @@ Ja, at.js 2.x unterstützt A4T für SPA über die `triggerView()`-Funktion, wenn
 | [Automatisierte Personalisierung](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | Nein |
 | [Recommendations](/help/main/c-recommendations/recommendations.md) | Nein |
 
-**Wie führen wir automatische Targeting-A/B-Aktivitäten aus, wenn wir at.js 2.x installiert und `triggerView()` auf unseren Sites implementiert haben, da SPA VEC automatisches Targeting nicht unterstützt?**
+**Wie führen wir automatische Targeting-A/B-Aktivitäten aus, wenn wir at.js 2.x installiert und `triggerView()` auf unseren Sites implementiert haben, da der SPA-VEC kein automatisches Targeting unterstützt?**
 
-Wenn Sie A/B-Aktivitäten mit automatischem Targeting verwenden möchten, können Sie alle Aktionen so verschieben, dass sie in VEC beim Laden der Seite ausgeführt werden. Bewegen Sie den Mauszeiger über die einzelnen Aktionen und klicken Sie auf [!UICONTROL &#x200B; Schaltfläche „Zur Seitenladeereignis-] wechseln“. Anschließend können Sie im nächsten Schritt das automatische Targeting für die Traffic-Zuordnungsmethode auswählen.
+Wenn Sie A/B-Aktivitäten mit automatischem Targeting verwenden möchten, können Sie alle Aktionen so verschieben, dass sie in VEC beim Laden der Seite ausgeführt werden. Bewegen Sie den Mauszeiger über jede Aktion und klicken Sie auf die Schaltfläche [!UICONTROL Zum Seitenladeereignis wechseln]. Anschließend können Sie im nächsten Schritt das automatische Targeting für die Traffic-Zuordnungsmethode auswählen.
 
 ## Unterstützte Integrationen
 
@@ -410,15 +412,15 @@ Wenn Sie A/B-Aktivitäten mit automatischem Targeting verwenden möchten, könne
 
 ## Seitenbereitstellungseinstellungen für den SPA VEC {#page-delivery-settings}
 
-[!UICONTROL Seitenbereitstellungs]-Einstellungen ermöglichen es Ihnen, Regeln zu konfigurieren, um zu bestimmen, wann eine Target-Aktivität für eine Zielgruppe qualifiziert und ausgeführt werden soll.
+Mit den Einstellungen für den [!UICONTROL Seitenversand] können Sie Regeln konfigurieren, um zu bestimmen, wann eine Target-Aktivität für eine Zielgruppe qualifiziert und ausgeführt werden soll.
 
-Um auf die Optionen [!UICONTROL Seitenbereitstellung] im dreiteiligen Workflow für die geführte Aktivitätserstellung des VEC zuzugreifen, klicken Sie im Schritt **[!UICONTROL Erlebnisse]** auf **[!UICONTROL Konfigurieren]** (das Zahnradsymbol) > **[!UICONTROL Seitenbereitstellung]**.
+Um auf die Optionen für den [!UICONTROL Seitenversand] im dreiteiligen Workflow des VEC für die geführte Aktivitätserstellung zuzugreifen, klicken Sie im Schritt **[!UICONTROL Erlebnisse]** auf **[!UICONTROL Konfigurieren]** (das Zahnradsymbol) > **[!UICONTROL Seitenversand]**.
 
 ![Dialogfeld „Seitenbereitstellung“](/help/main/c-experiences/assets/page-delivery.png)
 
-Wie durch die oben gezeigten Einstellungen für [!UICONTROL Seitenbereitstellung] definiert, ist eine Target-Aktivität beispielsweise qualifiziert und wird ausgeführt, wenn ein Besucher direkt auf `https://www.adobe.com/de` landet *oder* wenn ein Besucher auf einer URL landet, die `https://www.adobe.com/de/products` enthält. Dies eignet sich besonders für alle mehrseitigen Anwendungen, bei der bei jeder Seiteninteraktion die Seite neu geladen wird. In at.js werden dabei die Aktivitäten abgerufen, die sich für die vom Benutzer geöffnete URL qualifizieren.
+Wie beispielsweise durch die oben gezeigten Einstellungen für den [!UICONTROL Seitenversand] definiert, ist eine Target-Aktivität qualifiziert und wird ausgeführt, wenn ein Besucher direkt auf `https://www.adobe.com/de` *oder* landet, wenn ein Besucher auf einer URL landet, die `https://www.adobe.com/de/products` enthält. Dies eignet sich besonders für alle mehrseitigen Anwendungen, bei der bei jeder Seiteninteraktion die Seite neu geladen wird. In at.js werden dabei die Aktivitäten abgerufen, die sich für die vom Benutzer geöffnete URL qualifizieren.
 
-Da SPAs jedoch anders funktionieren, müssen [!UICONTROL &#x200B; Einstellungen für die &#x200B;]Seitenbereitstellung“ so konfiguriert werden, dass alle Aktionen auf die Ansichten angewendet werden können, wie sie in der SPA VEC-Aktivität definiert sind.
+Da SPAs jedoch anders funktionieren, müssen die Einstellungen für die [!UICONTROL Seitenbereitstellung] so konfiguriert sein, dass alle Aktionen auf die Ansichten angewendet werden können, wie in der SPA VEC-Aktivität definiert.
 
 ### Anwendungsfall
 
@@ -431,11 +433,11 @@ Folgende Änderungen wurden vorgenommen:
 * Hintergrundfarbe in der Startansicht geändert, die sich unter der URL befindet: [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/).
 * Schaltflächenfarbe in der Ansicht „Produkte“ geändert, die sich unter der URL befindet: [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products).
 
-Was würde im Hinblick auf das obige Beispiel passieren, wenn wir die Einstellungen [!UICONTROL Seitenbereitstellung] so konfigurieren, dass sie nur Folgendes beinhalten: [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/) in einer SPA mit at.js 2.*x*?
+Was würde im Hinblick auf das obige Beispiel passieren, wenn wir die Einstellungen für die [!UICONTROL Seitenbereitstellung] so konfigurieren, dass sie nur Folgendes enthalten: [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/) in einer SPA mit at.js 2.*x*?
 
 ![Dialogfeld „Seitenbereitstellung“](/help/main/c-experiences/assets/spa-page-delivery.png)
 
-Die folgende Abbildung zeigt die Target-Fluss-Seitenladeanforderung in at.js 2.*x*:
+Die folgende Abbildung zeigt den Zielfluss - Seitenladeanforderung in at.js 2.*x*:
 
 ![Target-Ablauf: Seitenladeanfrage in at.js 2.0](/help/main/c-experiences/assets/page-load-request.png)
 
@@ -447,7 +449,7 @@ Die folgende Abbildung zeigt die Target-Fluss-Seitenladeanforderung in at.js 2.*
 
 **Ergebnis**: Der Benutzer sieht die grüne Hintergrundfarbe in der Startansicht. Wenn der/die Benutzende dann zu [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products) navigiert, wird die blaue Hintergrundfarbe der Schaltfläche angezeigt, da die Aktion im Browser unter der Produktansicht zwischengespeichert wird.
 
-Hinweis: Der Benutzer, der zu [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products) navigiert, hat keinen Trigger beim Laden einer Seite erzeugt.
+Hinweis: Der Benutzer, der zu [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products) navigiert, hat keinen Trigger beim Laden einer Seite gemacht.
 
 **Customer Journey Nr. 2**
 
@@ -456,7 +458,7 @@ Hinweis: Der Benutzer, der zu [https://experienceleague.adobe.com/developer/asho
 * Es gibt keine für [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products) qualifizierten Aktivitäten.
 * Da keine qualifizierten Aktivitäten vorhanden sind, gibt es keine Aktionen und Ansichten, die für at.js 2.*x* zum Trigger zwischengespeichert werden können.
 
-**Ergebnis**: Selbst wenn Sie `triggerView()` für die Produktansicht definiert und eine Aktion über den SPA VEC zur Produktansicht durchgeführt haben, wird die erwartete Aktion nicht angezeigt, da Sie keine Regel erstellt haben, die [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products) in die Seitenbereitstellungseinstellungen aufgenommen hat.
+**Ergebnis**: Selbst wenn Sie `triggerView()` für die Produktansicht definiert und über den SPA VEC eine Aktion in der Produktansicht durchgeführt haben, wird die erwartete Aktion nicht angezeigt, da Sie keine Regel erstellt haben, die [https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products](https://experienceleague.adobe.com/developer/ashop-react-demo/at-js/#/products) in die Seitenbereitstellungseinstellungen aufgenommen hat.
 
 ### Best Practice
 
@@ -468,15 +470,16 @@ Um das oben stehende Problem zu beheben, können Sie beispielsweise die Basis-UR
 
 Dadurch wird sichergestellt, dass ein Kunde die angewendeten Aktionen sehen kann, unabhängig davon, wo er auf der SPA landet und ob er zur Startseite oder zur Seitenansicht navigiert.
 
-Jedes Mal, wenn Sie jetzt eine Aktion zu einer Ansicht im SPA VEC hinzufügen, wird Ihnen die folgende Popup-Meldung angezeigt, die Sie daran erinnert, über die Regeln [!UICONTROL Seitenbereitstellung] nachzudenken.
+Jedes Mal, wenn Sie im SPA VEC eine Aktion zu einer Ansicht hinzufügen, wird Ihnen die folgende Popup-Meldung angezeigt, die Sie daran erinnert, über die [!UICONTROL Regeln für den Seitenversand] nachzudenken.
 
 ![Meldung zu den Seitenbereitstellungs-Einstellungen &#x200B;](/help/main/c-experiences/assets/pop-up-message.png)
 
-Diese Meldung wird angezeigt, wenn Sie die erste Aktion einer Ansicht für jede von Ihnen neu erstellte Aktivität hinzufügen. Diese Meldung hilft sicherzustellen, dass alle Personen in Ihrer Organisation lernen, wie diese [!UICONTROL Seitenbereitstellungsregeln] korrekt angewendet werden.
+Diese Meldung wird angezeigt, wenn Sie die erste Aktion einer Ansicht für jede von Ihnen neu erstellte Aktivität hinzufügen. Mit dieser Nachricht können Sie sicherstellen, dass alle Personen in Ihrer Organisation lernen, wie diese [!UICONTROL Seitenversandregeln] korrekt angewendet werden.
 
 ## Schulungsvideo: Verwendung von VEC für SPAs in Adobe Target
 
 >[!VIDEO](https://video.tv.adobe.com/v/34777?captions=ger)
 
-Weitere [&#x200B; finden Sie unter „Verwenden des Visual Experience Composer für Einzelseiten-Apps (SPA VEC) &#x200B;](https://helpx.adobe.com/target/kt/using/visual-experience-composer-for-single-page-applications-feature-video-use.html) Adobe Target&quot;.
+Weitere Informationen finden Sie unter [Verwenden des Visual Experience Composer für Einzelseiten-Apps (SPA VEC) in Adobe Target](https://helpx.adobe.com/target/kt/using/visual-experience-composer-for-single-page-applications-feature-video-use.html).
 
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-spa-visual-experience-composer.md}}

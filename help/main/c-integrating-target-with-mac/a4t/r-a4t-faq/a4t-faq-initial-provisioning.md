@@ -1,8 +1,10 @@
 ---
 keywords: FAQ; häufig gestellte Fragen; Analytics für Target; a4t; Bereitstellung; Bereitstellen; Adobe Experience Cloud
-description: Hier finden Sie Antworten auf häufig gestellte Fragen zur Bereitstellung von Analytics for [!DNL Target] (A4T), mit der Sie Analytics-Berichte für [!DNL Target]-Aktivitäten verwenden können.
+description: Hier finden Sie Antworten auf häufig gestellte Fragen zur Bereitstellung von Analytics für [!DNL Target] (A4T), mit der Sie Analytics-Berichte für [!DNL Target]-Aktivitäten verwenden können.
 title: Wo finde ich Informationen über die Erstbereitstellung von A4T?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate
 exl-id: 4b098444-3e5b-45e3-b635-1857c2c8d183
 TQID: 'https://experienceleague.adobe.com/O2NhhiytLUaXarno3zH4DHi4EechHxUCMr8QifbEltw'
 product_v2:
@@ -20,14 +22,14 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 57%
 ---
 # Erste Bereitstellung – Häufig gestellte Fragen zu A4T
 
-Dieses Thema enthält Antworten auf Fragen, die häufig zu [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe Target] (A4T) gestellt werden.
+Dieses Thema enthält Antworten auf Fragen, die häufig zur Bereitstellung von [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe Target] (A4T) gestellt werden.
 
 ## Wie kann ich eine mehrseitige A4T-Aktivität einrichten?
 
@@ -45,7 +47,7 @@ So implementieren Sie einen einfachen mehrseitigen A4T-Anwendungsfall:
 +++Antwort
 Zur Auswahl einer Report Suite bei der Definition einer Analytics-Aktivität brauchen Sie sowohl ein Analytics-Benutzerkonto als auch ein Target-Benutzerkonto. Ihre Benutzerkonten müssen wie in der Dokumentation beschrieben konfiguriert werden. Siehe [Anforderungen an Benutzerberechtigungen](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md#concept_4BC06CAB00BF46FF9362AFE98656B083).
 
-Sobald Sie Mitglied einer oder mehrerer Experience Cloud-Gruppen sind, die Zugriff auf Analytics und Target haben, und Sie Zugriff auf alle Report Suites haben, sollte unter „Aktivität erstellen“ die Option zum Erstellen eines A/B **[!UICONTROL Tests mit Analytics]**.
+Sobald Sie Mitglied einer oder mehrerer Experience Cloud-Gruppen sind, die Zugriff auf Analytics und Target haben, und Sie Zugriff auf alle Report Suites haben, sollte Ihnen unter **[!UICONTROL Aktivität erstellen]** die Option zum Erstellen eines A/B-Tests mit Analytics angezeigt werden.
 
 Sollten Probleme bei der Bereitstellung auftreten, überprüfen Sie, ob A4T richtig bereitgestellt wird.
 
@@ -82,3 +84,5 @@ Siehe „Warum werden meine Report Suites nicht geladen?“ oben. Dieses Problem
 Siehe „Warum werden meine Report Suites nicht geladen?“ oben. Dieses Problem hat im Wesentlichen dieselbe Ursache.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-initial-provisioning.md}}

@@ -3,6 +3,8 @@ keywords: Welcome Kit; Target Welcome Kit; Intro; Einführung; Erste Schritte
 description: Verwenden Sie zur Kommunikation Ihrer mit Adobe-[!DNL Target]-Aktivitäten erzielten Erfolge die Vorlage „Executive Summary Results“.
 title: Wie kann ich die Ergebnisse meiner [!DNL Target]-Aktivitäten in meiner Organisation kommunizieren?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 35dd83d6-30fd-4568-a59e-b5748b192eb9
 TQID: 'https://experienceleague.adobe.com/mO9F-HaF2IvFvB4m9uILZOondvs-POKUUGeb6Oq24EQ'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '221'
 ht-degree: 61%

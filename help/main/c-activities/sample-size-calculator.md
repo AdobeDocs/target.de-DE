@@ -3,8 +3,10 @@ keywords: Stichprobengrößenrechner;A/B;Automatische Zuordnung;statistische Sig
 description: Verwenden Sie den Stichprobengrößenrechner von Adobe Target, um die Experimentdauer, das Traffic-Volumen oder den minimalen nachweisbaren Effekt zu schätzen.
 title: Stichprobengrößenrechner
 feature: Activities
+role: User
+level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
-source-git-commit: 39876928cad809220f39c0ffe104edf9422e2773
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1632'
 ht-degree: 37%
@@ -13,7 +15,7 @@ ht-degree: 37%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, wie Sie mit dem Rechner für den [!DNL Adobe Target] Stichprobenumfang den Traffic, die Dauer, die Anzahl der Erlebnisse oder den minimalen nachweisbaren Effekt eines A/B-Tests schätzen können.
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit dem Stichprobengrößenrechner [!DNL Adobe Target] den Traffic, die Dauer, die Anzahl der Erlebnisse oder den minimal nachweisbaren Effekt eines A/B-Tests schätzen können.
 
 >[!ENDSHADEBOX]
 
@@ -42,9 +44,9 @@ ht-degree: 37%
 >
 >Durch die Verwendung dieses Stichprobengrößenrechners (Beta) erkennen Sie hiermit an, dass die Beta im Istzustand und ohne Gewährleistung jeglicher Art bereitgestellt wird. Adobe ist nicht verpflichtet, die Betaversion zu warten, zu korrigieren, zu aktualisieren, zu ändern, zu modifizieren oder anderweitig zu unterstützen. Wir raten zur Vorsicht und empfehlen Ihnen, sich in keiner Weise auf die ordnungsgemäße Funktion oder Leistung der Betaversion und/oder zugehöriger Materialien zu verlassen. Die Betaversion wird als vertrauliche Information von Adobe erachtet.  Jedes „Feedback“ (Informationen zur Beta, einschließlich, aber nicht beschränkt auf Probleme oder Mängel, auf die Sie bei der Verwendung der Beta stoßen, Vorschläge, Verbesserungen und Empfehlungen), das Sie Adobe zur Verfügung stellen, wird hiermit Adobe zugewiesen, einschließlich aller Rechte, Titel und Interessen an diesem Feedback.
 
-Mit dem **[!UICONTROL Stichprobengrößenrechner]** können Sie die Eingaben schätzen, die für die Planung eines Experiments vor dessen Start erforderlich sind. Mit dem Rechner können Sie bestimmen, wie viel Traffic Sie benötigen, wie lange der Test ausgeführt werden soll, wie viele Erlebnisse einbezogen werden sollen oder welche minimalen Auswirkungen Sie auf der Grundlage der von Ihnen angegebenen Werte zuverlässig erkennen können.
+Mit dem **[!UICONTROL Stichprobengrößenrechner]** können Sie die Eingaben schätzen, die zur Planung eines Experiments vor dessen Start erforderlich sind. Mit dem Rechner können Sie bestimmen, wie viel Traffic Sie benötigen, wie lange der Test ausgeführt werden soll, wie viele Erlebnisse einbezogen werden sollen oder welche minimalen Auswirkungen Sie auf der Grundlage der von Ihnen angegebenen Werte zuverlässig erkennen können.
 
-Um auf den **[!UICONTROL Rechner für den Stichprobenumfang]** zuzugreifen, gehen Sie zum Menü **[!UICONTROL Aktivitäten]**.
+Um auf den **[!UICONTROL Rechner für den Stichprobenumfang]** zuzugreifen, navigieren Sie zum Menü **[!UICONTROL Aktivitäten]**.
 
 ![](assets/calculator_menu.png)
 
@@ -77,7 +79,7 @@ Um auf den **[!UICONTROL Rechner für den Stichprobenumfang]** zuzugreifen, gehe
 
 Schätzen Sie die Inputs, die für die Planung und Ausführung eines A/B-Tests erforderlich sind. Anhand dieser Werte können Sie entscheiden, wie viel Traffic Sie benötigen, wie lange der Test ausgeführt werden soll und welche Effektgröße Sie realistischerweise erkennen können.
 
-1. Rufen Sie die Registerkarte **[!UICONTROL A/B (Target-Reporting]** auf, um Planungsvorgaben für einen A/B-Test zu berechnen.
+1. Greifen Sie auf die Registerkarte **[!UICONTROL A/B (Target-Reporting)]** zu, um Planungsvorgaben für einen A/B-Test zu berechnen.
 
 1. Aktivieren Sie die Option **[!UICONTROL Korrektur anwenden]**, um Ihr Konfidenzniveau anzupassen, damit mehr als ein Angebot gleichzeitig mit dem Steuerelement verglichen werden kann.
 
@@ -88,9 +90,9 @@ Schätzen Sie die Inputs, die für die Planung und Ausführung eines A/B-Tests e
 
      ![](assets/calculator-target_reporting_1.png)
 
-1. Geben Sie den **[!UICONTROL Täglichen Traffic]** und die Anzahl der Benutzenden an, die jeden Tag zum Experiment wechseln.
+1. Geben Sie den **[!UICONTROL täglichen Traffic]** an, also die Anzahl der Benutzer, die jeden Tag in das Experiment eintreten.
 
-1. Geben **[!UICONTROL unter „Test einrichten]** die restlichen Werte ein:
+1. Geben Sie unter **[!UICONTROL Test einrichten]** die restlichen Werte ein:
 
    * **[!UICONTROL Anzahl der Angebote]**: Die Anzahl der Erlebnisse in Ihrem Experiment, einschließlich des Kontrollelements. Bei mehr als zwei Angeboten wird eine Bonferroni-Korrektur angewendet, wenn diese aktiviert ist, um das allgemeine Konfidenzniveau aufrechtzuerhalten.
 
@@ -98,17 +100,17 @@ Schätzen Sie die Inputs, die für die Planung und Ausführung eines A/B-Tests e
 
      ![](assets/calculator-target_reporting_2.png)
 
-1. Geben Sie vor **[!UICONTROL des Experiments die „Baseline]** Konversionsrate für Ihr aktuelles Erlebnis an.
+1. Geben Sie vor Beginn des Experiments die **[!UICONTROL Baseline-Konversionsrate]** für Ihr aktuelles Erlebnis an.
 
-1. Sie können **[!UICONTROL Erweiterte statistische Einstellungen]** erweitern, um zusätzliche statistische Eingaben bereitzustellen, wenn sie für die ausgewählte Berechnung verfügbar sind.
+1. Sie können **[!UICONTROL Erweiterte statistische Einstellungen]** erweitern, um zusätzliche statistische Eingaben bereitzustellen, wenn diese für die ausgewählte Berechnung verfügbar sind.
 
    * **[!UICONTROL Konfidenzniveau]**: Die Wahrscheinlichkeit, dass ein Ergebnis nicht auf einen Zufall zurückzuführen ist. Bei einer 95%igen Grenze besteht eine 5%ige Wahrscheinlichkeit eines falsch positiven Ergebnisses.
 
    * **[!UICONTROL Statistische Leistung]**: Die Wahrscheinlichkeit, einen echten Effekt zu erkennen. Eine 80%ige Leistung reduziert falsche Negative, erfordert jedoch mehr Traffic oder Zeit.
 
-1. Wählen Sie **[!UICONTROL Berechnung ausführen]**, um die Schätzung zu generieren. Wählen Sie **[!UICONTROL Zurücksetzen]**, um die aktuellen Eingaben zu löschen und neu zu beginnen.
+1. Wählen Sie **[!UICONTROL Berechnung ausführen]**, um die Schätzung zu generieren. Wählen Sie **[!UICONTROL Zurücksetzen]** aus, um die aktuellen Eingaben zu löschen und neu zu beginnen.
 
-Das **[!UICONTROL Ergebnis]**-Bedienfeld zeigt die Schätzung an, nachdem Sie die erforderlichen Felder ausgefüllt und die Berechnung ausgeführt haben. Wenn die erforderlichen Felder unvollständig sind, werden Sie im Bedienfeld aufgefordert, die fehlenden Werte einzugeben.
+Im Bedienfeld **[!UICONTROL Ergebnis]** wird die Schätzung angezeigt, nachdem Sie die erforderlichen Felder ausgefüllt und die Berechnung ausgeführt haben. Wenn die erforderlichen Felder unvollständig sind, werden Sie im Bedienfeld aufgefordert, die fehlenden Werte einzugeben.
 
 ![](assets/calculator-cja-analytics-3.png)
 
@@ -138,45 +140,47 @@ Der Rechner liefert eine Schätzung für die Planung eines Experiments. Verwende
 
 Schätzen der Planungseingaben für eine A/B-Aktivität, die auf Adobe Analytics- oder Customer Journey Analytics-Daten basiert. Auf diese Weise können Sie vor dem Start der Aktivität die Experimentgröße, die erwartete Steigerung und die Testdauer definieren.
 
-1. Rufen Sie die Registerkarte **[!UICONTROL A/B (CJA/Adobe Analytics)]** auf, um Planungsvorgaben für einen A/B-Test zu berechnen.
+1. Greifen Sie auf die Registerkarte **[!UICONTROL A/B (CJA/Adobe Analytics)]** zu, um Planungsvorgaben für einen A/B-Test zu berechnen.
 
-1. Wählen **[!UICONTROL unter „Was möchten Sie wissen?]** den Wert aus, den der Rechner ermitteln soll:
+1. Wählen Sie unter **[!UICONTROL Was möchten Sie wissen?]** den Wert aus, den der Rechner ermitteln soll:
 
    * **[!UICONTROL Dauer]**: Sie haben ein Experiment im Sinn und möchten wissen, wie lange es dauern würde und ob es sich lohnt, es auszuführen.
    * **[!UICONTROL Anzahl der Erlebnisse]**: Sie haben einen Ort, an dem Sie ein Experiment durchführen können, und möchten herausfinden, wie viele Behandlungen Ihr Traffic unterstützen könnte.
    * **[!UICONTROL Traffic-Volumen]**: Sie haben ein Experiment im Sinn und möchten wissen, wie viele Besucher Sie benötigen, um statistische Signifikanz zu erreichen.
-   * **[!UICONTROL Minimaler nachweisbarer Effekt]**: Sie haben ein Experiment, das Sie ausführen möchten, möchten aber wissen, wie viel von einer Steigerung Sie benötigen, um statistische Signifikanz zu erreichen. Auf diese Weise können Sie beurteilen, ob sich das Experiment lohnt, ausgeführt oder geplant zu werden.
+   * **[!UICONTROL Minimaler nachweisbarer Effekt]**: Sie haben ein Experiment, das Sie ausführen möchten, möchten aber wissen, wie viel einer Steigerung Sie benötigen, um statistische Signifikanz zu erreichen. Auf diese Weise können Sie beurteilen, ob sich das Experiment lohnt, ausgeführt oder geplant zu werden.
 
    Die Felder im Formular ändern sich je nach ausgewähltem Wert. Der Rechner verwendet die anderen Eingaben, um das ausgewählte Ergebnis zu bestimmen.
 
    ![](assets/calculator-cja-analytics-1.png)
 
-1. Geben Sie den **[!UICONTROL Täglichen Traffic]** und die Anzahl der Benutzenden an, die jeden Tag zum Experiment wechseln.
+1. Geben Sie den **[!UICONTROL täglichen Traffic]** an, also die Anzahl der Benutzer, die jeden Tag in das Experiment eintreten.
 
-1. Geben **[!UICONTROL unter „Test einrichten]** die restlichen Werte ein:
+1. Geben Sie unter **[!UICONTROL Test einrichten]** die restlichen Werte ein:
 
-   * **[!UICONTROL Anzahl der Erlebnisse]**: Die Anzahl der Varianten, einschließlich des Kontrollelements. Mehr Varianten erfordern mehr Traffic.
+   * **[!UICONTROL Anzahl der Erlebnisse]**: Die Anzahl der Varianten, einschließlich des Steuerelements. Mehr Varianten erfordern mehr Traffic.
 
-   * **[!UICONTROL Dauer des A/B-]**: Die Anzahl der Tage, die das Experiment ausgeführt wird. Bei längeren Tests können kleinere Effekte festgestellt werden.
+   * **[!UICONTROL Dauer des A/B-Tests]**: Die Anzahl der Tage, die das Experiment ausgeführt wird. Bei längeren Tests können kleinere Effekte festgestellt werden.
 
-   * **[!UICONTROL Erwartete Verbesserung]**: Die Verbesserung, die durch das Experiment erwartet wird.
+   * **[!UICONTROL Erwartete Verbesserung]**: Die vom Experiment erwartete Verbesserung.
 
-   * **[!UICONTROL Varianz]**: Wie weit verstreut sind Ihre Metrikwerte? Eine Clickthrough-Rate weist in der Regel eine niedrige Varianz auf, der Umsatz pro Benutzer kann viel höher sein. Wenn Sie sich nicht sicher sind, behalten Sie den Standardwert 1 bei.
+   * **[!UICONTROL Abweichung]**: Wie weit verstreut sind Ihre Metrikwerte? Eine Clickthrough-Rate weist in der Regel eine niedrige Varianz auf, der Umsatz pro Benutzer kann viel höher sein. Wenn Sie sich nicht sicher sind, behalten Sie den Standardwert 1 bei.
 
-     Wie Sie eine **[!UICONTROL Varianz“ berechnen]** erfahren Sie in der [Analytics-Dokumentation](https://experienceleague.adobe.com/de/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)
+     Wie Sie eine **[!UICONTROL Abweichung]** berechnen, erfahren Sie in der [Analytics-Dokumentation](https://experienceleague.adobe.com/de/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance).
 
      ![](assets/calculator-cja-analytics-2.png)
 
-1. Sie können **[!UICONTROL Erweiterte statistische Einstellungen]** erweitern, um zusätzliche statistische Eingaben bereitzustellen, wenn sie für die ausgewählte Berechnung verfügbar sind.
+1. Sie können **[!UICONTROL Erweiterte statistische Einstellungen]** erweitern, um zusätzliche statistische Eingaben bereitzustellen, wenn diese für die ausgewählte Berechnung verfügbar sind.
 
    * **[!UICONTROL Konfidenzniveau]**: Die Wahrscheinlichkeit, dass ein Ergebnis nicht auf einen Zufall zurückzuführen ist. Bei einer 95%igen Grenze besteht eine 5%ige Wahrscheinlichkeit eines falsch positiven Ergebnisses. Niedrigere Konfidenzniveaus bedeuten, dass weniger Traffic benötigt wird, aber sie erhöhen auch das Risiko eines falsch positiven Ergebnisses.
 
    * **[!UICONTROL Statistische Leistung]**: Die Wahrscheinlichkeit, einen echten Effekt zu erkennen. Eine 80%ige Leistung reduziert falsche Negative, erfordert jedoch mehr Traffic oder Zeit.
 
-1. Wählen Sie **[!UICONTROL Berechnung ausführen]**, um die Schätzung zu generieren. Wählen Sie **[!UICONTROL Zurücksetzen]**, um die aktuellen Eingaben zu löschen und neu zu beginnen.
+1. Wählen Sie **[!UICONTROL Berechnung ausführen]**, um die Schätzung zu generieren. Wählen Sie **[!UICONTROL Zurücksetzen]** aus, um die aktuellen Eingaben zu löschen und neu zu beginnen.
 
-Das **[!UICONTROL Ergebnis]**-Bedienfeld zeigt die Schätzung an, nachdem Sie die erforderlichen Felder ausgefüllt und die Berechnung ausgeführt haben. Wenn die erforderlichen Felder unvollständig sind, werden Sie im Bedienfeld aufgefordert, die fehlenden Werte einzugeben.
+Im Bedienfeld **[!UICONTROL Ergebnis]** wird die Schätzung angezeigt, nachdem Sie die erforderlichen Felder ausgefüllt und die Berechnung ausgeführt haben. Wenn die erforderlichen Felder unvollständig sind, werden Sie im Bedienfeld aufgefordert, die fehlenden Werte einzugeben.
 
 ![](assets/calculator-cja-analytics-4.png)
 
 Der Rechner liefert eine Schätzung für die Planung eines Experiments. Verwenden Sie das Ergebnis zusammen mit Ihrem Experimentdesign, dem erwarteten Traffic, der Grundleistung und den statistischen Anforderungen, um zu entscheiden, wie lange Sie die Aktivität ausführen möchten.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-sample-size-calculator.md}}

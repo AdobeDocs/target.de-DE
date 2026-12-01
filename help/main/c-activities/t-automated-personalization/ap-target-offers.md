@@ -1,9 +1,11 @@
 ---
 keywords: Automated Personalization;Angebote;Zielgruppe;Zielgruppe;Zielgruppenbestimmungsregeln;Zielgruppenbestimmung
-description: Erfahren Sie, wie Sie mithilfe von [!UICONTROL Automated Personalization] (AP)-Aktivitäten einzelne Angebote für bestimmte Zielgruppen erstellen können.
-title: Wie kann ich [!UICONTROL Automated Personalization]-Angebote auswählen?
+description: Erfahren Sie, wie Sie mithilfe von [!UICONTROL Automated Personalization] (AP)-Aktivitäten einzelne Angebote für bestimmte Zielgruppen auswählen können.
+title: Wie kann ich [!UICONTROL Automated Personalization]-Angebote als Ziel auswählen?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 solution: Target,Analytics
 exl-id: 633308dd-437b-4525-a7f8-69656c7d89be
 TQID: 'https://experienceleague.adobe.com/AVqyD-Von-gzuVXC09N9qHY5hEe1QLQwSavCE0mp7Ok'
@@ -25,16 +27,16 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '494'
 ht-degree: 8%
 ---
-# Target-[!UICONTROL Automated Personalization]Angebote {#target-ap-offers}
+# [!UICONTROL Automated Personalization]-Angebote als Ziel {#target-ap-offers}
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie in einer **[!UICONTROL Automated Personalization]**-Aktivität, wie Sie einzelne Angebote für bestimmte Zielgruppen unterbreiten können.
+**Auf dieser Seite:** Erfahren Sie in einer **[!UICONTROL Automated Personalization]**-Aktivität, wie Sie einzelne Angebote für bestimmte Zielgruppen auswählen können.
 
 >[!ENDSHADEBOX]
 
@@ -45,9 +47,9 @@ Nehmen wir zum Beispiel eine AP-Aktivität mit drei Angeboten. Angebot 1 verfüg
 | | Besucher 1 | Besucher 2 |
 |--- |--- |--- |
 | Zielgruppen-Qualifizierung | Zielgruppe A | Zielgruppe B |
-| Bewertung [!DNL Target] Personalisierungsmodells Angebot 1 | 90 | 90 |
-| Punktzahl [!DNL Target] Personalisierungsmodells Angebot 2 | 50 | 70 |
-| Bewertung [!DNL Target] Personalisierungsmodells Angebot 3 | 80 | 60 |
+| Bewertung für Personalisierungsmodell Angebot 1 [!DNL Target] | 90 | 90 |
+| Bewertung des Personalisierungsmodells für Angebot 2 [!DNL Target] | 50 | 70 |
+| Bewertung des Personalisierungsmodells für Angebot 3 [!DNL Target] | 80 | 60 |
 
 Besucher 1 qualifiziert sich als Teil von Zielgruppe A, sodass dieser Besucher Angebot 1 sieht, das die höchste Punktzahl hat. Besucher 2 ist nicht Teil von Zielgruppe A, sodass dieser Besucher Angebot 2 sieht, obwohl die höchste Punktzahl für Angebot 1 gilt.
 
@@ -57,24 +59,24 @@ Besucher 1 qualifiziert sich als Teil von Zielgruppe A, sodass dieser Besucher A
 
 Regeln zur Zielgruppen-Zielgruppenbestimmung steuern, welche Besucher die einzelnen Angebote sehen können, sodass Sie eine bestimmte Geschäftsanforderung erfüllen können, z. B. die Reservierung eines Angebots für ein Kundensegment. Jede Regel beschränkt die Auswahl des Personalisierungsmodells, sodass die Regeln nur auf die Angebote angewendet werden, die sie erfordern.
 
-1. Erstellen oder bearbeiten Sie eine [Automated Personalization-Aktivität](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity) die die Angebote enthält, die Sie ansprechen möchten.
+1. Erstellen oder bearbeiten Sie eine [Automated Personalization-Aktivität](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity), die die Angebote enthält, die Sie ansprechen möchten.
 
    Sie können bis zu 50 Positionen und bis zu 250 Angebote pro Position einrichten.
 
-1. Nachdem Sie die Angebote für die Aktivität im **[!UICONTROL Visual Experience Composer]** eingerichtet haben, klicken Sie auf das Symbol **[!UICONTROL Inhalt verwalten]** ( ![Symbol Inhalt verwalten](/help/main/assets/icons/Experience.svg) ). Das **[!UICONTROL Inhalt verwalten]** wird angezeigt.
+1. Nachdem Sie die Angebote für die Aktivität im **[!UICONTROL Visual Experience Composer]** eingerichtet haben, klicken Sie auf das Symbol **[!UICONTROL Inhalt verwalten]** ( Symbol ![Inhalt verwalten](/help/main/assets/icons/Experience.svg) ). Das Dialogfeld **[!UICONTROL Inhalt verwalten]** wird angezeigt.
 
    ![Symbol „Inhalt verwalten“](../assets/ap-offers-1.png)
 
-1. Klicken Sie auf die **[!UICONTROL Angebote]**.
+1. Klicken Sie auf die Registerkarte **[!UICONTROL Angebote]**.
 
 1. Wählen Sie die gewünschten Angebote und dann die Zielgruppen aus, die sich für ihre Anzeige qualifizieren.
 
-   * Um die Zielgruppenbestimmung für ein einzelnes Angebot einzurichten, klicken Sie auf das Symbol Mehr Informationen ( ![Mehr Info-Symbol](/help/main/assets/icons/MoreSmallList.svg) ) neben dem Angebot und dann auf **[!UICONTROL Zielgruppe]**, um das Dialogfeld **[!UICONTROL Audiences hinzufügen]** anzuzeigen.
-   * Um die Zielgruppenbestimmung für mehrere Angebote einzurichten, aktivieren Sie die Kontrollkästchen der Angebote und klicken Sie dann auf den Link **[!UICONTROL Zielgruppe]**, der unten in der Liste angezeigt wird.
+   * Um die Zielgruppenbestimmung für ein einzelnes Angebot einzurichten, klicken Sie auf das Symbol Mehr Informationen ( ![Mehr Info-Symbol](/help/main/assets/icons/MoreSmallList.svg) ) neben dem Angebot und dann auf **[!UICONTROL Audience auswählen]**, um das Dialogfeld **[!UICONTROL Audiences hinzufügen]** anzuzeigen.
+   * Um die Zielgruppenbestimmung für mehrere Angebote einzurichten, markieren Sie die Kontrollkästchen der Angebote und klicken Sie dann auf den Link **[!UICONTROL Zielgruppe]**, der unten in der Liste angezeigt wird.
 
    ![Symbol „Inhalt verwalten“](../assets/ap-offers-2.png)
 
-1. Wählen **[!UICONTROL Dialogfeld „Zielgruppen hinzufügen]** die Zielgruppen für die Angebote aus und klicken Sie dann auf **[!UICONTROL Zielgruppe zuweisen]**, um zum Dialogfeld **[!UICONTROL Inhalt verwalten]** zurückzukehren.
+1. Wählen Sie im Dialogfeld **[!UICONTROL Zielgruppen hinzufügen]** die Zielgruppen für die Angebote aus und klicken Sie dann auf **[!UICONTROL Zielgruppe zuweisen]**, um zum Dialogfeld **[!UICONTROL Inhalt verwalten]** zurückzukehren.
 
    >[!NOTE]
    >
@@ -83,3 +85,5 @@ Regeln zur Zielgruppen-Zielgruppenbestimmung steuern, welche Besucher die einzel
 1. Klicken Sie auf **[!UICONTROL Fertig]**.
 
 Die Targeting-Regeln gelten jetzt für die ausgewählten Angebote, sodass nur Besucher, die zu den zugewiesenen Audiences gehören, sie sehen können.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-target-offers.md}}

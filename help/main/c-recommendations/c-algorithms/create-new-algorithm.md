@@ -1,9 +1,11 @@
 ---
 keywords: Kriterien;Algorithmus;Branche;Vertikal;Seitentyp;Empfehlungsschlüssel;Empfehlungslogik;Logik;Datenbereich;Lookback-Fenster;Verhaltensdatenquelle;Partielles Design;Backup-Empfehlungen;Einschlussregeln;Attributgewichtung;aktuelle Kategorie;benutzerdefiniertes Attribut;zuletzt gekauftes Element;zuletzt angezeigtes Element;am häufigsten angezeigtes Element;bevorzugte Kategorie;Beliebtheit;kürzlich angezeigtes Element;zuletzt gekauft;am häufigsten angezeigt;Favorit;zuletzt angezeigt
-description: Erfahren Sie, wie Sie Kriterien erstellen, die den Inhalt Ihrer [!DNL Recommendations] steuern, um die Empfehlungen anzuzeigen, die für Ihre Aktivität am besten geeignet sind.
+description: Erfahren Sie, wie Sie Kriterien erstellen, die den Inhalt Ihrer [!DNL Recommendations] Aktivitäten steuern, um die Empfehlungen anzuzeigen, die für Ihre Aktivität am besten geeignet sind.
 title: Wie erstelle ich [!UICONTROL Kriterien] in [!DNL Recommendations]?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 3f4f59b2-6637-4c33-bf17-bff11bef7173
 TQID: 'https://experienceleague.adobe.com/r9FWgHWw6NX1CmhqI-7MLoamNFDepeCq1bpiJ8eyISM'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2840'
 ht-degree: 17%
@@ -35,27 +37,27 @@ ht-degree: 17%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie in [!DNL Adobe Target Recommendations] Kriterien erstellen und jeden Abschnitt eines Kriteriums konfigurieren.
+**Auf dieser Seite:** Erfahren Sie, wie Sie in [!DNL Adobe Target Recommendations] Kriterien erstellen und die einzelnen Abschnitte eines Kriteriums konfigurieren.
 
 >[!ENDSHADEBOX]
 
-Kriterien in [!DNL Adobe Target] [!DNL Recommendations] steuern den Inhalt [!DNL Recommendations] Aktivitäten. Kriterien verwenden die Aktionen des Besuchers, um zu bestimmen, welche Inhalte oder Produkte angezeigt werden sollen, sodass geeignete Kriterien die Empfehlungen zeigen, die für die Aktivität am besten geeignet sind.
+Kriterien in [!DNL Adobe Target] [!DNL Recommendations] steuern den Inhalt von [!DNL Recommendations] Aktivitäten. Kriterien verwenden die Aktionen des Besuchers, um zu bestimmen, welche Inhalte oder Produkte angezeigt werden sollen, sodass geeignete Kriterien die Empfehlungen zeigen, die für die Aktivität am besten geeignet sind.
 
 ## Aufrufen des Bildschirms Neue Kriterien erstellen {#access-create-criteria}
 
 Sie haben viele Möglichkeiten, um auf den Bildschirm **[!UICONTROL Neue Kriterien erstellen]** zu gelangen. Einige Bildschirmoptionen variieren je nachdem, wie der Bildschirm erreicht wird.
 
-* Klicken Sie im Bildschirm **&#x200B;**&#x200B;> **[!UICONTROL Kriterien]** Bibliothek auf **[!UICONTROL Kriterien erstellen]** > **[!UICONTROL Kriterien erstellen]**. Hier erstellte Kriterien werden automatisch für alle [!DNL Recommendations] Aktivitäten zur Verfügung gestellt.
+* Klicken Sie im Bildschirm **[!UICONTROL Recommendations]** > **[!UICONTROL Kriterien]**-Bibliothek auf **[!UICONTROL Kriterien erstellen]** > **[!UICONTROL Kriterien erstellen]**. Die hier erstellten Kriterien werden automatisch für alle [!DNL Recommendations] Aktivitäten verfügbar gemacht.
 
-  ![Kriterienseite mit geöffnetem Menü „Kriterien erstellen“, das die Optionen „Kriterien erstellen“ und „Kriteriensequenz erstellen“ anzeigt](../assets/criteria_create_1.png)
+  ![Kriterienseite mit geöffnetem Menü „Kriterien erstellen“, auf der die Optionen „Kriterien erstellen“ und „Kriteriensequenz erstellen“ angezeigt werden](../assets/criteria_create_1.png)
 
-* Beim Erstellen einer [!DNL Recommendations] mit **[!UICONTROL Visual Experience Composer]** (VEC) wird der Bildschirm **[!UICONTROL Kriterien auswählen]** unmittelbar nach Auswahl eines Elements auf der Seite angezeigt und **[!UICONTROL Ersetzen mit Empfehlungen]**, **[!UICONTROL Empfehlungen einfügen vor]** oder **[!UICONTROL Empfehlungen einfügen nach]** angeklickt. Wählen Sie verfügbare Kriterien aus oder klicken Sie auf **[!UICONTROL Kriterien erstellen]**. Neue Kriterien können zur Verwendung mit anderen [!DNL Recommendations]-Aktivitäten gespeichert werden. Weitere Informationen finden Sie unter [Erstellen einer Recommendations-Aktivität](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md).
+* Beim Erstellen einer [!DNL Recommendations]-Aktivität mit dem **[!UICONTROL Visual Experience Composer]** (VEC) wird der Bildschirm **[!UICONTROL Kriterien auswählen]** sofort angezeigt, nachdem ein Element auf der Seite ausgewählt und **[!UICONTROL Ersetzen mit Empfehlungen]**, **[!UICONTROL Empfehlungen einfügen vor]** oder **[!UICONTROL Empfehlungen einfügen nach dem Klicken auf]**. Wählen Sie verfügbare Kriterien aus oder klicken Sie auf **[!UICONTROL Kriterien erstellen]**. Neue Kriterien können zur Verwendung mit anderen [!DNL Recommendations] Aktivitäten gespeichert werden. Weitere Informationen finden Sie unter [Erstellen einer Recommendations-Aktivität](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md).
 
-  ![Kriterienbildschirm einer Recommendations -Aktivität mit der Schaltfläche Kriterien erstellen](../assets/criteria_create_2.png)
+  ![Bildschirm „Kriterien auswählen“ einer Recommendations-Aktivität mit der Schaltfläche „Kriterien erstellen“](../assets/criteria_create_2.png)
 
-* Klicken Sie beim Bearbeiten einer [!DNL Recommendations] in ein Feld **[!UICONTROL Recommendations-Speicherort]** auf der Seite und wählen Sie **[!UICONTROL Kriterien ändern]**. Klicken Sie im **[!UICONTROL Kriterien auswählen]** auf **[!UICONTROL Kriterien erstellen]**. Die neuen Kriterien können zur Verwendung mit anderen [!DNL Recommendations]-Aktivitäten gespeichert werden.
+* Klicken Sie beim Bearbeiten einer [!DNL Recommendations]-Aktivität in ein Feld **[!UICONTROL Recommendations-Speicherort]** auf der Seite und wählen Sie **[!UICONTROL Kriterien ändern]** aus. Klicken Sie im Bildschirm **[!UICONTROL Kriterien auswählen]** auf **[!UICONTROL Kriterien erstellen]**. Die neuen Kriterien können zur Verwendung mit anderen [!DNL Recommendations] Aktivitäten gespeichert werden.
 
-## [!UICONTROL Basisinformationen] {#info}
+## [!UICONTROL Grundlegende Informationen] {#info}
 
 Die grundlegenden Informationen identifizieren die Kriterien und kategorisieren sie für die Wiederverwendung in anderen Aktivitäten.
 
@@ -63,7 +65,7 @@ Die grundlegenden Informationen identifizieren die Kriterien und kategorisieren 
 
    Dies ist der interne Name, der zur Beschreibung der Kriterien verwendet wird. Beispielsweise kann ein Kriterium als „Produkte mit der höchsten Spanne“ bezeichnet werden, ohne dass dieser Titel öffentlich angezeigt wird. Der öffentlich zugängliche Titel wird im nächsten Schritt festgelegt.
 
-1. Geben Sie einen öffentlichen Titel **[!UICONTROL Titel anzeigen]** ein, der auf der Seite für alle Empfehlungen angezeigt werden soll, die diese Kriterien verwenden.
+1. Geben Sie einen öffentlichen **[!UICONTROL Anzeigetitel]** ein, der auf der Seite für alle Empfehlungen angezeigt werden soll, die diese Kriterien verwenden.
 
    Beispielsweise können „Personen, die dies angesehen haben“ oder „Ähnliche Produkte“ angezeigt werden, wenn dieses Kriterium zum Anzeigen von Empfehlungen verwendet wird.
 
@@ -75,15 +77,15 @@ Die grundlegenden Informationen identifizieren die Kriterien und kategorisieren 
 
    | Vertikaler Markt | Ziel |
    |--- |--- |
-   | **[!UICONTROL Retail/eCommerce]** | Zum Kauf führende Konversion |
-   | **[!UICONTROL Lead-Generierung/B2B/Finanzdienstleistungen]** | Konversion ohne Kauf |
-   | **[!UICONTROL Medien/Veröffentlichen]** | Interaktion |
+   | **[!UICONTROL Einzelhandel/E-Commerce]** | Zum Kauf führende Konversion |
+   | **[!UICONTROL Lead-Generierung/B2B/Financial Services]** | Konversion ohne Kauf |
+   | **[!UICONTROL Medien/Veröffentlichung]** | Interaktion |
 
    Andere Kriterienoptionen ändern sich je nach ausgewählter Branche.
 
-   ![Abschnitt „Grundlegende Informationen“ im Dialogfeld „Kriterien erstellen“, in dem die Liste „Branche/Vertikal“ geöffnet und ihre drei Optionen hervorgehoben sind](../assets/criteria_create_3.png)
+   ![Abschnitt „Grundlegende Informationen“ im Dialogfeld „Kriterien erstellen“, wobei die Liste „Branche/Vertikal“ geöffnet und ihre drei Optionen hervorgehoben sind](../assets/criteria_create_3.png)
 
-1. Wählen Sie einen **[!UICONTROL Seitentyp]** aus.
+1. Wählen Sie einen **[!UICONTROL Seitentyp]**.
 
    Es können mehrere Seitentypen ausgewählt werden. Gemeinsam helfen die vertikalen und Seitentypen der Branche dabei, gespeicherte Kriterien zu kategorisieren, wodurch die Wiederverwendung von Kriterien für andere [!DNL Recommendations]-Aktivitäten erleichtert wird.
 
@@ -96,35 +98,35 @@ Der Algorithmus bestimmt, wie die Elemente für die Empfehlungen ausgewählt wer
 >title="Profilattribut"
 >abstract="Sie können ein Profilattribut mithilfe von Profilskripts erstellen."
 
-1. Wählen Sie einen **[!UICONTROL Algorithmustyp]** und **[!UICONTROL Algorithmus]**:
+1. **[!UICONTROL Algorithmustyp]** und **[!UICONTROL Algorithmus]** auswählen:
 
-   ![Empfohlener Abschnitt zum Algorithmus](assets/recommended-algorithm.png)
+   ![Empfohlener Algorithmusabschnitt](assets/recommended-algorithm.png)
 
    | Algorithmustyp | Verwendung der verfügbaren Algorithmen / |
    | --- | --- |
-   | **[!UICONTROL Warenkorbbasiert]** | Empfehlungen auf der Grundlage des Warenkorbinhalts des Benutzers aussprechen. <ul><li>**[!UICONTROL Personen, die diese angesehen haben, haben auch Folgendes angesehen]** </li><li>**[!UICONTROL Personen, die diese angesehen haben, kauften auch]**</li><li>**[!UICONTROL Personen, die diese gekauft haben, kauften auch]**</li></ul> |
+   | **[!UICONTROL Warenkorbbasiert]** | Empfehlungen auf der Grundlage des Warenkorbinhalts des Benutzers aussprechen. <ul><li>**[!UICONTROL Personen, die diese angesehen haben, haben auch angesehen]** </li><li>**[!UICONTROL Personen, die diese angesehen haben, haben auch gekauft]**</li><li>**[!UICONTROL Personen, die diese gekauft haben, kauften auch]**</li></ul> |
    | **[!UICONTROL Beliebtheitsbasiert]** | Empfehlungen auf der Grundlage der allgemeinen Popularität eines Elements auf der gesamten Website oder der Popularität von Elementen innerhalb der bevorzugten oder am häufigsten angezeigten Kategorie, Marke, Genre usw. des Benutzers geben. <ul><li>**[!UICONTROL Am häufigsten auf der Website angezeigt]**</li><li>**[!UICONTROL Am häufigsten angezeigt nach Kategorie]**</li><li>**[!UICONTROL Am häufigsten angezeigt nach Elementattribut]**</li><li>**[!UICONTROL Meist gesehen nach Profilattribut]**</li><li>**[!UICONTROL Topverkäufe auf der Website]**</li><li>**[!UICONTROL Topverkäufe nach Kategorie]**</li><li>**[!UICONTROL Topverkäufe nach Artikelattribut]**</li><li>**[!UICONTROL Topverkäufe nach Profilattribut]**</li><li>**[!UICONTROL Am besten nach Analytics-Metrik]**</li></ul> |
-   | **[!UICONTROL Elementbasiert]** | Empfehlungen auf der Grundlage von Elementen geben, die einem Element ähneln, das der Benutzer gerade anzeigt oder kürzlich angeschaut hat. <ul><li>**[!UICONTROL Personen, die dies angesehen haben, haben dies angesehen]**</li><li>**[!UICONTROL Leute, die das angesehen haben, kauften das]**</li><li>**[!UICONTROL Personen, die das gekauft haben, kauften das]**</li><li>**[!UICONTROL Elemente mit ähnlichen Attributen]**</li></ul> |
+   | **[!UICONTROL Elementbasiert]** | Empfehlungen auf der Grundlage von Elementen geben, die einem Element ähneln, das der Benutzer gerade anzeigt oder kürzlich angeschaut hat. <ul><li>**[!UICONTROL Personen, die dies angesehen haben, haben dies angesehen]**</li><li>**[!UICONTROL Personen, die dies angesehen haben, haben dies gekauft]**</li><li>**[!UICONTROL Personen, die dies gekauft haben, haben dies gekauft]**</li><li>**[!UICONTROL Elemente mit ähnlichen Attributen]**</li></ul> |
    | **[!UICONTROL Benutzerbasiert]** | Empfehlungen auf der Grundlage des Benutzerverhaltens aussprechen.<ul><li>**[!UICONTROL Vor Kurzem aufgerufene Artikel]**</li><li>**[!UICONTROL Empfohlen für Sie]**</li></ul> |
    | **[!UICONTROL Benutzerdefinierte Kriterien]** | Empfehlungen basierend auf einer hochgeladenen benutzerdefinierten Datei aussprechen.<ul><li>Benutzerdefinierter Algorithmus</li></ul> |
 
    >[!NOTE]
    >
-   >Wenn **[!UICONTROL Elemente]**/ **[!UICONTROL Medien mit ähnlichen Attributen]** ausgewählt ist, können [Inhaltsähnlichkeitsregeln](#similarity) festgelegt werden.
+   >Wenn **[!UICONTROL Elemente]**/ **[!UICONTROL Medien mit ähnlichen Attributen]** ausgewählt sind, können [Inhaltsähnlichkeitsregeln](#similarity) festgelegt werden.
 
-1. Konfigurieren Sie den Algorithmus nach Bedarf, indem Sie **[!UICONTROL Empfehlungsschlüssel]**, **[!UICONTROL Filterschlüssel]**, **[!UICONTROL Basis für gleichzeitiges Auftreten]**, **[!UICONTROL Analytics-Metrik]** und/oder **[!UICONTROL Elementattribut]** und **[!UICONTROL Profilattribut abgleichen]**. Die verfügbaren Konfigurationsoptionen variieren je nach ausgewähltem Algorithmus.
+1. Konfigurieren Sie den Algorithmus nach Bedarf, indem Sie einen **[!UICONTROL Empfehlungsschlüssel]**, **[!UICONTROL Filterschlüssel]**, **[!UICONTROL Basis für gleichzeitiges Auftreten]**, **[!UICONTROL Analytics-Metrik]** und/oder das **[!UICONTROL Elementattribut]** und das **[!UICONTROL Profilattribut auswählen, die übereinstimmen sollen]**. Die verfügbaren Konfigurationsoptionen variieren je nach ausgewähltem Algorithmus.
 
    Weitere Informationen zur Auswahl eines **[!UICONTROL Empfehlungsschlüssels]** finden Sie unter [Stützen der Empfehlung auf einen Empfehlungsschlüssel](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md).
 
-1. (Bedingt) Wählen Sie für **[!UICONTROL Am häufigsten angezeigt nach Profilattribut]** oder **[!UICONTROL Topverkäufe nach]** Profilattribut) ein **[!UICONTROL Profilattribut]** aus, um die Interaktionsdaten nach folgenden Kriterien zu gruppieren.
+1. (Bedingt) Für **[!UICONTROL Am häufigsten angezeigt nach Profilattribut]** oder **[!UICONTROL Topverkäufe nach Profilattribut]**, wählen Sie ein **[!UICONTROL Profilattribut]**, um die Interaktionsdaten zu gruppieren nach.
 
-   Profilattribute stammen von einem Profilskript, das Besuchermerkmale erfasst, z. B. Region oder Land. Der Skriptname muss das `recsAttribute` Präfix enthalten, sodass er als `user.recsAttribute<Name>` gespeichert wird, z. B. `user.recsAttributeRegion`. Zum Zeitpunkt des Versands stellt [!DNL Target] jedem Besucher die Rangfolgenliste bereit, die seinem eigenen Wert dieses Attributs entspricht.
+   Profilattribute stammen von einem Profilskript, das Besuchermerkmale erfasst, z. B. Region oder Land. Der Skriptname muss das Präfix `recsAttribute` aufweisen, daher wird er als `user.recsAttribute<Name>` gespeichert, z. B. `user.recsAttributeRegion`. Zum Zeitpunkt des Versands stellt [!DNL Target] jedem Besucher die Rangliste bereit, die seinem eigenen Wert dieses Attributs entspricht.
 
 ## [!UICONTROL Inhalt sichern] {#content}
 
-**[!UICONTROL Inhalt sichern]** bestimmen, was passiert, wenn die Anzahl der empfohlenen Elemente nicht dem „Recommendations[Design &#x200B;](/help/main/c-recommendations/c-design-overview/design-overview.md). Kriterien können weniger Empfehlungen zurückgeben als im Design-Aufruf vorgesehen. Wenn das Design beispielsweise Slots für vier Elemente hat, die Kriterien jedoch nur zwei Elemente verursachen, die empfohlen werden, können die verbleibenden Slots leer gelassen oder mit Backup-Empfehlungen gefüllt werden oder es können keine Recommendations angezeigt werden.
+**[!UICONTROL Regeln für Sicherungsinhalte]** bestimmen, was passiert, wenn die Anzahl der empfohlenen Elemente nicht dem [Recommendations-Design entspricht](/help/main/c-recommendations/c-design-overview/design-overview.md). Kriterien können weniger Empfehlungen zurückgeben als im Design-Aufruf vorgesehen. Wenn das Design beispielsweise Slots für vier Elemente hat, die Kriterien jedoch nur zwei Elemente verursachen, die empfohlen werden, können die verbleibenden Slots leer gelassen oder mit Backup-Empfehlungen gefüllt werden oder es können keine Recommendations angezeigt werden.
 
-1. (Optional) Aktivieren Sie die Option **[!UICONTROL Teilweises Design-Rendering]** .
+1. (Optional) Aktivieren Sie die Option **[!UICONTROL Teilweises Design-Rendering]**.
 
    Es sind so viele Steckplätze wie möglich belegt, aber die Design-Vorlage kann Leerraum für die verbleibenden Steckplätze enthalten. Wenn diese Option deaktiviert ist und nicht genügend Inhalt vorhanden ist, um alle verfügbaren Slots zu füllen, werden keine Empfehlungen bereitgestellt und stattdessen Standardinhalte angezeigt.
 
@@ -136,9 +138,9 @@ Der Algorithmus bestimmt, wie die Elemente für die Empfehlungen ausgewählt wer
 
    ![4 x 1 Design](../assets/velocity_example.png)
 
-   Wenn die Kriterien dazu führen, dass nur zwei Elemente empfohlen werden und die Option **[!UICONTROL Teilweises Design-Rendering]** aktiviert ist, werden die ersten beiden Slots gefüllt und die verbleibenden zwei Slots bleiben leer. Wenn die Option **[!UICONTROL Backup-Inhalt anzeigen]** aktiviert ist, werden die ersten beiden Slots auf der Grundlage der angegebenen Kriterien und die verbleibenden zwei Slots auf der Grundlage der Backup-Empfehlungen gefüllt.
+   Wenn die Kriterien dazu führen, dass nur zwei Elemente empfohlen werden und die Option **[!UICONTROL Teilweises Design-Rendering]** aktiviert ist, sind die ersten beiden Slots gefüllt und die verbleibenden zwei Slots bleiben leer. Wenn die Option **[!UICONTROL Backup-Inhalt anzeigen]** aktiviert ist, werden die ersten beiden Slots auf der Grundlage der angegebenen Kriterien und die verbleibenden zwei Slots auf der Grundlage der Backup-Empfehlungen gefüllt.
 
-   +++ Die folgende Matrix zeigt das Ergebnis für jede Kombination der Optionen **[!UICONTROL Teilweises Design-Rendering]** und **[!UICONTROL Backup-Inhalt]**
+   +++ Die folgende Matrix zeigt das Ergebnis für jede Kombination der Optionen **[!UICONTROL Teilweises Design-Rendering]** und **[!UICONTROL Inhalt sichern]**
 
    | Teilweises Entwurfs-Rendering | Backup-Inhalt | Ergebnis |
    |--- |--- |--- |
@@ -147,36 +149,36 @@ Der Algorithmus bestimmt, wie die Elemente für die Empfehlungen ausgewählt wer
    | Aktiviert | Aktiviert | Backup-Empfehlungen füllen die verfügbaren Design-„Slots“ aus und geben das Design vollständig wieder.<br>Sollte die Anwendung von Einschlussregeln auf die Ersatzempfehlungen die Anzahl an geeigneten Ersatzempfehlungen so stark einschränken, dass der Entwurf nicht vervollständigt werden kann, wird der Entwurf nur teilweise gerendert.<br>In dem Fall, dass die Kriterien keine Empfehlungen zurückgeben und die Einschlussregeln die Ersatzempfehlungen auf null reduzieren, wird der Entwurf durch Standardinhalte ersetzt. |
    | Deaktiviert | Aktiviert | Backup-Empfehlungen füllen die verfügbaren Design-„Slots“ aus und geben das Design vollständig wieder.<br>Sollte die Anwendung von Einschlussregeln auf die Ersatzempfehlungen die Anzahl an geeigneten Ersatzempfehlungen so stark einschränken, dass der Entwurf nicht vervollständigt werden kann, wird der Entwurf durch Standardinhalte ersetzt und es werden keine Empfehlungen angezeigt. |
 
-   Weitere Informationen finden Sie unter [Verwenden einer Sicherungsempfehlung](/help/main/c-recommendations/c-algorithms/backup-recs.md).
+   Weitere Informationen finden Sie unter [Verwenden einer Reserve-Recommendation](/help/main/c-recommendations/c-algorithms/backup-recs.md).
    +++
 
-1. (Bedingt) Wenn **[!UICONTROL Sicherungsinhalt anzeigen]** aktiviert ist, kann **[!UICONTROL Einschlussregeln auf Sicherungsempfehlungen anwenden]** auch aktiviert werden.
+1. (Bedingt) Wenn **[!UICONTROL Sicherungsinhalt anzeigen]** aktiviert ist, können **[!UICONTROL Einschlussregeln auf Sicherungsempfehlungen anwenden]** ebenfalls aktiviert werden.
 
    Einschlussregeln bestimmen, welche Elemente in den Empfehlungen enthalten sind. Die verfügbaren Optionen hängen von der vertikalen Märkte ab.
 
-   Weitere Informationen finden Sie [&#x200B; „Einschlussregeln angeben](#inclusion) unten.
+   Weitere Informationen finden Sie unten unter [Einschlussregeln angeben](#inclusion).
 
 ## [!UICONTROL Daten-Source] {#data-source}
 
 Die Datenquelle bestimmt die von den Kriterien verwendeten Verhaltensdaten und den Zeitbereich dieser Daten.
 
-1. Wählen Sie die gewünschte **[!UICONTROL Verhaltensdaten-Source]** aus: **[!UICONTROL Adobe Target]** oder **[!UICONTROL Analytics]**.
+1. Wählen Sie die gewünschten **[!UICONTROL Verhaltensdaten für Source]** aus: **[!UICONTROL Adobe Target]** oder **[!UICONTROL Analytics]**.
 
    >[!NOTE]
    >
    >Der Abschnitt **[!UICONTROL Verhaltensdaten-Source]** wird nur angezeigt, wenn die Implementierung [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) verwendet.
 
-   ![Abschnitt „Data Source&quot; mit hervorgehobenen Source-Optionen für Verhaltensdaten, Adobe Target und Analytics](../assets/criteria_create_4.png)
+   ![Abschnitt zu Data Source mit den hervorgehobenen Source-Optionen für Verhaltensdaten zu Adobe Target und Analytics](../assets/criteria_create_4.png)
 
-   Wählen **[!UICONTROL unter]** die gewünschte Report Suite aus.
+   Wählen Sie für **[!UICONTROL Analytics]** die gewünschte Report Suite aus.
 
    +++ Verfügbarkeit der Kriterien, wenn Analytics die Datenquelle ist
 
-   Wenn [!DNL Adobe Analytics] die Verhaltensdatenquelle ist, hängt die Zeit bis zur Verfügbarkeit eines neuen Kriteriums davon ab, ob die ausgewählte Report Suite und das Lookback-Fenster für andere Kriterien verwendet wurden:
+   Wenn [!DNL Adobe Analytics] die Verhaltensdatenquelle ist, hängt die Zeit, bis ein neues Kriterium verfügbar ist, davon ab, ob die ausgewählte Report Suite und das Lookback-Fenster für ein anderes Kriterium verwendet wurden:
 
-   * **Einmalige Einrichtung der Report Suite**: Wenn eine Report Suite zum ersten Mal mit einem Datumsbereich-Lookback-Fenster verwendet wird, kann es zwei bis sieben Tage dauern, bis [!DNL Target Recommendations] die Verhaltensdaten für die ausgewählte Report Suite von [!DNL Analytics] vollständig heruntergeladen hat. Dieser Zeitrahmen hängt von der [!DNL Analytics] Systemlast ab.
+   * **Einmalige Einrichtung der Report Suite**: Wenn eine Report Suite zum ersten Mal mit einem Datumsbereich-Lookback-Fenster verwendet wird, kann es zwei bis sieben Tage dauern, bis [!DNL Target Recommendations] die Verhaltensdaten für die ausgewählte Report Suite von [!DNL Analytics] vollständig heruntergeladen hat. Dieser Zeitrahmen hängt von der Systemlast [!DNL Analytics] ab.
    * **Neue oder bearbeitete Kriterien mit einer bereits verfügbaren Report Suite**: Wenn beim Erstellen eines neuen Kriteriums oder Bearbeiten eines vorhandenen Kriteriums die ausgewählte Report Suite bereits mit [!DNL Target Recommendations] verwendet wurde und der Datenbereich gleich oder größer dem ausgewählten Datenbereich ist, sind die Daten sofort verfügbar und es ist keine einmalige Einrichtung erforderlich. In diesem Fall oder wenn die Einstellungen eines Algorithmus bearbeitet werden, ohne dass die ausgewählte Report Suite oder der ausgewählte Datumsbereich geändert wird, wird der Algorithmus innerhalb von 12 Stunden ausgeführt bzw. erneut ausgeführt.
-   * **Laufende Ausführung von Algorithmen**: Daten werden täglich von [!DNL Analytics] zu [!DNL Target Recommendations] übertragen. Beispiel: Bei der Empfehlung **[!UICONTROL Angezeigte Affinität]** wird beim Anzeigen eines Produkts durch einen Benutzer nahezu in Echtzeit ein Tracking-Aufruf für die Produktansicht an [!DNL Analytics] übergeben. Die [!DNL Analytics]-Daten werden am Morgen des nächsten Tages an [!DNL Target] gesendet und [!DNL Target] führt den Algorithmus in weniger als 12 Stunden aus.
+   * **Laufende Ausführung von Algorithmen**: Daten werden täglich von [!DNL Analytics] zu [!DNL Target Recommendations] übertragen. Beispiel: Für die Empfehlung **[!UICONTROL Angezeigte Affinität]** wird beim Anzeigen eines Produkts durch einen Benutzer nahezu in Echtzeit ein Tracking-Aufruf für die Produktansicht an [!DNL Analytics] übergeben. Die [!DNL Analytics]-Daten werden am Morgen des nächsten Tages an [!DNL Target] gesendet und [!DNL Target] führt den Algorithmus in weniger als 12 Stunden aus.
 
    Weitere Informationen finden Sie unter [Verwenden von Adobe Analytics mit Target Recommendations](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md).
 
@@ -184,9 +186,9 @@ Die Datenquelle bestimmt die von den Kriterien verwendeten Verhaltensdaten und d
 
 
 
-1. Legen Sie das **[!UICONTROL Lookback-Fenster]** fest, um den Zeitbereich der verfügbaren historischen Benutzerverhaltensdaten zu bestimmen, die bei der Bestimmung der anzuzeigenden Empfehlungen verwendet werden sollen. Diese Option steht für alle Algorithmen mit Ausnahme von **[!UICONTROL Elementen mit ähnlichen Attributen]** und **[!UICONTROL benutzerdefinierten Algorithmen]** zur Verfügung.
+1. Legen Sie das **[!UICONTROL Lookback-Fenster]** fest, um den Zeitbereich der verfügbaren historischen Benutzerverhaltensdaten zu bestimmen, die bei der Bestimmung der anzuzeigenden Empfehlungen verwendet werden sollen. Diese Option ist für alle Algorithmen verfügbar, mit Ausnahme von **[!UICONTROL Elementen mit ähnlichen Attributen]** und **[!UICONTROL benutzerdefinierten Algorithmen]**.
 
-   Wählen Sie für eine Site mit viel Traffic, bei der sich das Verhalten häufig ändert, ein kürzeres Datenfenster. Ein kürzeres Fenster ermöglicht [!DNL Recommendations], besser auf Veränderungen am Markt und im Unternehmen zu reagieren. [!DNL Recommendations] erkennt dann beispielsweise Änderungen im Besucherverhalten, wenn Besucher mit dem saisonalen Einkaufen beginnen, z. B. mit dem Einkaufen in die Schule oder zu Weihnachten, und empfiehlt Artikel, die für diese Einkaufssaisons geeignet sind.
+   Wählen Sie für eine Site mit viel Traffic, bei der sich das Verhalten häufig ändert, ein kürzeres Datenfenster. Ein kürzeres Fenster macht [!DNL Recommendations] reaktionsfähiger auf Änderungen im Markt und im Unternehmen. Beispielsweise erkennt [!DNL Recommendations] dann Änderungen im Besucherverhalten, wenn Besucher mit dem saisonalen Einkaufen beginnen, z. B. Einkaufen zurück zur Schule oder Weihnachten, und empfiehlt Artikel, die für diese Einkaufssaisons geeignet sind.
 
    Wenn die Site nicht viele Daten enthält oder sich das Besucherverhalten nicht häufig ändert, wählen Sie ein längeres Fenster aus. Für viele Sites führt jedoch ein kürzeres Fenster zu qualitativ hochwertigeren Empfehlungen.
 
@@ -194,13 +196,13 @@ Die Datenquelle bestimmt die von den Kriterien verwendeten Verhaltensdaten und d
 
    | Option „Lookback-Fenster“ | Aktualisierte Häufigkeit (wird beim Bewegen des Mauszeigers angezeigt) | Unterstützte Algorithmen |
    | --- | --- | --- |
-   | Sechs Stunden | Algorithmus wird alle 3-6 Stunden ausgeführt | **[!UICONTROL Beliebtheitsalgorithmen]** wenn die ausgewählte **[!UICONTROL Verhaltensdaten-Source]** [!DNL Adobe Target] wird |
-   | Ein Tag | Algorithmus wird alle 12-24 Stunden ausgeführt | **[!UICONTROL Beliebtheitsbasierte]** Algorithmen |
-   | Zwei Tage | Algorithmus wird alle 12-24 Stunden ausgeführt | <ul><li>**[!UICONTROL Beliebtheitsbasierte]** Algorithmen</li><li>**[!UICONTROL Elementbasierte]** Algorithmen</li><li>**[!UICONTROL Benutzerbasierte]** Algorithmen</li><li>**[!UICONTROL Warenkorb-basierte]** Algorithmen</li></ul> |
-   | Eine Woche | Algorithmus wird alle 24-48 Stunden ausgeführt | <ul><li>**[!UICONTROL Beliebtheitsbasierte]** Algorithmen</li><li>**[!UICONTROL Elementbasierte]** Algorithmen</li><li>**[!UICONTROL Benutzerbasierte]** Algorithmen</li><li>**[!UICONTROL Warenkorb-basierte]** Algorithmen</li></ul> |
-   | Zwei Woche | Algorithmus wird alle 24-48 Stunden ausgeführt | <ul><li>**[!UICONTROL Beliebtheitsbasierte]** Algorithmen</li><li>**[!UICONTROL Elementbasierte]** Algorithmen</li><li>Alle **[!UICONTROL benutzerbasierten]** Algorithmen</li><li>**[!UICONTROL Warenkorb-basierte]** Algorithmen</li></ul> |
-   | Ein Monat (30 Tage) | Algorithmus wird alle 24-48 Stunden ausgeführt | <ul><li>**[!UICONTROL Beliebtheitsbasierte]** Algorithmen</li><li>**[!UICONTROL Elementbasierte]** Algorithmen</li><li>**[!UICONTROL Benutzerbasierte]** Algorithmen</li><li>**[!UICONTROL Warenkorb-basierte]** Algorithmen</li></ul> |
-   | Zwei Monate (61 Tage) | Algorithmus wird alle 24-48 Stunden ausgeführt | <ul><li>**[!UICONTROL Beliebtheitsbasierte]** Algorithmen</li><li>**[!UICONTROL Elementbasierte]** Algorithmen</li><li>**[!UICONTROL Benutzerbasierte]** Algorithmen</li><li>**[!UICONTROL Warenkorb-basierte]** Algorithmen</li></ul> |
+   | Sechs Stunden | Algorithmus wird alle 3-6 Stunden ausgeführt | **[!UICONTROL Popularitätsbasierte]** Algorithmen, wenn die ausgewählten **[!UICONTROL Verhaltensdaten-Source]** [!DNL Adobe Target] sind |
+   | Ein Tag | Algorithmus wird alle 12-24 Stunden ausgeführt | **[!UICONTROL Popularitätsbasierte]** Algorithmen |
+   | Zwei Tage | Algorithmus wird alle 12-24 Stunden ausgeführt | <ul><li>**[!UICONTROL Popularitätsbasierte]** Algorithmen</li><li>**[!UICONTROL Elementbasierte]** Algorithmen</li><li>**[!UICONTROL Benutzerbasierte]** Algorithmen</li><li>**[!UICONTROL Warenkorb-basierte]** Algorithmen</li></ul> |
+   | Eine Woche | Algorithmus wird alle 24-48 Stunden ausgeführt | <ul><li>**[!UICONTROL Popularitätsbasierte]** Algorithmen</li><li>**[!UICONTROL Elementbasierte]** Algorithmen</li><li>**[!UICONTROL Benutzerbasierte]** Algorithmen</li><li>**[!UICONTROL Warenkorb-basierte]** Algorithmen</li></ul> |
+   | Zwei Woche | Algorithmus wird alle 24-48 Stunden ausgeführt | <ul><li>**[!UICONTROL Popularitätsbasierte]** Algorithmen</li><li>**[!UICONTROL Elementbasierte]** Algorithmen</li><li>Alle **[!UICONTROL benutzerbasierten]** Algorithmen</li><li>**[!UICONTROL Warenkorb-basierte]** Algorithmen</li></ul> |
+   | Ein Monat (30 Tage) | Algorithmus wird alle 24-48 Stunden ausgeführt | <ul><li>**[!UICONTROL Popularitätsbasierte]** Algorithmen</li><li>**[!UICONTROL Elementbasierte]** Algorithmen</li><li>**[!UICONTROL Benutzerbasierte]** Algorithmen</li><li>**[!UICONTROL Warenkorb-basierte]** Algorithmen</li></ul> |
+   | Zwei Monate (61 Tage) | Algorithmus wird alle 24-48 Stunden ausgeführt | <ul><li>**[!UICONTROL Popularitätsbasierte]** Algorithmen</li><li>**[!UICONTROL Elementbasierte]** Algorithmen</li><li>**[!UICONTROL Benutzerbasierte]** Algorithmen</li><li>**[!UICONTROL Warenkorb-basierte]** Algorithmen</li></ul> |
 
    +++
 
@@ -208,15 +210,15 @@ Die Datenquelle bestimmt die von den Kriterien verwendeten Verhaltensdaten und d
 
 Verwenden Sie Regeln zur **[!UICONTROL Ähnlichkeit von Inhalten]** für die Bereitstellung von Empfehlungen basierend auf Artikeln oder Medienattributen.
 
-![Abschnitt „Inhaltsähnlichkeit“ mit einer entity.name-Regel und den hervorgehobenen Schaltflächen „Regel hinzufügen“ und „Regeln löschen“](../assets/criteria_create_5.png)
+![Inhaltsähnlichkeitsabschnitt mit einer entity.name-Regel und den hervorgehobenen Schaltflächen „Regel hinzufügen“ und „Regeln löschen“](../assets/criteria_create_5.png)
 
 Mithilfe der Funktion für Ähnlichkeit von Inhalten werden Artikelattribut-Schlüsselwörter verglichen und Empfehlungen basierend darauf erstellt, wie viele Schlüsselwörter die verschiedenen Artikel gemeinsam haben. Für Empfehlungen, die auf Inhaltsähnlichkeit basieren, sind keine historischen Daten erforderlich.
 
-Die Ähnlichkeit des Inhalts ist für neue Elemente wirksam, die wahrscheinlich nicht in Empfehlungen angezeigt werden, indem *Personen, die diese Ansicht angezeigt haben, auch angezeigt haben* und andere Logiken verwendet werden, die auf vergangenem Verhalten basieren. Es kann auch Empfehlungen für neue Besucher generieren, die keine früheren Käufe oder andere historische Daten haben.
+Die Ähnlichkeit des Inhalts ist für neue Elemente wirksam, die wahrscheinlich nicht in Empfehlungen angezeigt werden, wenn *Personen, die diese Ansicht angezeigt haben, sich auch* angesehen haben, und andere Logiken, die auf vergangenem Verhalten basieren. Es kann auch Empfehlungen für neue Besucher generieren, die keine früheren Käufe oder andere historische Daten haben.
 
-Wenn **[!UICONTROL Elementbasiert/]**&#x200B;**[!UICONTROL Element mit ähnlichen Attributen]** ausgewählt ist, können Regeln erstellt werden, um die Bedeutung bestimmter Elementattribute für die Bestimmung von Empfehlungen zu erhöhen oder zu verringern. Bei Elementen wie Büchern kann die Wichtigkeit von Attributen wie *genre*, *author*, *series* usw. erhöht werden, um ähnliche Bücher zu empfehlen.
+Wenn **[!UICONTROL Elementbasiertes]**/ **[!UICONTROL Element mit ähnlichen Attributen]** ausgewählt ist, können Regeln erstellt werden, um die Bedeutung bestimmter Elementattribute für die Bestimmung von Empfehlungen zu erhöhen oder zu verringern. Bei Elementen wie Büchern kann die Wichtigkeit von Attributen wie *Genre*, *Autor*, *Reihe* usw. erhöht werden, um ähnliche Bücher zu empfehlen.
 
-Die Inhaltsähnlichkeit verwendet Schlüsselwörter, um Elemente zu vergleichen, sodass einige Attribute, wie *Nachricht* oder *Beschreibung*, „Rauschen“ in den Vergleich einführen können. Es können Regeln erstellt werden, um diese Attribute zu ignorieren.
+Die Inhaltsähnlichkeit verwendet Schlüsselwörter, um Elemente zu vergleichen, sodass einige Attribute, wie z. B. *Nachricht* oder *Beschreibung*, „Rauschen“ in den Vergleich einbringen können. Es können Regeln erstellt werden, um diese Attribute zu ignorieren.
 
 Standardmäßig sind alle Attribute auf den Wert *Grundlinie* eingestellt. Eine Regel ist nur erforderlich, um diese Einstellung zu ändern.
 
@@ -238,7 +240,7 @@ Die Optionen für die Einschlussregeln variieren je nach vertikalem Markt. Einsc
 
 Mit den folgenden Schritten wird eine einfache Einschlussregel erstellt, die nur Damenschuhe mit einem Inventar von mehr als 50 und einem Preis zwischen 25 und 45 US-Dollar anzeigt:
 
-1. (Bedingt) Aktivieren Sie **[!UICONTROL Zulassen, dass kürzlich gekaufte Artikel empfohlen werden]**.
+1. (Bedingt) **[!UICONTROL Zulassen, dass kürzlich gekaufte Artikel empfohlen werden]**.
 
    Diese Einstellung basiert auf `productPurchasedId`. Das Standardverhalten ist es, zuvor gekaufte Artikel nicht zu empfehlen. In den meisten Fällen sollten Artikel, die ein Kunde kürzlich gekauft hat, nicht beworben werden. Die Einstellung ist nützlich für Gegenstände, die normalerweise nur einmal gekauft werden, wie Kajaks. Aktivieren Sie diese Option für Artikel, die wiederholt gekauft werden, z. B. Shampoo oder andere persönliche Artikel.
 
@@ -282,4 +284,6 @@ Beispielsweise kann eine höhere Gewichtung auf Artikel im Angebot angewendet we
 
 Klicken Sie abschließend auf **[!UICONTROL Erstellen]**.
 
-Wenn eine neue **[!UICONTROL Recommendations]**-Aktivität erstellt oder eine vorhandene bearbeitet wird, ist **[!UICONTROL Kontrollkästchen „Kriterien für später]**&quot; standardmäßig aktiviert. Um die Verwendung der Kriterien in anderen Aktivitäten zu verhindern, deaktivieren Sie vor dem Speichern das Kontrollkästchen.
+Wenn eine neue **[!UICONTROL Recommendations]**-Aktivität erstellt oder eine vorhandene bearbeitet wird, ist das Kontrollkästchen **[!UICONTROL Kriterien für später speichern]** standardmäßig aktiviert. Um die Verwendung der Kriterien in anderen Aktivitäten zu verhindern, deaktivieren Sie vor dem Speichern das Kontrollkästchen.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-new-algorithm.md}}

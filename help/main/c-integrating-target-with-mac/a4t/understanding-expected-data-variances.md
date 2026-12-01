@@ -1,8 +1,10 @@
 ---
 keywords: Datenabweichungen; Analytics; Unterschiede; Varianz; a4t; Analytics für Target; Analytics als Berichtsquelle; Diskrepanzen; Diskrepanz
-description: Erfahren Sie mehr über die erwarteten Datenabweichungen zwischen Adobe [!DNL Target] und Analytics, wenn Sie Analytics for [!DNL Target] (A4T) nicht verwenden. Dadurch werden Datenabweichungen vollständig beseitigt.
+description: Erfahren Sie mehr über die erwarteten Datenabweichungen zwischen Adobe [!DNL Target] und Analytics, wenn Sie Analytics nicht für [!DNL Target] (A4T) verwenden. Dadurch wird die Datenabweichung vollständig beseitigt.
 title: Wie hoch ist die erwartete Datenabweichung zwischen Analytics und A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 9e63f309-8ec1-4ed5-a1f9-6c3098a7b8f6
 TQID: 'https://experienceleague.adobe.com/ElzOVANCbFvKaQX5D9-gyhWTjAA1rRU1BZZj-tkpdQg'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '732'
 ht-degree: 45%
@@ -49,7 +51,7 @@ Auch wenn sich die Daten selbst deutlich unterscheiden, stimmen die Trends in de
 
 [!DNL Analytics] verwendet ein auf Besuchen und Transaktionen basierendes System, wohingegen besucherbasierte Metriken verwendet. [!DNL Target] Wenn ein Besucher eine Seite öffnet, wird dies in [!DNL Analytics] als Besuch gezählt, aber [!DNL Target] zählt den Besuch erst, wenn die in der Aktivität festgelegten Bedingungen erfüllt sind.
 
-Berichte in [!DNL Target] zeigen die Leistung basierend auf der Konversions-Mbox an, die beim Definieren der Aktivität ausgewählt wurde. Diese Konversions-Mbox-Daten werden jedoch nicht an [!DNL Analytics] gesendet, das entsprechend der Definition in Ihrer [!DNL Analytics]-Tagging-Implementierung über eigene Konversionsvariablen verfügt. Wenn Sie identische Daten erwarten (z. B. wenn eine retailer-Bestellungsbestätigung angibt, dass die Seite sowohl eine Konversions-Mbox als auch ein [!DNL Analytics] Kaufereignis enthält), können die Daten aufgrund der Platzierung dieser Tags unterschiedlich sein. Im Großen und Ganzen sind die Tendenzen in den Berichten über die beiden Produkte ähnlich.
+Berichte in [!DNL Target] zeigen die Leistung basierend auf der Konversions-Mbox, die beim Definieren der Aktivität ausgewählt wurde. Diese Konversions-Mbox-Daten werden jedoch nicht an [!DNL Analytics] gesendet, die ihre eigenen Konversionsvariablen hat, wie von Ihrer [!DNL Analytics]-Tagging-Implementierung definiert. Wenn Sie identische Daten erwarten (z. B. wenn eine retailer-Bestellungsbestätigung angibt, dass die Seite sowohl eine Konversions-Mbox als auch ein [!DNL Analytics]-Kaufereignis enthält), können die Daten aufgrund der Platzierung dieser Tags unterschiedlich sein. Im Großen und Ganzen sind die Tendenzen in den Berichten über die beiden Produkte ähnlich.
 
 Erwartete Datenabweichungen können sowohl technischer als auch geschäftlicher Natur sein.
 
@@ -73,3 +75,5 @@ Datenabweichungen können durch die folgenden geschäftlichen Unterschiede entst
 * Aktivitätsprioritäten können einige Besucher einschließen und andere auf einer Seite ausschließen
 * Besucherinnen und Besucher, die einmal konvertiert haben, können erneut gezählt werden, wenn sie die Aktivität erneut aufrufen
 * [!DNL Analytics] zählt alle Konversionen für alle Besuche und Besucher, [!DNL Target] zählt jedoch nur Konversionen für Besuche und Besucher, die in der Aktivität inbegriffen sind
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-understanding-expected-data-variances.md}}

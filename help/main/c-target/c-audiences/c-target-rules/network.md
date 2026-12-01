@@ -1,8 +1,10 @@
 ---
 keywords: Targeting; Netzwerk; Zielnetzwerk; ISP; Domänenname; Verbindungsgeschwindigkeit; Target ISP; Zieldomänenname; Zielverbindungsgeschwindigkeit
-description: Erfahren Sie, wie Sie Zielgruppen in  [!DNL Adobe Target]  basierend auf Netzwerkdetails erstellen.
+description: Erfahren Sie, wie Sie in [!DNL Adobe Target] Zielgruppen basierend auf Netzwerkdetails erstellen.
 title: Kann ich Besuchende auf der Grundlage von Netzwerkoptionen ansprechen?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 0a479d6d-ca17-43b8-9a42-8e68f31d4d54
 TQID: https://experienceleague.adobe.com/x6w2aeBu4enUJGJOFRIMidl2RaXRf-ZEwUErbB95yrY
 product_v2:
@@ -14,20 +16,18 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 507
+source-wordcount: '508'
 ht-degree: 65%
-
 ---
-
 # Netzwerk
 
-Sie können Zielgruppen in [!DNL Adobe Target] basierend auf Netzwerkdetails wie ISP, Domain-Name und Verbindungsgeschwindigkeit erstellen.
+Zielgruppen können in [!DNL Adobe Target] basierend auf Netzwerkdetails wie ISP, Domain-Name und Verbindungsgeschwindigkeit erstellt werden.
 
-1. Klicken Sie in der [!DNL Target] auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
+1. Klicken Sie in der [!DNL Target]-Benutzeroberfläche auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
 1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
-1. Ziehen Sie &quot;**[!UICONTROL &quot; per Drag-and]** Drop in den Audience Builder-Bereich.
+1. Ziehen Sie **[!UICONTROL Netzwerk]** per Drag-and-Drop in den Audience Builder-Bereich.
 1. Klicken Sie auf **[!UICONTROL Auswählen]** und wählen Sie anschließend eine der folgenden Optionen aus:
 
    * **ISP:** Ein ISP ist eine Organisation, die ihren Abonnenten Internetzugang ermöglicht, in der Regel gegen eine monatliche oder jährliche Gebühr. Viele ISPs bieten weitere Services, wie Webhosting oder E-Mail. Das ISP-Feld enthält entweder einen kommerziellen ISP (beispielsweise Telekom oder Vodafone) oder eine andere Entität, wie beispielsweise ein Unternehmen oder eine Bildungseinrichtung.
@@ -56,7 +56,7 @@ Sie können Zielgruppen in [!DNL Adobe Target] basierend auf Netzwerkdetails wie
 
      Sie können die Werte des ISP und des Domänennamens testen. [https://www.whoismyisp.org](https://www.whoismyisp.org) ist eine gute Ressource für Targeting-Zwecke. Sie können die oben in der Tabelle angegebenen Beispiel-IP-Adressen verwenden oder eine eigene eingeben. Verwenden Sie dann den Parameter `mboxOverride.browserIp= URL`, um diese IP-Adresse zu imitieren.
 
-   * **Domain-Name** Dieser Name ist der Domain-Name für die IP-Adresse des Besuchers. Dieser Name ist nicht der Domain-Name der Website, die Sie mit [!DNL Target] verwenden. Dieser Domänenname bezieht sich auf die IP-Adresse des Besuchers und wird manchmal auch als Hostname bezeichnet. Er ähnelt dem Namen des ISPs. Manchmal verweist der Hostname auf ältere Namen von Unternehmen, die ihren ISP-Namen umbenannt haben, aber nicht auf den Domain-Namen.
+   * **Domain-Name:** Dieser Name ist der Domain-Name für die IP-Adresse des Besuchers. Dieser Name ist nicht der Domain-Name der Website, die Sie mit [!DNL Target] verwenden. Dieser Domänenname bezieht sich auf die IP-Adresse des Besuchers und wird manchmal auch als Hostname bezeichnet. Er ähnelt dem Namen des ISPs. Manchmal verweist der Hostname auf ältere Namen von Unternehmen, die ihren ISP-Namen umbenannt haben, aber nicht auf den Domain-Namen.
    * **Verbindungsgeschwindigkeit:** Diese Geschwindigkeit ist die Geschwindigkeit der Internetverbindung des Besuchers. Es sind unter anderem folgende Optionen verfügbar: Breitband, Kabel, Einwahl, Mobil, OC3, OC12, Satellit, T1, T2 und Drahtlos, xDSL.
 
      Dieses Feld basiert auf dem Verbindungstyp, nicht auf der tatsächlichen Geschwindigkeit. [!DNL Target] kann die genauen Geschwindigkeiten von Verbindungen nicht ermitteln. Der Breitband-Verbindungstyp wird verwendet, wenn kein Hinweis auf andere Verbindungstypen vorhanden ist und somit keine bestimmte Verbindung gewählt werden kann.
@@ -64,7 +64,7 @@ Sie können Zielgruppen in [!DNL Adobe Target] basierend auf Netzwerkdetails wie
 1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
 1. Klicken Sie auf **[!UICONTROL Fertig]**.
 
-Die folgende Abbildung zeigt eine Zielgruppe, die Besucher, die AT&amp;T verwenden, mit einer Verbindungsgeschwindigkeit von [!UICONTROL Mobile] anspricht.
+Die folgende Abbildung zeigt eine Zielgruppe, die Besuchende mit AT&amp;T mit einer Verbindungsgeschwindigkeit von [!UICONTROL Mobile] anspricht.
 
 ![Netzwerk als Zielgruppe](assets/target_network.png)
 
@@ -76,3 +76,5 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Festlegen von Zielgruppenkategorien
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-network.md}}

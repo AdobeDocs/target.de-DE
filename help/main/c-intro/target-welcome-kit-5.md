@@ -3,6 +3,8 @@ keywords: Welcome Kit; Target Welcome Kit; Intro; Einführung; Erste Schritte
 description: Wo finde ich Ideen und Anregungen für meine Test- und Personalisierungsaktivitäten mit Adobe Target?
 title: Wo finde ich Ideen für meine Test- und Personalisierungsinitiativen?
 feature: Overview
+role: User
+level: Beginner
 exl-id: ac4eb710-3f8b-417f-ad8a-ebe48771170d
 TQID: 'https://experienceleague.adobe.com/8pCTZy1NR9Pt-TEWZFDinlS66fxhlYybFe69QrpMyT4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1077'
 ht-degree: 91%
@@ -96,3 +98,5 @@ Berücksichtigen Sie die folgenden Erfahrungswerte, bevor Sie zum nächsten Kapi
 * Mindestkonfidenzniveau des Ergebnisses: Führen Sie eine Testaktivität so lange aus, bis das Ergebnis eine Konfidenz von mindestens 90 % erreicht.
 * Mindestanzahl der Konversionen pro Erlebnis: Führen Sie eine Testaktivität so lange aus, bis mindestens 500 Konversionen pro Erlebnis erreicht sind.
 * Konsistenz der Ergebnisse: Überprüfen Sie in der Diagrammansicht von [!DNL Target], ob die Ergebnisse stabil und konsistent sind.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-5.md}}

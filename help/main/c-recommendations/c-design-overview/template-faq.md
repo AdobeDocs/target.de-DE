@@ -1,9 +1,11 @@
 ---
 keywords: Empfehlungen;häufig gestellte Fragen;FAQ
-description: Häufig gestellte Fragen (FAQs) und Antworten zu [!DNL Target Recommendations].
+description: Häufig gestellte Fragen (FAQs) und Antworten zu [!DNL Target Recommendations] Entwürfen.
 title: 'Häufig gestellte Fragen: Entwürfe'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: e970f734-9bc7-43b8-af1b-75e527d6353c
 TQID: 'https://experienceleague.adobe.com/xRu0XEnc8wX8PZngba7CO67mFdja7HALL-1OSnhAmuY'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: d5030abcda38bbc6d33b88ce3bb5d64f69e4e492
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 19%
@@ -27,13 +29,13 @@ ht-degree: 19%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** finden Sie Antworten auf häufig gestellte Fragen zu [!DNL Adobe Target] [!DNL Recommendations].
+**Auf dieser Seite:** Antworten auf häufig gestellte Fragen zu [!DNL Adobe Target] [!DNL Recommendations] Designs.
 
 >[!ENDSHADEBOX]
 
 +++ Wie kann der Preis eines empfohlenen Artikels beide Ziffern rechts vom Dezimalpunkt anzeigen?
 
-Standardmäßig zeigen in Designs zurückgegebene numerische Werte (z. B. `entity.value`) nach dem Dezimalpunkt keine nachfolgenden Nullen an. Beispiel: Wenn ein Artikel 35,00 $ kostet, `entity.value` gleich 35 ist und nur 35 $ auf der Seite angezeigt werden, nicht 35,00 $.
+Standardmäßig zeigen numerische Werte (z. B. `entity.value`), die in Designs zurückgegeben werden, nach dem Dezimalpunkt keine nachfolgenden Nullen an. Wenn beispielsweise ein Element 35,00 $ kostet, ist `entity.value` gleich 35 und nur 35 werden auf der Seite angezeigt, nicht 35,00 $.
 
 Zur Behebung dieses Problems stehen zwei Möglichkeiten zur Verfügung:
 
@@ -61,7 +63,7 @@ Wenn Sie den aktuell verwendeten Entwurf ändern, erfolgt das entsprechende Upda
 
 +++ Wie können Schlüsselinformationen, wie z. B. die Kategorie des Schlüsselprodukts, in einem Design angezeigt werden?
 
-Die `$key`-Parameter erfassen die meisten Informationen des Schlüsselprodukts zur Anzeige innerhalb des Designs. Um beispielsweise die Miniaturansicht des wichtigsten Produkts anzuzeigen, verwenden Sie `$key.thumbnailURL`.
+Die `$key`-Parameter erfassen die meisten Informationen des Schlüsselprodukts zur Anzeige im Design. Um beispielsweise die Miniaturansicht des wichtigsten Produkts anzuzeigen, verwenden Sie `$key.thumbnailURL`.
 
 +++
 
@@ -82,3 +84,5 @@ Dazu wird scheinbar ein unterbrechungsfreies Leerzeichen in JavaScript gesendet.
 Ja. Um ein Profilskript in einem [!DNL Recommendations]-Design zu verwenden, schließen Sie den Namen in `\${...}` ein. Wenn das Profilskript beispielsweise `user.basket` heißt, verweisen Sie im Entwurf darauf als `\${user.basket}`. Der umgekehrte Schrägstrich bedeutet, dass das Profilskript nicht von Velocity gerendert wird, sodass keine Vorgänge für das Profilskript in einer Velocity-Vorlage ausgeführt werden können. Der Wert wird direkt auf der Seite gedruckt.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-template-faq.md}}

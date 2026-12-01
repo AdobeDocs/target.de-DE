@@ -1,8 +1,10 @@
 ---
 keywords: CSS-Selektor;benutzerspezifischer Code;Code-Editor;Mobile Web Experience-Editor
-description: Erfahren Sie, wie Sie mit dem Bedienfeld Änderungen in Adobe [!DNL Target] Seitenänderungen anzeigen und zusätzliche Änderungen hinzufügen können (CSS-Auswahl, Mbox und benutzerdefinierter Code).
+description: Erfahren Sie, wie Sie mit dem Bedienfeld „Änderungen“ in Adobe [!DNL Target] Seitenänderungen anzeigen und zusätzliche Änderungen hinzufügen können (CSS-Auswahl, Mbox und benutzerdefinierter Code).
 title: Welche Änderungen kann ich an meiner Seite vornehmen?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Experienced
 exl-id: 23456a4b-9457-4f05-989e-a7c39ce17cc2
 TQID: 'https://experienceleague.adobe.com/sOgNlejLNcnSwKf46-AHRXTLkM5Y6laB7QMLu5oYBUU'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '2194'
 ht-degree: 22%
@@ -25,74 +27,74 @@ ht-degree: 22%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie Änderungen im Bedienfeld **[!UICONTROL Änderungen]** des [!UICONTROL Visual Experience Composer] (VEC) anzeigen, bearbeiten, löschen und hinzufügen und benutzerdefinierten Code verwenden.
+**Auf dieser Seite:** Erfahren Sie, wie Sie Änderungen im Bedienfeld **[!UICONTROL Änderungen]** des [!UICONTROL Visual Experience Composer] (VEC) anzeigen, bearbeiten, löschen und hinzufügen und benutzerdefinierten Code verwenden können.
 
 >[!ENDSHADEBOX]
 
-Das Bedienfeld **[!UICONTROL Änderungen]** in [!DNL Adobe Target] zeigt alle Änderungen an, die an der Seite im [!UICONTROL Visual Experience Composer] (VEC) vorgenommen wurden, und ermöglicht zusätzliche Änderungen, indem auf jedes Element auf der Seite geklickt und [eine Aktion ausgewählt wird](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). Jede Änderung wird als separate Aktion oder Element in der Liste **[!UICONTROL Änderungen]** angezeigt. Änderungen der folgenden Typen können auch direkt hinzugefügt werden: CSS-Selektor, Mbox und benutzerdefinierter Code.
+Das Bedienfeld **[!UICONTROL Änderungen]** in [!DNL Adobe Target] zeigt alle Änderungen an, die an der Seite im [!UICONTROL Visual Experience Composer] (VEC) vorgenommen wurden, und ermöglicht zusätzliche Änderungen, indem auf jedes Element auf der Seite geklickt und [eine Aktion ausgewählt wird](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). Jede Änderung wird als separate Aktion oder als Element in der Liste **[!UICONTROL Änderungen]** angezeigt. Änderungen der folgenden Typen können auch direkt hinzugefügt werden: CSS-Selektor, Mbox und benutzerdefinierter Code.
 
 ## Änderungen – Überblick {#modifications-overview}
 
-Die **[!UICONTROL Änderungen]** nimmt kleine Änderungen an dem Selektor vor, den [!DNL Target] auswählt, wenn der VEC konfiguriert, wie Inhalte bereitgestellt werden. Der Inhalt oder ein HTML-Attribut können geändert werden. Der Code kann auch bearbeitet werden, um das Äquivalent eines HTML-Angebots innerhalb einer Mbox zu erstellen.
+Die Seite **[!UICONTROL Änderungen]** nimmt kleine Änderungen an dem Selektor vor, den [!DNL Target] auswählt, wenn der VEC konfiguriert, wie Inhalte bereitgestellt werden. Der Inhalt oder ein HTML-Attribut können geändert werden. Der Code kann auch bearbeitet werden, um das Äquivalent eines HTML-Angebots innerhalb einer Mbox zu erstellen.
 
-![Visual Experience Composer mit dem Bedienfeld Änderungen auf der rechten Seite, in dem die Aktionen von Experience B aufgelistet sind](../assets/vec_modif_1.png)
+![Visual Experience Composer mit dem Bedienfeld „Änderungen“ auf der rechten Seite, in dem die Aktionen von Erlebnis B](../assets/vec_modif_1.png) aufgelistet sind
 
-Die **[!UICONTROL Änderungen]** kann verwendet werden, um:
+Die Seite **[!UICONTROL Änderungen]** kann verwendet werden, um:
 
 * Anzeigen einer Aktion, die im Visual Composer durchgeführt wurde.
 
-  ![Im Bedienfeld „Änderungen“ werden drei Aktionen aufgelistet: &quot;HTML festlegen“, „Hintergrundfarbe ändern“ und &quot;HTML festlegen“](assets/codeeditor_viewchange.png)
+  ![Bedienfeld „Änderungen“ mit drei Aktionen: &quot;HTML festlegen“, „Hintergrundfarbe ändern“ und &quot;HTML festlegen“](assets/codeeditor_viewchange.png)
 
 * Bearbeiten einer vorhandenen Aktion. Rufen Sie das erweiterte Menü auf und wählen Sie **[!UICONTROL Bearbeiten]** aus.
 
-  ![Bedienfeld „Änderungen“ mit hervorgehobenem Symbol „Bearbeiten“ neben der ersten Aktion](assets/codeeditor_edit.png)
+  ![Bedienfeld „Änderungen“ mit hervorgehobenem Bearbeitungssymbol neben der ersten Aktion](assets/codeeditor_edit.png)
 
   Nehmen Sie die Änderungen vor.
 
-  ![Bedienfeld „Änderungen“ mit der Aktion &quot;HTML festlegen“, der #default_content „CSS-Elementauswahl“ und dem Feld „Inhalt“](assets/codeeditor_changechange1.png)
+  ![Bedienfeld „Änderungen“ mit der Aktion &quot;HTML festlegen“, der CSS-Elementauswahl-#default_content und dem Inhaltsfeld](assets/codeeditor_changechange1.png)
 
 * Löschen einer vorhandenen Aktion. Rufen Sie das erweiterte Menü auf und wählen Sie **[!UICONTROL Änderung löschen]**.
 
-  ![Bedienfeld „Änderungen“ mit hervorgehobenem Symbol „Löschen“ neben der ersten Aktion](assets/codeditor_delete.png)
+  ![Bedienfeld „Änderungen“ mit hervorgehobenem Löschsymbol neben der ersten Aktion](assets/codeditor_delete.png)
 
-* Hinzufügen einer neuen Änderung. Rufen Sie das **[!UICONTROL Änderungen]** Menü Erweitert auf, wählen Sie **[!UICONTROL Änderung hinzufügen]** und geben Sie dann die Änderungen wie in [Änderungen hinzufügen](#add-modifications) beschrieben an.
+* Hinzufügen einer neuen Änderung. Rufen Sie das erweiterte Menü **[!UICONTROL Änderungen]** auf und wählen Sie **[!UICONTROL Änderung hinzufügen]** und geben Sie dann die Änderungen wie in [Änderungen hinzufügen](#add-modifications) beschrieben an.
 
   ![Bedienfeld „Änderungen“ mit den Feldern „Änderungstyp“, „CSS-Elementauswahl“, „Aktionstyp“ und „Inhalt“](assets/codeeditor_new.png)
 
 ## Änderungen hinzufügen {#add-modifications}
 
-Änderungen werden über das Bedienfeld **[!UICONTROL Änderungen]** für das Erlebnis hinzugefügt, das in Visual Experience Composer ausgewählt ist.
+Änderungen werden aus dem Bedienfeld **[!UICONTROL Änderungen]** für das in VEC ausgewählte Erlebnis hinzugefügt.
 
-1. Um die **[!UICONTROL Änderungen“ anzuzeigen]** klicken Sie auf **[!UICONTROL Änderungen anzeigen]**.
+1. Um die **[!UICONTROL Änderungen]** anzuzeigen, klicken Sie auf **[!UICONTROL Änderungen anzeigen]**.
 
-   ![Symbol für Änderungen in der Symbolleiste von Visual Experience Composer hervorgehoben](assets/codeeditor_icon_big.png)
+   ![Symbol für Änderungen in der Symbolleiste von Visual Experience Composer](assets/codeeditor_icon_big.png) hervorgehoben
 
    Um das Bedienfeld **[!UICONTROL Änderungen]** im formularbasierten Experience Composer zu öffnen, erstellen oder bearbeiten Sie ein HTML-Angebot. Weitere Informationen finden Sie unter [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md).
 
 1. So fügen Sie eine Änderung hinzu:
 
-   * Wenn keine vorherigen Änderungen für das Erlebnis vorgenommen wurden, klicken Sie im Bedienfeld **[!UICONTROL Änderungen]** auf **[!UICONTROL Änderungen]**.
-   * Wenn frühere Änderungen am Erlebnis vorhanden sind, rufen Sie das erweiterte Menü **[!UICONTROL Änderungen]** auf und wählen Sie **[!UICONTROL Änderung hinzufügen]** aus.
+   * Wenn keine vorherigen Änderungen für das Erlebnis vorgenommen wurden, klicken Sie im Bedienfeld **[!UICONTROL Änderungen]** auf **[!UICONTROL Änderung hinzufügen]**.
+   * Wenn es frühere Änderungen für das Erlebnis gibt, rufen Sie das erweiterte Menü **[!UICONTROL Änderungen]** auf und wählen Sie **[!UICONTROL Änderung hinzufügen]**.
 
-   Das **[!UICONTROL Änderungen]**-Bedienfeld wird angezeigt:
+   Das Bedienfeld **[!UICONTROL Änderungen]** wird angezeigt:
 
    ![Visual Experience Composer mit geöffnetem Bedienfeld „Änderungen“ auf der rechten Seite, das die Felder „Änderungstyp“, „CSS-Elementauswahl“, „Aktionstyp“ und „Inhalt“ anzeigt](assets/codeeditor_page_mods_add.png)
 
-1. Wählen Sie in **[!UICONTROL Dropdown-Liste]**&#x200B;Änderungstyp“ den gewünschten Typ aus:
+1. Wählen Sie aus der Dropdown-Liste **[!UICONTROL Änderungstyp]** den gewünschten Typ aus:
 
    | Art der Änderung | Details |
    |--- |--- |
-   | CSS-Selektor | Geben Sie im Feld **[!UICONTROL CSS]** Elementauswahl“ das zu ändernde CSS-Element an, wählen Sie einen Aktionstyp aus (**[!UICONTROL Inhalt festlegen]** oder **[!UICONTROL Attribut festlegen]**) und geben Sie dann die erforderlichen Informationen und den gewünschten Inhalt ein. |
+   | CSS-Selektor | Geben Sie im Feld **[!UICONTROL CSS-Elementauswahl]** das zu ändernde CSS-Element an, wählen Sie einen Aktionstyp aus (**[!UICONTROL Inhalt festlegen]** oder **[!UICONTROL Attribut festlegen]**) und geben Sie dann die erforderlichen Informationen und den gewünschten Inhalt ein. |
    | mbox | Geben Sie den Mbox-Namen und den gewünschten Inhalt an. |
-   | Benutzerspezifischer Code | Geben Sie einen optionalen Namen ein, aktivieren oder deaktivieren Sie **[!UICONTROL Kontrollkästchen Code im `<HEAD>` hinzufügen]** und fügen Sie dann den benutzerdefinierten Code hinzu. Weitere Informationen finden Sie unter [Benutzerdefinierter Code](#custom-code). |
+   | Benutzerspezifischer Code | Geben Sie einen optionalen Namen an, aktivieren oder deaktivieren Sie bei Bedarf das Kontrollkästchen **[!UICONTROL Code im Abschnitt `<HEAD>` hinzufügen]** und fügen Sie dann den benutzerdefinierten Code hinzu. Weitere Informationen finden Sie unter [Benutzerdefinierter Code](#custom-code). |
 
    >[!NOTE]
    >
    >Mboxes werden in VEC auf Seiten, die at.js 2.*x* verwenden, nicht mehr unterstützt. Als Problemumgehungen:
    >
-   >* Wenn Sie at.js 2.*x* verwenden, fügen Sie eine CSS-Selektor -Änderung anstelle einer Mbox -Änderung hinzu und fügen Sie den Inhalt für den Selektor hinzu, den die Mbox verwendet hat.
+   >* Wenn Sie at.js 2.*x* verwenden, fügen Sie eine CSS-Selektor-Änderung anstelle einer Mbox-Änderung hinzu und fügen Sie den Inhalt für den Selektor hinzu, den die Mbox verwendet hat.
    >* Verwenden Sie formularbasierte Aktivitäten (funktioniert mit Mboxes und at.js 1.*x* und at.js 2.*x*).
-   >* Verwenden von at.js 1.*x* in VEC.
+   >* Verwenden Sie at.js 1.*x* in VEC.
 
 1. Fügen Sie ggf. zusätzliche Änderungen hinzu.
 
@@ -106,10 +108,10 @@ Benutzerspezifischer Code sollte nur von fortgeschrittenen Benutzern verwendet w
 
 Benutzerdefinierter Code verhält sich wie folgt:
 
-* Wenn **[!UICONTROL Code im `<HEAD>` Abschnitt hinzufügen]** ausgewählt ist, wird benutzerdefinierter Code zum `<head>` Abschnitt hinzugefügt, und dessen Ausführung wartet nicht auf Text- oder Seitenladeereignisse. Fügen Sie ausschließlich Elemente der Typen `<script>` und `<style>` hinzu. Das Hinzufügen von `<div>`-Tags und anderen Elementen kann dazu führen, dass verbleibende `<head>`-Elemente in die `<body>` eingefügt werden. Wenn at.js verwendet wird, werden alle Angebote asynchron bereitgestellt.
-* Wenn **[!UICONTROL Code im `<HEAD>` Abschnitt hinzufügen]** deaktiviert ist, wird benutzerdefinierter Code unmittelbar nach dem `<body>`-Tag ausgeführt. Umschließen Sie den gesamten Code in einem einzigen `<div>`, um die DOM-Struktur zu erhalten. Wenn at.js verwendet wird, werden alle Angebote asynchron bereitgestellt.
-* Wenn die HTML für `<BODY>` `<SCRIPT>` und `<DIV>` enthält, wird `<DIV>` an `<BODY>` angehängt und `<SCRIPT>` in `<HEAD>` ausgeführt. Eine `<SCRIPT>`, die eine externe Datei lädt, wird ebenfalls an `<HEAD>` angehängt.
-* Skripte werden asynchron ausgeführt. Dies bedeutet, dass `document.write` und ähnliche Skriptmethoden nicht verwendet werden können.
+* Wenn **[!UICONTROL Code hinzufügen im Abschnitt `<HEAD>`]** ausgewählt ist, wird benutzerdefinierter Code zum Abschnitt `<head>` hinzugefügt, und seine Ausführung wartet nicht auf Text- oder Seitenladeereignisse. Fügen Sie ausschließlich Elemente der Typen `<script>` und `<style>` hinzu. Das Hinzufügen von `<div>` Tags und anderen Elementen kann dazu führen, dass verbleibende `<head>` Elemente in `<body>` eingeblendet werden. Wenn at.js verwendet wird, werden alle Angebote asynchron bereitgestellt.
+* Wenn die Auswahl von **[!UICONTROL Code hinzufügen im `<HEAD>`-Abschnitt]** aufgehoben wird, wird benutzerdefinierter Code unmittelbar nach dem `<body>`-Tag ausgeführt. Umschließen Sie den gesamten Code in einem einzelnen `<div>`, um die DOM-Struktur zu erhalten. Wenn at.js verwendet wird, werden alle Angebote asynchron bereitgestellt.
+* Wenn die HTML für `<BODY>` `<SCRIPT>` und `<DIV>` enthält, wird `<DIV>` an `<BODY>` angehängt und `<SCRIPT>` wird in `<HEAD>` ausgeführt. Eine `<SCRIPT>`, die eine externe Datei lädt, wird ebenfalls an `<HEAD>` angehängt.
+* Skripte werden asynchron ausgeführt. Das bedeutet, dass `document.write` und ähnliche Skriptmethoden nicht verwendet werden können.
 * Benutzerdefinierter Code ist derzeit nur für A/B- und Erlebnis-Targeting(XT)-Aktivitäten verfügbar. Benutzerspezifischer Code ist für Overlays sowie bei Anwendung eines Umleitungsangebots deaktiviert.
 
 Benutzerspezifischer Code unterstützt die folgenden Anwendungsfälle:
@@ -130,15 +132,15 @@ Benutzerspezifischer Code bietet Folgendes:
 * Syntaxhervorhebung zur Vermeidung einer falschen Syntax für HTML-Angebote.
 * Möglichkeit, mehrere benutzerspezifische Codes zu erstellen und sie optional individuell zu benennen. Erstellen mehrerer benutzerspezifischer Codes zur Vereinfachung des Debuggings. Anstatt beispielsweise einen einzelnen benutzerdefinierten Code zu erstellen, um mehrere Änderungen vorzunehmen, kann für jede Änderung ein separater benutzerspezifischer Code mit einem beschreibenden Namen erstellt werden. Separate benutzerdefinierte Codes machen die Änderungen modularer und verwaltbarer. Die Ausführung mehrerer benutzerdefinierter Codes in einer Aktivität erfolgt nicht garantiert in der Reihenfolge, in der sie erstellt wurden.
 
-Das **[!UICONTROL Änderungen]** teilt den Bildschirm zwischen dem visuellen Modus und dem Code-Modus auf. Beide Modi bleiben synchronisiert. Jede visuell vorgenommene Änderung hat eine entsprechende Zeile in der Codeansicht. Und jede Änderung am Code wird auch im visuellen Erlebnis angezeigt. Durch Klicken auf eine beliebige Zeile in der Code-Ansicht wird das entsprechende Element auf der visuellen Seite ausgewählt.
+Im Bedienfeld **[!UICONTROL Änderungen]** wird der Bildschirm zwischen dem visuellen Modus und dem Code-Modus aufgeteilt. Beide Modi bleiben synchronisiert. Jede visuell vorgenommene Änderung hat eine entsprechende Zeile in der Codeansicht. Und jede Änderung am Code wird auch im visuellen Erlebnis angezeigt. Durch Klicken auf eine beliebige Zeile in der Code-Ansicht wird das entsprechende Element auf der visuellen Seite ausgewählt.
 
 Benutzerspezifischer Code unterstützt HTML, Skripte und Styles. Jeder gültige HTML-Code und jedes gültige Skript kann hinzugefügt oder bearbeitet werden.
 
 ## Beispiele für benutzerspezifischen Code {#custom-code-examples}
 
-Der Bereich **[!UICONTROL Benutzerspezifischer Code]** enthält den Code, der zu Beginn des Ladevorgangs der Seite ausgeführt wird. Der JavaScript-Code kann im `<head>`-Tag ausgeführt werden. Die Ausführung des Codes wartet nicht auf das Vorhandensein des `<body>`-Tags im DOM. Selektoren für nachfolgende visuelle Aktionen hängen von den HTML-Elementen ab, die auf dieser Registerkarte hinzugefügt wurden.
+Der Bereich **[!UICONTROL Benutzerspezifischer Code]** enthält den Code, der zu Beginn des Ladevorgangs der Seite ausgeführt wird. Der JavaScript-Code kann im Tag `<head>` ausgeführt werden. Die Ausführung des Codes wartet nicht auf das Vorhandensein des Tags `<body>` im DOM. Selektoren für nachfolgende visuelle Aktionen hängen von den HTML-Elementen ab, die auf dieser Registerkarte hinzugefügt wurden.
 
-Das **[!UICONTROL Benutzerdefinierter Code]**-Bedienfeld wird häufig verwendet, um JavaScript oder CSS am Seitenanfang hinzuzufügen.
+Das Bedienfeld **[!UICONTROL Benutzerdefinierter Code]** wird häufig verwendet, um JavaScript oder CSS am Seitenanfang hinzuzufügen.
 
 Auf der Registerkarte **[!UICONTROL Benutzerspezifischer Code]** können Sie Folgendes tun:
 
@@ -165,7 +167,7 @@ Auf der Registerkarte **[!UICONTROL Benutzerspezifischer Code]** können Sie Fol
 
 * Hinzufügen von HTML-Snippets zur Definition von neuen Elementen
 
-  Verwenden Sie beispielsweise das folgende HTML-Snippet, um eine `<div>` zu erstellen, die die oben definierte CSS-Klasse verwendet:
+  Verwenden Sie beispielsweise das folgende HTML-Snippet, um eine Überlagerung `<div>` zu erstellen, die die oben definierte CSS-Klasse verwendet:
 
   ```html
   <div class="overlay"></div>
@@ -197,7 +199,7 @@ Auf der Registerkarte **[!UICONTROL Benutzerspezifischer Code]** können Sie Fol
   </script> 
   ```
 
-* Benutzerdefinierte Weiterleitung, die vorhandene Parameter übergibt, den `s_tnt` (für die veraltete Integration mit Analytics), den Referrer-Parameter und die Mbox-Sitzung
+* Benutzerdefinierte Weiterleitung, die vorhandene Parameter übergibt, den `s_tnt`-Parameter (für die veraltete Integration mit Analytics), den Referrer-Parameter und die Mbox-Sitzung
 
   ```javascript
   <style type="text/css">body{display:none!important;}</style> 
@@ -207,7 +209,7 @@ Auf der Registerkarte **[!UICONTROL Benutzerspezifischer Code]** können Sie Fol
   </script> 
   ```
 
-* Hinzufügen [!DNL Adobe Target] Erlebnisvorlagen zur Verwendung in benutzerdefiniertem Code
+* [!DNL Adobe Target] Erlebnisvorlagen zur Verwendung in benutzerdefiniertem Code hinzufügen
 
   Erlebnisvorlagen sind vorcodierte Beispiele mit konfigurierbaren Eingaben, die zur Ausführung gängiger Marketer-Anwendungsfälle verwendet werden. Sie werden Entwicklern und Marketern kostenlos als Ausgangspunkt für die Ausführung gängiger Anwendungsfälle bereitgestellt, entweder über den VEC oder den formularbasierten Experience Composer. Anwendungsbeispiele sind Lightboxes, Karussells, Countdowns und mehr. Weitere Informationen finden Sie unter [Erlebnisvorlagen](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/experience-templates.md).
 
@@ -229,13 +231,13 @@ Wenn Änderungen erforderlich sind, nehmen Sie die Änderungen innerhalb dieses 
 
   [!DNL Target] wendet eine neue Element-ID mit dem Wert „CDQID“ auf jedes Element auf der Seite an, das durch [!DNL Target] geändert wird. Diese ID wird von [!DNL Target] angewendet und sollte daher nicht für weitere Änderungen oder Anpassungen im Code-Editor verwendet werden.
 
-* **Führen Sie keine `document.write` Aktionen in Skripten mit benutzerdefiniertem Code durch.**
+* **Führen Sie `document.write` Aktionen in benutzerdefinierten Code-Skripten nicht durch.**
 
   Skripts werden asynchron ausgeführt. Dadurch werden `document.write` Aktionen oft an der falschen Stelle auf der Seite angezeigt. Die Verwendung von `document.write` in Skripten, die in benutzerspezifischem Code erstellt wurden, ist nicht zu empfehlen.
 
-* **Wenn ein Element erstellt und dann geändert wird, löschen Sie das ursprüngliche Element nicht.**
+* **Wenn ein Element erstellt und dann geändert wird, darf das ursprüngliche Element nicht gelöscht werden.**
 
-  Jede Änderung erstellt ein neues Element im Bedienfeld **[!UICONTROL Änderungen]**. Die zweite Aktion ändert Element 1. Wenn Element 1 gelöscht wird, hat diese Aktion also nichts mehr zu ändern, und die Änderung funktioniert nicht mehr. Weitere Informationen [&#x200B; Sie unter „Fehlerbehebung &#x200B;](#troubleshooting-custom-code) benutzerdefiniertem Code“.
+  Bei jeder Änderung wird ein neues Element im Bedienfeld **[!UICONTROL Änderungen]** erstellt. Die zweite Aktion ändert Element 1. Wenn Element 1 gelöscht wird, hat diese Aktion also nichts mehr zu ändern, und die Änderung funktioniert nicht mehr. Weitere Informationen finden Sie unter [Fehlerbehebung bei benutzerdefiniertem Code](#troubleshooting-custom-code).
 
 * **Seien Sie vorsichtig, wenn Sie die Funktion für benutzerdefinierten Code für zwei Aktivitäten verwenden, die dieselbe URL zum Ziel haben.**
 
@@ -243,7 +245,7 @@ Wenn Änderungen erforderlich sind, nehmen Sie die Änderungen innerhalb dieses 
 
 ## Fehlerbehebung bei benutzerdefiniertem Code {#troubleshooting-custom-code}
 
-+++ Warum wird bei der Verwendung von `triggerView` kein benutzerdefinierter Code ausgeführt?
++++ Warum wird bei Verwendung von `triggerView` kein benutzerdefinierter Code ausgeführt?
 
 Angebote mit benutzerdefiniertem Code in VEC werden nicht erneut gerendert, wenn `triggerView()` mit `{page: false}` als Option aufgerufen wird.
 
@@ -266,13 +268,13 @@ So könnten beispielsweise zwei Aktionen durchgeführt worden sein:
 * Hinzufügen einer Klasse zu Element 1
 * Bearbeiten des HTML für Element 1
 
-Jede Änderung erstellt ein neues Element im Bedienfeld **[!UICONTROL Änderungen]**. Mit der zweiten Aktion wird Element 1 geändert. Wenn Element 1 gelöscht wird, hat die zweite Aktion also nichts mehr zu ändern, und die Änderung funktioniert nicht mehr.
+Bei jeder Änderung wird ein neues Element im Bedienfeld **[!UICONTROL Änderungen]** erstellt. Mit der zweiten Aktion wird Element 1 geändert. Wenn Element 1 gelöscht wird, hat die zweite Aktion also nichts mehr zu ändern, und die Änderung funktioniert nicht mehr.
 
-Anders ausgedrückt: Wenn ein Element mit Text hinzugefügt wird und das Element dann in einer separaten Aktion mit anderem Text bearbeitet wird, werden im **[!UICONTROL Änderungen]** beide Aktionen als separate Elemente angezeigt. Beim Bearbeiten des Elements wird ein neues Element erstellt, das das ursprüngliche ändert und den bearbeiteten Text enthält. Wenn das ursprüngliche Element dann gelöscht wird, kann der bearbeitete Text das bearbeitete Element nicht finden und wird nicht angezeigt. Das zweite Element verbleibt in der Liste der Elemente, hat jedoch keine Auswirkungen auf die Seite, da das geänderte Element nicht mehr vorhanden ist.
+Anders ausgedrückt: Wenn ein Element mit Text hinzugefügt und das Element dann in einer separaten Aktion mit anderem Text bearbeitet wird, werden im Bedienfeld **[!UICONTROL Änderungen]** beide Aktionen als separate Elemente angezeigt. Beim Bearbeiten des Elements wird ein neues Element erstellt, das das ursprüngliche ändert und den bearbeiteten Text enthält. Wenn das ursprüngliche Element dann gelöscht wird, kann der bearbeitete Text das bearbeitete Element nicht finden und wird nicht angezeigt. Das zweite Element verbleibt in der Liste der Elemente, hat jedoch keine Auswirkungen auf die Seite, da das geänderte Element nicht mehr vorhanden ist.
 
 +++
 
-+++ Warum wird ein Element, das mit `document.write` in einem Skript erstellt wurde, nicht wie erwartet angezeigt?
++++ Warum wird ein mit `document.write` in einem Skript erstelltes Element nicht wie erwartet angezeigt?
 
 Skripts werden asynchron ausgeführt. Dadurch werden `document.write` Aktionen oft an der falschen Stelle auf der Seite angezeigt. Die Verwendung von `document.write` in Skripten, die in benutzerspezifischem Code erstellt wurden, wird von Adobe nicht empfohlen.
 
@@ -286,7 +288,7 @@ Jede Inline-JavaScript, die keine gültige JavaScript ist, zeigt Fehler im benut
 
 +++ Warum kann eine Änderung im benutzerdefinierten Code nicht rückgängig gemacht werden?
 
-Derzeit wird das Rückgängigmachen für Bearbeitungs- und Löschaktionen im Bedienfeld **[!UICONTROL Änderungen]** und in benutzerdefiniertem Code nicht unterstützt. Wenn einer dieser Vorgänge rückgängig gemacht wird, stimmt das Erlebnis im VEC möglicherweise nicht mehr mit den im benutzerspezifischen Code sichtbaren tatsächlichen Aktionen überein. Die Aktionen im benutzerdefinierten Code befinden sich jedoch im richtigen Status und haben keine Auswirkungen auf den Versand. Es handelt sich dabei um ein Problem der Benutzeroberfläche. Zur Aktualisierung des Erlebnisses müssen Sie das Erlebnis speichern und erneut öffnen oder zum nächsten Schritt gehen und zurückkehren. Bei beiden Aktionen wird das Erlebnis neu geladen, sodass es wie erwartet angezeigt wird und mit den Aktionen im Bedienfeld **[!UICONTROL Änderungen]** übereinstimmt.
+Derzeit wird das Rückgängigmachen für Bearbeitungs- und Löschaktionen im Bedienfeld **[!UICONTROL Änderungen]** und in benutzerdefiniertem Code nicht unterstützt. Wenn einer dieser Vorgänge rückgängig gemacht wird, stimmt das Erlebnis im VEC möglicherweise nicht mehr mit den im benutzerspezifischen Code sichtbaren tatsächlichen Aktionen überein. Die Aktionen im benutzerdefinierten Code befinden sich jedoch im richtigen Status und haben keine Auswirkungen auf den Versand. Es handelt sich dabei um ein Problem der Benutzeroberfläche. Zur Aktualisierung des Erlebnisses müssen Sie das Erlebnis speichern und erneut öffnen oder zum nächsten Schritt gehen und zurückkehren. Bei jeder dieser Aktionen wird das Erlebnis neu geladen, sodass es wie erwartet angezeigt wird und mit den Aktionen im Bedienfeld **[!UICONTROL Änderungen]** übereinstimmt.
 
 +++
 
@@ -295,3 +297,5 @@ Derzeit wird das Rückgängigmachen für Bearbeitungs- und Löschaktionen im Bed
 [!DNL Target] unterstützt Internet Explorer 8 nicht mehr.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-c-vec-code-editor-vec-code-editor.md}}

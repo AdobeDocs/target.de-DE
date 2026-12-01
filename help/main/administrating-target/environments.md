@@ -1,9 +1,10 @@
 ---
 keywords: Umgebung;Fehlerbehebung;Best Practices;ubox;umleitungen;umleiten;Whitelist;Blacklist;Blockierungsliste
-description: Erfahren Sie, wie Sie Ihre Sites und Vorproduktionsumgebungen mithilfe von Umgebungen in Adobe [!DNL Target] organisieren können, um die Verwaltung und das separate Reporting zu vereinfachen.
+description: Erfahren Sie, wie Sie Ihre Sites und Vorproduktionsumgebungen mit Umgebungen in Adobe [!DNL Target] organisieren können, um die Verwaltung und das separate Reporting zu vereinfachen.
 title: Was sind Umgebungen und wie verwende ich sie?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 820a116a-15f9-4ba0-94f3-8e35aa0f90da
 TQID: 'https://experienceleague.adobe.com/ve3zhtylLWwRv890FaptsA9shmINkioM6-Yrq-nmmm0'
 product_v2:
@@ -29,7 +30,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '711'
 ht-degree: 43%
@@ -40,9 +41,9 @@ Optimieren Sie Ihre Sites und Umgebungen für Schritte vor der Produktion für e
 
 Zwecks einfacher Verwaltung werden Hosts in Umgebungen zusammengefasst. Es können beispielsweise mehrere Dutzend Hosts in zwei oder drei Umgebungen aufgeteilt werden. Zu den voreingestellten Umgebungen gehören [!UICONTROL Produktion], [!UICONTROL Staging] und [!UICONTROL Entwicklung]. Sie können nach Wunsch neue Umgebungen hinzufügen oder alte umbenennen.
 
-Eine Umgebung, die Standardumgebung, trägt den Vornamen [!UICONTROL Produktion]. Die Standardumgebung kann nicht gelöscht werden, auch nicht, wenn sie umbenannt wird. In [!DNL Target] wird angenommen, dass in dieser Gruppe fertiggestellte, genehmigte Aktivitäten und Tests bereitgestellt werden.
+Eine Umgebung, die Standardumgebung, hat den Vornamen [!UICONTROL Produktion]. Die Standardumgebung kann nicht gelöscht werden, auch nicht, wenn sie umbenannt wird. In [!DNL Target] wird angenommen, dass in dieser Gruppe fertiggestellte, genehmigte Aktivitäten und Tests bereitgestellt werden.
 
-Wenn eine [!DNL Target] Anfrage von neuen Websites oder Domains empfangen wird, erscheinen diese neuen Domains immer in der [!UICONTROL Produktions]Umgebung. Die Einstellungen [!UICONTROL Produktionsumgebung] können nicht geändert werden, sodass unbekannte oder neue Websites garantiert nur aktive und fertige Inhalte sehen. Über die Hostverwaltung kann außerdem problemlos für die Qualität neuer Aktivitäten und Inhalte in der Testumgebung, Staging-Umgebung und Entwicklungsumgebung vor der Aktivierung der Aktivitäten gesorgt werden.
+Wenn eine [!DNL Target]-Anfrage von neuen Websites oder Domains empfangen wird, erscheinen diese neuen Domains immer in der [!UICONTROL Produktionsumgebung]. Die Einstellungen der [!UICONTROL Produktionsumgebung] können nicht geändert werden, sodass unbekannte oder neue Websites garantiert nur aktive und fertige Inhalte sehen. Über die Hostverwaltung kann außerdem problemlos für die Qualität neuer Aktivitäten und Inhalte in der Testumgebung, Staging-Umgebung und Entwicklungsumgebung vor der Aktivierung der Aktivitäten gesorgt werden.
 
 {{permissions-update}}
 
@@ -50,7 +51,7 @@ Um Umgebungen zu verwalten, klicken Sie auf **[!UICONTROL Administration]** > **
 
 ## Hinzufügen einer Umgebung {#section_32097D0993724DF3A202D164D3F18674}
 
-1. Klicken Sie in der [!UICONTROL Umgebungen] auf **[!UICONTROL Umgebung hinzufügen]**.
+1. Klicken Sie in der Liste [!UICONTROL Umgebungen] auf **[!UICONTROL Umgebung hinzufügen]**.
 1. Geben Sie einen beschreibenden Namen für die Umgebung an.
 1. Legen Sie den aktiven Modus für die Umgebung fest: [!UICONTROL Aktive Aktivitäten] oder [!UICONTROL aktive und inaktive Aktivitäten].
 
@@ -62,21 +63,21 @@ Um Umgebungen zu verwalten, klicken Sie auf **[!UICONTROL Administration]** > **
 
 Sie können die Umgebung auswählen, die Sie als Standard für alle Aktivitätsberichte festlegen möchten.
 
-Wenn Sie [!UICONTROL Produktion] als Standard verwenden, werden hier automatisch alle unbekannten Hosts hinzugefügt und die Berichtsdaten von dort werden in die standardmäßige Berichtsansicht aufgenommen. Die Erstellung einer „reinen“ Umgebung gewährleistet hingegen, dass ausschließlich Coresites/Domänen eingeschlossen werden.
+Wenn Sie [!UICONTROL Produktion] als Standard verwenden, werden hier automatisch alle unbekannten Hosts hinzugefügt und die Berichtsdaten von dort werden in die standardmäßige Berichtsansicht einbezogen. Die Erstellung einer „reinen“ Umgebung gewährleistet hingegen, dass ausschließlich Coresites/Domänen eingeschlossen werden.
 
 So legen Sie die Standardumgebung für die Berichterstellung fest:
 
-1. Klicken Sie in [!UICONTROL &#x200B; Liste &#x200B;]Umgebungen“ auf das Sternsymbol
+1. Klicken Sie in der Liste [!UICONTROL Umgebungen] auf das Sternsymbol
 
 >[!NOTE]
 >
 >[!DNL Recommendations]-Benutzer müssen ihre Verhaltens- und Produktdatenbank neu erstellen, wenn Hosts die Hostgruppen wechseln.
 >
->Wenn Sie eine [Standardumgebung in einem Datenstrom [!DNL Adobe Experience Platform]  angeben](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=de#target){target=_blank} überschreibt diese Einstellung die Einstellung in [!DNL Target].
+>Wenn Sie eine [Standardumgebung in einem [!DNL Adobe Experience Platform] Datenstrom](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=de#target){target=_blank} angeben, überschreibt diese Einstellung die Einstellung in [!DNL Target].
 
 ## Ändern des Namens einer Umgebung {#section_9F5F94285F8E495E9CE69810CE94CA08}
 
-1. Klicken Sie in der [!UICONTROL Umgebung] auf das Symbol **[!UICONTROL Bearbeiten]**.
+1. Klicken Sie in der Liste [!UICONTROL Umgebung] auf das Symbol **[!UICONTROL Bearbeiten]**.
 1. Ändern Sie den Namen der Umgebung.
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
 
@@ -84,12 +85,12 @@ So legen Sie die Standardumgebung für die Berichterstellung fest:
 
 Sie können eine Umgebung, die nicht mehr benötigt wird, löschen.
 
-1. Klicken Sie in der [!UICONTROL Umgebung] auf das Symbol **[!UICONTROL Löschen]**.
+1. Klicken Sie in der Liste [!UICONTROL Umgebung] auf das Symbol **[!UICONTROL Löschen]**.
 1. Klicken Sie auf **[!UICONTROL Löschen]**, um den Löschvorgang zu bestätigen.
 
 >[!NOTE]
 >
->Sie können die [!UICONTROL Produktionsumgebung] nicht löschen, aber Sie können sie umbenennen.
+>Die [!UICONTROL Produktionsumgebung] kann nicht gelöscht werden, sie kann jedoch umbenannt werden.
 
 ## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."} Recommendations: Filtern von Sammlungen und Ausschlüssen nach Umgebung (Hostgruppe)
 
@@ -97,7 +98,7 @@ Sie können eine Vorschau der Inhalte von Recommendations-Sammlungen und -Aussch
 
 {{premium-note}}
 
-Eine Umgebung kann verwendet werden, um die verfügbaren Elemente in Ihrem Katalog für verschiedene Verwendungszwecke zu trennen. Sie können beispielsweise Hostgruppen für (Entwicklungs[!UICONTROL - und &#x200B;]&#x200B;[!UICONTROL Produktionsumgebungen] verschiedene Marken oder verschiedene Regionen verwenden. Standardmäßig basieren die Vorschauergebnisse in „Katalogsuche“, „Sammlungen“ und „Ausnahmen“ auf der Standardhostgruppe. (Sie können auch eine andere Hostgruppe auswählen, um Ergebnisse in der Vorschau anzuzeigen, indem Sie den Umgebungsfilter verwenden.) Standardmäßig sind neu hinzugefügte Elemente in allen Hostgruppen verfügbar, es sei denn, beim Erstellen oder Aktualisieren des Elements wird eine Umgebungs-ID angegeben.
+Eine Umgebung kann verwendet werden, um die verfügbaren Elemente in Ihrem Katalog für verschiedene Verwendungszwecke zu trennen. Sie können beispielsweise Hostgruppen für [!UICONTROL Entwicklungs-] und [!UICONTROL Produktions-]-Umgebungen, verschiedene Marken oder verschiedene Regionen verwenden. Standardmäßig basieren die Vorschauergebnisse in „Katalogsuche“, „Sammlungen“ und „Ausnahmen“ auf der Standardhostgruppe. (Sie können auch eine andere Hostgruppe auswählen, um Ergebnisse in der Vorschau anzuzeigen, indem Sie den Umgebungsfilter verwenden.) Standardmäßig sind neu hinzugefügte Elemente in allen Hostgruppen verfügbar, es sei denn, beim Erstellen oder Aktualisieren des Elements wird eine Umgebungs-ID angegeben.
 
 >[!NOTE]
 >
@@ -109,10 +110,12 @@ Wenn Ihre Produkte nicht angezeigt werden, stellen Sie sicher, dass Sie die rich
 >[!NOTE]
 >Nachdem Sie die ausgewählte Umgebung geändert haben, müssen Sie auf „Suchen“ klicken, um die zurückgegebenen Ergebnisse zu aktualisieren.
 
-Der [!UICONTROL Umgebung]-Filter ist an den folgenden Stellen in der Target-Benutzeroberfläche verfügbar:
+Der Filter [!UICONTROL Umgebung] ist an den folgenden Stellen in der Target-Benutzeroberfläche verfügbar:
 
 * Katalogsuche ([!UICONTROL Recommendations > Katalogsuche])
 * Dialogfeld „Sammlung erstellen“ ([!UICONTROL Recommendations > Sammlungen > Neu erstellen])
 * Dialogfeld „Sammlung aktualisieren“ ([!UICONTROL Recommendations > Sammlungen > Bearbeiten])
 * Dialogfeld „Ausschluss erstellen“ ([!UICONTROL Recommendations > Ausschlüsse > Neu erstellen])
 * Dialogfeld „Ausschluss aktualisieren“ ([!UICONTROL Recommendations > Ausschlüsse > Bearbeiten])
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

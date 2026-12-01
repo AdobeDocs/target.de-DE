@@ -1,8 +1,10 @@
 ---
 keywords: Ausnahmen
-description: Erfahren Sie, wie Sie in Ausschlüsse erstellen, [!DNL Target Recommendations] zu verhindern, dass Produkte oder Inhalte für Besuchende empfohlen werden.
+description: Erfahren Sie, wie Sie in [!DNL Target Recommendations] Ausschlüsse erstellen, um zu verhindern, dass Produkte oder Inhalte für Besucher empfohlen werden.
 title: Wie verwende ich Ausschlüsse in [!UICONTROL Recommendations]-Aktivitäten?
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: e41487c7-6d47-4958-8e4b-616a2ad56b3c
 TQID: 'https://experienceleague.adobe.com/6-PWkqq5eXAwyLcGGbSqSZmFdJa85yU3x7FPNEt8-2o'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 3883dc9752db0a2427f70cb3036fe060c440361a
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '496'
 ht-degree: 6%
@@ -28,11 +30,11 @@ ht-degree: 6%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, wie Sie Ausschlüsse in erstellen und verwalten können, [!DNL Adobe Target Recommendations] zu verhindern, dass Produkte oder Inhalte Besuchern empfohlen werden.
+**Auf dieser Seite:** Erfahren Sie, wie Sie in [!DNL Adobe Target Recommendations] Ausschlüsse erstellen und verwalten können, um zu verhindern, dass Produkte oder Inhalte Besuchern empfohlen werden.
 
 >[!ENDSHADEBOX]
 
-Ein Ausschluss ist eine Untergruppe von Produkten oder Inhalten, die Besuchern nicht empfohlen werden sollten. Ausschlüsse sind für das gesamte Konto verfügbar. Im Gegensatz zu Sammlungen, die bei der Erstellung einer [!DNL Recommendations] Aktivität für jedes Erlebnis ausgewählt werden, gelten Ausschlüsse für alle Aktivitäten im gesamten Konto, und bei der Erstellung einer Aktivität kann keine Ausschlussgruppe zugewiesen werden.
+Ein Ausschluss ist eine Untergruppe von Produkten oder Inhalten, die Besuchern nicht empfohlen werden sollten. Ausschlüsse sind für das gesamte Konto verfügbar. Im Gegensatz zu Sammlungen, die für jedes Erlebnis ausgewählt werden, wenn eine [!DNL Recommendations]-Aktivität erstellt wird, gelten Ausschlüsse für alle Aktivitäten im gesamten Konto, und bei der Erstellung einer Aktivität kann keine Ausschlussgruppe zugewiesen werden.
 
 Ausschlüsse werden normalerweise für Folgendes verwendet:
 
@@ -44,38 +46,38 @@ Ausschlüsse werden normalerweise für Folgendes verwendet:
 
 >[!IMPORTANT]
 >
->Ausschlussregeln werden global auf alle ([) &#x200B;](/help/main/administrating-target/environments.md).
+>Ausschlussregeln werden global auf alle [Umgebungen](/help/main/administrating-target/environments.md) angewendet.
 >
->Detaillierte Informationen, Beispiele und Anwendungsfallszenarien zu statischen und dynamischen Ausschlussregeln finden Sie unter [Verwenden dynamischer und statischer Einschlussregeln](/help/main/c-recommendations/c-algorithms/use-dynamic-and-static-inclusion-rules.md#inclusion-rules).
+>Detaillierte Informationen, Beispiele und Anwendungsfälle zu statischen und dynamischen Ausschlussregeln finden Sie unter [Verwenden dynamischer und statischer Einschlussregeln](/help/main/c-recommendations/c-algorithms/use-dynamic-and-static-inclusion-rules.md#inclusion-rules).
 
 ## Einen Ausschluss erstellen
 
-Ausschlussregeln werden einmal definiert und gelten dann für jede [!DNL Recommendations] im Konto.
+Ausschlussregeln werden einmal definiert und gelten dann für jede [!DNL Recommendations] Aktivität im Konto.
 
-1. Klicken Sie **[!UICONTROL Recommendations]** > **[!UICONTROL Ausschlüsse]**, um die Liste der vorhandenen Ausschlüsse anzuzeigen.
+1. Klicken Sie auf **[!UICONTROL Recommendations]** > **[!UICONTROL Ausschlüsse]**, um die Liste der vorhandenen Ausschlüsse anzuzeigen.
 
    >[!NOTE]
    >
-   >Die „Anzahl der Elemente“, die für jeden Ausschluss in der Listenansicht **[!UICONTROL Ausschlüsse]** gemeldet wird, ist die Anzahl der Produkte, die den Regeln für diesen Ausschluss in der konfigurierten standardmäßigen Recommendations-[&#x200B; (Hostgruppe](/help/main/administrating-target/hosts.md) (Umgebung) entsprechen. Informationen [&#x200B; Ändern der Standard [!DNL Recommendations]](https://experienceleague.adobe.com/de/docs/target-dev/developer/recommendations){target=_blank}Hostgruppe finden Sie im *Adobe Target* Entwicklerhandbuch unter „Planen und Implementieren“.
+   >Die „Anzahl der Elemente“, die für jeden Ausschluss in der Listenansicht **[!UICONTROL Ausschlüsse]** gemeldet wird, ist die Anzahl der Produkte, die den Regeln für diesen Ausschluss in der konfigurierten Standard-Recommendations-[Hostgruppe](/help/main/administrating-target/hosts.md) (Umgebung) entsprechen. Informationen zum Ändern der Standard-Hostgruppe finden Sie unter [Planen und Implementieren [!DNL Recommendations]](https://experienceleague.adobe.com/de/docs/target-dev/developer/recommendations){target=_blank} im *Adobe Target-Entwicklerhandbuch*.
 
 
-1. Klicken Sie auf **[!UICONTROL Filter anzeigen]**-Symbol ( ![Filtersymbol anzeigen](/help/main/assets/icons/Filter.svg) ) und wählen Sie dann die gewünschte [Umgebung](/help/main/administrating-target/environments.md) aus der Dropdown-Liste **[!UICONTROL Umgebung]**, um eine Vorschau des Ausschlussinhalts in dieser Umgebung anzuzeigen. Standardmäßig werden Ergebnisse aus der Standardhostgruppe angezeigt.
+1. Klicken Sie auf das Symbol **[!UICONTROL Filter anzeigen]** ( ![Symbol für Filter anzeigen](/help/main/assets/icons/Filter.svg) ) und wählen Sie dann die gewünschte [Umgebung](/help/main/administrating-target/environments.md) aus der Dropdown-Liste **[!UICONTROL Umgebung]** aus, um eine Vorschau des Inhalts des Ausschlusses in dieser Umgebung anzuzeigen. Standardmäßig werden Ergebnisse aus der Standardhostgruppe angezeigt.
 
-   ![Seite „Ausschlüsse“, auf der das Bedienfeld „Filter“ geöffnet ist und die Liste „Umgebung“ angezeigt wird](../assets/exclusions_2.png)
+   ![Seite „Ausschlüsse“, auf der das Bedienfeld „Filter“ geöffnet ist und die Umgebungsliste angezeigt wird](../assets/exclusions_2.png)
 
-1. Klicken Sie **[!UICONTROL Ausschluss erstellen]**.
+1. Klicken Sie auf **[!UICONTROL Ausschluss erstellen]**.
 
    ![Ausschlussseite mit der Schaltfläche „Ausschluss erstellen“](../assets/exclusions_1.png)
 
-1. Geben Sie einen Ausschluss (**[!UICONTROL )]**. Sie können auch eine optionale Beschreibung eingeben.
+1. Ausschluss eingeben **[!UICONTROL Name]**. Sie können auch eine optionale Beschreibung eingeben.
 
 1. Verwenden Sie den Regel-Builder, um den Ausschluss zu definieren.
 
    Wählen Sie einen Parameter in der Liste **[!UICONTROL Regeln]** aus, wählen Sie einen Benutzer aus und geben Sie dann einen oder mehrere Werte ein, um die Produkte zu identifizieren. Trennen Sie mehrere Werte durch Kommas.
 
-1. Klicken Sie **[!UICONTROL Erstellen]**.
+1. Klicken Sie auf **[!UICONTROL Erstellen]**.
 
-1. Klicken Sie auf das Symbol Mehr Aktionen ![Symbol Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) neben dem gewünschten Ausschluss in der Liste und dann auf die entsprechende Option: **[!UICONTROL Bearbeiten]**, **[!UICONTROL Kopieren]** oder **[!UICONTROL Löschen]**.
+1. Klicken Sie auf das Symbol Mehr Aktionen ( ![Symbol Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ) neben dem gewünschten Ausschluss in der Liste und dann auf die entsprechende Option: **[!UICONTROL Bearbeiten]**, **[!UICONTROL Kopieren]** oder **[!UICONTROL Löschen]**.
 
    ![Ausschlussliste mit geöffnetem Menü „Mehr Aktionen“ mit den Optionen Bearbeiten, Kopieren und Löschen](../assets/exclusions_3.png)
 
@@ -102,3 +104,5 @@ Dieses Video enthält die folgenden Informationen:
 * Einen Ausschluss erstellen
 
 >[!VIDEO](https://video.tv.adobe.com/v/35308?captions=ger)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-exclusions.md}}

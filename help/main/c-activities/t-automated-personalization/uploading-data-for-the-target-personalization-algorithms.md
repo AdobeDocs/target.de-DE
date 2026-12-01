@@ -1,8 +1,10 @@
 ---
 keywords: Automated Personalization;AP;Daten hochladen;Offline-Daten;Personalisierungsalgorithmus;Automatisches Targeting;Automatisches Targeting;Best Practices
-description: Erfahren Sie, wie Sie Offline-Daten beim Erstellen von Personalisierungsmodellen in [!DNL Adobe Target] [!UICONTROL Automated Personalization] (AP)- und [!UICONTROL Automatisches Targeting]-Aktivitäten hochladen.
+description: Erfahren Sie, wie Sie Offline-Daten beim Erstellen von Personalisierungsmodellen in den Aktivitäten [!DNL Adobe Target] [!UICONTROL Automated Personalization] (AP) und [!UICONTROL Automatisches Targeting] hochladen.
 title: Wie kann ich Daten für Personalization-Algorithmen hochladen?
 feature: Automated Personalization, Auto-Target
+role: Developer, User
+level: Intermediate, Experienced
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 exl-id: c750e0e5-8ebd-49a2-9705-05f593aaf0b9
 TQID: 'https://experienceleague.adobe.com/B1vwWrii4DfQzXftwcmgzbhBkDAZFo5mDRn3a7dULj0'
@@ -36,32 +38,34 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '365'
 ht-degree: 7%
 ---
-# Hochladen von Daten für die [!DNL Target] Personalisierungsalgorithmen {#upload-data-personalization}
+# Daten für die Personalisierungsalgorithmen [!DNL Target] hochladen {#upload-data-personalization}
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie Offline- und benutzerdefinierte Daten an die Algorithmen **[!UICONTROL Automated Personalization]** und **[!UICONTROL Automatisches Targeting]** senden und welche Best Practices Sie befolgen sollten.
+**Auf dieser Seite:** Erfahren Sie, wie Sie Offline- und benutzerdefinierte Daten an die Algorithmen **[!UICONTROL Automated Personalization]** und **[!UICONTROL Automatisches Targeting]** senden und welche Best Practices Sie befolgen sollten.
 
 >[!ENDSHADEBOX]
 
-Offline-Daten wie CRM-Informationen oder Tendenzwerte zur Kundenabwanderung können beim Erstellen von Personalisierungsmodellen in [!DNL Adobe Target] **[!UICONTROL Automated Personalization]** (AP)- und **[!UICONTROL Automatisches Targeting]**-Aktivitäten von unschätzbarem Wert sein.
+Offline-Daten wie CRM-Informationen oder Tendenzwerte zur Kundenabwanderung können beim Erstellen von Personalisierungsmodellen in den Aktivitäten [!DNL Adobe Target] **[!UICONTROL Automated Personalization]** (AP) und **[!UICONTROL Automatisches Targeting]** unglaublich nützlich sein.
 
-Es gibt mehrere Möglichkeiten, Daten in die Personalisierungsalgorithmen **[!UICONTROL Automated Personalization]** (AP) und **[!UICONTROL Automatisches Targeting]** einzugeben. Zusätzlich zu den Methoden unter [Methoden für die Datenübernahme in Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank} werden in den [!DNL Target] auch [!DNL Experience Cloud] freigegebene Zielgruppen (**[!UICONTROL Adobe Analytics]**, [!DNL Audience Manager]) und Reporting-Zielgruppen während der Aktivität verwendet.
+Es gibt mehrere Möglichkeiten, Daten in die Personalisierungsalgorithmen **[!UICONTROL Automated Personalization]** (AP) und **[!UICONTROL Automatisches Targeting]** einzugeben. Zusätzlich zu den Methoden in [werden in den [!DNL Target]-Algorithmen auch Methoden verwendet, um Daten in Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank}, [!DNL Experience Cloud] freigegebene Zielgruppen (**[!UICONTROL Adobe Analytics]**, [!DNL Audience Manager]) und Berichtszielgruppen während der Aktivität zu importieren.
 
 Informationen zu den Daten, die automatisch von den Personalisierungsalgorithmen **[!UICONTROL Automated Personalization]** und **[!UICONTROL Automatisches Targeting]** erfasst und verwendet werden, finden Sie unter [Automated Personalization-Datenerfassung](/help/main/c-activities/t-automated-personalization/ap-data.md).
 
 ## Best Practices {#section_DE96C7B7D114491DBB67FB5B7DA3D37B}
 
-Befolgen Sie diese Best Practices, wenn Sie Daten für die [!DNL Target] Personalisierungsalgorithmen hochladen:
+Befolgen Sie diese Best Practices, wenn Sie Daten für die Personalisierungsalgorithmen [!DNL Target] hochladen:
 
-* Je höher die Qualität der Daten ist, die den [!DNL Target] Personalisierungsalgorithmen zur Verfügung stehen, desto höher ist auch die Qualität der resultierenden Modelle in Ihren **[!UICONTROL Aktivitäten vom Typ]** und **[!UICONTROL Automatisches Targeting]**.
+* Je höher die Qualität der Daten ist, die den Personalisierungsalgorithmen von [!DNL Target] zur Verfügung stehen, desto besser ist die Qualität der resultierenden Modelle in Ihren Aktivitäten vom Typ **[!UICONTROL Automated Personalization]** und **[!UICONTROL Automatisches Targeting]**.
 * Beschränken Sie die Verwendung mehrerer Profilskripte oder Attribute, die demselben Zweck dienen.
 * Übergeben Sie keine eindeutige ID, wie z. B. eine Sitzungs-ID, wenn sie nicht benötigt wird.
-* Überprüfen Sie, welche Daten [!DNL Target] automatisch erfasst ([Datenerfassung für Target Personalization-](/help/main/c-activities/t-automated-personalization/ap-data.md)), damit Sie keine doppelten Informationen senden. [!DNL Target] verwendet beispielsweise IP-Adressen, um die Postleitzahlen von Besuchern zu bestimmen. Es ist also nicht erforderlich, diese Information als separate Variable zu übergeben.
+* Überprüfen Sie, welche Daten [!DNL Target] automatisch erfasst ([Datenerfassung für Target Personalization-Algorithmen](/help/main/c-activities/t-automated-personalization/ap-data.md)), damit Sie keine doppelten Informationen senden. Beispielsweise bestimmt [!DNL Target] mithilfe von IP-Adressen die Postleitzahlen von Besuchern. Es ist also nicht erforderlich, diese Information als separate Variable zu übergeben.
 * Übergeben Sie nicht mehrere Werte in demselben Attribut oder derselben Variablen. Wenn mehrere Variablen verkettet sind, behandeln die [!DNL Target] Personalisierungsalgorithmen jede Zeichenfolge als eindeutigen Wert, wodurch der Wert der Informationen für die Personalisierung reduziert wird.
-* Nutzen Sie eine einprägsame und aussagekräftige Namenskonvention, um Ihre [Personalization Insights-](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md) verständlicher zu machen.
+* Nutzen Sie eine einprägsame und aussagekräftige Namenskonvention, um Ihre [Personalization Insights-Berichte](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md) verständlicher zu machen.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-uploading-data-for-the-target-personalization-algorithms.md}}

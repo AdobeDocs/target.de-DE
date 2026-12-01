@@ -3,6 +3,8 @@ keywords: Welcome Kit; Target Welcome Kit; Intro; Einführung; Erste Schritte
 description: Lernen Sie die sechs Schritte kennen, die einen bewährten Prozess zur Verbesserung Ihrer Test- und Personalisierungsideen vorgeben, bevor Sie Aktivitäten in Adobe Target erstellen.
 title: Wie kann ich meine Test- und Personalisierungsideen entwickeln?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 1f1af086-70bf-43ab-80aa-36d98d8d8d8f
 TQID: 'https://experienceleague.adobe.com/jjs7B9nDwYBr7b6TYl2mG3f7wfO1pmgJSfV8NY5-UfU'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '726'
 ht-degree: 88%
@@ -110,3 +112,5 @@ Führen Sie hierzu folgende Schritte aus:
 * Festlegen und Ausführen eines Plans zur Implementierung des erfolgreichsten Erlebnisses.
 
 War beispielsweise die oben genannte Aktivität mit der Lightbox bei neuen Besuchern erfolgreich und erzielte sie hier gute Umsätze, sollten Sie diese Aktivität auch weiterhin verwenden. Stellen Sie sicher, dass Ihre Stakeholder und Führungskräfte über den Wert des Tests informiert werden und diesen verstehen. Sie können hierzu die im Welcome Kit enthaltene Vorlage „Executive Summary Results“ verwenden. Überlegen Sie sich auch, wie Sie Ihre neuen Erkenntnisse in Zukunft nutzen können. Vielleicht können Sie diesen Erstkäufern ein zweites vergleichbares Angebot machen, um aus diesen Kunden mehr Wert zu generieren.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-3.md}}

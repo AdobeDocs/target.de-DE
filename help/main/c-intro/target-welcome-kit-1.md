@@ -3,6 +3,8 @@ keywords: Welcome Kit; Target Welcome Kit; Intro; Einführung; Erste Schritte
 description: Starten Sie reibungslos in Ihr Optimierungs- und Personalisierungsprogramm mit Adobe Target. Das Adobe [!DNL Target] Welcome Kit ist ein guter Ausgangspunkt.
 title: Die ersten Schritte mit Target
 feature: Overview
+role: User, Leader
+level: Beginner
 exl-id: c7943c6d-03c9-439c-9e1a-1ad805c18073
 TQID: 'https://experienceleague.adobe.com/trqV5-1-Fi8MRkvcnjDJPCgWnYXKP48JzzMpW8IpF44'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '387'
 ht-degree: 71%
@@ -43,3 +45,5 @@ Sie befinden sich gerade am Anfang unseres Welcome Kit. Daher gehen wir davon au
 Jetzt möchten wir sicherstellen, dass Sie Target von Beginn an optimal nutzen.
 
 Um Sie dabei zu unterstützen, haben wir dieses Welcome Kit mit den wichtigsten Informationen, Tools und Ressourcen zusammengestellt. Damit gelingt Ihnen die Vorbereitung und Ausführung Ihrer ersten [!DNL Target]-Aktivität im Handumdrehen. Aber auch darüber hinaus bilden diese Inhalte langfristig die Grundlage für die Entwicklung Ihres erfolgreichen Optimierungs- und Personalisierungsprogramm.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-1.md}}

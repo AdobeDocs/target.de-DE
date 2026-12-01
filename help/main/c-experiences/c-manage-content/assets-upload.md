@@ -1,8 +1,10 @@
 ---
 keywords: Inhalt;Inhalt aktualisieren;Assets;Inhalt hochladen;Asset hochladen;Inhalt löschen
-description: Erfahren Sie, wie Sie Bilder hochladen oder löschen, die als Bildangebote verwendet werden.
-title: Wie lade ich Inhalte in die [!UICONTROL Angebotsbibliothek] hoch oder lösche sie?
+description: Erfahren Sie, wie Sie Bilder hochladen, um sie als Bildangebote zu verwenden, und wie Sie Bildangebote oder Ordner in der Bibliothek [!UICONTROL Bildangebote] löschen können.
+title: Hochladen oder Löschen von Bildangeboten
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: c0fb26ca-4b98-4558-81c6-d84cf6841903
 TQID: 'https://experienceleague.adobe.com/3bsdqJBJekyAbxUUe1bbWEcxRFzYWMcVKLlQ4Lqe4Ns'
 product_v2:
@@ -17,26 +19,40 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
-source-wordcount: '199'
+source-wordcount: '257'
 ht-degree: 0%
 ---
-# Hochladen oder Löschen von Bildangeboten
+# Hochladen oder Löschen von Bildangeboten {#upload-image-offers}
 
-Sie können Bilder in die Bibliothek [!UICONTROL Bildangebote] hochladen, [!DNL Adobe Target] sie als Bildangebote in -Aktivitäten zu verwenden. Sie können auch Bildangebote löschen, wenn sie nicht mehr in -Aktivitäten benötigt werden.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Bilder in die [!UICONTROL Bildangebote]-Bibliothek von [!DNL Adobe Target] hochladen können, um sie als Bildangebote in Aktivitäten zu verwenden, und wie Sie nicht mehr benötigte Bildangebote oder Ordner löschen können.
+
+>[!ENDSHADEBOX]
+
+Bilder, die in die Bibliothek [!UICONTROL Bildangebote] hochgeladen wurden, werden zu Bildangeboten, die von -Aktivitäten verwendet werden können. Bildangebote, die nicht mehr benötigt werden, können gelöscht werden.
 
 ## Hinzufügen von Bildangeboten zur Liste
 
-1. Klicken Sie **[!UICONTROL Angebote]** > **[!UICONTROL Bildangebote]**.
-1. Klicken Sie **[!UICONTROL Erstellen]** > **[!UICONTROL Dateien]**.
-1. Navigieren Sie zu dem Element, das Sie hinzufügen möchten, wählen Sie es aus und klicken Sie auf **[!UICONTROL Öffnen]**.
-1. Bearbeiten Sie bei Bedarf den Dateinamen des Elements und klicken Sie auf **[!UICONTROL Hochladen]**.
+Beim Hochladen eines Bildes wird es der Bibliothek als Bildangebot hinzugefügt. Hochladen eines Bildes:
+
+1. Klicken Sie auf **[!UICONTROL Angebote]** > **[!UICONTROL Bildangebote]**.
+1. Klicken Sie auf **[!UICONTROL Erstellen]** > **[!UICONTROL Dateien]**.
+1. Navigieren Sie zum hinzuzufügenden Bild, wählen Sie es aus und klicken Sie dann auf **[!UICONTROL Öffnen]**.
+1. Bearbeiten Sie bei Bedarf den Dateinamen des Bildes und klicken Sie dann auf **[!UICONTROL Hochladen]**.
 
 ## Löschen von Bildangeboten oder -ordnern
 
-1. (Bedingt) Um zwischen der [!UICONTROL Kartenansicht] und der [!UICONTROL Listenansicht] umzuschalten, klicken Sie auf das Symbol [!UICONTROL Kartenansicht] ( ![Kartenansichtssymbol](/help/main/assets/icons/ViewCard.svg) ) oder das Symbol [!UICONTROL Listenansicht] ( ![Listenansichtssymbol](/help/main/assets/icons/ViewList.svg) ) in der oberen rechten Ecke der Inhaltsbibliothek.
+Beim Löschen wird ein Bildangebot oder ein Ordner aus der Bibliothek entfernt. So löschen Sie ein Bildangebot oder einen Ordner:
 
-1. Bewegen Sie in der [!UICONTROL Kartenansicht] den Mauszeiger über das gewünschte Bildangebot oder den gewünschten Ordner und klicken Sie auf das **[!UICONTROL Auswählen]**-Symbol ( ![Auswählen-Symbol](/help/main/assets/icons/CheckmarkCircleOutline.svg) ) und dann auf das **[!UICONTROL Löschen]**-Symbol ( ![Löschen-Symbol](/help/main/assets/icons/DeleteOutline.svg) ).
+1. (Bedingt) Um zwischen der [!UICONTROL Kartenansicht] und der [!UICONTROL Listenansicht] zu wechseln, klicken Sie auf das [!UICONTROL Kartenansicht]-Symbol ( ![Kartenansichtssymbol](/help/main/assets/icons/ViewCard.svg) ) oder das [!UICONTROL Listenansicht]-Symbol ( ![Listenansichtssymbol](/help/main/assets/icons/ViewList.svg) ) in der oberen rechten Ecke der Inhaltsbibliothek.
+1. Wählen Sie das Bildangebot oder den Ordner aus:
 
-1. Klicken Sie in [!UICONTROL Listenansicht] auf das Miniaturbild links in der Liste, um das gewünschte Bildangebot oder den gewünschten Ordner auszuwählen, und klicken Sie dann auf das Symbol **[!UICONTROL Löschen]** ( ![Löschsymbol](/help/main/assets/icons/DeleteOutline.svg) ).
+   * Bewegen Sie in der [!UICONTROL Kartenansicht] den Mauszeiger über das Bildangebot oder den Ordner und klicken Sie dann auf das Symbol **[!UICONTROL Auswählen]** ( Symbol ![Auswählen](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
+   * Klicken Sie in der [!UICONTROL Listenansicht] auf die Miniaturansicht links in der Liste.
+
+1. Klicken Sie auf das Symbol **[!UICONTROL Löschen]** ( Symbol ![Löschen](/help/main/assets/icons/DeleteOutline.svg) ).
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

@@ -3,8 +3,10 @@ keywords: KI-Einblicke;Experimentation Accelerator;Opportunities;Aktivitätsübe
 description: In der Übersicht zu Adobe Target-Aktivitäten erfahren Sie, wie Sie KI-generierte Einblicke und Optimierungsmöglichkeiten aus Experimentation Accelerator verwenden.
 title: KI-Einblicke in die Aktivitätsübersicht
 feature: Activities
+role: User
+level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '788'
 ht-degree: 35%
@@ -13,7 +15,7 @@ ht-degree: 35%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, wie Sie das Menü **[!UICONTROL KI-]**) der [!DNL Adobe Target] **[!UICONTROL Aktivitätsübersicht]** verwenden können, um Experimentierergebnisse zu überprüfen, Behandlungen zu vergleichen und Optimierungsmöglichkeiten zu identifizieren.
+**Auf dieser Seite:** Erfahren Sie, wie Sie das Menü **[!UICONTROL KI-Einblicke]** der [!DNL Adobe Target] **[!UICONTROL Aktivitätsübersicht]** verwenden können, um die Experimentergebnisse zu überprüfen, Abwandlungen zu vergleichen und Optimierungsmöglichkeiten zu identifizieren.
 
 >[!ENDSHADEBOX]
 
@@ -21,9 +23,9 @@ ht-degree: 35%
 >
 >Die Funktion für KI-Einblicke ist derzeit als Beta-Funktion verfügbar.
 ></br>
->Der Abschnitt **[!UICONTROL KI]** Einblicke“ ist nur für **[!UICONTROL A/B-Test]**-Aktivitäten mit **[!UICONTROL manuellen]** Traffic-Zuordnung verfügbar.
+>Der Abschnitt **[!UICONTROL KI-Einblicke]** ist nur für **[!UICONTROL A/B-Test]**-Aktivitäten mit **[!UICONTROL manueller]** Traffic-Zuordnung verfügbar.
 
-Das Menü **[!UICONTROL KI-]**&quot; in Ihrer **[!UICONTROL Aktivitätsübersicht]** bietet Zugriff auf Einblicke und Optimierungsmöglichkeiten. Verwenden Sie diese Registerkarte, um das Experiment zu überprüfen, Abwandlungen zu vergleichen und Änderungen zu identifizieren, die die Konversionsraten verbessern könnten.
+Das Menü **[!UICONTROL KI-Einblicke]** in Ihrer **[!UICONTROL Aktivitätsübersicht]** bietet Zugriff auf Einblicke und Optimierungsmöglichkeiten. Verwenden Sie diese Registerkarte, um das Experiment zu überprüfen, Abwandlungen zu vergleichen und Änderungen zu identifizieren, die die Konversionsraten verbessern könnten.
 
 ## Setup für KI-Erkenntnisse und Möglichkeiten
 
@@ -73,9 +75,9 @@ Die primäre Metrik wird automatisch aus den Reporting-Einstellungen abgerufen u
 
 1. Öffnen Sie Ihre Aktivität in [!DNL Adobe Target].
 
-1. Wählen Sie das **[!UICONTROL AI Insights]**-Menü aus, um das Konfigurationsbedienfeld zu öffnen.
+1. Wählen Sie das Menü **[!UICONTROL KI-Einblicke]** aus, um den Konfigurationsbereich zu öffnen.
 
-1. Klicken Sie auf ![](assets/do-not-localize/Smock_Edit_18_N.svg) , um eine Hypothese für Ihr Experiment zu erstellen.
+1. Klicken Sie auf ![](assets/do-not-localize/Smock_Edit_18_N.svg), um eine Hypothese für Ihr Experiment zu erstellen.
 
    ![](assets/ai-insights-7.png)
 
@@ -83,7 +85,7 @@ Die primäre Metrik wird automatisch aus den Reporting-Einstellungen abgerufen u
 
    Klicken Sie auf **[!UICONTROL Speichern]**.
 
-1. Klicken **[!UICONTROL unter „Erlebnisdetails]** auf eine Karte, um einen Screenshot für Ihre Erlebnisse hinzuzufügen.
+1. Klicken Sie unter **[!UICONTROL Erlebnisdetails]** auf eine Karte, um einen Screenshot für Ihre Erlebnisse hinzuzufügen.
 
    >[!NOTE]
    >Einige Bilder werden möglicherweise bereits automatisch erfasst. Wenn ja, bestätigen Sie den Screenshot, indem Sie auf **[!UICONTROL Bestätigen]** klicken.
@@ -96,7 +98,7 @@ Die primäre Metrik wird automatisch aus den Reporting-Einstellungen abgerufen u
 
 1. Kopieren Sie den Vorschau-Link oder öffnen Sie ihn direkt, um eine Vorschau des Erlebnisses anzuzeigen.
 
-1. Sobald für jedes Erlebnis ein Screenshot vorhanden ist, überprüfen Sie die Details und klicken Sie **[!UICONTROL Bestätigen]**, um die Einrichtung abzuschließen.
+1. Sobald für jedes Erlebnis ein Screenshot vorhanden ist, überprüfen Sie die Details und klicken Sie auf **[!UICONTROL Bestätigen]**, um die Einrichtung abzuschließen.
 
 Nach Abschluss des Setups ist Ihre Aktivität bereit, Chancen zu generieren. Erkenntnisse werden verfügbar, nachdem das Experiment über ausreichende Daten für die statistische Validierung verfügt und die erforderlichen Experimentdetails bestätigt wurden.
 
@@ -117,7 +119,7 @@ Experimenteinblicke sind KI-generierte Lerninhalte, die aus diesem Experiment ab
 
    ![](assets/ai-insights-4.png)
 
-1. Lesen Sie **[!UICONTROL Abschnitt „Was hat dieses Erlebnis gewonnen?]** die Details, in denen erläutert wird, warum dieses Erlebnis die Kontrolle übertroffen hat.
+1. In **[!UICONTROL Wie hat dieses Erlebnis gewonnen?]**, überprüfen Sie die Details, um zu erklären, warum dieses Erlebnis die Kontrolle übertroffen hat.
 
 ## Möglichkeiten
 
@@ -142,3 +144,4 @@ Das Bedienfeld **[!UICONTROL Opportunities]** zeigt KI-generierte Empfehlungen a
 
    ![](assets/ai-insights-6.png)
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-ai-insights.md}}

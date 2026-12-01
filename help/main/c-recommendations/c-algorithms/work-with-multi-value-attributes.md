@@ -3,6 +3,8 @@ keywords: mehrere Werte;Attribute;Recommendations;mehrere Werte;mehrere Werte;me
 description: Erfahren Sie, wie Sie in [!DNL Target Recommendations] mit einem Feld mit mehreren Werten arbeiten können, indem Sie spezielle Operatoren für mehrere Werte verwenden.
 title: Arbeiten mit Attributen mit mehreren Werten
 feature: Recommendations
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 82018a9a-0983-458c-9387-3602dab4409b
 TQID: 'https://experienceleague.adobe.com/FrjVxvYfGh2o-qomXRbVh6WS6f65Mja41gBMhejEPlE'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '502'
 ht-degree: 2%
@@ -26,7 +28,7 @@ ht-degree: 2%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie Daten mit mehreren Werten an [!DNL Adobe Target Recommendations] senden und in Einschlussregeln mit den Operatoren mit mehreren Werten verwenden können.
+**Auf dieser Seite:** Erfahren Sie, wie Sie Daten mit mehreren Werten an [!DNL Adobe Target Recommendations] senden und in Einschlussregeln mit den Operatoren mit mehreren Werten verwenden können.
 
 >[!ENDSHADEBOX]
 
@@ -40,7 +42,7 @@ Um Empfehlungen in diesen Szenarien zu verarbeiten, können Daten mit mehreren W
 
 ## Senden von Daten mit mehreren Werten {#send}
 
-Damit [!DNL Recommendations] Daten mit mehreren Werten identifizieren können, sollten sie als JSON-Array gesendet werden.
+Damit [!DNL Recommendations] Daten mit mehreren Werten identifizieren kann, sollten sie als JSON-Array gesendet werden.
 
 Einen Parameter mit mehreren Werten in JavaScript (`targetPageParams`) finden Sie unter [Implementieren von Attributen mit mehreren Werten](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14) in *Benutzerdefinierte Entitätsattribute*.
 
@@ -71,8 +73,8 @@ Wenn ein Entitätsattribut, ein Profilattribut oder ein Mbox-Parameter als Mehrf
 
 Die folgenden Operatoren sind für die Verwendung mit Entitäts-, Profil- und Mbox-Attributen mit mehreren Werten verfügbar:
 
-* **[!UICONTROL Ist in Liste enthalten]**
-* **[!UICONTROL ist nicht in der Liste enthalten]**
+* **[!UICONTROL ist in Liste]** enthalten
+* **[!UICONTROL ist nicht in Liste]** enthalten
 
 >[!NOTE]
 >
@@ -102,7 +104,7 @@ JSON-API-Darstellung der Einschlussregel:
 
 ### Beispiel: Empfohlene Elemente aus den Favoriten des Benutzers
 
-Um Konzerttickets nur dann zu empfehlen, wenn das Bandspiel zu den Lieblingsbands des Benutzers gehört, sind zwei Elemente erforderlich: eine Profilvariable mit dem Namen `profile.favoriteBands`, die die Lieblingsbands des Benutzers enthält, und ein `entity.artistPerforming` im Katalog, das den im Konzert auftretenden Künstler enthält. Die folgende Einschlussregel kann dann verwendet werden:
+Um Konzerttickets nur dann zu empfehlen, wenn die spielende Band eine der Lieblingsbands des Benutzers ist, sind zwei Elemente erforderlich: eine Profilvariable mit dem Namen `profile.favoriteBands`, die die Lieblingsbands des Benutzers enthält, und ein Attribut `entity.artistPerforming` im Katalog, das den Künstler enthält, der im Konzert spielt. Die folgende Einschlussregel kann dann verwendet werden:
 
 ```
 Profile Attribute Matching
@@ -124,7 +126,7 @@ JSON-API-Darstellung der Einschlussregel:
 
 ### Beispiel: API-Erstellung von Kriterien, die Elemente aus den Favoriten eines Benutzers empfehlen
 
-Kriterien, die Filterregeln mit mehreren Werten verwenden, können wie alle Kriterien über die [!DNL Adobe Target]-APIs erstellt werden. Der folgende Beispiel-API-Aufruf erstellt ein Kriterium, bei dem das Entitätsattribut `id` in der `favorites` der Mbox-Parameter enthalten ist:
+Kriterien, die Filterregeln mit mehreren Werten verwenden, können wie alle Kriterien über die [!DNL Adobe Target]-APIs erstellt werden. Der folgende Beispiel-API-Aufruf erstellt ein Kriterium, bei dem das Entitätsattribut `id` in der Mbox-Parameterliste `favorites` enthalten ist:
 
 ```
 curl -X POST \
@@ -169,3 +171,5 @@ Dieser Aufruf ist mit JavaScript auf der Seite gepaart, die den Inhalt der Favor
    mboxCreate('myMbox','entity.id=<key>','favorites=["a","b","c"]');
 </script>
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-work-with-multi-value-attributes.md}}

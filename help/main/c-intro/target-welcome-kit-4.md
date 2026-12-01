@@ -3,6 +3,8 @@ keywords: Welcome Kit;Target Welcome Kit;Intro; Einführung;Erste Schritte
 description: Lesen Sie Tipps unserer Experten zur Verwendung von Adobe [!DNL Target] im Rahmen Ihrer Test- und Personalisierungsstrategie.
 title: Wo finde ich Tipps und Tricks zur Verwendung von Target?
 feature: Overview
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 86437ad1-83ea-4670-b503-6c3c1fff0c16
 TQID: 'https://experienceleague.adobe.com/c7wWYsy-0l8BCAlmPxtqthYjD1R6CiCsHEBrTYCjOR0'
 product_v2:
@@ -37,14 +39,14 @@ topic_v2:
     internal-label: Administration
   - id: ff2b9b37-92e0-45fc-b853-379d44c08c89
     internal-label: Audience segmentation
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2987'
 ht-degree: 71%
 ---
 # Kapitel 4: Tipps zur Verwendung von Target
 
-In Zusammenarbeit mit vielen [!DNL Target] Benutzern haben wir Wege gefunden, durch die Sie den Wert Ihrer [!DNL Target]-Lösung steigern können. Wir haben diese in den vielen Tipps zusammengefasst, die wir in diesem Kapitel aufgenommen haben. Vermutlich werden Sie jetzt noch nicht alle diese Ideen umsetzen können. Werfen Sie jedoch immer wieder einen Blick darauf. Je mehr Erfahrung Sie mit der Lösung haben und je mehr Ihr Programm heranreift, desto mehr werden Sie sehen, wie diese Tipps Ihnen helfen können, mehr mit [!DNL Target] zu erreichen.
+In Zusammenarbeit mit vielen [!DNL Target] Benutzern haben wir Wege gefunden, durch die Sie noch mehr Wert aus Ihrer [!DNL Target]-Lösung erhalten. Wir haben diese in den vielen Tipps zusammengefasst, die wir in diesem Kapitel aufgenommen haben. Vermutlich werden Sie jetzt noch nicht alle diese Ideen umsetzen können. Werfen Sie jedoch immer wieder einen Blick darauf. Je mehr Erfahrung Sie mit der Lösung haben und je mehr Ihr Programm heranreift, desto mehr sehen Sie, wie diese Tipps Ihnen helfen können, mit [!DNL Target] mehr zu erreichen.
 
 ## Tipp 1: Optimieren Sie die Personalisierung durch zusätzliche Daten im Besucherprofil.
 
@@ -68,7 +70,7 @@ Eine schrittweise Anleitung finden Sie unter [Kombinieren mehrerer Zielgruppen](
 
 ## Tipp 3: Exportieren Sie Daten aus [!DNL Target] in Programme von Drittanbietern.
 
-Mit Antwort-Token können Administratoren Daten problemlos aus [!DNL Target] in Programme von Drittanbietern exportieren. Dies ist zum Beispiel sehr praktisch, wenn Sie Ihre Daten zu anderen Daten hinzufügen möchten, die in einem Umfragetool erfasst wurden. Wenn beispielsweise eine Stichprobe einer Bevölkerung in einer Umfrage ein Erlebnis mit „9“ Punkten und eine andere Stichprobe dasselbe Erlebnis mit „4“ Punkten bewertete, können Sie anhand Ihrer Daten ermitteln, wer Erlebnis A und wer Erlebnis B gesehen hat. Sie können auch Antwort-Token verwenden, um [!DNL Target] Daten in Ihr internes Data Warehouse zu exportieren. Klicken Sie einfach auf „Administration“ und schalten Sie den Schalter neben dem gewünschten Antwort-Token auf „Ein“. Erstellen Sie danach eine Aktivität. Die Daten können nun an den Drittanbieter übertragen werden. Mit Debuggingwerkzeugen können Sie überprüfen, ob [!DNL Target] die Daten exportiert.
+Mit Antwort-Token können Administratoren Daten problemlos aus [!DNL Target] in Programme von Drittanbietern exportieren. Dies ist zum Beispiel sehr praktisch, wenn Sie Ihre Daten zu anderen Daten hinzufügen möchten, die in einem Umfragetool erfasst wurden. Wenn beispielsweise eine Stichprobe einer Bevölkerung in einer Umfrage ein Erlebnis mit „9“ Punkten und eine andere Stichprobe dasselbe Erlebnis mit „4“ Punkten bewertete, können Sie anhand Ihrer Daten ermitteln, wer Erlebnis A und wer Erlebnis B gesehen hat. Sie können auch Antwort-Token verwenden, um [!DNL Target]-Daten in Ihr internes Data Warehouse zu exportieren. Klicken Sie einfach auf „Administration“ und schalten Sie den Schalter neben dem gewünschten Antwort-Token auf „Ein“. Erstellen Sie danach eine Aktivität. Die Daten können nun an den Drittanbieter übertragen werden. Mit Debuggingwerkzeugen können Sie überprüfen, ob [!DNL Target] die Daten exportiert.
 
 Eine schrittweise Anleitung finden Sie unter [Antwort-Token](/help/main/administrating-target/response-tokens.md).
 
@@ -94,7 +96,7 @@ Erleichtern Sie Ihren Benutzern die Arbeit mit den Daten Ihrer Organisation, ohn
 
 Weitere Informationen finden Sie unter [Enterprise-Benutzerberechtigungen](/help/main/administrating-target/c-user-management/property-channel/property-channel.md).
 
-**Hinweis**: Wenn beim Hinzufügen von Benutzern der Name eines Teammitglieds noch nicht zu Ihrer Organisation hinzugefügt wurde - dies ist häufig der Fall bei Mitarbeitern externer Unternehmen - und Sie dessen E-Mail-Adresse und Kennwort eingeben, erhält das Teammitglied den Trigger einer E-Mail-Einladung zur Teilnahme am Arbeitsbereich des Teams.
+**Hinweis: Wenn beim Hinzufügen von Benutzern der Name eines Teammitglieds noch nicht zu Ihrer Organisation hinzugefügt wurde (dies ist häufig der Fall bei Mitarbeitern externer Unternehmen) und Sie dessen E-Mail-Adresse und Kennwort eingeben, erhält das Teammitglied den Trigger einer E-Mail-Einladung zur Teilnahme am Arbeitsbereich des Teams.**
 
 Verwenden Sie Target Standard? Auch dort können Sie Ihren Benutzern [drei Zugriffsebenen](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) zuweisen – mit schreibgeschütztem Zugriff, Editorzugriff oder Genehmigerzugriff.
 
@@ -104,13 +106,13 @@ Ermitteln Sie, wie ein Angebot, z. B. kostenloser Versand, in einer Kunden-Jour
 
 Eine schrittweise Anleitung finden Sie unter [Mehrseitige Aktivität](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md).
 
-**Hinweis**: Wenn Sie nach der Angabe eines Seitenbereichs die URL ändern, wird das Erlebnis zurückgesetzt. Von Ihnen angegebene Varianzen werden dann nicht mehr angezeigt. Vergessen Sie nach einer URL-Änderung daher nicht, das Erlebnis neu zu definieren.
+**Hilfreicher Hinweis**: Wenn Sie nach der Angabe eines Seitenbereichs die URL ändern, wird das Erlebnis zurückgesetzt. Von Ihnen angegebene Varianzen werden dann nicht mehr angezeigt. Vergessen Sie nach einer URL-Änderung daher nicht, das Erlebnis neu zu definieren.
 
 ## Tipp 7: Testen Sie ein Angebot mit verschiedenen Zielgruppen, um festzustellen, ob die Zielgruppen unterschiedliche Vorlieben haben.
 
 Mit Erlebnisversionen können Sie einen Test mit Varianzen für beliebig viele Zielgruppen ausführen. Sie können beispielsweise eine Banneranzeige für kostenlosen Versand erstellen – mit Bild- und Währungsvarianten für Kunden in den USA, Großbritannien und den Vereinigten Arabischen Emiraten –, ohne getrennte Tests für drei verschiedene Zielgruppen durchführen zu müssen.
 
-Eine [&#x200B; Anleitung finden Sie unter „Verschiedene Erlebniszielgruppen in &#x200B;](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md) A/B-Test“.
+Eine schrittweise Anleitung finden Sie unter [Verschiedene Erlebniszielgruppen in einem A/B-Test](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md).
 
 ## Tipp 8: Sparen Sie Zeit durch die Replizierung von Aktivitätserlebnissen auf ähnlichen Seiten.
 
@@ -140,7 +142,7 @@ Viele Marketer starten Optimierungsprogramme für die Segmentierung und das Targ
 * Wie hoch ist die Konversionsrate der Seite?
 * Wie lange müssten Sie den Test voraussichtlich durchführen, um ihn mit einem signifikanten Ergebnis abschließen zu können?
 
-**Tipp**: Verwenden Sie den [!DNL Adobe Target]Rechner für [Stichprobengröße](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6), um die für einen erfolgreichen Test erforderliche Stichprobengröße zu bestimmen.
+**Tipp**: Verwenden Sie den [!DNL Adobe Target] [Rechner für den Stichprobenumfang](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6), um die für einen erfolgreichen Test erforderliche Stichprobengröße zu bestimmen.
 
 ## Tipp 12: Entwerfen Sie einfachere Tests, um sicherzustellen, dass Sie sie erstellen und implementieren können.
 
@@ -228,3 +230,5 @@ Berücksichtigen Sie die folgenden Erfahrungswerte, bevor Sie zum nächsten Kapi
 * Überlegen Sie sich, was den Kunden zur Konversion motivieren könnte.
 * Adressieren Sie auch das Ergebnis einer Konversion.
 * Stellen Sie sicher, dass CTAs deutlich sichtbar sind!
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-4.md}}

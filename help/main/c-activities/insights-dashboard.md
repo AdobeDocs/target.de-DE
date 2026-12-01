@@ -1,8 +1,10 @@
 ---
 keywords: Aktivitäten;Aktivität;Insights-Dashboard
-description: Das [!UICONTROL Adobe Target-Dashboard] bietet einen Überblick darüber, wie Ihr Unternehmen die [!DNL Target] im Laufe der Zeit nutzt, und zeigt die Akzeptanz, das Aktivitätsvolumen und die Experimentiernutzung auf einen Blick.
+description: Das [!UICONTROL Adobe Target-Dashboard] bietet einen Überblick darüber, wie Ihr Unternehmen [!DNL Target] im Laufe der Zeit nutzt, und zeigt die Akzeptanz, das Aktivitätsvolumen und die Experimentiernutzung auf einen Blick.
 title: Adobe Target Insights-Dashboard
 feature: Activities
+role: User, Leader
+level: Beginner
 exl-id: 042befcd-025b-4592-a6b2-5dc0b952b031
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 6efa6b7a-8062-5c41-aef4-b4853cc306ae
     internal-label: Activities
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '858'
 ht-degree: 1%
@@ -19,21 +21,21 @@ ht-degree: 1%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie das **[!UICONTROL Adobe Target-Dashboard]** lesen: wie Sie einen Zeitraum auswählen und was die KPIs, die Aufschlüsselung des Aktivitätstyps, die A/B-Testmetriken und das Diagramm „Aktivitäten im Zeitverlauf“ zeigen.
+**Auf dieser Seite:** Erfahren Sie, wie Sie das **[!UICONTROL Adobe Target-Dashboard]** lesen können: wie Sie einen Zeitraum auswählen und was die KPIs, die Aufschlüsselung des Aktivitätstyps, die A/B-Testmetriken und das Diagramm „Aktivitäten im Zeitverlauf“ zeigen.
 
 >[!ENDSHADEBOX]
 
-Das **[!UICONTROL Adobe Target-Dashboard]** bietet einen Überblick darüber, wie Ihr Unternehmen [!DNL Adobe Target] im Laufe der Zeit nutzt. Dies hilft Teams, die Akzeptanz, das Aktivitätsvolumen und die Experimentiernutzung auf einen Blick zu verstehen.
+Das **[!UICONTROL Adobe Target-Dashboard]** bietet einen Überblick darüber, wie Ihr Unternehmen [!DNL Adobe Target] im Zeitverlauf verwendet. Dies hilft Teams, die Akzeptanz, das Aktivitätsvolumen und die Experimentiernutzung auf einen Blick zu verstehen.
 
 Das Dashboard richtet sich sowohl an Fachleute als auch an Stakeholder, die einen schnellen Einblick in die [!DNL Target]-Nutzung wünschen, ohne einzelne Aktivitätsberichte einsehen zu müssen.
 
 Beachten Sie beim Überprüfen dieses Dashboards Folgendes:
 
 * Metriken können Aktivitäten enthalten, die vor oder nach dem ausgewählten Zeitraum begonnen haben oder aufhörten.
-* Eine Aktivität kann je nach Lebenszyklus in mehreren Metriken gezählt werden (z. B. sowohl veröffentlicht als auch abgeschlossen).
+* Eine Aktivität kann in Abhängigkeit von ihrem Lebenszyklus (z. B. sowohl veröffentlicht als auch abgeschlossen) in mehreren Metriken gezählt werden.
 * Das Dashboard konzentriert sich auf die Nutzung und Akzeptanz, nicht auf Leistungsergebnisse.
 
-Detaillierte Ergebnisse, Steigerungen oder statistische Leistungsdaten finden Sie in den [individuellen Aktivitätsberichten](../c-reports/reports.md) in [!DNL Adobe Target].
+Detaillierte Ergebnisse, Steigerungen oder statistische Leistungsdaten finden Sie in den [Individuellen Aktivitätsberichten](../c-reports/reports.md) innerhalb von [!DNL Adobe Target].
 
 ![](assets/insights-1.png)
 
@@ -61,7 +63,7 @@ Sie können auch einen Schnappschuss des Dashboards exportieren, indem Sie **[!U
 
 ## Metrik
 
-Das Dashboard gliedert seine Metriken in vier komplementäre Ansichten, die jeweils eine andere Frage zur [!DNL Target] beantworten: [KPIs](#kpis) geben eine Zusammenfassung der Aktivitätszahlen, die [Aktivitätstypaufschlüsselung](#activity-type-breakdown) zeigt, auf welche Funktionen Sie am meisten angewiesen sind, [A/B-Testmetriken](#ab-testing-metrics) Vergrößerung der Experimentierverwendung und [Aktivitäten im Zeitverlauf](#activities-over-time) zeigt Trends im ausgewählten Zeitraum.
+Das Dashboard gliedert seine Metriken in vier komplementäre Ansichten, die jeweils eine andere Frage zu Ihrer [!DNL Target]-Nutzung beantworten: [KPIs](#kpis) geben einen Überblick über die Aktivitätszahlen, die [Aktivitätstypaufschlüsselung](#activity-type-breakdown) zeigt, auf welche Funktionen Sie am meisten angewiesen sind, [A/B-Testmetriken](#ab-testing-metrics) vergrößern die Experimentiernutzung und [Aktivitäten im Zeitverlauf](#activities-over-time) zeigt Trends im ausgewählten Zeitraum an.
 
 ### KPIs
 
@@ -69,23 +71,23 @@ Die KPI-Karten oben auf der Seite fassen die wichtigsten Aktivitätszahlen für 
 
 ![](assets/insights-4.png)
 
-Die Metrik **[!UICONTROL Live-Aktivitäten insgesamt]** gibt die Anzahl der Aktivitäten an, die zu einem beliebigen Zeitpunkt im ausgewählten Zeitraum aktiv waren. Eine Aktivität wird als live betrachtet, wenn sie aktiv Traffic verarbeitet hat, selbst wenn sie vor oder nach dem ausgewählten Zeitraum begonnen hat. Verwenden Sie diese Metrik, um:
+Die Metrik **[!UICONTROL Live-Aktivitäten insgesamt]** gibt Auskunft über die Anzahl der Aktivitäten, die zu einem beliebigen Zeitpunkt während des ausgewählten Zeitraums aktiv waren. Eine Aktivität wird als live betrachtet, wenn sie aktiv Traffic verarbeitet hat, selbst wenn sie vor oder nach dem ausgewählten Zeitraum begonnen hat. Verwenden Sie diese Metrik, um:
 
 * Verstehen, wie aktiv [!DNL Target] während des Zeitraums verwendet wurde.
 * Messen Sie den Umfang Ihrer Personalisierungs- und Testaktivitäten insgesamt.
 
-Die Metrik **[!UICONTROL Aktivitäten live oder geändert]** stellt die Gesamtzahl der Aktivitäten in Ihrer Organisation dar, die innerhalb des ausgewählten Zeitraums live, erstellt oder geändert wurden. Verwenden Sie diese Metrik, um:
+Die Metrik **[!UICONTROL Live-Aktivitäten oder Geändert]** stellt die Gesamtzahl der Aktivitäten in Ihrer Organisation dar, die innerhalb des ausgewählten Zeitraums live, erstellt oder geändert wurden. Verwenden Sie diese Metrik, um:
 
-* Machen Sie sich mit der Gesamtgröße Ihrer [!DNL Target]-Aktivitätsbibliothek und der Anzahl der verwendeten Aktivitäten vertraut.
+* Machen Sie sich mit der Gesamtgröße Ihrer [!DNL Target] Aktivitätsbibliothek und der Anzahl der verwendeten Aktivitäten vertraut.
 
 * Verfolgen Sie das langfristige Wachstum Ihrer Experimentier- und Personalisierungsprogramme.
 
-Die Metrik **[!UICONTROL Beendete Aktivitäten]** gibt die Anzahl der Aktivitäten an, die im ausgewählten Zeitraum ein Fertigstellungs- oder Enddatum erreicht haben. Verwenden Sie diese Metrik, um:
+Die Metrik **[!UICONTROL Beendet-Aktivitäten]** gibt die Anzahl der Aktivitäten an, die im ausgewählten Zeitraum ein Fertigstellungs- oder Enddatum erreicht haben. Verwenden Sie diese Metrik, um:
 
 * Verstehen, wie viele Aktivitäten während des Zeitraums abgeschlossen wurden.
 * Verfolgen des Abschlussvolumens im Zeitverlauf.
 
-Die Metrik **[!UICONTROL Veröffentlichte Aktivitäten]** gibt die Anzahl der Aktivitäten an, die im ausgewählten Zeitraum veröffentlicht wurden. Eine Aktivität gilt als veröffentlicht, wenn sie zum ersten Mal live geschaltet wird. Wenn eine Aktivität als live geschaltet, gestoppt und dann erneut live geschaltet wird, wird in dieser Metrik nur das erste Vorkommen gezählt. Verwenden Sie diese Metrik, um:
+Die Metrik **[!UICONTROL Veröffentlichte Aktivitäten]** gibt Auskunft über die Anzahl der Aktivitäten, die im ausgewählten Zeitraum veröffentlicht wurden. Eine Aktivität gilt als veröffentlicht, wenn sie zum ersten Mal live geschaltet wird. Wenn eine Aktivität als live geschaltet, gestoppt und dann erneut live geschaltet wird, wird in dieser Metrik nur das erste Vorkommen gezählt. Verwenden Sie diese Metrik, um:
 
 * Messen Sie, wie viele neue Aktivitäten gestartet wurden.
 * Verstehen der Geschwindigkeit der Erstellung und Veröffentlichung von Aktivitäten
@@ -94,7 +96,7 @@ Die Metrik **[!UICONTROL Veröffentlichte Aktivitäten]** gibt die Anzahl der Ak
 
 ![](assets/insights-5.png)
 
-Das **[!UICONTROL Aktivitätstyp]**-Diagramm zeigt die Verteilung der Live-Aktivitäten nach Typ während des ausgewählten Zeitraums, einschließlich:
+Das Diagramm **[!UICONTROL Aktivitätstyp]** zeigt die Verteilung der Live-Aktivitäten nach Typ während des ausgewählten Zeitraums, einschließlich:
 
 * **[!UICONTROL A/B-Test]**
 * **[!UICONTROL Erlebnis-Targeting]**
@@ -102,17 +104,17 @@ Das **[!UICONTROL Aktivitätstyp]**-Diagramm zeigt die Verteilung der Live-Aktiv
 * **[!UICONTROL Automatisierte Personalisierung]**
 * **[!UICONTROL Multivarianz-Test]**
 
-Anhand dieses Diagramms können Sie erkennen, auf welche [!DNL Target] Ihr Unternehmen am meisten angewiesen ist, und Möglichkeiten erkennen, die Palette der ausgeführten Aktivitätstypen zu erweitern.
+Anhand dieses Diagramms können Sie erkennen, auf welche [!DNL Target] Funktionen Ihr Unternehmen am meisten angewiesen ist, und Möglichkeiten erkennen, die Palette der von Ihnen ausgeführten Aktivitätstypen zu erweitern.
 
 ### A/B-Testmetriken
 
 ![](assets/insights-6.png){align="center"}
 
-In diesem Abschnitt wird die Verwendung speziell im Zusammenhang mit **[!UICONTROL A/B-Test]**-Aktivitäten beschrieben.
+In diesem Abschnitt wird die Nutzung im Zusammenhang mit **[!UICONTROL A/B-Test]**-Aktivitäten beschrieben.
 
-Die Metrik **[!UICONTROL Gesamtzahl der aktiven A/B]** Test-Aktivitäten“ gibt die Anzahl der **[!UICONTROL A/B-Test]**-Aktivitäten an, die zu einem beliebigen Zeitpunkt im ausgewählten Zeitraum aktiv waren.
+Die Metrik **[!UICONTROL Gesamtzahl der Live-A/B-Test-Aktivitäten]** gibt die Anzahl der **[!UICONTROL A/B-Test-]** Aktivitäten an, die zu einem beliebigen Zeitpunkt im ausgewählten Zeitraum aktiv waren.
 
-Die **[!UICONTROL Gesamtzahl der veröffentlichten A/B]** Tests“ gibt die Anzahl der **[!UICONTROL A/B-Test]**-Aktivitäten an, die im ausgewählten Zeitraum veröffentlicht wurden.
+Die **[!UICONTROL veröffentlichten A/B-Tests insgesamt]** zeigen die Anzahl der **[!UICONTROL A/B-Test]**-Aktivitäten, die im ausgewählten Zeitraum veröffentlicht wurden.
 
 Verwenden Sie diese Metriken, um zu verstehen, wie oft A/B-Tests verwendet werden, und um das Experimentiervolumen und die Akzeptanz im Laufe der Zeit zu verfolgen.
 
@@ -120,5 +122,6 @@ Verwenden Sie diese Metriken, um zu verstehen, wie oft A/B-Tests verwendet werde
 
 ![](assets/insights-7.png){align="center"}
 
-Das Diagramm **[!UICONTROL Aktivitäten im Zeitverlauf]** verfolgt die Anzahl der Aktivitäten, die über den ausgewählten Zeitraum erstellt, geändert und veröffentlicht wurden, sodass Sie Trends, Spitzen oder ruhige Zeiträume in Ihrem Experimentierprogramm identifizieren können.
+Das Diagramm **[!UICONTROL Aktivitäten im Zeitverlauf]** erfasst die Anzahl der über den ausgewählten Zeitraum erstellten, geänderten und veröffentlichten Aktivitäten, sodass Sie Trends, Spitzen oder ruhige Zeiträume in Ihrem Experimentierprogramm identifizieren können.
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-insights-dashboard.md}}

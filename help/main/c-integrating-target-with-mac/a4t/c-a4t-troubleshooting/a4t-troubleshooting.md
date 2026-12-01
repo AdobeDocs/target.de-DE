@@ -1,8 +1,10 @@
 ---
 keywords: Analytics-Trackingserver;A4T;Analytics-Segmente;Report Suites;falsche Daten;verwaist;sdid;VisitorAPI.js;mboxMCSDID;Phantom;Unspecified
-description: Erfahren Sie mehr über häufige Probleme bei der Verwendung von Analytics for [!DNL Target] (A4T).
+description: Erfahren Sie mehr über häufige Probleme bei der Verwendung von Analytics für [!DNL Target] (A4T).
 title: Fehlerbehebung bei der Analytics- und [!DNL Target]-Integration (A4T)
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 7d155cbe-e799-43b5-afc2-1aea43f432ba
 TQID: 'https://experienceleague.adobe.com/R-gDENE45OcDN1OmptsqpH3iMF9f2pllHJbJl2Vmk2o'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '972'
 ht-degree: 78%
@@ -38,11 +40,11 @@ In diesem Abschnitt werden einige allgemeine Probleme behandelt, die auftreten, 
 
 Es gibt verschiedene Gründe, warum Daten als „Unspecified“ angezeigt werden:
 
-* Die Classification in [!DNL Target] wurde noch nicht vollständig verarbeitet.
+* Die Klassifizierung in [!DNL Target] wurde nicht vollständig verarbeitet.
 
   Die Classification von Berichten dauert normalerweise nach dem ersten Speichern zwischen 24 und 72 Stunden.
 
-* Die Report Suite enthält keine Daten, aber [!DNL Target] hat versucht, Treffer zu klassifizieren. [!DNL Target] kann Daten so lange nicht klassifizieren, bis ein erster Treffer registriert wird.
+* Die Report Suite enthält keine Daten, [!DNL Target] hat jedoch versucht, Treffer zu klassifizieren. [!DNL Target] kann Daten so lange nicht klassifizieren, bis ein erster Treffer registriert wird.
 
   Stellen Sie sicher, dass in der Report Suite mindestens ein Treffer registriert wurde.
 
@@ -60,13 +62,13 @@ Wenn Sie die Zeile „Unspecified“ mit der Dimension „Analytics for Target�
 
 ## A4T-Aktivitätsberichte enthalten eine Zeile mit vielen „Unspecified“ Ereignissen. {#added_unspecified_events}
 
-Abhängig von der Metrik, mit der Sie Ihre Daten anzeigen, kann Ihr Bericht eine Ereigniszeile aufweisen[!UICONTROL &#x200B; in der „Unspecified]&quot; angezeigt wird.
+Abhängig von der Metrik, mit der Sie Ihre Daten anzeigen, kann Ihr Bericht eine Ereigniszeile aufweisen, in der &quot;[!UICONTROL Unspecified]&quot; angezeigt wird.
 
-In der Regel wird diese Zeile angezeigt, wenn Sie eine allgemeine Metrik im Bericht auswählen, die nicht [!DNL Target] ist (z. B. [!UICONTROL Seitenansichten], [!UICONTROL Besuche], [!UICONTROL Unique Visitors] usw.). In diesem Fall enthält die Zeile [!UICONTROL „Unspecified“] alle [!UICONTROL Seitenansichten], [!UICONTROL Besuche] und [!UICONTROL Unique Visitors], die nicht mit [!DNL Target] Aktivitäten verbunden sind.
+In der Regel wird diese Zeile angezeigt, wenn Sie eine allgemeine Metrik im Bericht auswählen, die nicht [!DNL Target]-spezifisch ist (z. B. [!UICONTROL Seitenansichten], [!UICONTROL Besuche], [!UICONTROL Unique Visitors] usw.). In diesem Fall enthält die Zeile [!UICONTROL „Unspecified“] alle [!UICONTROL Seitenansichten], [!UICONTROL Besuche] und [!UICONTROL Unique Visitors], die nicht mit [!DNL Target] Aktivitäten verknüpft sind.
 
-Diese Zeile enthält keine [!DNL Target] Informationen (z. B. keine Besucher, Besuche oder Impressionen). Weitere Informationen finden Sie unter [„Unspezifiziert“, „Keine“, „Andere“ und „Nicht bekannt“ in Berichten](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=de) in den *Technotes zu Analytics*.
+Diese Zeile enthält keine [!DNL Target]-zugehörigen Informationen (z. B. keine Besucher, Besuche oder Impressionen). Weitere Informationen finden Sie unter [„Unspezifiziert“, „Keine“, „Andere“ und „Nicht bekannt“ in Berichten](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=de) in den *Technotes zu Analytics*.
 
-Wenn Sie im Bericht eine [!DNL Target] Metrik auswählen, wird diese [!UICONTROL &#x200B; „Unspecified]-Zeile nicht angezeigt. Die einzige Möglichkeit, dies im Bericht ganz zu vermeiden, besteht darin, für jede von dieser Seite gesendete Anfrage einen [!DNL Target]-Aufruf einzurichten, was weder üblich noch erforderlich ist.
+Wenn Sie im Bericht eine [!DNL Target]-spezifische Metrik auswählen, wird diese [!UICONTROL &#x200B; Zeile „Nicht angegeben“] nicht angezeigt. Die einzige Möglichkeit, dies im Bericht ganz zu vermeiden, besteht darin, für jede von dieser Seite gesendete Anfrage einen [!DNL Target]-Aufruf einzurichten, was weder üblich noch erforderlich ist.
 
 ## Die geschätzte Steigerung der Umsatzmetriken zeigt keine korrekten Daten. {#section_35D766E5E4D347C39E15D08AA883FBB0}
 
@@ -74,7 +76,7 @@ Steigerungs- und Vertrauensdaten sind in Analytics nicht verfügbar. Sie stehen 
 
 ## Aktivitäten erscheinen nicht in Analytics-Berichten. {#section_F7001EB4670F4B3497CC7DA60BBDA6D5}
 
-Für A4T-Aktivitäten ist ein Trackingserver erforderlich, der zuvor festgelegt werden muss. Siehe [Verwenden eines Analytics-Tracking-Servers](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md#task_72077BA7E93C4A65A715A18F32228823) um sicherzustellen, dass Ihr Analytics-Tracking-Server ordnungsgemäß eingerichtet ist.
+Für A4T-Aktivitäten ist ein Trackingserver erforderlich, der zuvor festgelegt werden muss. Siehe [Verwenden eines Analytics-Tracking-Servers](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md#task_72077BA7E93C4A65A715A18F32228823), um sicherzustellen, dass der Analytics-Tracking-Server ordnungsgemäß eingerichtet ist.
 
 >[!NOTE]
 >
@@ -100,7 +102,7 @@ Die Liste der Report Suites, die in  angezeigt wird, ist die Liste der Report Su
 
 Wenn Sie mehrere Berichtsquellen verwenden, müssen die Report Suites in der standardmäßigen Berichtsquelle vorhanden sein, die auch in [!DNL Target] eingestellt ist. Wenn sich die Report Suites nicht in der Standard-Berichtsquelle befinden, werden die Report Suites nicht angezeigt.
 
-Wenn Sie die Report Suite, nach der Sie suchen, immer noch nicht sehen, kontaktieren Sie [Kundenunterstützung](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C), um sie zu aktivieren.
+Wenn die Report Suite, nach der Sie suchen, immer noch nicht angezeigt wird, wenden Sie sich an die [Kundenunterstützung](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C), um sie aktivieren zu lassen.
 
 ## In meinen Berichten sind weniger Daten vorhanden als erwartet. {#section_75002584FA63456D8D9086172925DD8D}
 
@@ -118,3 +120,5 @@ Wenn Sie Debugger nicht installiert haben, finden Sie weitere Informationen unte
 Falls im [!DNL Target]-Aufruf keine zusätzliche Daten-ID enthalten ist, prüfen Sie, ob die Datei [!DNL VisitorAPI.js] vor [!DNL at.js] geladen wird. Falls im [!DNL Analytics]-Aufruf keine zusätzliche Daten-ID enthalten ist, prüfen Sie, ob der [!DNL Target]-Aufruf vor dem [!DNL Analytics]-Aufruf erfolgt.
 
 Weitere Informationen finden Sie unter [Analytics for Target-Implementierung](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#concept_CE78750AC2A4487D8ACD9369B3EAC85A) oder wenden Sie sich an den [Kundendienst](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-a4t-troubleshooting.md}}

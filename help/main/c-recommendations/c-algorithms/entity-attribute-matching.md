@@ -4,6 +4,8 @@ description: Erfahren Sie, wie Sie in [!DNL Target Recommendations] dynamisch fi
 title: Entitätsattributübereinstimmung
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: aadd3132-d590-4dc9-b01b-bedf41bc7441
 TQID: 'https://experienceleague.adobe.com/2cBSfWXS96u7iumehPd7enxPjQcebkQCdSBSHWOUcJg'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '505'
 ht-degree: 5%
@@ -27,15 +29,15 @@ ht-degree: 5%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, wie Sie Empfehlungen dynamisch in [!DNL Adobe Target Recommendations] filtern können, indem Sie einen Pool potenzieller empfohlener Elemente mit einem bestimmten Element vergleichen, mit dem der Besucher interagiert hat.
+**Auf dieser Seite:** Erfahren Sie, wie Sie Empfehlungen in [!DNL Adobe Target Recommendations] dynamisch filtern können, indem Sie einen Pool potenzieller empfohlener Elemente mit einem bestimmten Element vergleichen, mit dem der Besucher interagiert hat.
 
 >[!ENDSHADEBOX]
 
-**[!UICONTROL Abgleich der Entitätsattribute]** empfiehlt nur die Elemente, die mit einem Attribut eines Elements übereinstimmen, mit dem der Besucher interagiert hat. Der Prozess zum Erstellen und Verwenden von Einschlussregeln für Kriterien und Promotions ist ähnlich, genauso wie die Anwendungsfälle und Beispiele. Weitere Informationen finden Sie unter [Verwenden dynamischer und statischer Einschlussregeln](/help/main/c-recommendations/c-algorithms/use-dynamic-and-static-inclusion-rules.md).
+**[!UICONTROL Übereinstimmung der Entitätsattribute]** empfiehlt nur die Elemente, die mit einem Attribut eines Elements übereinstimmen, mit dem der Besucher interagiert hat. Der Prozess zum Erstellen und Verwenden von Einschlussregeln für Kriterien und Promotions ist ähnlich, genauso wie die Anwendungsfälle und Beispiele. Weitere Informationen finden Sie unter [Verwenden dynamischer und statischer Einschlussregeln](/help/main/c-recommendations/c-algorithms/use-dynamic-and-static-inclusion-rules.md).
 
 ## Beispiele für übereinstimmende Entitätsattribute
 
-**[!UICONTROL Entitätsattributabgleich]** kann nur die Elemente empfehlen, die übereinstimmen, z. B.:
+**[!UICONTROL Übereinstimmung der Entitätsattribute]** kann nur die Elemente empfehlen, die übereinstimmen, z. B.:
 
 * Ein Attribut aus dem Element, das der Besucher derzeit anzeigt
 * Das Element, das der Besucher zuletzt angezeigt hat
@@ -45,11 +47,11 @@ ht-degree: 5%
 
 ### Empfohlene Artikel basierend auf der Marke
 
-Nachdem die Entitätsattributregeln erstellt wurden, filtern sie alle Recommendations mit Attributen heraus, die nicht mit dem auf der Seite übergebenen Entitätswert übereinstimmen. Der `entity.brand` muss in der Mbox auf den Seiten bereitgestellt werden, damit dieser Prozess funktioniert.
+Nachdem die Entitätsattributregeln erstellt wurden, filtern sie alle Recommendations mit Attributen heraus, die nicht mit dem auf der Seite übergebenen Entitätswert übereinstimmen. Der Wert `entity.brand` muss in der Mbox auf den Seiten bereitgestellt werden, damit dieser Prozess funktioniert.
 
 Bei dieser Art von dynamischer Einschlussregel muss nur eine Empfehlungsregel angegeben werden, um relevante Markenergebnisse über alle Markenseiten hinweg zurückzugeben, anstatt für jeden Markennamen eine Sammlung oder einen statischen Filter bereitzustellen.
 
-Wenn beispielsweise eine Seite angezeigt wird, die ein Produkt von Marke A enthält, setzt die Seite den Wert des `entity.brand` auf „Marke A“. Auf einer Brand Landing Page gibt die Mbox `entity.brand=brandA` zurück.
+Wenn beispielsweise eine Seite angezeigt wird, die ein Produkt von Marke A enthält, setzt die Seite den Wert des Parameters `entity.brand` auf „BrandA“. Auf einer Brand Landingpage gibt die mbox `entity.brand=brandA` zurück.
 
 ![Beispiel für Target-Aufruf](/help/main/c-recommendations/c-algorithms/assets/example-target-call.png)
 
@@ -57,7 +59,7 @@ Die Empfehlungen auf der Seite enthalten dann nur Produkte der Marke A.
 
 ![Empfehlungen für Marke A](/help/main/c-recommendations/c-algorithms/assets/brandA.png)
 
-Wenn eine Produktseite von Marke B angezeigt wird, wird der `entity.brand` auf „Marke B“ zurückgesetzt und es werden nur Produkte von Marke B empfohlen. Auf der Landingpage der Marke B werden auch nur Produkte der Marke B zurückgegeben.
+Wenn eine Produktseite von Marke B angezeigt wird, wird der Wert `entity.brand` auf „Marke B“ zurückgesetzt, und es werden nur Produkte von Marke B empfohlen. Auf der Landingpage der Marke B werden auch nur Produkte der Marke B zurückgegeben.
 
 ![Empfehlungen für Marke B](/help/main/c-recommendations/c-algorithms/assets/brandB.png)
 
@@ -91,3 +93,5 @@ And
 Static Filter
 IsHouseBrand - equals - true
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-entity-attribute-matching.md}}

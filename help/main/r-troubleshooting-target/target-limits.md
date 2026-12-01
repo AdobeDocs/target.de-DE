@@ -3,6 +3,8 @@ keywords: zeichenbeschränkung;mbox-parameter;batch-bereitstellungs-api;profilpa
 description: Zeigen Sie eine Liste der Zeichenbeschränkungen und anderer Beschränkungen an, die Aktivitäten und andere Elemente in [!DNL Adobe Target] betreffen.
 title: Welche Zeichen, Größen und sonstigen Beschränkungen gibt es in [!DNL Adobe Target]?
 feature: Troubleshooting
+role: Admin, Developer
+level: Intermediate
 mini-toc-levels: 3
 exl-id: b318ab16-1382-4f3a-8764-064adf384d6b
 TQID: 'https://experienceleague.adobe.com/C9NXf7sgqNPwX-vH5VmU-GhJApj-tHzQcf7t7w-P8i4'
@@ -34,7 +36,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 78675558699fbebbce7e203beabc4e97da6e2d0b
 workflow-type: tm+mt
 source-wordcount: '1772'
 ht-degree: 73%
@@ -105,19 +107,19 @@ Zeichen- und andere Beschränkungen (Angebotsgröße, Zielgruppen, Profile, Wert
     * at.js:
       * Standardinhalt wird angezeigt
 
-* **Limit**: 50 Mboxes pro [!DNL Target]-Mbox-Anfrage für die Inhaltsbereitstellung.
+* **Limit**: 50 Mboxes pro [!DNL Target] Mbox-Anfrage für die Inhaltsbereitstellung.
 
-  Bei mehr als 50 Mboxes pro [!DNL Target]-Batch-Mbox-Anfrage zur Inhaltsbereitstellung wird ein Fehler-Code `HTTP 400` Fehlermeldung `size must be between 0 and 50`.
+  Wenn mehr als 50 Mboxes pro [!DNL Target] Mbox-Anfrage für die Inhaltsbereitstellung angefordert werden, führt dies zu einem Antwort-Fehler-Code `HTTP 400` mit Fehlermeldung `size must be between 0 and 50`.
 
   Batch-Mbox-Anfragen werden sequenziell verarbeitet, wodurch die gesamte Antwortzeit mit jeder Iteration erhöht wird. Je mehr Mboxes eine Batch-Anfrage enthalten, desto höher ist die zu erwartende Antwortlatenz und desto größer ist die Wahrscheinlichkeit von Zeitüberschreitungen. Wenn das Erlebnis-Rendering bei Batch-Anfragen mit hoher Latenz blockiert wird, kann die Latenz zu einem schlechteren Benutzererlebnis führen, wenn Benutzer auf das Rendern von Erlebnissen warten.
 
-* **Limit**: 60 MB HTTP-POST-Textkörpergröße für [!DNL Target]-Anfragen zur Inhaltsbereitstellung.
+* **Limit**: 60 MB HTTP-POST-Textkörpergröße für [!DNL Target] Inhaltsbereitstellungsanfragen.
 
-  Wenn Sie 60 MB auf der HTTP-POST-Textgröße einer [!DNL Target] Inhaltsbereitstellungsanfrage überschreiten, wird ein Fehler-Code für die Antwort `HTTP 413 Request Entity Too Large`.
+  Wenn die Größe des HTTP-POST-Textkörpers einer [!DNL Target] Inhaltsbereitstellungsanfrage 60 MB überschreitet, wird ein Antwort-Fehler-Code `HTTP 413 Request Entity Too Large` ausgegeben.
 
-* **Empfohlenes Limit**: 50 Benachrichtigungen pro [!DNL Target]-Versand-Batch-Anfrage.
+* **Empfohlenes Limit**: 50 Benachrichtigungen pro [!DNL Target] Versand-Batch-Anfrage.
 
-  Das Überschreiten von 50 Benachrichtigungen pro [!DNL Target] Batch-Versand-Anfrage führt wahrscheinlich zu einer höheren Antwortlatenz und zu Timeouts.
+  Das Überschreiten von 50 Benachrichtigungen pro [!DNL Target] Versand-Batch-Anfrage führt wahrscheinlich zu einer höheren Antwortlatenz und zu Timeouts.
 
   Batch-Benachrichtigungsanfragen werden sequenziell verarbeitet, wodurch die gesamte Antwortzeit mit jeder Iteration verlängert wird. Je mehr Benachrichtigungen über die Batch-Anfrage erfolgen, desto mehr Antwortlatenz kann erwartet werden und desto größer ist das Potenzial für Zeitüberschreitungen. Einige zusätzliche Latenzen bei Batch-Benachrichtigungsanfragen können für einige Kunden akzeptabel sein, aber beachten Sie, dass Zeitüberschreitungen und nachfolgende erneute Versuche zu noch mehr Latenz führen können.
 
@@ -182,7 +184,7 @@ Zeichen- und andere Beschränkungen (Angebotsgröße, Zielgruppen, Profile, Wert
 
 ### Erlebnisse pro Aktivität
 
-* **Limit**: 2.000 Erlebnisse pro [!UICONTROL Erlebnis-Targeting] (XT), [!UICONTROL A/B-Test], [!UICONTROL Multivariater Test] (MVT) und [!UICONTROL Automatisches Targeting]-Aktivität.
+* **Limit**: 2.000 Erlebnisse pro [!UICONTROL Erlebnis-Targeting] (XT)-, [!UICONTROL A/B-Test]-, [!UICONTROL Multivarianz-Test] (MVT)- und [!UICONTROL Automatisches Targeting]-Aktivität.
 
   30.000 Erlebnisse pro Automated Personalization (AP).
 
@@ -196,7 +198,7 @@ Zeichen- und andere Beschränkungen (Angebotsgröße, Zielgruppen, Profile, Wert
 
 * **Limit**: 256 Zeichen.
 
-  Werte mit mehr als 256 Zeichen werden bei der Verwendung von at.js 1.*x* abgeschnitten. Sie erhalten eine Fehlermeldung, wenn Sie Werte mit mehr als 256 Zeichen senden, wenn Sie at.js 2.*x* oder die [!DNL Adobe Experience Platform Web SDK] verwenden. Werte werden nicht automatisch abgeschnitten.
+  Bei Verwendung von at.js 1.*x* werden Werte mit mehr als 256 Zeichen abgeschnitten. Bei Verwendung von at.js 2.*x* oder [!DNL Adobe Experience Platform Web SDK] erhalten Sie eine Fehlermeldung, wenn Sie Werte mit mehr als 256 Zeichen senden. Werte werden nicht automatisch abgeschnitten.
 
 ### In-Mbox-Profilnamen
 
@@ -206,13 +208,13 @@ Zeichen- und andere Beschränkungen (Angebotsgröße, Zielgruppen, Profile, Wert
 
 * **Limit**: 250 Zeichen.
 
-  Bei [!DNL Delivery API]-Integrationen (at.js 2.*x*), Batch-Mbox-V2- und [!DNL Adobe Experience Platform Web SDK]-Integrationen (alloy.js) *Mbox-Namen (* alphanumerische Zeichen (A-Z, a-z, 0-9) und eines der folgenden Zeichen enthalten:
+  Für [!DNL Delivery API] (at.js 2.*x*)-, Batch-Mbox-V2- und [!DNL Adobe Experience Platform Web SDK] (alloy.js)-Integrationen können Mbox-Namen ** alphanumerische Zeichen (A-Z, a-z, 0-9) und eines der folgenden Zeichen enthalten:
 
   ```
   - , . _ / = ` : ; & ! @ # $ % ^ & * ( ) _ + | ? ~ [ ] { }
   ```
 
-  Bei at.js 1.*x*-Integrationen *Mbox-Namen (dürfen* Zeichen enthalten):
+  Bei at.js 1.*x*-Integrationen dürfen Mbox-Namen ** keines der folgenden Zeichen enthalten:
 
   ```
   ' " %22 %27 < > %3C %3E 
@@ -330,7 +332,7 @@ Die Sitzungs-ID kann eine beliebige druckbare Zeichenfolge sein, mit Ausnahme vo
 
 * **Empfohlenes Limit**: 2.000 Zeichen.
 
-  Abhängig von der Größe der verschlüsselten Zeichenfolge, die viel länger als die Rohzeichenfolge sein kann. Wenn die Zeichenfolge zu groß ist, schlägt sie fehl, bevor sie [!DNL Adobe Target] wird.
+  Abhängig von der Größe der verschlüsselten Zeichenfolge, die viel länger als die Rohzeichenfolge sein kann. Wenn die Zeichenfolge zu groß ist, schlägt sie fehl, bevor sie [!DNL Adobe Target] erreicht.
 
 ## Skriptprofile
 
@@ -365,3 +367,5 @@ Die Sitzungs-ID kann eine beliebige druckbare Zeichenfolge sein, mit Ausnahme vo
 * **Empfohlenes Limit**: 2.500 Zeichen pro Targeting-Regelwert.
 * **Empfohlenes Limit**: 50.000 einmalige Werte pro Zielgruppe in Targeting-Regeln.
 * **Empfohlenes Limit**: 100.000 einmalige Werte für Targeting-Regeln pro Aktivität.
+
+{{$include /help/_includes/do-not-localize/r-troubleshooting-target/ai-augmented-target-limits.md}}

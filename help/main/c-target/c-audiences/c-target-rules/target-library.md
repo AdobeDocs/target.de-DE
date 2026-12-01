@@ -3,6 +3,8 @@ keywords: Targeting; Target-Bibliothek; Bibliothek
 description: Erfahren Sie mehr über das Targeting von Besuchern mithilfe vordefinierter Legacy-Zielgruppen.
 title: Kann ich Besuchende auf der Grundlage vordefinierter Targeting-Regeln ansprechen?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 7d7b7768-8da4-4c0d-9362-7c1bd6602b61
 TQID: https://experienceleague.adobe.com/CsHCC82HHrlZ44W8msuqAs3iJSk5xzv1FUg9Dsoa0ig
 product_v2:
@@ -16,28 +18,26 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 206
+source-wordcount: '206'
 ht-degree: 33%
-
 ---
-
 # Ziel-Bibliothek
 
 Verwenden Sie [!DNL Adobe Target], um Benutzer basierend auf vordefinierten Zielgruppenbestimmungsregeln anzusprechen.
 
-Die vordefinierten Zielgruppen in der Kategorie [!UICONTROL Target-Bibliothek] sind veraltete Zielgruppen und in anderen Kategorien vorhanden. Weitere Informationen und Best Practices finden Sie unter [Häufig gestellte Fragen zu Zielgruppen und &#x200B;](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D).
+Die vordefinierten Zielgruppen in der Kategorie [!UICONTROL Target-Bibliothek] sind veraltete Zielgruppen und in anderen Kategorien vorhanden. Weitere Informationen und Best Practices finden Sie unter [Häufig gestellte Fragen zu Zielen und Zielgruppen](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D).
 
-1. Klicken Sie in der [!DNL Target] auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
+1. Klicken Sie in der [!DNL Target]-Benutzeroberfläche auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
 1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
-1. Ziehen Sie **[!UICONTROL Target-Bibliothek]** in den Audience Builder-Bereich.
+1. Ziehen Sie **[!UICONTROL Target-Bibliothek]** per Drag-and-Drop in den Audience Builder-Bereich.
 
    ![Ziel-Bibliothek](assets/target_library.png)
 
 1. Klicken Sie auf **[!UICONTROL Auswählen]** und wählen Sie eine vorab erstellte Targeting-Regel aus.
 
-   Vordefinierte Targeting-Regeln umfassen [!UICONTROL Windows-Betriebssystem], [!UICONTROL Tablet-], [!UICONTROL Safari-Browser], [!UICONTROL wiederkehrende Besucher], [!UICONTROL Verweise aus Google] und mehr.
+   Zu den vordefinierten Zielgruppenbestimmungsregeln gehören [!UICONTROL Windows-Betriebssystem], [!UICONTROL Tablet-Gerät], [!UICONTROL Safari-Browser], [!UICONTROL wiederkehrende Besucher], [!UICONTROL Von Google referenziert] und mehr.
 
    Die vordefinierte Zielgruppe &quot;[!UICONTROL Tablet-Gerät]&quot; ist bereits qualifiziert, wenn der Benutzeragent eine der folgenden Zeichenfolgen enthält (von denen einige Modellnummern von Geräten sind). Sie müssen keine eigenen Targeting-Regeln für diese Geräte erstellen.
 
@@ -54,3 +54,5 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Festlegen von Zielgruppenkategorien
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-library.md}}

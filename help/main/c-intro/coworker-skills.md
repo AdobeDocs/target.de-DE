@@ -3,10 +3,12 @@ keywords: Adobe Target;Mitarbeiter;KI;Fähigkeiten;Experimentieren;Recommendatio
 title: Mitarbeiterqualifikationen für Adobe Target
 description: Erfahren Sie mehr über die für Adobe Target verfügbaren Coworker-Fähigkeiten, einschließlich Aktivitätserkennung, Testerstellung, Analyse, Audience-Komposition und Empfehlungen zur Fehlerbehebung.
 feature: Overview
+role: User
+level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '799'
 ht-degree: 2%
@@ -22,10 +24,10 @@ ht-degree: 2%
 
 Mitarbeiter können mit ihren Fähigkeiten Adobe Target-Experten natürliche Sprache verwenden, um ihre Test- und Personalisierungsprogramme zu erkunden, Aktivitäten zu erstellen und zu konfigurieren, Ergebnisse zu analysieren und Bereitstellungsprobleme zu lösen. Beschreiben Sie, was Sie im Coworker Chat tun möchten, und überprüfen Sie dann die zurückgegebenen Empfehlungen, Konfigurationen oder Analysen, bevor Sie Maßnahmen ergreifen.
 
-[!DNL Adobe Target] MCP-Tools und Coworker werden separat dokumentiert und bieten verschiedene Funktionen:
+[!DNL Adobe Target] MCP-Tools und Coworker sind separat dokumentiert und bieten verschiedene Funktionen:
 
-* [Target MCP](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md) dokumentiert die einzelnen Tools, die vom direkten MCP-Server bereitgestellt werden, einschließlich unterstützter Aktivitätstypen, Parameter, Berechtigungen und Lese- oder Schreibbereich.
-* [Coworker](https://experienceleague.adobe.com/de/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) bietet eine separate Orchestrierungsschicht für natürliche Sprachen, die Funktionen kombinieren und zusätzliche Workflows anwenden kann.
+* [Target-MCP](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md) dokumentiert die einzelnen Tools, die vom direkten MCP-Server verfügbar gemacht werden, einschließlich der unterstützten Aktivitätstypen, Parameter, Berechtigungen und Lese- oder Schreibbereiche.
+* [Mitarbeiter](https://experienceleague.adobe.com/de/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) bietet eine separate Orchestrierungsschicht für natürliche Sprachen, die Funktionen kombinieren und zusätzliche Workflows anwenden kann.
 
 In der folgenden Tabelle finden Sie einen allgemeinen Vergleich der zugehörigen Funktionen.
 
@@ -43,15 +45,15 @@ In der folgenden Tabelle finden Sie einen allgemeinen Vergleich der zugehörigen
 
 ## Target-Modul
 
-Die folgenden Fähigkeiten sind unter dem Plug-in **Target** verfügbar:
+Unter dem Plug-in **Target** sind folgende Fähigkeiten verfügbar:
 
-* **Target durchsuchen**
+* **Ziel durchsuchen**
 
   Ermöglicht die schreibgeschützte Erkennung, Überprüfung und Zählung von Target-Entitäten, einschließlich Aktivitäten, Zielgruppen, Angeboten und zugehöriger Konfigurationen.
 
 >[!BEGINSHADEBOX]
 
-*Beispielaufforderungen:*
+*Beispiel-Eingabeaufforderungen:*
 
 * „Meine aktiven Aktivitäten auflisten.“
 * „Wie viele Aktivitäten werden derzeit ausgeführt?“
@@ -65,7 +67,7 @@ Die folgenden Fähigkeiten sind unter dem Plug-in **Target** verfügbar:
 
 >[!BEGINSHADEBOX]
 
-*Beispielaufforderungen:*
+*Beispiel-Eingabeaufforderungen:*
 
 * „Soll ich diesen Test senden?“
 * „Ist diese Aktivität bereit zum Stoppen?“
@@ -79,7 +81,7 @@ Die folgenden Fähigkeiten sind unter dem Plug-in **Target** verfügbar:
 
 >[!BEGINSHADEBOX]
 
-*Beispielaufforderungen:*
+*Beispiel-Eingabeaufforderungen:*
 
 * „Erstellen Sie einen A/B-Test für die Homepage.“
 * „Erstellen Sie ein Angebot für das wiederkehrende Besuchererlebnis.“
@@ -87,13 +89,13 @@ Die folgenden Fähigkeiten sind unter dem Plug-in **Target** verfügbar:
 
 >[!ENDSHADEBOX]
 
-* **Target VEC**
+* **Ziel-VEC**
 
   Erstellt und bearbeitet Visual Experience Composer-Aktivitäten und deren Seitenbereitstellungs-Zielgruppen.
 
 >[!BEGINSHADEBOX]
 
-*Beispielaufforderungen:*
+*Beispiel-Eingabeaufforderungen:*
 
 * „Erstellen Sie einen VEC A/B-Test für die Homepage.“
 * „Bearbeiten Sie die Hero-Überschrift in meiner VEC-Aktivität.“
@@ -107,21 +109,21 @@ Die folgenden Fähigkeiten sind unter dem Plug-in **Target** verfügbar:
 
 >[!BEGINSHADEBOX]
 
-    *Beispiel fordert Sie auf:*
+    *Beispiel fordert dazu auf:*
     
     * „Helfen Sie mir, meinen ersten Test zu erstellen.“
     * „Was benötige ich, bevor ich eine Experience Targeting-Aktivität erstelle?“
-    * „Führen Sie mich durch die Planung, Qualitätssicherung und Aktivierung dieser Aktivität.
+    * „Führen Sie mich durch die Planung, Qualitätssicherung und Aktivierung dieser Aktivität.“
 
 >[!ENDSHADEBOX]
 
-* **Target Intelligence**
+* **Target-Intelligenz**
 
   Audits zielen auf Programme auf Risiken, Kollisionen, Fehlkonfigurationen, Hygieneprobleme und schnelle Erfolge ab.
 
 >[!BEGINSHADEBOX]
 
-*Beispielaufforderungen:*
+*Beispiel-Eingabeaufforderungen:*
 
 * „Meine Target-Aktivitäten prüfen.“
 * „Kollisionen oder Konfigurationsrisiken in meinen Aktivitäten finden.“
@@ -135,7 +137,7 @@ Die folgenden Fähigkeiten sind unter dem Plug-in **Target** verfügbar:
 
 >[!BEGINSHADEBOX]
 
-*Beispielaufforderungen:*
+*Beispiel-Eingabeaufforderungen:*
 
 * „Was sollte ich als Nächstes auf der Grundlage früherer Ergebnisse testen?“
 * „Welche Muster erscheinen in meinen leistungsstärksten Tests?“
@@ -149,7 +151,7 @@ Die folgenden Fähigkeiten sind unter dem Plug-in **Target** verfügbar:
 
 >[!BEGINSHADEBOX]
 
-*Beispielaufforderungen:*
+*Beispiel-Eingabeaufforderungen:*
 
 * „Welche Stichprobengröße benötige ich?“
 * „Wie lange sollte ich diesen A/B-Test durchführen, um eine Steigerung von 5 % zu erkennen?“
@@ -157,13 +159,13 @@ Die folgenden Fähigkeiten sind unter dem Plug-in **Target** verfügbar:
 
 >[!ENDSHADEBOX]
 
-* **Target Portfolio-Bericht**
+* **Target-Portfolio-Bericht**
 
   Bietet schreibgeschützte, programmweite Performance-Rollups und Aktivitätstrend- und Momentum-Analysen.
 
 >[!BEGINSHADEBOX]
 
-*Beispielaufforderungen:*
+*Beispiel-Eingabeaufforderungen:*
 
 * „Welches sind meine Top- und Worst-Tests?“
 * „Zeigen Sie mir Performance-Trends in meinen Aktivitäten.“
@@ -177,7 +179,7 @@ Die folgenden Fähigkeiten sind unter dem Plug-in **Target** verfügbar:
 
 >[!BEGINSHADEBOX]
 
-*Beispielaufforderungen:*
+*Beispiel-Eingabeaufforderungen:*
 
 * „Erstellen Sie eine Zielgruppe für wiederkehrende mobile Besucher.“
 * „Bearbeiten Sie diese Zielgruppe, um Besucher aus der organischen Suche einzuschließen.“
@@ -185,13 +187,13 @@ Die folgenden Fähigkeiten sind unter dem Plug-in **Target** verfügbar:
 
 >[!ENDSHADEBOX]
 
-* **Target Recommendations**
+* **Target-Empfehlungen**
 
   Verwaltet und verwendet Target Recommendations-Aktivitäten und -Konfigurationen.
 
 >[!BEGINSHADEBOX]
 
-*Beispielaufforderungen:*
+*Beispiel-Eingabeaufforderungen:*
 
 * „Erstellen Sie eine Recommendations-Aktivität.“
 * „Meine Recommendations-Aktivitäten und -Konfigurationen anzeigen.“
@@ -205,10 +207,12 @@ Die folgenden Fähigkeiten sind unter dem Plug-in **Target** verfügbar:
 
 >[!BEGINSHADEBOX]
 
-*Beispielaufforderungen:*
+*Beispiel-Eingabeaufforderungen:*
 
 * „Warum werden meine Empfehlungen nicht angezeigt?“
 * „Diagnose der Feed- und Katalogkonfiguration für diese Recommendations-Aktivität.“
 * „Wirken sich Versand- oder Konfigurationsprobleme auf meine Empfehlungen aus?“
 
 >[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-coworker-skills.md}}

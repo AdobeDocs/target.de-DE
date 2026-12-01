@@ -5,6 +5,8 @@ landing-page-description: Personalisieren Sie die Erlebnisse Ihrer Kunden, um de
 short-description: Personalisieren Sie die Erlebnisse Ihrer Kunden, um den Umsatz Ihrer Websites und Mobile Sites sowie Mobile Apps, Social Media und anderer digitaler Kanäle zu maximieren.
 title: Was ist Target?
 feature: Overview
+role: User, Leader
+level: Beginner
 exl-id: 0e729c71-618b-4ab8-93a3-d37e73ec2740
 TQID: 'https://experienceleague.adobe.com/Mr8fwY1FNfJShSezC50YX1QeBagmuovUySsQUO8jPqo'
 product_v2:
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 4f38c80880eedd9b966cdb2f178f408bb529b60c
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1510'
 ht-degree: 68%
@@ -105,7 +107,7 @@ ht-degree: 68%
 >abstract="Ihre aktuelle Leistung vor Beginn des Experiments, Durchschnitt des Kontrollarms. Immer erforderlich. Geben Sie für Prozentmetriken einen Prozentsatz ein: Wenn 5 % der Besuchenden auf „Jetzt kaufen“ klicken, geben Sie 5 ein. Geben Sie für Zahlmetriken den unformatierten Dezimalwert ein."
 
 
-[!DNL Adobe Target], Teil der [!DNL Adobe Experience Cloud], bietet umfassende Tools zur Personalisierung von Kundenerlebnissen über Web, mobile Sites, Apps, soziale Medien und andere digitale Kanäle.
+[!DNL Adobe Target], Teil von [!DNL Adobe Experience Cloud], bietet umfassende Tools zur Personalisierung von Kundenerlebnissen über Web, mobile Sites, Apps, soziale Medien und andere digitale Kanäle hinweg.
 
 [!DNL Target] trägt zur Umsatzmaximierung bei und kann als [!DNL Target Standard] oder [!DNL Target Premium] lizenziert werden.
 
@@ -113,19 +115,19 @@ ht-degree: 68%
 
 [!DNL Target Standard] ist das Frontend zu [!DNL Adobe Target] und ermöglicht die visuelle Erstellung und Verwaltung von A/B-Tests und regelbasierten Targeting-Aktivitäten. [!DNL Target] unterstützt das Einfügen von benutzerdefiniertem Code innerhalb und außerhalb des Workflows [[!UICONTROL Visual Experience Composer]](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) (VEC). [!DNL Target Standard] bietet eine vereinfachte Implementierungsstrategie für Ihre digitalen Eigenschaften, bei der eine einzige Codezeile auf jeder Seite die gesamte Kommunikation zwischen Ihrer Site und [!DNL Target] verwaltet.
 
-In [!DNL Target Standard] sind die Best Practices der Branche integriert, sodass sie sich sowohl für neue als auch erfahrene Benutzer eignen. Mit dem [!DNL Adobe Experience Cloud] können Sie mühelos Daten und Ergebnisse freigeben und mit Team-Mitgliedern zusammenarbeiten.
+In [!DNL Target Standard] sind die Best Practices der Branche integriert, sodass sie sowohl für neue als auch erfahrene Benutzer geeignet sind. Mit dem [!DNL Adobe Experience Cloud] können Sie mühelos Daten und Ergebnisse freigeben und mit Team-Mitgliedern zusammenarbeiten.
 
 ## [!DNL Target Premium] {#premium}
 
 [!BADGE Premium]{type=Positive}
 
-[!DNL Target Premium] ist ein erweitertes -Angebot, das gegen eine Lizenz zusätzliche Premium-Funktionen zu [!DNL Target Standard] hinzufügt. Alle [!DNL Target Premium] Artikel in [!DNL Target] Handbüchern enthalten das [!UICONTROL Premium]-Badge oben auf jeder Seite oder inline in der Nähe des betroffenen Textes. Das [!UICONTROL Premium]-Badge kann angeklickt werden und enthält Links zu diesem Abschnitt.
+[!DNL Target Premium] ist ein erweitertes Angebot, das eine Lizenz benötigt, um [!DNL Target Standard] Premium-Funktionen hinzuzufügen. Alle [!DNL Target Premium] Artikel in [!DNL Target] Handbüchern enthalten das Abzeichen [!UICONTROL Premium] oben auf jeder Seite oder inline in der Nähe des betroffenen Textes. Das Abzeichen [!UICONTROL Premium] kann angeklickt werden und enthält Links zu diesem Abschnitt.
 
 **[!DNL Target Premium]umfasst die folgenden Funktionen:**
 
 ### [!UICONTROL Automatisierte Personalisierung]
 
-[[!UICONTROL Automated Personalization]](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview) (AP) verwendet fortschrittliche Machine-Learning-Algorithmen, um personalisierte Erlebnisse bereitzustellen und die Konversionsraten für digitale Interaktionen zu verbessern.
+[[!UICONTROL Automated Personalization]](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview) (AP) verwendet erweiterte Machine-Learning-Algorithmen zur Bereitstellung personalisierter Erlebnisse und zur Verbesserung der Konversionsraten für digitale Interaktionen.
 
 AP zeichnet Besucheraktivitäten auf und erstellt Profile, um Inhalte auf ähnliche Besucher auszurichten. AP verfolgt die Reaktionen auf Inhalte für Einzelpersonen und die Population und verwendet dabei eine ausgefeilte Modellierung, um jeden Besucher basierend auf allem, was über ihn bekannt ist, automatisch anzusprechen.
 
@@ -133,7 +135,7 @@ AP ist vollständig automatisiert, lernt kontinuierlich mit minimaler menschlich
 
 ### [!UICONTROL Automatisches Targeting]
 
-[Automatisches Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md) nutzt fortschrittliche Machine-Learning-Algorithmen zur Identifizierung von Vermarkter-definierten Erlebnissen mit hoher Leistung. Anschließend wird jedem Besucher das passendste Erlebnis auf der Grundlage individueller Kundenprofile und des Verhaltens früherer Besucher mit ähnlichen Profilen geboten. [!UICONTROL Automatisches Targeting] hilft Ihnen bei der Personalisierung Ihrer Inhalte und steigert dadurch Ihre Konversionen.
+[Automatisches Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md) nutzt fortschrittliche Machine Learning-Algorithmen zur Identifizierung von leistungsstarken, von Marketingexperten definierten Erlebnissen. Anschließend wird jedem Besucher das passendste Erlebnis auf der Grundlage individueller Kundenprofile und des Verhaltens früherer Besucher mit ähnlichen Profilen geboten. Das automatische Targeting von hilft bei der Personalisierung von Inhalten und steigert die Konversionen.
 
 ### Recommendations
 
@@ -155,26 +157,26 @@ Eine Empfehlung bestimmt, wie ein Produkt einem Kunden je nach dessen Aktivität
 
 ### Empfehlungen als Angebot
 
-[Recommendations als Angebot](/help/main/c-recommendations/recommendations-as-an-offer.md) ermöglicht Ihnen die Einbeziehung von Recommendations in [!UICONTROL A/B-Test], [!UICONTROL Automatische Zuordnung], [!UICONTROL Automatisches Targeting] und [!UICONTROL Experience Targeting] (XT).
+[Recommendations als Angebot](/help/main/c-recommendations/recommendations-as-an-offer.md) ermöglicht die Einbeziehung von Recommendations in [!UICONTROL A/B-Test]-, [!UICONTROL Automatische Zuordnung]-, [!UICONTROL Automatisches Targeting]- und [!UICONTROL Erlebnis-Targeting] (XT)-Aktivitäten.
 
 Diese Funktion eröffnet völlig neue Funktionen wie z. B.:
 
 * Testen und Targeting von Empfehlungen und Inhalt ohne Recommendations innerhalb derselben Aktivität.
 * Experimentieren Sie einfach mit Empfehlungen auf der Seite, einschließlich der Reihenfolge mehrerer Empfehlungen.
-* Übertragen Sie Traffic mithilfe der automatischen Zuordnung automatisch an das [!UICONTROL &#x200B; Recommendations-Erlebnis mit &#x200B;] besten Leistung.
-* Dynamische Zuweisung von Besuchern zu benutzerspezifischen Recommendations-Erlebnissen basierend auf deren individuellen Profilen mithilfe [!UICONTROL automatischen Targetings].
+* Pushen Sie den Traffic mithilfe der [!UICONTROL automatischen Zuordnung] automatisch an das Erlebnis mit den besten Empfehlungen.
+* Dynamische Zuweisung von Besuchern zu benutzerspezifischen Recommendations-Erlebnissen basierend auf deren individuellen Profilen mithilfe von [!UICONTROL automatischem Targeting].
 
 ### Enterprise-Benutzerberechtigungen
 
-Mit [Enterprise-Benutzerberechtigungen](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#concept_E396B16FA2024ADBA27BC056138F9838) können Sie verschiedene Profile erstellen (in der [!DNL Adobe Admin Console for Enterprise] als „Produktprofile“ bezeichnet). [!UICONTROL Enterprise-Benutzerberechtigungen] ermöglichen es Ihnen, einem einzelnen Benutzer unterschiedliche Berechtigungen zuzuweisen, die dessen Zugriffsrechte für jedes Projekt festlegen. Diese voneinander unabhängigen Projekte funktionieren ähnlich wie Report Suites in [!DNL Adobe Analytics]. Jedes Projekt verfügt über bestimmte Benutzer mit bestimmten Rollen, die einer bestimmten Reihe Berechtigungen entsprechen. Damit können Kunden die Anzeige-, Bearbeitungs-, Genehmigungs- und Veröffentlichungsrechte ihrer Benutzer einschränken. Sie können Benutzer auch nach Region, Umgebung (dev/stage/prod), Kanal oder anderen benutzerspezifischen Kriterien einschränken.
+Mit [Enterprise-Benutzerberechtigungen](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#concept_E396B16FA2024ADBA27BC056138F9838) können Sie verschiedene Profile erstellen (in der [!DNL Adobe Admin Console for Enterprise] als „Produktprofile“ bezeichnet). Mit [!UICONTROL Enterprise-Benutzerberechtigungen] können Sie einem einzelnen Benutzer unterschiedliche Berechtigungen zuweisen, die dessen Zugriffsrechte für jedes Projekt festlegen. Diese voneinander unabhängigen Projekte funktionieren ähnlich wie Report Suites in [!DNL Adobe Analytics]. Jedes Projekt verfügt über bestimmte Benutzer mit bestimmten Rollen, die einer bestimmten Reihe Berechtigungen entsprechen. Damit können Kunden die Anzeige-, Bearbeitungs-, Genehmigungs- und Veröffentlichungsrechte ihrer Benutzer einschränken. Sie können Benutzer auch nach Region, Umgebung (dev/stage/prod), Kanal oder anderen benutzerspezifischen Kriterien einschränken.
 
 ## Beta-Funktionen {#beta}
 
 [!BADGE Beta]{type=Informative}
 
-Das [!DNL Adobe Target]-Team bietet ausgewählten Kunden häufig neue Funktionen zu Test- und Feedback-Zwecken. Nach Abschluss des Testzeitraums werden diese Funktionen für alle Kunden in zukünftigen [!DNL Target Standard/Premium]-Versionen aktiviert und in den Versionshinweisen angekündigt.
+Das [!DNL Adobe Target]-Team aktiviert für ausgewählte Kunden häufig neue Funktionen zu Test- und Feedback-Zwecken. Nach Abschluss des Testzeitraums werden diese Funktionen für alle Kunden in zukünftigen [!DNL Target Standard/Premium] Versionen aktiviert und in den Versionshinweisen angekündigt.
 
-Artikel in [!DNL Target] Handbüchern, die Beta-Funktionen beschreiben, enthalten das Beta-Badge oben auf jeder Seite oder inline in der Nähe des betroffenen Textes. Das Beta-Badge kann angeklickt werden und enthält einen Link zu diesem Abschnitt.
+Artikel in [!DNL Target] Handbüchern, die Beta-Funktionen beschreiben, enthalten das Beta-Badge oben auf jeder Seite oder inline in der Nähe des betroffenen Texts. Das Beta-Badge kann angeklickt werden und enthält einen Link zu diesem Abschnitt.
 
 ## Recommendations Classic {#section_9554068100054D2DBDB298CBE5A0E413}
 
@@ -203,3 +205,4 @@ Im folgenden Video wird erklärt, welche Aktivitätstypen in [!DNL Target Standa
 >[!VIDEO](https://video.tv.adobe.com/v/29397?captions=ger)
 
 
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-intro.md}}

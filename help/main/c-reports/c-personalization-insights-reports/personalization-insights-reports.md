@@ -4,6 +4,8 @@ description: Erfahren Sie, wie Sie die spezialisierten Berichte für Aktivitäte
 title: Wie verwende ich die Personalization Insights-Berichte?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 89295d95-f179-4277-ae63-453350e1bba8
 TQID: 'https://experienceleague.adobe.com/qDaIhyfV-m3oHJArqg8TKMAe-k5QwjEUjGzhZrPSTEI'
 product_v2:
@@ -30,14 +32,14 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1027'
 ht-degree: 27%
 ---
-# Erste Schritte mit [!UICONTROL Personalization Insights-]
+# Erste Schritte mit [!UICONTROL Personalization Insights]-Berichten
 
-Für Benutzer von [!UICONTROL Automated Personalization] (AP)- und [!UICONTROL Automatisches Targeting] (AT)-Aktivitäten stehen zwei spezialisierte Berichte zur Verfügung: die Berichte [!UICONTROL Automatisierte &#x200B;] und [!UICONTROL Wichtige Attribute].
+Für Benutzer von [!UICONTROL Aktivitäten des Typs Automated Personalization] (AP) und [!UICONTROL Automatisches Targeting] (AT) stehen zwei Sonderberichte zur Verfügung: die [!UICONTROL Berichte zu automatisierten Segmenten] und [!UICONTROL Wichtigen Attributen].
 
 ## Zu beachten
 
@@ -47,19 +49,19 @@ Beachten Sie bei der Verwendung von [!UICONTROL Personalization Insights]-Berich
 
 * [!UICONTROL Personalization Insights]-Berichte sind nur für AP- und AT-Aktivitäten verfügbar, die wie folgt konfiguriert sind:
 
-  * [!DNL Target] > [!UICONTROL Konversion]
+  * [!DNL Target] Berichte > [!UICONTROL Konversion]
 
     Beispiel:
 
     ![Target-Reporting > Konversion](/help/main/c-reports/assets/conversion.png)
 
-  * [!DNL Analytics] > [!DNL Conversion]
+  * [!DNL Analytics] Berichte > [!DNL Conversion]
 
     Beispiel:
 
     ![Analytics-Reporting > Konversion](/help/main/c-reports/assets/analytics-reporting-conversion.png)
 
-  * [!DNL Analytics] > [!UICONTROL Analytics-Metrik verwenden] > [!UICONTROL Konversionsrate für Besuche maximieren]
+  * [!DNL Analytics] Berichte > [!UICONTROL Analytics-Metrik verwenden] > [!UICONTROL Konversionsrate für Besuche maximieren]
 
     Beispiel:
 
@@ -75,7 +77,7 @@ Beachten Sie bei der Verwendung von [!UICONTROL Personalization Insights]-Berich
 
 ## Übersicht über das Reporting zu Personalization Insights {#section_B47CD4A50FEB43D587F9FACD9FFD6D9D}
 
-Die [!UICONTROL Personalization Insights]-Berichte enthalten weitere Informationen darüber, wie die [!UICONTROL Target]-Personalisierungsmodelle hinter Ihren AP- und AT-Aktivitäten den Besucher-Traffic personalisieren. Der [Random Forest-Algorithmus](/help/main/c-activities/t-automated-personalization/algo-random-forest.md) ist die Grundlage für die [!DNL Target] Personalisierungsmodelle.
+Ziel der [!UICONTROL Personalization Insights]-Berichte ist es, weitere Informationen darüber bereitzustellen, wie die [!UICONTROL Target]-Personalisierungsmodelle hinter Ihren AP- und AT-Aktivitäten den Besucher-Traffic personalisieren. Der [Algorithmus der zufälligen Gesamtstruktur](/help/main/c-activities/t-automated-personalization/algo-random-forest.md) ist die Grundlage für die [!DNL Target] Personalisierungsmodelle.
 
 Da es das Ziel der [!UICONTROL Personalization Insights]-Berichte ist zu verstehen, wie die [!DNL Target] Personalisierungsmodelle entschieden haben, welche Besucherin oder welchen Besucher an welche Inhaltselemente zu senden, spiegeln die [!UICONTROL Personalization Insights]-Berichte nur ein Untersegment des gesamten Traffics wider, der von Ihrer AP- oder AT-Aktivität bereitgestellt wird. Genauer gesagt enthalten die beiden Berichte sämtlichen Traffic, der das Personalisierungsmodell genutzt hat. [!UICONTROL Personalization Insights]-Berichte berücksichtigen also nicht den Kontrolltraffic oder den Traffic, der vom Gesamt-Gewinnermodell bereitgestellt wird.
 
@@ -83,17 +85,17 @@ Zwei [!UICONTROL Personalization Insights]-Berichte sind verfügbar:
 
 | Bericht | Details |
 |--- |--- |
-| [!UICONTROL Automatisierte Segmente] | Verschiedene Besucher reagieren unterschiedlich auf die Angebote/Erlebnisse in Ihrer AP-/AT-Aktivität. Dieser Bericht zeigt, wie verschiedene durch die [!DNL Target] Personalisierungsmodelle definierte automatisierte Segmente auf die Angebote/Erlebnisse in der Aktivität reagierten. |
+| [!UICONTROL Automatisierte Segmente] | Verschiedene Besucher reagieren unterschiedlich auf die Angebote/Erlebnisse in Ihrer AP-/AT-Aktivität. Dieser Bericht zeigt, wie verschiedene von den Personalisierungsmodellen [!DNL Target] definierte automatisierte Segmente auf die Angebote/Erlebnisse in der Aktivität reagiert haben. |
 | [!UICONTROL Wichtige Attribute] | In unterschiedlichen Aktivitäten sind Attribute mal mehr, mal weniger wichtig für die Personalisierungsentscheidung des Modells. Dieser Bericht stellt die wichtigsten Attribute, die das Modell beeinflusst haben, und ihre relative Bedeutung dar. |
 
 ## Interpretieren von Attributen in Personalization Insights {#section_B5C45E723EC941BDA2A7A642EEB30E4D}
 
 Es gibt zwei Arten von Attributen in [!UICONTROL Personalization Insights]-Berichten, die in Ihren AP- oder AT-Modellen verwendet werden:
 
-* **Automatisch von Target erfasste Attribute:** [!DNL Target] verwendet einen Basisdatensatz, um seine Personalisierungsalgorithmen in AP- und AT-Aktivitäten zu erstellen, die in Personalization Insights umgesetzt werden. Unter [Datenerfassung für Personalization-Algorithmen von Target](/help/main/c-activities/t-automated-personalization/ap-data.md) finden Sie Datentypen, Beispielattribute und ihre [!UICONTROL Personalization Insights]-Namenskonvention. Beachten Sie, dass, obwohl diese Attribute berücksichtigt werden, die Modelle einer einzelnen Aktivität möglicherweise nicht alle diese Attribute im endgültigen Modell verwenden.
-* **An Target übergebene Attribute:** Siehe [Hochladen von Daten für die Target Personalization-Algorithmen](/help/main/c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md).
+* **Automatisch von Target erfasste Attribute:** [!DNL Target] verwendet einen Basisdatensatz, um seine Personalisierungsalgorithmen in AP- und AT-Aktivitäten zu erstellen, die in Personalization Insights umgesetzt werden. Unter [Datenerfassung für die Personalization-Algorithmen von Target](/help/main/c-activities/t-automated-personalization/ap-data.md) finden Sie Datentypen, Beispielattribute und ihre [!UICONTROL Personalization Insights]-Namenskonvention. Beachten Sie, dass, obwohl diese Attribute berücksichtigt werden, die Modelle einer einzelnen Aktivität möglicherweise nicht alle diese Attribute im endgültigen Modell verwenden.
+* **An Target übergebene Attribute:** Siehe [Hochladen von Daten für die Target-Personalization-Algorithmen](/help/main/c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md).
 
-[!DNL Target] bietet viele Möglichkeiten, zusätzliche Daten an [!DNL Target] zu übergeben, um den Basisdatensatz anzureichern, der zum Erstellen der Personalisierungsalgorithmen in AP- und AT-Aktivitäten verwendet wird:
+[!DNL Target] bietet viele Möglichkeiten, zusätzliche Daten an [!DNL Target] zu übergeben, um den Basisdatensatz anzureichern, der zum Erstellen seiner Personalisierungsalgorithmen in AP- und AT-Aktivitäten verwendet wird:
 
 | Datentyp | Beschreibung | Datentyp-Namenskonvention |
 |--- |--- |--- |
@@ -107,15 +109,15 @@ Es gibt zwei Arten von Attributen in [!UICONTROL Personalization Insights]-Beric
 
 ## Häufig gestellte Fragen
 
-Liste der häufig gestellten Fragen zu [!UICONTROL Automated Personalization] (AP)- und [!UICONTROL Auto-]&#x200B;[!UICONTROL Insights]-Berichten.
+Liste der häufig gestellten Fragen zu den Berichten [!UICONTROL Automated Personalization] (AP) und [!UICONTROL Automatisches Targeting] [!UICONTROL Insights].
 
 ### Wie lange bleiben Daten für die Modelle [!UICONTROL Automated Personalization] (AP) und [!UICONTROL Automatisches Targeting] erhalten?
 
-Die [!UICONTROL Automated Personalization] (AP)- [!UICONTROL Automatisches Targeting]-Modelle werden für die letzten 45 Tage des Benutzerverhaltens (Benutzerprofile, Impressionsereignisse und Konversionsereignisse) für die Aktivität trainiert.
+Die [!UICONTROL Modelle für Automated Personalization] (AP) und [!UICONTROL Automatisches Targeting] werden für die letzten 45 Tage des Benutzerverhaltens (Benutzerprofile, Impression-Ereignisse und Konversionsereignisse) für die Aktivität trainiert.
 
-Die [!UICONTROL Automated Personalization] (AP)- [!UICONTROL Automatisches Targeting]-Modelle behalten das Benutzerverhalten, Trainings-Aufzeichnungen und Modellentscheidungsdaten 90 Tage lang bei, um [!UICONTROL Insights]-Berichte zu erstellen. Nach 90 Tagen werden Trainingsdatensätze und Modellentscheidungen verworfen. Die [!UICONTROL Automated Personalization] (AP)- [!UICONTROL Automatisches Targeting]-Modelle behalten außerdem aggregierte Impressions- und Konversionsdaten auf Erlebnis-/Angebotsebene für Berichtszwecke für zwei Jahre bei. Diese Daten sind nur Daten auf Aggregatebene und enthalten keine Profildaten auf individueller Ebene.
+Die [!UICONTROL Automated Personalization]&#x200B;(AP)- und [!UICONTROL Auto-Target]-Modelle bewahren Benutzerverhalten, Trainings-Aufzeichnungen und Modellentscheidungsdaten 90 Tage lang auf, um [!UICONTROL Insights]-Berichte zu erstellen. Nach 90 Tagen werden Trainingsdatensätze und Modellentscheidungen verworfen. Die [!UICONTROL Automated Personalization] (AP)- und [!UICONTROL Auto-Target]-Modelle behalten außerdem aggregierte Impressions- und Konversionsdaten auf Erlebnis-/Angebotsebene zu Berichtszwecken für zwei Jahre bei. Diese Daten sind nur Daten auf Aggregatebene und enthalten keine Profildaten auf individueller Ebene.
 
-## Schulungsvideo: Verwenden von Personalization Insights-Berichten ![Tutorial-Badge](/help/main/assets/tutorial.png)
+## Schulungsvideo: Verwenden der Personalization Insights-Berichte ![Tutorial-Badge](/help/main/assets/tutorial.png)
 
 >[!VIDEO](https://video.tv.adobe.com/v/328354?captions=ger)
 
@@ -123,6 +125,8 @@ Weitere Informationen finden Sie unter [Verwenden der Personalization Insights-B
 
 ## Adobe Blogs
 
-* Teil 1: [Die Magie des KI-getriebenen Personalization aus dem Rätsel holen](https://theblog.adobe.com/taking-mystery-magic-ai-driven-personalization-part-1/)
-* Teil 2: [Ein Blick hinter den Vorhang der KI für Personalization in Adobe Target](https://theblog.adobe.com/a-peek-behind-the-curtain-of-ai-for-personalization-in-adobe-target/)
-* Teil 3: [MAGIX - die Lösung für das Black Box-Problem von AI-Driven Personalization](https://theblog.adobe.com/magix-the-solution-to-the-black-box-issue-of-ai-driven-personalization/)
+* Teil 1: [Die Magie der KI-gesteuerten Personalization entdecken](https://theblog.adobe.com/taking-mystery-magic-ai-driven-personalization-part-1/)
+* Teil 2: [Einen Blick hinter den Vorhang der KI für Personalization in Adobe Target](https://theblog.adobe.com/a-peek-behind-the-curtain-of-ai-for-personalization-in-adobe-target/)
+* Teil 3: [MAGIX - die Lösung für das Black-Box-Problem von KI-gesteuertem Personalization](https://theblog.adobe.com/magix-the-solution-to-the-black-box-issue-of-ai-driven-personalization/)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-personalization-insights-reports-personalization-insights-reports.md}}

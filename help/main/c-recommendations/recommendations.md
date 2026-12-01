@@ -1,9 +1,11 @@
 ---
 keywords: Recommendations; Recommendations-Kriterien; Recommendations-Algorithmen; Recommendations-Aktivität; Kriterien; Targeting mit Recommendations; Recs
 description: Erfahren Sie mehr über Recommendations-Aktivitäten in Adobe [!DNL Target], die automatisch Inhalte anzeigen, die basierend auf früheren Benutzeraktivitäten oder anderen Algorithmen für Ihre Kunden interessant sein könnten.
-title: Was ist [!DNL Target] Recommendations?
+title: Was sind [!DNL Target] Empfehlungen?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: 0d986e17-bc99-4c08-a963-7f9a6619609a
 TQID: 'https://experienceleague.adobe.com/gR3x6ABhdZNZ4lKvBHpJ-edRj7ZdCKBklMITXaLUhTA'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b31c0a47b82e0b96fa061075f1b8d388b6c0b567
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '861'
 ht-degree: 66%
@@ -35,11 +37,11 @@ ht-degree: 66%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie, was [!DNL Adobe Target Recommendations] tut, wie eine Empfehlung funktioniert und welche Begriffe in diesem Abschnitt verwendet werden.
+**Auf dieser Seite:** Erfahren Sie, was [!DNL Adobe Target Recommendations] tut, wie eine Empfehlung funktioniert und welche Begriffe in diesem Abschnitt verwendet werden.
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target Recommendations]-Aktivitäten zeigen automatisch Produkte oder Inhalte an, die basierend auf früheren Benutzeraktivitäten, Einstellungen oder anderen Algorithmen für Ihre Besucher interessant sein könnten. [!DNL Recommendations] leitet Besucher zu relevanten Elementen, von denen sie andernfalls möglicherweise nichts gewusst hätten, um und liefert relevante Inhalte zur richtigen Zeit und an der richtigen Stelle.
+[!DNL Adobe Target Recommendations]-Aktivitäten zeigen automatisch Produkte oder Inhalte an, die basierend auf früheren Benutzeraktivitäten, Einstellungen oder anderen Algorithmen für Ihre Besucher interessant sein könnten. [!DNL Recommendations] leitet Besucher zu relevanten Elementen um, von denen sie andernfalls möglicherweise nichts gewusst hätten, und liefert relevante Inhalte zur richtigen Zeit und an der richtigen Stelle.
 
 >[!NOTE]
 >
@@ -70,7 +72,7 @@ Weitere Informationen zu diesen und anderen [!DNL Recommendations]-Kriterien fin
 
 ## Begriffe
 
-Machen Sie sich vor der Verwendung von [!DNL Recommendations] mit den in diesem Abschnitt verwendeten Begriffen vertraut. Diese Begriffe werden bei der Einrichtung Ihrer [!DNL Recommendations] klarer.
+Machen Sie sich vor der Verwendung von [!DNL Recommendations] mit den in diesem Abschnitt verwendeten Begriffen vertraut. Diese Begriffe werden klarer, wenn Sie Ihre [!DNL Recommendations] Aktivitäten einrichten.
 
 | Begriff | Definition |
 | --- | --- |
@@ -79,7 +81,7 @@ Machen Sie sich vor der Verwendung von [!DNL Recommendations] mit den in diesem 
 | Feeds | Mit Feeds werden Entitäten in [!DNL Recommendations] importiert. Entitäten können mithilfe von CSV-Dateien, dem Google-Produktsuche-Feedformat und Adobe Analytics-Classifications gesendet werden. Weitere Informationen finden Sie unter [Feeds](/help/main/c-recommendations/c-products/feeds.md). |
 | Katalog | Kataloge beziehen sich auf den gesamten Produktsatz (Entitäten). Ihr Katalog kann viele Sammlungen enthalten – eine Möglichkeit, Ihre Produkte in logischen Buckets zu organisieren. |
 | Sammlung | Sammlungen beziehen sich auf eine Reihe ähnlicher oder verwandter Elemente, z. B. eine einzelne Produktkategorie. Sie können jedoch beliebige Artikel in einer Kategorie gruppieren, wenn dies für Ihr Geschäft sinnvoll ist, wie zum Beispiel Produkte in einer bestimmten Preisspanne bzw. mit einer bestimmten Farbe, oder Artikel, die wahrscheinlich in einer bestimmten geografischen Region interessant sind. Weitere Informationen finden Sie unter [Sammlungen](/help/main/c-recommendations/c-products/collections.md). |
-| Kriterien | Kriterien sind Regeln, die basierend auf einem vorab festgelegten Satz von Besucherverhaltensweisen bestimmen, welche Produkte empfohlen werden sollen.<br>Einige Beispiele für Kriterien sind: <ul><li>Personen, die das kauften, kauften dies</li><li>Personen, die das ansahen, sahen auch dies an</li><li>Artikel mit ähnlichen Attributen</li><li>Zuletzt gekaufter Artikel</li><li>Favoritenkategorie</li></ul>  Weitere Informationen finden Sie unter [Kriterien](/help/main/c-recommendations/c-algorithms/algorithms.md). |
+| Kriterien | Kriterien sind Regeln, die basierend auf einem vorab festgelegten Satz von Besucherverhaltensweisen bestimmen, welche Produkte empfohlen werden.<br>Beispiele für Kriterien sind: <ul><li>Personen, die das kauften, kauften dies</li><li>Personen, die das ansahen, sahen auch dies an</li><li>Artikel mit ähnlichen Attributen</li><li>Zuletzt gekaufter Artikel</li><li>Favoritenkategorie</li></ul>  Weitere Informationen finden Sie unter [Kriterien](/help/main/c-recommendations/c-algorithms/algorithms.md). |
 | Designs | Designs definieren das Erscheinungsbild der Recommendations in einer [!DNL Recommendations]-Aktivität, beispielsweise in einer Zeile, Spalte, Tabelle oder einem Raster. Die Abbildung oben in diesem Artikel zeigt ein 4 x 1-Design. Weitere Informationen finden Sie unter [Erstellen eines Designs](/help/main/c-recommendations/c-design-overview/create-design.md). |
 | Positionen | Positionen beziehen sich auf einen bestimmten Inhaltsbereich auf einer Webseite, in einer mobilen App oder einer E-Mail, in dem Sie eine Aktivität zu Personalisierungs- und Optimierungszwecken ausführen. |
 | Zielgruppen | Zielgruppen sind Gruppen ähnlicher Aktivitätsteilnehmer, denen eine zielgerichtete Aktivität angezeigt wird. Eine Zielgruppe ist eine Gruppe von Personen mit denselben Merkmalen, wie z. B. ein neuer Besucher, ein wiederkehrender Besucher oder wiederkehrende Besucher aus dem Mittleren Westen. Mit der Funktion Zielgruppen können Sie Ihre Inhalte und Erlebnisse speziell an bestimmte Zielgruppen anpassen. Durch geeignete Botschaften zum richtigen Zeitpunkt für die richtigen Personen können Sie so Ihr digitales Marketing optimieren. Weitere Informationen finden Sie unter [Zielgruppen](/help/main/c-target/target.md). |
@@ -102,3 +104,5 @@ The *Introduction to Recommendations* webinar includes an in-depth exploration o
 
 [Introduction to Recommendations](https://adobecustomersuccess.adobeconnect.com/p8gt31drhs3e/?OWASP_CSRFTOKEN=4bd6cac5d0806167ee0a5449ba93d6300548d09c922bcb751c38973897a5703a)
 -->
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-recommendations.md}}

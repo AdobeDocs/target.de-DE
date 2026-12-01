@@ -3,6 +3,8 @@ keywords: Recommendations
 description: Erfahren Sie mehr über gängige Szenarien, die zeigen, wie Änderungen an Ihrer Seite in Visual Experience Composer (VEC) die Anzeige eines Erlebnisses in Adobe Target beeinträchtigen.
 title: Was sind einige gängige Szenarien für die Seitenmodifizierung?
 feature: Visual Experience Composer (VEC)
+role: Developer
+level: Experienced
 exl-id: 7a05fbf9-3427-436e-a54f-4f1dd16d885a
 TQID: 'https://experienceleague.adobe.com/BI2SnUU5ilCf0auld15q1rpCrnLoPEwbe1fZO6G1quc'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '626'
 ht-degree: 4%
@@ -23,7 +25,7 @@ ht-degree: 4%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie anhand von sieben Szenarien mit Beispielen, wie Änderungen an einer Seite außerhalb von [!DNL Target] die Anzeige eines Erlebnisses durch [!DNL Target] beeinflussen.
+**Auf dieser Seite:** Erfahren Sie anhand von sieben Szenarien mit Beispielen, wie Änderungen, die an einer Seite außerhalb von [!DNL Target] vorgenommen werden, die Fähigkeit von [!DNL Target] beeinflussen, ein Erlebnis anzuzeigen.
 
 >[!ENDSHADEBOX]
 
@@ -35,7 +37,7 @@ Der Selektor funktioniert immer mit einer eindeutigen Klasse, die keiner ID ents
 >
 >In den Szenarien werden Listenelemente als Beispiele verwendet, die Konzepte gelten jedoch für alle Elemente.
 
-In der folgenden Tabelle sind die Szenarien zusammengefasst. In jedem Szenario wird der Selektor `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`.
+In der folgenden Tabelle sind die Szenarien zusammengefasst. In jedem Szenario ist der Selektor `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`.
 
 | Szenario | Angewendete Aktion | Grund |
 |---|---|---|
@@ -49,7 +51,7 @@ In der folgenden Tabelle sind die Szenarien zusammengefasst. In jedem Szenario w
 
 ## Ein Element mit einem anderen Klassennamen vor dem ausgewählten Element einfügen
 
-Ein neues Element wird als gleichrangiges Element des Elements im [!DNL Target] eingefügt. Wenn die erste Klasse für das Element von JavaScript hinzugefügt wurde, schlägt der Versand fehl und die Aktion wird nicht angewendet.
+Ein neues Element wird als gleichrangiges Element des Elements in der [!DNL Target]-Auswahl eingefügt. Wenn die erste Klasse für das Element von JavaScript hinzugefügt wurde, schlägt der Versand fehl und die Aktion wird nicht angewendet.
 
 **Eingefügtes Element:**
 
@@ -61,11 +63,11 @@ Ein neues Element wird als gleichrangiges Element des Elements im [!DNL Target] 
 
 `<li class="women-section">Women</li>`
 
-**selector:** `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`
+**Selektor:** `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`
 
-**Ergebnis** Der Selektor funktioniert erwartungsgemäß, da `li.women-section:eq(0)` nicht betroffen ist.
+**Ergebnis:** Der Selektor funktioniert erwartungsgemäß, da `li.women-section:eq(0)` nicht betroffen ist.
 
-**before:**
+**Vorher:**
 
 ```html
 <div id="wrap">
@@ -75,7 +77,7 @@ Ein neues Element wird als gleichrangiges Element des Elements im [!DNL Target] 
 </div>
 ```
 
-**after:**
+**Nach:**
 
 ```html
 <div id="wrap">
@@ -103,11 +105,11 @@ Eine Liste wird eingefügt, während ein Element einer Liste ausgewählt wird.
 
 `<li class="women-section">Women</li>`
 
-**selector:** `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`
+**Selektor:** `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`
 
-**Ergebnis:** Der Selektor funktioniert nicht. `ul.nav:eq(0)` verweist nun auf ein dynamisch hinzugefügtes Element, das nicht verfügbar ist, sodass die Aktion nicht angewendet wird. Wenn nach dem Erstellen der Aktivität ein ähnliches Listenelement dynamisch oder manuell mit derselben Klasse hinzugefügt wird, wird ein neues Element an die erste Position verschoben, wodurch der Selektor unterbrochen wird.
+**Ergebnis:** Der Selektor funktioniert nicht. `ul.nav:eq(0)` verweist jetzt auf ein dynamisch hinzugefügtes Element, das nicht verfügbar ist, sodass die Aktion nicht angewendet wird. Wenn nach dem Erstellen der Aktivität ein ähnliches Listenelement dynamisch oder manuell mit derselben Klasse hinzugefügt wird, wird ein neues Element an die erste Position verschoben, wodurch der Selektor unterbrochen wird.
 
-**before:**
+**Vorher:**
 
 ```html
 <div id="wrap">
@@ -149,11 +151,11 @@ Nach dem ausgewählten Listenelement wird eine Liste eingefügt.
 
 `<li class="women-section">Women Shoes</li>`
 
-**selector:** `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`
+**Selektor:** `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`
 
-**Ergebnis** Das Einfügen einer Liste nach der Liste, die mit dem ausgewählten Element endet, funktioniert erwartungsgemäß. Das neue Element wird an derselben Position hinzugefügt wie das ausgewählte Element relativ zum übergeordneten Element.
+**Ergebnis:** Das Einfügen einer Liste nach der Liste, die mit dem ausgewählten Element endet, funktioniert erwartungsgemäß. Das neue Element wird an derselben Position hinzugefügt wie das ausgewählte Element relativ zum übergeordneten Element.
 
-**before:**
+**Vorher:**
 
 ```html
 <div id="wrap">
@@ -163,7 +165,7 @@ Nach dem ausgewählten Listenelement wird eine Liste eingefügt.
 </div>
 ```
 
-**after:**
+**Nach:**
 
 ```html
 <div id="wrap">
@@ -192,11 +194,11 @@ Das Listenelement, bevor das ausgewählte Element gelöscht wird.
 
 `<li class="women-section">Women</li>`
 
-**selector:** `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`
+**Selektor:** `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`
 
-**Result:** Das Element wurde erfolgreich entfernt, da die Klasse des ausgewählten Elements nicht geändert wird.
+**Ergebnis:** Das Element wurde erfolgreich entfernt, da die Klasse des ausgewählten Elements nicht geändert wird.
 
-**before:**
+**Vorher:**
 
 ```html
 <div id="wrap">
@@ -207,7 +209,7 @@ Das Listenelement, bevor das ausgewählte Element gelöscht wird.
 </div>
 ```
 
-**after:**
+**Nach:**
 
 ```html
 <div id="wrap">
@@ -231,11 +233,11 @@ Das Listenelement, nachdem das ausgewählte Element gelöscht wurde.
 
 `<li class="women-section">Women</li>`
 
-**selector:** `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`
+**Selektor:** `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`
 
-**Result:** Das Element wurde erfolgreich entfernt, da die Klasse des ausgewählten Elements nicht geändert wird und das entfernte Element eine eindeutige Klasse innerhalb seiner übergeordneten Unterstruktur hat.
+**Ergebnis:** Das Element wurde erfolgreich entfernt, da die Klasse des ausgewählten Elements nicht geändert wird und das entfernte Element eine eindeutige Klasse innerhalb seiner übergeordneten Unterstruktur hat.
 
-**before:**
+**Vorher:**
 
 ```html
 <div id="wrap">
@@ -247,7 +249,7 @@ Das Listenelement, nachdem das ausgewählte Element gelöscht wurde.
 </div>
 ```
 
-**after:**
+**Nach:**
 
 ```html
 <div id="wrap">
@@ -272,11 +274,11 @@ Das ausgewählte Listenelement wird gelöscht.
 
 `<li class="women-section">Women</li>`
 
-**selector:** `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`
+**Selektor:** `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`
 
 **Ergebnis:** Das Element wurde erfolgreich entfernt.
 
-**before:**
+**Vorher:**
 
 ```html
 <div id="wrap">
@@ -287,7 +289,7 @@ Das ausgewählte Listenelement wird gelöscht.
 </div>
 ```
 
-**after:**
+**Nach:**
 
 ```html
 <div id="wrap">
@@ -311,11 +313,11 @@ Die Klasse des ausgewählten Listenelements wird geändert.
 
 `<li class="women-section">Women</li>`
 
-**selector:** `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`
+**Selektor:** `#wrap > ul.nav:eq(0) > li.women-section:eq(0)`
 
-**Result:** Die Klasse kann nicht umbenannt werden, da `class` nicht gefunden wurde.
+**Ergebnis:** Die Klasse kann nicht umbenannt werden, da `class` nicht gefunden wurde.
 
-**before:**
+**Vorher:**
 
 ```html
 <div id="wrap">
@@ -336,3 +338,5 @@ Die Klasse des ausgewählten Listenelements wird geändert.
     </ul>
 </div> 
 ```
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-vec-scenarios.md}}

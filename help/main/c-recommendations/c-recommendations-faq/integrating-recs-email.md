@@ -1,9 +1,11 @@
 ---
 keywords: E-Mail; ESP; E-Mail-Serviceprovider; Rawbox; Bereitstellungs-API; ausschließliche Download-Vorlage; E-Mail-Vorlage; Batchverarbeitung; Build-Time-E-Mail
-description: Erfahren Sie, wie Sie E-Mails mit Adobe [!DNL Target Recommendations] integrieren, einschließlich der Verwendung der [!DNL Target]-Bereitstellungs-API, Rawbox-Vorlagen und Nur-Download-Vorlagen.
+description: Erfahren Sie, wie Sie E-Mails mit Adobe [!DNL Target Recommendations] integrieren, einschließlich der Verwendung der Bereitstellungs-API [!DNL Target], von Rawbox-Vorlagen und ausschließlichen Download-Vorlagen.
 title: Wie integriere ich Recommendations mit E-Mail?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
+role: Developer
+level: Experienced
 exl-id: 08fcb507-2c91-444a-b8ac-26165e359f6f
 TQID: 'https://experienceleague.adobe.com/ZyeOl6ysM03a0mMiNgHuicOLPfgpXnrdqXJE1gHRRvE'
 product_v2:
@@ -22,16 +24,16 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1741'
 ht-degree: 26%
 ---
-# Integration von [!DNL Recommendations] mit E-Mails {#integrate-recs-email}
+# [!DNL Recommendations] mit E-Mail integrieren {#integrate-recs-email}
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite** Erfahren Sie mehr über die Methoden zur Integration von [!DNL Target Recommendations] mit einem E-Mail-Dienstanbieter (ESP) zur Sendezeit-Personalisierung von Recommendations in E-Mails.
+**Auf dieser Seite:** Erfahren Sie mehr über die Methoden zur Integration von [!DNL Target Recommendations] mit einem E-Mail-Dienstanbieter (ESP) zur Sendezeit-Personalisierung von Recommendations in E-Mails.
 
 >[!ENDSHADEBOX]
 
@@ -41,11 +43,11 @@ Es stehen drei Methoden zur Integration von [!DNL Target Recommendations] in ein
 
 | Methode | Details |
 | --- | --- |
-| [Methode 1: [!DNL Adobe Target Delivery API]](#delivery-api) (Bevorzugt) | Verwenden Sie die [!DNL Adobe Target Delivery API], um pro Kunde und pro E-Mail Anfragen für Recommendations zu stellen. |
-| [Methode 2: [!DNL Adobe Rawbox API]](#rawbox) | Verwenden Sie die [!DNL Adobe Target Rawbox API], um pro Kunde und pro E-Mail Anfragen für Recommendations zu stellen. |
-| [Methode 3: [!DNL Recommendations Download API]](#download-api) | Verwenden Sie die [!DNL Recommendations Download API] , um Massenempfehlungen für eine Liste von Produkten oder Kategorien im CSV-Format anzufordern. |
+| [Methode 1: [!DNL Adobe Target Delivery API]](#delivery-api) (Bevorzugt) | Verwenden Sie [!DNL Adobe Target Delivery API], um pro Kunde und pro E-Mail Anfragen für Recommendations zu stellen. |
+| [Methode 2: [!DNL Adobe Rawbox API]](#rawbox) | Verwenden Sie [!DNL Adobe Target Rawbox API], um pro Kunde und pro E-Mail Anfragen für Recommendations zu stellen. |
+| [Methode 3: [!DNL Recommendations Download API]](#download-api) | Verwenden Sie die [!DNL Recommendations Download API], um Massenempfehlungen für eine Liste von Produkten oder Kategorien im CSV-Format anzufordern. |
 
-Bei den Methoden 1 und 2 muss der ESP eine externe API pro Kunde und E-Mail aufrufen und auf die Rückgabe des Inhalts warten. Nicht alle ESPs unterstützen diese Methoden. Daher muss das ESP kontaktiert werden, um festzustellen, ob es mit diesem Integrationsmuster kompatibel ist.
+Bei den Methoden 1 und 2 muss das ESP eine externe API pro Kunde und E-Mail aufrufen und auf die Rückgabe des Inhalts warten. Nicht alle ESPs unterstützen diese Methoden. Daher muss das ESP kontaktiert werden, um festzustellen, ob es mit diesem Integrationsmuster kompatibel ist.
 
 Methode 3 erfordert, dass der ESP eine Liste von Recommendations nach Produkt-ID oder Kategorie-ID mit der Liste der E-Mails verknüpft. Dieser Join kann auf einem Attribut basieren, z. B. dem zuletzt angezeigten Produkt, dem zuletzt gekauften Produkt oder der am häufigsten angezeigten Kategorie des Kunden. Der ESP muss Zugriff auf diese Daten in seinem Kundenprofil haben, um die Verknüpfung durchführen zu können. Daher muss der ESP kontaktiert werden, um festzustellen, ob er Zugriff auf diese Daten hat und mit diesem Integrationsmuster kompatibel ist.
 
@@ -66,7 +68,7 @@ Die meisten E-Mail-Clients erlauben keine POST-Anfragen, daher wird diese API f�
 
 Standardinhalt kann nicht mit der Bereitstellungs-API zurückgegeben werden.
 
-Der folgende Code ist eine Beispiel-API-Bereitstellungsanfrage, wobei `clientcode` der [!DNL Target] Client-Code ist:
+Der folgende Code ist eine Beispiel-API-Bereitstellungsanfrage, wobei `clientcode` der [!DNL Target]-Client-Code ist:
 
 ```javascript
 curl -X POST \ 
@@ -93,13 +95,13 @@ curl -X POST \
 
 >[!NOTE]
 >
->Geben Sie für jeden E-Mail-Empfänger (für jeden API-Aufruf) einen eindeutigen Wert für `sessionId` und entweder `tntId` oder `thirdPartyId` an. Ohne eindeutige Werte für diese Felder kann die API-Antwort aufgrund der vielen in einem einzigen Profil generierten Ereignisse verlangsamt werden oder fehlschlagen.
+>Geben Sie für jeden E-Mail-Empfänger (für jeden API-Aufruf) einen eindeutigen Wert für `sessionId` und einen der Werte `tntId` oder `thirdPartyId` an. Ohne eindeutige Werte für diese Felder kann die API-Antwort aufgrund der vielen in einem einzigen Profil generierten Ereignisse verlangsamt werden oder fehlschlagen.
 
-Weitere Informationen finden Sie in der [Dokumentation zur Bereitstellungs-API](https://experienceleague.adobe.com/docs/target-dev/developer/api/delivery-api/overview.html?lang=de){target=_blank}.
+Weitere Informationen finden Sie in der Dokumentation zur [Bereitstellungs-API](https://experienceleague.adobe.com/docs/target-dev/developer/api/delivery-api/overview.html?lang=de){target=_blank}.
 
 ## Option 2: Verwenden einer Rawbox-E-Mail-Vorlage {#rawbox}
 
-Eine Rawbox ähnelt einer Mbox-Anfrage, die jedoch für Nicht-Web-Umgebungen wie E-Mail-Provider (ESPs) erstellt wird. [!DNL Adobe Experience Platform Web SDK] und [!DNL at.js] sind für Rawbox-Anfragen nicht verfügbar, daher müssen die Anfragen manuell erstellt werden. In den folgenden Beispielen wird erläutert, wie Rawbox-Anfragen in E-Mails verwendet werden.
+Eine Rawbox ähnelt einer Mbox-Anfrage, die jedoch für Nicht-Web-Umgebungen wie E-Mail-Provider (ESPs) erstellt wird. [!DNL Adobe Experience Platform Web SDK] und [!DNL at.js] sind nicht für Rawbox-Anfragen verfügbar, daher müssen die Anfragen manuell erstellt werden. In den folgenden Beispielen wird erläutert, wie Rawbox-Anfragen in E-Mails verwendet werden.
 
 Dieser Ansatz ermöglicht es, die Leistung von Empfehlungen in E-Mails zu verfolgen, sie auf die normale Weise mit einer Empfehlung zu testen und das Tracking auf der Website fortzusetzen.
 
@@ -107,7 +109,7 @@ Dieser Ansatz ermöglicht es, die Leistung von Empfehlungen in E-Mails zu verfol
 >
 >Wenn Sie eine Rawbox mit [!DNL Target] verwenden, lesen Sie den wichtigen Sicherheitshinweis unter [Erstellen von Zulassungslisten mit Hosts, die autorisiert sind, Mbox-Aufrufe an [!DNL Target]](/help/main/administrating-target/hosts.md#allowlist) zu senden.
 
-1. Richten Sie in [!DNL Target] eine [!DNL Recommendations] Aktivität mit der Option [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md) ein.
+1. Richten Sie in [!DNL Target] eine [!DNL Recommendations]-Aktivität mit der Option [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md) ein.
 
 1. Wählen Sie als Speicherort den Namen der Mbox aus, die in der vom ESP kommenden Rawbox-Anfrage verwendet wird.
 
@@ -119,12 +121,12 @@ Das E-Mail-System muss mit den folgenden Szenarien umgehen können.
 
 ### Eingang einer gültigen Antwort ohne vorhandene Empfehlungen
 
-* Die Antwort ist der Wert, der im `mboxDefault` festgelegt ist. Eine Beschreibung dieses Parameters finden Sie in der Tabelle der erforderlichen Parameter.
+* Die Antwort ist der Wert, der im Parameter `mboxDefault` festgelegt ist. Eine Beschreibung dieses Parameters finden Sie in der Tabelle der erforderlichen Parameter.
 * Der E-Mail-Anbieter sollte in diesem Fall über einen Standard-HTML-Block für Empfehlungen verfügen.
 
 ### Zeitüberschreitung des [!DNL Target]-Servers und Rückgabe ohne Daten
 
-* Der [!DNL Target] gibt den folgenden Inhalt zurück:
+* Der Server [!DNL Target] gibt den folgenden Inhalt zurück:
 
   `//ERROR: application server timeout`
 
@@ -144,7 +146,7 @@ https://client_code.tt.omtrdc.net/m2/client_code/ubox/raw?mbox=mbox_name&mboxSes
 
 >[!NOTE]
 >
->Um [!DNL Recommendations] in E-Mails zu verwenden, muss der Rawbox-Aufruf je nach Art der Empfehlungskriterien entweder die `entity.id` oder die `entity.categoryId` oder beide enthalten. Im obigen Beispielaufruf sind beide enthalten.
+>Um [!DNL Recommendations] in E-Mails zu verwenden, muss der Rawbox-Aufruf je nach Art der Empfehlungskriterien entweder `entity.id`, `entity.categoryId` oder beide enthalten. Im obigen Beispielaufruf sind beide enthalten.
 
 | Parameter | Wert | Beschreibung | Validierung |
 |--- |--- |--- |--- |
@@ -152,34 +154,34 @@ https://client_code.tt.omtrdc.net/m2/client_code/ubox/raw?mbox=mbox_name&mboxSes
 | `mbox` | *mboxName* | Der Mbox-Name, der für das Targeting verwendet wird. | Gleiche Validierung wie für alle Mbox-Aufrufe.<br>250 Zeichen begrenzt.<br>Darf keines der folgenden Zeichen enthalten: `', ", %22, %27, <, >, %3C, %3E` |
 | `mboxXDomain` | disabled | Hindert die Antwort am Setzen eines Cookies in Nicht-Web-Umgebungen. |  |
 | `entity.id`<br>(Erforderlich für bestimmte Kriterientypen: Ansicht/Ansicht, Ansicht/Gekauft, Gekauft/Gekauft) | *entity_id* | Die Produkt-ID, auf der die Empfehlung basiert, z. B. ein abgebrochenes Produkt im Warenkorb oder ein vorheriger Kauf.<br>Falls von den Kriterien gefordert, muss der Rawbox-Aufruf `entity.id` enthalten. |  |
-| `entity.event.detailsOnly` | wahr | Wenn `entity.id` übergeben wird, wird dringend empfohlen, diesen Parameter zu übergeben, um zu verhindern, dass die Anfrage die Anzahl der zusammengeführten Seitenansichten für ein Element erhöht, um die produktansichtsbasierten Algorithmen nicht zu verfälschen. |  |
+| `entity.event.detailsOnly` | wahr | Wenn `entity.id` übergeben wird, wird dringend empfohlen, diesen Parameter zu übergeben, um zu verhindern, dass die Anfrage die Anzahl der zusammengeführten Seitenansichten für ein Element erhöht, um die Produktansichtsalgorithmen nicht zu verfälschen. |  |
 | `entity.categoryId`<br>(Für bestimmte Kriterientypen erforderlich: am häufigsten angezeigt nach Kategorie und Topverkäufe nach Kategorie) | *category_id* | Die Kategorie, auf der die Empfehlung basiert, z. B. Topverkäufe in einer Kategorie.<br>Falls von den Kriterien gefordert, muss der Rawbox-Aufruf `entity.categoryId` enthalten. |  |
-| `mboxDefault` | *`https://www.default.com`* | Ist kein `mboxNoRedirect`-Parameter vorhanden, sollte `mboxDefault` eine absolute URL sein, die Standardinhalte zurückgibt, wenn keine Empfehlung zur Verfügung steht. Bei dieser URL kann es sich um Bilder oder statische Inhalte handeln.<br>Wenn der `mboxNoRedirect` vorhanden ist, kann `mboxDefault` jeder Text sein, der anzeigt, dass es keine Empfehlungen gibt, z. B. `no_content`.<br>Der E-Mail-Anbieter muss den Fall, dass dieser Wert zurückgegeben wird, handhaben und die Standard-HTML in die E-Mail einfügen.<br>Siehe Best Practice für die Sicherheit unter den Tabellen. |  |
+| `mboxDefault` | *`https://www.default.com`* | Ist kein `mboxNoRedirect`-Parameter vorhanden, sollte `mboxDefault` eine absolute URL sein, die Standardinhalte zurückgibt, wenn keine Empfehlung zur Verfügung steht. Bei dieser URL kann es sich um Bilder oder statische Inhalte handeln.<br>Wenn der Parameter `mboxNoRedirect` vorhanden ist, kann `mboxDefault` jeder Text sein, der anzeigt, dass es keine Empfehlungen gibt, z. B. `no_content`.<br>Der E-Mail-Anbieter muss den Fall, dass dieser Wert zurückgegeben wird, handhaben und die Standard-HTML in die E-Mail einfügen.<br>Beachten Sie die Best Practice für die Sicherheit unter den Tabellen. |  |
 | `mboxHost` | *mbox_host* | Die Domain, die der Standardumgebung (Host-Gruppe) hinzugefügt wird, wenn der Aufruf erfolgt. |  |
-| `mboxPC` | Empty | (Erforderlich für Empfehlungen, die das Profil eines Besuchers verwenden.)<br>Wenn keine „thirdPartyId“ angegeben wurde, wird eine neue tntId generiert und als Teil der Antwort zurückgegeben. Andernfalls bleibt der Wert leer.<br>Siehe den Hinweis zu eindeutigen Werten unter den Tabellen. | 1 &lt; Länge &lt; 128<br>Darf nicht mehr als einen einzelnen „.“ (Punkt).<br>Der einzige zulässige Punkt ist für das Suffix für die Profilposition. |
+| `mboxPC` | Empty | (Erforderlich für Empfehlungen, die das Profil eines Besuchers verwenden.)<br>Wenn keine „thirdPartyId“ angegeben wurde, wird eine neue tntId generiert und als Teil der Antwort zurückgegeben. Andernfalls bleibt der Wert leer.<br>Siehe den Hinweis zu eindeutigen Werten unter den Tabellen. | 1 &lt; Länge &lt; 128<br>Darf nicht mehr als einen einzelnen „.“ (Punkt).<br>Der einzige zulässige Punkt ist für das Suffix für den Profilspeicherort. |
 
 ### Optionale Parameter
 
 | Parameter | Wert | Beschreibung | Validierung |
 |--- |--- |--- |--- |
-| `mboxPC`<br>(Optional) | *mboxPCId* | Die [!DNL Target] Besucher-ID. Verwenden Sie diesen Wert, um einen Benutzer über mehrere Besuche hinweg oder bei Verwendung eines Benutzerprofilparameters im Vollkreis zurück zur Website zu verfolgen.<br>Dieser Wert muss die tatsächliche [!DNL Adobe Target]-PCID des Benutzers sein, die von der Website in das CRM exportiert wird. Der E-Mail-Anbieter ruft diese ID aus dem CRM oder Data Warehouse ab und verwendet sie als Wert dieses Parameters.<br>Der `mboxPC` Wert ist auch für die Verfolgung des Site-Verhaltens von Besuchern über mehrere Besuche hinweg sinnvoll. Mit seiner Hilfe lassen sich Metriken verfolgen, wenn eine Empfehlung Teil einer A/B-Aktivität ist.<br>Siehe den Hinweis zu eindeutigen Werten unter den Tabellen. | 1 &lt; Länge &lt; 128<br>Darf nicht mehr als einen einzelnen „.“ (Punkt).<br>Der einzige zulässige Punkt ist für das Suffix für die Profilposition. |
+| `mboxPC`<br>(Optional) | *mboxPCId* | Die Besucher-ID [!DNL Target]. Verwenden Sie diesen Wert, um einen Benutzer über mehrere Besuche hinweg oder bei Verwendung eines Benutzerprofilparameters im Vollkreis zurück zur Website zu verfolgen.<br>Dieser Wert muss die tatsächliche [!DNL Adobe Target]-PCID des Benutzers sein, die von der Website in das CRM-System exportiert wird. Der E-Mail-Anbieter ruft diese ID aus dem CRM oder Data Warehouse ab und verwendet sie als Wert dieses Parameters.<br>Der Wert `mboxPC` ist auch für die Verfolgung des Site-Verhaltens von Besuchern über mehrere Besuche hinweg sinnvoll. Mit seiner Hilfe lassen sich Metriken verfolgen, wenn eine Empfehlung Teil einer A/B-Aktivität ist.<br>Siehe den Hinweis zu eindeutigen Werten unter den Tabellen. | 1 &lt; Länge &lt; 128<br>Darf nicht mehr als einen einzelnen „.“ (Punkt).<br>Der einzige zulässige Punkt ist für das Suffix für den Profilspeicherort. |
 | `mboxNoRedirect`<br>(Optional) | 1 | Standardmäßig wird der Anrufer umgeleitet, wenn keine bereitzustellenden Inhalte gefunden werden können. Verwenden Sie diesen Parameter, um das Standardverhalten zu deaktivieren. |  |
 | `mbox3rdPartyId` | *xxx* | Verwenden Sie diese Option, um eine benutzerdefinierte Besucher-ID für Profil-Targeting anzugeben. |  |
 
 Geben Sie für `mboxSession` und `mboxPC` einen eindeutigen Wert für jeden E-Mail-Empfänger an (für jeden API-Aufruf). Ohne eindeutige Werte für diese Felder kann die API-Antwort aufgrund der großen Anzahl der in einem einzelnen Profil generierten Ereignisse verlangsamt werden oder fehlschlagen.
 
-Als Best Practice für die Sicherheit von `mboxDefault` sollten Sie autorisierte Hosts verwenden, um die Standard-Umleitungs-URL-Domains auf die Zulassungsliste setzen. Wenn die in der `mboxDefault`-URL verwendete Domain nicht auf die Zulassungsliste gesetzt ist, besteht die Gefahr einer Open Redirect-Schwachstelle. Autorisierte Hosts vermeiden die unbefugte Nutzung von Weiterleitungs-Links oder `mboxDefault` durch Dritte. [!DNL Target] verwendet Hosts, um die Domains auf die Zulassungsliste setzen, zu denen Umleitungen zulässig sind. Weitere Informationen finden Sie im Sicherheitshinweis am Anfang dieses Abschnitts.
+Als Best Practice für die Sicherheit von `mboxDefault` sollten Sie autorisierte Hosts verwenden, um die Domains der Standard-Umleitungs-URLs auf die Zulassungsliste setzen. Wenn die in der URL `mboxDefault` verwendete Domain nicht auf die Zulassungsliste gesetzt ist, besteht die Gefahr einer Open Redirect-Schwachstelle. Autorisierte Hosts vermeiden die unbefugte Verwendung von Weiterleitungs-Links oder `mboxDefault` durch Dritte. [!DNL Target] verwendet Hosts, um die Domains auf die Zulassungsliste setzen, zu denen Umleitungen zulässig sind. Weitere Informationen finden Sie im Sicherheitshinweis am Anfang dieses Abschnitts.
 
 ### Mögliche Antworten des [!DNL Target]-Servers
 
 | Antwort | Beschreibung |
 |--- |--- |
 | //ERROR: | Wird vom Lastenausgleich generiert, wenn er keinen Inhalt zurückgeben kann. |
-| Erfolgreich abgeschlossen | Der `mboxNoRedirect` Parameter ist auf „true“ gesetzt und der Server gibt keine Empfehlungen zurück (es gibt keine Übereinstimmung für die Mbox oder der Server-Cache ist nicht initialisiert). |
-| bad request | Der `mbox`-Parameter fehlt.<ul><li>Der `mboxDefault`- oder `mboxNoRedirect`-Parameter wird nicht angegeben.</li><li>Der `mboxTrace` Anfrageparameter ist angegeben, `mboxNoRedirect` jedoch nicht.</li><li>Der `mboxTarget` wird nicht angegeben, wenn mbox-Namen mit dem Suffix `-clicked` enden.</li></ul> |
-| `Cannot redirect to default content, please specify mboxDefault parameter` | `mboxDefault` wird nicht angegeben, wenn keine Übereinstimmung für die Anfrage vorhanden ist und der `mboxNoRedirect` nicht angegeben ist. |
-| `Invalid mbox name:= MBOX_NAME` | Der `mbox` enthält ungültige Zeichen. |
-| `Mbox name [MBOX_NAME] is too long` | Der `mbox` Parameter ist länger als 250 Zeichen. |
+| Erfolgreich abgeschlossen | Der Parameter `mboxNoRedirect` ist auf „true“ gesetzt und der Server gibt keine Empfehlungen zurück (es gibt keine Übereinstimmung für die Mbox oder der Server-Cache ist nicht initialisiert). |
+| bad request | Der `mbox`-Parameter fehlt.<ul><li>Der `mboxDefault`- oder `mboxNoRedirect`-Parameter wird nicht angegeben.</li><li>Der Anforderungsparameter `mboxTrace` wurde angegeben, `mboxNoRedirect` jedoch nicht.</li><li>Der Parameter `mboxTarget` wird nicht angegeben, wenn mbox-Namen mit dem Suffix `-clicked` enden.</li></ul> |
+| `Cannot redirect to default content, please specify mboxDefault parameter` | `mboxDefault` wird nicht angegeben, wenn keine Übereinstimmung für die Anfrage vorhanden ist und der Parameter `mboxNoRedirect` nicht angegeben ist. |
+| `Invalid mbox name:= MBOX_NAME` | Der Parameter `mbox` enthält ungültige Zeichen. |
+| `Mbox name [MBOX_NAME] is too long` | Der Parameter `mbox` ist länger als 250 Zeichen. |
 
 ## Methode 3: Verwenden der Recommendations Download-API {#download-api}
 
@@ -188,3 +190,5 @@ Richten Sie die Empfehlung wie gehabt ein, wählen Sie jedoch statt einer Vorlag
 Mit dieser Option kann der Recommendations-Server die Leistung einer Recommendation nicht direkt verfolgen oder den Traffic auf mehrere Algorithmus- und Vorlagenkombinationen aufteilen. Außerdem sind Empfehlungen nicht an ein bestimmtes Besucherprofil gebunden.
 
 Weitere Informationen zur Download-API finden Sie unter [Vorgänger-APIs > Download](/help/main/assets/adobe-recommendations-classic.pdf).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-integrating-recs-email.md}}

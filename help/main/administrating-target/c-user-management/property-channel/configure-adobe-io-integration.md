@@ -5,6 +5,7 @@ title: Wie gewähre ich Adobe I/O Zugriff auf Arbeitsbereiche und weise Rollen z
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: 62f6399f-c590-470c-ac3b-e0c84db63112
 TQID: 'https://experienceleague.adobe.com/8WUCeb4ztjDdWUEtawLYeC-4FDgn1SiGarmS1hqGNgI'
 product_v2:
@@ -29,34 +30,34 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '648'
 ht-degree: 50%
 ---
 # Zugriff von Adobe I/O-Integrationen auf Arbeitsbereiche gewähren und Rollen zuweisen
 
-[!UICONTROL Enterprise-]: Ermöglicht es [!DNL Target] Kunden, eine einzelne Organisation zu verwenden, sie jedoch in Arbeitsbereiche für ihre verschiedenen Teams oder Workflows aufzuteilen.
+[!UICONTROL Enterprise-Berechtigungen] ermöglichen es [!DNL Target]-Kunden, eine einzelne Organisation zu verwenden, sie jedoch in Arbeitsbereiche für ihre verschiedenen Teams oder Workflows aufzuteilen.
 
 >[!NOTE]
 >
 >Die Funktionalitäten für Eigenschaften und Berechtigungen sind als Bestandteil der Lösung [Target Premium](/help/main/c-intro/intro.md#premium) verfügbar. In [!DNL Target Standard] sind sie nur mit einer [!DNL Target Premium]-Lizenz verfügbar.
 
-Die Funktion [!UICONTROL Enterprise-]) ermöglicht die effektive Skalierung von Optimierungsprogrammen über Teams hinweg. Die Funktion war zwar in der [!DNL Target]-Benutzeroberfläche verfügbar, die Admin-APIs werden aber erst seit Anfang 2019 unterstützt. In der [!DNL Target]-Version vom Februar 2019 aktualisierte Adobe die Admin-APIs, sodass Sie über das Integrationskonto auf alle in Ihrem Unternehmen erstellten Arbeitsbereiche zugreifen können. Während Admin-APIs früher nur auf den Standardarbeitsbereich beschränkt waren, gewährte die Aktualisierung vom Februar 2019 Zugriff auf alle Arbeitsbereiche mit [!UICONTROL Genehmiger]-Zugriff.
+Die Funktion [!UICONTROL Unternehmensberechtigungen] ermöglicht eine effektive Skalierung von Optimierungsprogrammen über Teams hinweg. Die Funktion war zwar in der [!DNL Target]-Benutzeroberfläche verfügbar, die Admin-APIs werden aber erst seit Anfang 2019 unterstützt. In der [!DNL Target]-Version vom Februar 2019 aktualisierte Adobe die Admin-APIs, sodass Sie über das Integrationskonto auf alle in Ihrem Unternehmen erstellten Arbeitsbereiche zugreifen können. Während Admin-APIs früher nur auf den Standardarbeitsbereich beschränkt waren, gewährte die Aktualisierung vom Februar 2019 Zugriff auf alle Arbeitsbereiche mit [!UICONTROL Zugriff auf Genehmigende Person].
 
-Mit der Version vom [!DNL Target]. September 2019 bietet [!DNL Target]&#x200B;[!UICONTROL Enterprise-Berechtigungen] Kunden die folgenden Zugriffssteuerungen:
+Mit der Version vom [!DNL Target] September 2019 bieten [!DNL Target] [!UICONTROL Unternehmensberechtigungen] den Kunden die folgenden Zugriffssteuerungen:
 
 * Sie können die Arbeitsbereiche auswählen, auf die die Integration angewendet wird.
-* Sie können der Adobe I/O-Integration eine Rolle zuweisen: [!UICONTROL Genehmiger], [!UICONTROL Editor] oder [!UICONTROL Beobachter].
+* Sie können der Adobe I/O-Integration eine Rolle zuweisen: [!UICONTROL Genehmigende Person], [!UICONTROL Bearbeiter] oder [!UICONTROL Beobachter].
 
 Dieses Update unterstützt die folgenden Anwendungsfälle:
 
-* Gewähren Sie der Adobe I/O-Integration Zugriff auf alle Arbeitsbereiche mit der Rolle [!UICONTROL Beobachter] zu Berichtszwecken, ohne Rechte zum Erstellen oder Bearbeiten von Ressourcen.
+* Gewähren Sie der Adobe I/O-Integration zu Berichtszwecken Zugriff auf alle Arbeitsbereiche mit der Rolle [!UICONTROL Beobachter] ohne Rechte zum Erstellen oder Bearbeiten von Ressourcen.
 * Sie können der Adobe I/O-Integration Zugriff auf ausgewählte Arbeitsbereiche mit der entsprechenden Rolle gewähren, damit ein zentrales Team API-basierte Änderungen in nur wenigen Arbeitsbereichen vornehmen kann.
 * Sie können jedem Team, das seinen eigenen Arbeitsbereich hat und APIs nutzen möchte, seine eigene Integration bereitstellen und eine entsprechende Rolle dafür auswählen.
 * Sie können die obigen Szenarien beliebig kombinieren.
 
-**Erforderliche Aktion**: Diejenigen Kunden, die derzeit APIs für CRUD-Vorgänge für Ressourcen (Aktivitäten, Zielgruppen, Angebote und Berichte) in allen Arbeitsbereichen verwenden, müssen ihrer vorhandenen Adobe I/O-Integration Zugriff auf alle Arbeitsbereiche erteilen und die entsprechende Rolle gemäß dem Anwendungsfall zuweisen. Wählen Sie dazu jedes [!DNL Target]Produktprofil[!UICONTROL &#x200B; in der [!DNL Adobe Admin Console] aus &#x200B;] fügen Sie die Integration(en) auf der Registerkarte [!UICONTROL Integration] hinzu. Vor der Version vom September verwendeten alle Integrationen den Zugriff [!UICONTROL Genehmigende Person] unabhängig von der Auswahl aus der Dropdown-Liste [!UICONTROL Produktrolle]. Jetzt können Sie die gewünschte Rolle auswählen.
+**Erforderliche Aktion**: Diejenigen Kunden, die derzeit APIs für CRUD-Vorgänge für Ressourcen (Aktivitäten, Zielgruppen, Angebote und Berichte) in allen Arbeitsbereichen verwenden, müssen ihrer vorhandenen Adobe I/O-Integration Zugriff auf alle Arbeitsbereiche erteilen und die entsprechende Rolle gemäß dem Anwendungsfall zuweisen. Wählen Sie dazu jedes [!DNL Target] [!UICONTROL Produktprofil] in der [!DNL Adobe Admin Console] aus und fügen Sie die Integration(en) auf der Registerkarte [!UICONTROL Integration] hinzu. Vor der Version vom September verwendeten alle Integrationen Zugriff auf [!UICONTROL Genehmigende Person], unabhängig von der Auswahl aus der Dropdown-Liste [!UICONTROL Produktrolle]. Jetzt können Sie die gewünschte Rolle auswählen.
 
 >[!NOTE]
 >
@@ -66,7 +67,7 @@ Dieses Update unterstützt die folgenden Anwendungsfälle:
 
 1. Öffnen Sie die **[Adobe Admin Console](https://adminconsole.adobe.com)**.
 
-1. Klicken Sie auf **[!UICONTROL Produkte]** und wählen Sie dann den Namen des gewünschten Produkts aus.
+1. Klicken Sie auf die Registerkarte **[!UICONTROL Produkte]** und wählen Sie dann den Namen des gewünschten Produkts aus.
 
    ![Produkt in Adobe Admin Console auswählen](/help/main/administrating-target/c-user-management/property-channel/assets/io-choose-product.png)
 
@@ -74,13 +75,13 @@ Dieses Update unterstützt die folgenden Anwendungsfälle:
 
    ![Produktprofil auswählen](/help/main/administrating-target/c-user-management/property-channel/assets/io-select-product-profile.png)
 
-1. Klicken Sie auf die **[!UICONTROL Integrationen]**.
+1. Klicken Sie auf die Registerkarte **[!UICONTROL Integrationen]**.
 
    ![Tab „Integrationen“](/help/main/administrating-target/c-user-management/property-channel/assets/integrations-tab.png)
 
-1. (Bedingt) Um eine neue Integration hinzuzufügen, klicken Sie auf **[!UICONTROL Integration hinzufügen]** wählen Sie die gewünschte Integration aus und klicken Sie dann auf **[!UICONTROL Speichern]**.
+1. (Bedingt) Um eine neue Integration hinzuzufügen, klicken Sie auf **[!UICONTROL Integration hinzufügen]**, wählen Sie die gewünschte Integration aus und klicken Sie dann auf **[!UICONTROL Speichern]**.
 
-1. Wählen Sie in **[!UICONTROL Dropdown]** Liste „Produktrolle“ die gewünschte Rolle für diesen Arbeitsbereich aus:
+1. Wählen Sie in der Dropdown-Liste **[!UICONTROL Produktrolle]** die gewünschte Rolle für diesen Arbeitsbereich aus:
 
    | Rolle | Beschreibung |
    |--- |--- |
@@ -88,3 +89,5 @@ Dieses Update unterstützt die folgenden Anwendungsfälle:
    | Bearbeiter | Kann Aktivitäten erstellen und bearbeiten, bevor sie live sind, kann aber nicht den Start einer Aktivität genehmigen. |
    | Beobachter | Kann Aktivitäten anzeigen, aber nicht erstellen oder bearbeiten. |
    | Publisher | Ähnlich wie die Beobachterrolle (kann Aktivitäten anzeigen, aber nicht erstellen oder bearbeiten). Jedoch verfügt die Publisher-Rolle zusätzlich über die Berechtigung zum Aktivieren von Aktivitäten. |
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-property-channel-configure-adobe-io-integration.md}}
