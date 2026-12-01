@@ -2,7 +2,7 @@
 keywords: Benutzerdefinierter Entwurf;Geschwindigkeit;Dezimal;Komma;Entwurf anpassen
 description: Erfahren Sie, wie Sie mit der Open-Source-[!DNL Velocity]-Entwurfssprache Empfehlungsentwürfe in [!DNL Target] Recommendations anpassen können.
 title: Anpassen eines Designs mithilfe von Velocity
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced

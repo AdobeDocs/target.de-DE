@@ -2,7 +2,7 @@
 keywords: Produkt; Sammlungen
 description: Erfahren Sie mehr über Entitäten in Adobe [!DNL Target] Recommendations. Entitäten beziehen sich auf die Elemente, die Sie für die Verwendung von [!DNL Target] empfehlen möchten, z. B. Artikel, Filme oder Produkte.
 title: Wie verwende ich Entitäten?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: User
 level: Beginner
