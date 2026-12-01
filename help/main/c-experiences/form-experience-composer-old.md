@@ -3,6 +3,8 @@ keywords: Form-Based Experience Composer;Form-Based Composer;Verfeinerungen
 description: Erfahren Sie, wie Sie den formularbasierten Experience Composer von Adobe [!DNL Target] für die Erstellung nicht visueller Erlebnisse verwenden. Verwenden Sie diesen Composer, wenn VEC nicht verfügbar oder unpraktisch in der Anwendung ist.
 title: Wie verwende ich den formularbasierten Experience Composer?
 feature: Form-based Experience Composer
+role: User
+level: Intermediate
 exl-id: d06a271b-f058-4c83-af75-da2a29774967
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: b39680ca-97f2-4fca-8fdd-bea7ed8010de
     internal-label: Form based Experience Composer
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '890'
 ht-degree: 39%
@@ -40,7 +42,7 @@ Wenn Sie eine Aktivität vom Typ [!UICONTROL Recommendations] erstellen, sind ke
 
    Dieser Bildschirm unterscheidet sich, wenn Sie eine Aktivität des Typs [!UICONTROL Recommendations] erstellen. [!UICONTROL Recommendations] -Aktivitäten umfassen keine Erlebnisse.
 
-1. Benennen Sie die Aktivität, indem Sie auf &quot;[!UICONTROL &#x200B; Aktivität“ &#x200B;].
+1. Benennen Sie die Aktivität, indem Sie auf &quot;[!UICONTROL  Aktivität“ ].
 1. Wählen Sie einen Standort aus.
 
    Wenn Sie auf das Feld [!UICONTROL Speicherort auswählen] klicken, wird eine Liste der verfügbaren Speicherorte angezeigt. Wählen Sie einen dieser Standorte aus.
@@ -55,7 +57,7 @@ Wenn Sie eine Aktivität vom Typ [!UICONTROL Recommendations] erstellen, sind ke
 
    ![location_refinements_2 Bild](assets/location_refinements_2.png)
 
-   Im [!UICONTROL formularbasierten Experience Composer] wurden Verfeinerungen durch die vollständige Funktionalität für Zielgruppen ersetzt. Verfeinerungen für vorhandene Aktivitäten wurden auf [Zielgruppen nur für Aktivitäten“ &#x200B;](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483).
+   Im [!UICONTROL formularbasierten Experience Composer] wurden Verfeinerungen durch die vollständige Funktionalität für Zielgruppen ersetzt. Verfeinerungen für vorhandene Aktivitäten wurden auf [Zielgruppen nur für Aktivitäten“ ](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483).
 
 1. Wählen Sie den Inhaltstyp aus, der an diesem Standort angezeigt werden soll.
 
@@ -130,4 +132,4 @@ Im folgenden Video wird der Form-Based Experience Composer vorgeführt.
 * Wann Form-Based Experience Composer und wann Visual Experience Composer verwendet werden sollte
 * Verfeinerungen zur Ausrichtung auf einen Standort nutzen
 
->[!VIDEO](https://video.tv.adobe.com/v/3507887?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)

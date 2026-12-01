@@ -3,6 +3,8 @@ keywords: Übersicht und Referenz
 description: Erfahren Sie mehr über Besucherprofile, die Informationen darüber enthalten, wie Ihre Besucher Ihre Seiten und andere optimierte Inhaltsspeicherorte verwenden.
 title: Was sind Besucherprofile?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 199085a6-1519-4c73-8189-33b4ea4fff24
 TQID: https://experienceleague.adobe.com/oE6rx35AP7WCsWB00kFckBb0rRQ0DGeKHZIXlZmbye0
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '121'
 ht-degree: 33%
@@ -38,6 +40,6 @@ Weitere Informationen dazu finden Sie in den folgenden Abschnitten:
 - [Lebensdauer des Besucherprofils](visitor-profile-lifetime.md)
 - [Profilattribute](profile-parameters.md)
 - [Kategorieaffinität](category-affinity.md)
-- [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=de)
+- [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 - [Echtzeit-Profilsynchronisation für mbox3rdPartyID](3rd-party-id.md)
 - [Nützliche Variablen, Profile, Parameter und Methoden](variables-profiles-parameters-methods.md)

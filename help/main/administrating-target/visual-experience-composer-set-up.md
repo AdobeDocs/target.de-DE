@@ -4,6 +4,7 @@ description: Erfahren Sie, wie Sie den Adobe [!DNL Target] Visual Experience Com
 title: Wie konfiguriere ich Visual Experience Composer (VEC)?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: cf6c9ece-6745-477e-81ac-a3e9a9fddb09
 TQID: https://experienceleague.adobe.com/E1ck4-aG4txqaFLs3t3-8bN-BQIoY8stRASTRJfhZMY
 product_v2:
@@ -35,7 +36,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 553aa8fb523a62f72f0e2be7d7fd1b4eb663da6b
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 32%
@@ -70,7 +71,7 @@ Die folgenden Einstellungen sind verfügbar:
 
 * **Enhanced Experience Composer aktivieren**
 
-  Ermöglicht die Bearbeitung auf Sites, die iFrames zerstören, sowie auf Seiten mit gemischten Inhalten. Einige Sites sind möglicherweise nicht mit der erweiterten Version kompatibel. Deaktivieren Sie diese Option, um zum ursprünglichen [!UICONTROL Visual Experience Composer“ &#x200B;]. Die Aktivitätenbereitstellung auf Sites wird durch diese Auswahl nicht beeinträchtigt.
+  Ermöglicht die Bearbeitung auf Sites, die iFrames zerstören, sowie auf Seiten mit gemischten Inhalten. Einige Sites sind möglicherweise nicht mit der erweiterten Version kompatibel. Deaktivieren Sie diese Option, um zum ursprünglichen [!UICONTROL Visual Experience Composer“ ]. Die Aktivitätenbereitstellung auf Sites wird durch diese Auswahl nicht beeinträchtigt.
 
   Beachten Sie, dass [!UICONTROL Enhanced Experience Composer] in [!DNL Safari] nicht unterstützt wird.
 
@@ -127,7 +128,7 @@ Sie können eine oder beide der folgenden Optionen verwenden:
 
   Standardmäßig verwendet [!DNL Target] nur Element-IDs. Wenn Ihre Seite jedoch so konzipiert ist, dass sie Klassen zur Identifizierung von Elementen verwendet, z. B. eine mit [!DNL Adobe Experience Manager] erstellte Seite, sollten Sie auch **[!UICONTROL Elementklassen verwenden]** auswählen. Die Selektorgenauigkeit ist im Allgemeinen am höchsten bei der Verwendung von IDs, niedriger bei der Verwendung von Klassen und am niedrigsten, wenn keine der Optionen ausgewählt ist. Testen Sie Ihre Seite in Visual Experience Composer, um zu überprüfen, ob die Selektoren korrekt sind.
 
-  Sie können diese Einstellung für jede Aktivität außer Kraft setzen, indem Sie auf das Zahnradsymbol **[!UICONTROL Einstellungen]** klicken und **[!UICONTROL CSS-Selektoren]** auswählen. Dies ist nützlich, wenn Sites im selben Konto anders konfiguriert sind. Überschreibungen pro Aktivität sind in **[!UICONTROL Automated Personalization- oder {]**}Multivariate Testing **-Aktivitäten nicht verfügbar.** Informationen zum Selektorverhalten und zur Fehlerbehebung finden Sie unter [Element-Selektoren, die im Visual Experience Composer verwendet werden](/help/main/c-experiences/c-visual-experience-composer/vec-selectors.md).
+  Sie können diese Einstellung für jede Aktivität außer Kraft setzen, indem Sie auf das Zahnradsymbol **[!UICONTROL Einstellungen]** klicken und **[!UICONTROL CSS-Selektoren]** auswählen. Dies ist nützlich, wenn Sites im selben Konto anders konfiguriert sind. Überschreibungen pro Aktivität sind in **[!UICONTROL Automated Personalization- oder {]**}Multivariate Testing ]**-Aktivitäten nicht verfügbar.**[!UICONTROL  Informationen zum Selektorverhalten und zur Fehlerbehebung finden Sie unter [Element-Selektoren, die im Visual Experience Composer verwendet werden](/help/main/c-experiences/c-visual-experience-composer/vec-selectors.md).
 
 ## Schulungsvideo: Kontovoreinstellungen (7:33) ![Übersichts-Badge](/help/main/assets/overview.png)
 
@@ -141,4 +142,4 @@ In diesem Video finden Sie Informationen zu Kontovoreinstellungen.
 
 * Beschreibung der in [!DNL Target Standard] verfügbaren Kontoeinstellungen
 
->[!VIDEO](https://video.tv.adobe.com/v/3507632?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17379)

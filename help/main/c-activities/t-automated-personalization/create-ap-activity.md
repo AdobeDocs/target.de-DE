@@ -2,8 +2,10 @@
 keywords: Automated Personalization;App
 description: Erfahren Sie, wie Sie eine [!UICONTROL Automated Personalization]-Aktivität (AP) mit dem [!UICONTROL Visual Experience Composer] erstellen.
 title: Wie erstelle ich eine [!UICONTROL Automated Personalization]-Aktivität?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: eadc2bbc-310b-479f-b75b-253e8d7aa812
 TQID: 'https://experienceleague.adobe.com/5eUFwob4BekIJP4SM2lrSDQam4h1AXIByJjM7-1RNL8'
 product_v2:
@@ -30,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c86619f0c004279bf4d9b871c84bf2e37ba932b7
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1963'
 ht-degree: 18%
@@ -43,7 +45,7 @@ ht-degree: 18%
 
 >[!ENDSHADEBOX]
 
-Der Workflow für die Aktivität **0&rbrace;Automated Personalization&quot; in [!DNL Target] unterscheidet sich vom Workflow der anderen Aktivitätstypen.** Es folgt dem angeleiteten dreistufigen Workflow im **[!UICONTROL Visual Experience Composer]**:
+Der Workflow für die Aktivität ]**0}Automated Personalization&quot; in [!DNL Target] unterscheidet sich vom Workflow der anderen Aktivitätstypen.**[!UICONTROL  Es folgt dem angeleiteten dreistufigen Workflow im **[!UICONTROL Visual Experience Composer]**:
 
 1. [Erstellen von Erlebnissen](#build-experiences)
 1. [Zielgruppenbestimmung festlegen](#set-targeting)
@@ -86,7 +88,7 @@ Starten Sie die Aktivität und öffnen Sie die Seite, die Sie personalisieren m�
 
 1. Geben **[!UICONTROL im Feld]**-URL eingeben Ihre [Aktivitäts-URL](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-activity-url.md) an. Wenn Ihr Konto [mit einer Standard-URL konfiguriert wurde](/help/main/administrating-target/visual-experience-composer-set-up.md), dann wird diese URL standardmäßig angezeigt. Sie können bei Bedarf von der Standardeinstellung zu einer anderen URL wechseln.
 
-   Beachten Sie, dass [!DNL Target] nicht zwischen URL-Protokollen ([!DNL https] und [!DNL http]) unterscheidet. Daher stimmen [!DNL `http://www.adobe.com/de`] und [!DNL `https://www.adobe.com/de`] überein.
+   Beachten Sie, dass [!DNL Target] nicht zwischen URL-Protokollen ([!DNL https] und [!DNL http]) unterscheidet. Daher stimmen [!DNL `http://www.adobe.com`] und [!DNL `https://www.adobe.com`] überein.
 
 1. Klicken Sie dann auf **[!UICONTROL Erstellen]**. Die Seite mit der angegebenen URL wird in VEC geöffnet.
 
@@ -148,7 +150,7 @@ Entscheiden Sie, welche Besucher in die Aktivität eintreten und wie viel Traffi
 
    ![AP-Test-Targeting-Schritt](/help/main/c-activities/t-automated-personalization/assets/ap-traffic-flow.png)
 
-1. (Bedingt) Klicken Sie auf das Steuerelement **[!UICONTROL Alle Besucher]**, um [eine andere Zielgruppe &#x200B;](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-audience.md) die Aktivität auszuwählen und ihren Besucherprozentsatz festzulegen.
+1. (Bedingt) Klicken Sie auf das Steuerelement **[!UICONTROL Alle Besucher]**, um [eine andere Zielgruppe ](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-audience.md) die Aktivität auszuwählen und ihren Besucherprozentsatz festzulegen.
 
    Die **[!UICONTROL Alle Besucher]**-Zielgruppe ist als Standard festgelegt. Wenn Sie eine andere Zielgruppe auswählen, wird deren Name im Steuerelement ganz links angezeigt. Beispiel: Sie können Einträge auf 50 % aller Besucher oder 45 % der Zielgruppe aus Kalifornien begrenzen.
 
@@ -184,7 +186,7 @@ Teilen Sie [!DNL Target] mit, wie der Erfolg aussieht. Das von Ihnen gewählte O
 
    | Einstellung | Beschreibung |
    |--- |--- |
-   | **[!UICONTROL Name]** | Benennen Sie die Aktivität. Geben Sie der Aktivität einen Namen, der aussagekräftig genug ist, damit die Team-Mitglieder sie in der Liste **[!UICONTROL Aktivitäten]** erkennen können. Befolgen Sie die in Schritt 1: [&#x200B; von Erlebnissen &#x200B;](#build-experiences) Aktivitätsnamenregeln. |
+   | **[!UICONTROL Name]** | Benennen Sie die Aktivität. Geben Sie der Aktivität einen Namen, der aussagekräftig genug ist, damit die Team-Mitglieder sie in der Liste **[!UICONTROL Aktivitäten]** erkennen können. Befolgen Sie die in Schritt 1: [ von Erlebnissen ](#build-experiences) Aktivitätsnamenregeln. |
    | **[!UICONTROL Ziel]** | (Optional) Geben Sie das Ziel des Tests ein. Das Ziel hilft Ihnen, den Zweck der Aktivität zu verinnerlichen. |
    | **[!UICONTROL Priorität]** | Legt fest, welche Aktivität angezeigt wird, wenn mehrere Aktivitäten einen Standort und eine Zielgruppe gemeinsam haben. Siehe [Festlegen der Priorität](#set-priority). |
    | **[!UICONTROL Dauer]** | Legen Sie Start- und Enddatum für die Aktivität fest. Sie können **[!UICONTROL Bei Aktivierung]** auswählen oder ein bestimmtes Datum und eine bestimmte Uhrzeit angeben. |

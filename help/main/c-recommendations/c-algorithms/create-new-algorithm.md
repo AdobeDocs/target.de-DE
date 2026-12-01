@@ -2,8 +2,10 @@
 keywords: Kriterien;Algorithmus;Branche;Vertikal;Seitentyp;Empfehlungsschlüssel;Empfehlungslogik;Logik;Datenbereich;Lookback-Fenster;Verhaltensdatenquelle;Partielles Design;Backup-Empfehlungen;Einschlussregeln;Attributgewichtung;aktuelle Kategorie;benutzerdefiniertes Attribut;zuletzt gekauftes Element;zuletzt angezeigtes Element;am häufigsten angezeigtes Element;bevorzugte Kategorie;Beliebtheit;kürzlich angezeigtes Element;zuletzt gekauft;am häufigsten angezeigt;Favorit;zuletzt angezeigt
 description: Erfahren Sie, wie Sie Kriterien erstellen, die den Inhalt Ihrer [!DNL Recommendations] steuern, um die Empfehlungen anzuzeigen, die für Ihre Aktivität am besten geeignet sind.
 title: Wie erstelle ich [!UICONTROL Kriterien] in [!DNL Recommendations]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 3f4f59b2-6637-4c33-bf17-bff11bef7173
 TQID: 'https://experienceleague.adobe.com/r9FWgHWw6NX1CmhqI-7MLoamNFDepeCq1bpiJ8eyISM'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2840'
 ht-degree: 17%
@@ -45,7 +47,7 @@ Kriterien in [!DNL Adobe Target] [!DNL Recommendations] steuern den Inhalt [!DNL
 
 Sie haben viele Möglichkeiten, um auf den Bildschirm **[!UICONTROL Neue Kriterien erstellen]** zu gelangen. Einige Bildschirmoptionen variieren je nachdem, wie der Bildschirm erreicht wird.
 
-* Klicken Sie im Bildschirm **&#x200B;**&#x200B;> **[!UICONTROL Kriterien]** Bibliothek auf **[!UICONTROL Kriterien erstellen]** > **[!UICONTROL Kriterien erstellen]**. Hier erstellte Kriterien werden automatisch für alle [!DNL Recommendations] Aktivitäten zur Verfügung gestellt.
+* Klicken Sie im Bildschirm **** > **[!UICONTROL Kriterien]** Bibliothek auf **[!UICONTROL Kriterien erstellen]** > **[!UICONTROL Kriterien erstellen]**. Hier erstellte Kriterien werden automatisch für alle [!DNL Recommendations] Aktivitäten zur Verfügung gestellt.
 
   ![Kriterienseite mit geöffnetem Menü „Kriterien erstellen“, das die Optionen „Kriterien erstellen“ und „Kriteriensequenz erstellen“ anzeigt](../assets/criteria_create_1.png)
 
@@ -122,7 +124,7 @@ Der Algorithmus bestimmt, wie die Elemente für die Empfehlungen ausgewählt wer
 
 ## [!UICONTROL Inhalt sichern] {#content}
 
-**[!UICONTROL Inhalt sichern]** bestimmen, was passiert, wenn die Anzahl der empfohlenen Elemente nicht dem „Recommendations[Design &#x200B;](/help/main/c-recommendations/c-design-overview/design-overview.md). Kriterien können weniger Empfehlungen zurückgeben als im Design-Aufruf vorgesehen. Wenn das Design beispielsweise Slots für vier Elemente hat, die Kriterien jedoch nur zwei Elemente verursachen, die empfohlen werden, können die verbleibenden Slots leer gelassen oder mit Backup-Empfehlungen gefüllt werden oder es können keine Recommendations angezeigt werden.
+**[!UICONTROL Inhalt sichern]** bestimmen, was passiert, wenn die Anzahl der empfohlenen Elemente nicht dem „Recommendations[Design ](/help/main/c-recommendations/c-design-overview/design-overview.md). Kriterien können weniger Empfehlungen zurückgeben als im Design-Aufruf vorgesehen. Wenn das Design beispielsweise Slots für vier Elemente hat, die Kriterien jedoch nur zwei Elemente verursachen, die empfohlen werden, können die verbleibenden Slots leer gelassen oder mit Backup-Empfehlungen gefüllt werden oder es können keine Recommendations angezeigt werden.
 
 1. (Optional) Aktivieren Sie die Option **[!UICONTROL Teilweises Design-Rendering]** .
 
@@ -154,7 +156,7 @@ Der Algorithmus bestimmt, wie die Elemente für die Empfehlungen ausgewählt wer
 
    Einschlussregeln bestimmen, welche Elemente in den Empfehlungen enthalten sind. Die verfügbaren Optionen hängen von der vertikalen Märkte ab.
 
-   Weitere Informationen finden Sie [&#x200B; „Einschlussregeln angeben](#inclusion) unten.
+   Weitere Informationen finden Sie [ „Einschlussregeln angeben](#inclusion) unten.
 
 ## [!UICONTROL Daten-Source] {#data-source}
 
@@ -214,7 +216,7 @@ Mithilfe der Funktion für Ähnlichkeit von Inhalten werden Artikelattribut-Schl
 
 Die Ähnlichkeit des Inhalts ist für neue Elemente wirksam, die wahrscheinlich nicht in Empfehlungen angezeigt werden, indem *Personen, die diese Ansicht angezeigt haben, auch angezeigt haben* und andere Logiken verwendet werden, die auf vergangenem Verhalten basieren. Es kann auch Empfehlungen für neue Besucher generieren, die keine früheren Käufe oder andere historische Daten haben.
 
-Wenn **[!UICONTROL Elementbasiert/]**&#x200B;**[!UICONTROL Element mit ähnlichen Attributen]** ausgewählt ist, können Regeln erstellt werden, um die Bedeutung bestimmter Elementattribute für die Bestimmung von Empfehlungen zu erhöhen oder zu verringern. Bei Elementen wie Büchern kann die Wichtigkeit von Attributen wie *genre*, *author*, *series* usw. erhöht werden, um ähnliche Bücher zu empfehlen.
+Wenn **[!UICONTROL Elementbasiert/]****[!UICONTROL Element mit ähnlichen Attributen]** ausgewählt ist, können Regeln erstellt werden, um die Bedeutung bestimmter Elementattribute für die Bestimmung von Empfehlungen zu erhöhen oder zu verringern. Bei Elementen wie Büchern kann die Wichtigkeit von Attributen wie *genre*, *author*, *series* usw. erhöht werden, um ähnliche Bücher zu empfehlen.
 
 Die Inhaltsähnlichkeit verwendet Schlüsselwörter, um Elemente zu vergleichen, sodass einige Attribute, wie *Nachricht* oder *Beschreibung*, „Rauschen“ in den Vergleich einführen können. Es können Regeln erstellt werden, um diese Attribute zu ignorieren.
 

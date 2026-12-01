@@ -3,8 +3,10 @@ keywords: KI-Einblicke;Experimentation Accelerator;Opportunities;Aktivitätsübe
 description: In der Übersicht zu Adobe Target-Aktivitäten erfahren Sie, wie Sie KI-generierte Einblicke und Optimierungsmöglichkeiten aus Experimentation Accelerator verwenden.
 title: KI-Einblicke in die Aktivitätsübersicht
 feature: Activities
+role: User
+level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '788'
 ht-degree: 35%

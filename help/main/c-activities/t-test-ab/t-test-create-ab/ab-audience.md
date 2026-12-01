@@ -3,6 +3,8 @@ keywords: Zielgruppe;Zielgruppe auswählen;Zielgruppe wählen;Auswahl
 description: Definieren, welche Site-Besucher basierend auf Zielgruppenkriterien an Ihrer Adobe-[!DNL Target]-Aktivität teilnehmen.
 title: Wie wähle ich eine Zielgruppe in einer [!DNL Target] A/B-Aktivität aus?
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 281ae227-c593-4b71-ad12-865430b332be
 TQID: 'https://experienceleague.adobe.com/7W8BrRxk4mKlYlgGb-GSOuc0kRMRWBvSochz9STYrTs'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 2%

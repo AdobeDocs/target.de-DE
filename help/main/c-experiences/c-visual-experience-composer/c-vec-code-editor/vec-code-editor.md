@@ -3,6 +3,8 @@ keywords: CSS-Selektor;benutzerspezifischer Code;Code-Editor;Mobile Web Experien
 description: Erfahren Sie, wie Sie mit dem Bedienfeld Änderungen in Adobe [!DNL Target] Seitenänderungen anzeigen und zusätzliche Änderungen hinzufügen können (CSS-Auswahl, Mbox und benutzerdefinierter Code).
 title: Welche Änderungen kann ich an meiner Seite vornehmen?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Experienced
 exl-id: 23456a4b-9457-4f05-989e-a7c39ce17cc2
 TQID: 'https://experienceleague.adobe.com/sOgNlejLNcnSwKf46-AHRXTLkM5Y6laB7QMLu5oYBUU'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2194'
 ht-degree: 22%
@@ -235,7 +237,7 @@ Wenn Änderungen erforderlich sind, nehmen Sie die Änderungen innerhalb dieses 
 
 * **Wenn ein Element erstellt und dann geändert wird, löschen Sie das ursprüngliche Element nicht.**
 
-  Jede Änderung erstellt ein neues Element im Bedienfeld **[!UICONTROL Änderungen]**. Die zweite Aktion ändert Element 1. Wenn Element 1 gelöscht wird, hat diese Aktion also nichts mehr zu ändern, und die Änderung funktioniert nicht mehr. Weitere Informationen [&#x200B; Sie unter „Fehlerbehebung &#x200B;](#troubleshooting-custom-code) benutzerdefiniertem Code“.
+  Jede Änderung erstellt ein neues Element im Bedienfeld **[!UICONTROL Änderungen]**. Die zweite Aktion ändert Element 1. Wenn Element 1 gelöscht wird, hat diese Aktion also nichts mehr zu ändern, und die Änderung funktioniert nicht mehr. Weitere Informationen [ Sie unter „Fehlerbehebung ](#troubleshooting-custom-code) benutzerdefiniertem Code“.
 
 * **Seien Sie vorsichtig, wenn Sie die Funktion für benutzerdefinierten Code für zwei Aktivitäten verwenden, die dieselbe URL zum Ziel haben.**
 

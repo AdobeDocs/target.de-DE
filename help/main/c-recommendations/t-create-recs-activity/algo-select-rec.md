@@ -2,8 +2,10 @@
 keywords: Recommendations; Recommendations-Aktivität; Kriterien; Algorithmus
 description: Erfahren Sie, wie Sie die Kriterien (Regeln, die bestimmen, welche Produkte oder Inhalte empfohlen werden sollen) auswählen, die in Ihrer Adobe [!DNL Target] Recommendations-Aktivität verwendet werden sollen.
 title: Wie wähle ich Kriterien für eine Recommendations-Aktivität aus?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 119227ec-88c3-4de9-b2cf-f7d5fa2e98f6
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -14,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: ed58f4a1-16eb-4c8c-b505-be9da766a9ec
     internal-label: Recommendations
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 62%
@@ -35,7 +37,7 @@ Wenn Sie mehrere Kriterien auswählen, wird der Traffic gleichmäßig zwischen d
 
 **So wählen Sie Kriterien aus:**
 
-1. Suchen [&#x200B; beim Erstellen einer &#x200B;](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity) im Dialogfeld **[!UICONTROL Kriterien auswählen]** nach einem oder mehreren Kriterien und wählen diese aus.
+1. Suchen [ beim Erstellen einer ](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity) im Dialogfeld **[!UICONTROL Kriterien auswählen]** nach einem oder mehreren Kriterien und wählen diese aus.
 
    Sie können das Kontrollkästchen [!UICONTROL Branchentyp] Filter, [!UICONTROL Seitentyp] Filter und [!UICONTROL Kompatibel] zum Filtern der Kriterienliste verwenden. Diese Optionen helfen Ihnen bei der Suche nach den gewünschten Kriterien.
 

@@ -3,6 +3,8 @@ keywords: Vorlagentests;Vorlage;gleiches Erlebnis auf ähnlichen Seiten;Vorlagen
 description: Erfahren Sie, wie Sie mit Adobe [!DNL Target] Visual Experience Composer (VEC) dasselbe Erlebnis auf mehreren Seiten einschließen können, die ähnlich strukturiert sind oder dieselben Vorlagenelemente enthalten.
 title: Kann ich dasselbe Erlebnis auf ähnlichen Seiten verwenden?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 4ea95794-496c-4eff-96ec-8a9d1f732c4a
 TQID: 'https://experienceleague.adobe.com/zk7U6g7gk7XkpWsEFQbwuCm7xbpIb1lCaZefxjn-39g'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '569'
 ht-degree: 17%
@@ -55,7 +57,7 @@ Die Seiten, auf denen ein Erlebnis angezeigt wird, werden mit Seitenbereitstellu
 
 1. Erstellen oder bearbeiten Sie eine Aktivität wie in [Aktivitäten](/help/main/c-activities/activities.md) beschrieben.
 
-1. Klicken Sie [!UICONTROL &#x200B; Visual Experience &#x200B;] auf das Symbol **[!UICONTROL Konfigurieren]** ( ![Symbol Konfigurieren](/help/main/assets/icons/Setting.svg) ) und wählen Sie dann **[!UICONTROL Seitenbereitstellung]**.
+1. Klicken Sie [!UICONTROL  Visual Experience ] auf das Symbol **[!UICONTROL Konfigurieren]** ( ![Symbol Konfigurieren](/help/main/assets/icons/Setting.svg) ) und wählen Sie dann **[!UICONTROL Seitenbereitstellung]**.
 
    ![Aktivitäten](assets/vec_edit_1.png)
 

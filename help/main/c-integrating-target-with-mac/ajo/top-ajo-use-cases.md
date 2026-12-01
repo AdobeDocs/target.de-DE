@@ -1,9 +1,11 @@
 ---
 keywords: Optimierung;Personalisierung;Adobe Journey Optimizer;AJO;Anwendungsfälle;Szenarien;Web;Code-basiert
 description: Erfahren Sie, wie Sie die wichtigsten Anwendungsfälle für die Optimierung in Adobe Journey Optimizer implementieren, um eine maximale Wirkung zu erzielen.
-title: Häufigste Anwendungsfälle für die Optimierung  [!DNL Adobe Journey Optimizer]  Web- und Code-basierten Kanälen
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#beta newtab=true" tooltip="Was sind Beta-Funktionen in  [!DNL Adobe Target]?"
+title: Häufigste Anwendungsfälle für die Optimierung in [!DNL Adobe Journey Optimizer] - Web- und Code-basierte Kanäle
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#beta newtab=true" tooltip="Funktionen von Beta in [!DNL Adobe Target]."
 feature: Integrations
+role: User
+level: Beginner, Intermediate
 hide: true
 hidefromtoc: true
 exl-id: a00b4732-2740-4b35-a1c5-1ef2d78fecff
@@ -21,13 +23,11 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 198
-ht-degree: 9%
-
+source-wordcount: '198'
+ht-degree: 7%
 ---
-
 # Häufigste Anwendungsfälle für die Optimierung in [!DNL Adobe Journey Optimizer] - Web- und Code-basierte Kanäle
 
 Erfahren Sie, wie Sie die wichtigsten Anwendungsfälle für die Optimierung in [!DNL Adobe Journey Optimizer] implementieren, um eine maximale Wirkung in Web- und Code-basierten Kanälen zu erzielen. Entdecken Sie umsetzbare Strategien und Best Practices zur Verbesserung Ihrer digitalen Marketing-Maßnahmen.
@@ -36,7 +36,7 @@ Erfahren Sie, wie Sie die wichtigsten Anwendungsfälle für die Optimierung in [
 
 Für die folgenden Anwendungsfälle benötigen Sie Folgendes:
 
-* [Adobe Journey Optimizer](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/get-started/get-started){target=_blank}.
+* [Adobe Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/get-started/get-started){target=_blank}.
 * Für diese Anwendungsfälle ist keine [!DNL Adobe Target] erforderlich. Diese Anwendungsfälle zeigen, wie Sie mit [!DNL Journey Optimizer] vertraute Aufgaben in [!DNL Target] ausführen und so dieselben Ergebnisse mit [!DNL Journey Optimizer] erzielen können.
 
 ## Anwendungsszenarien

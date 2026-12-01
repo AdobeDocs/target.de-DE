@@ -3,6 +3,8 @@ keywords: FAQ; häufig gestellte Fragen; Analytics für Target; a4t; Bereitstell
 description: Hier finden Sie Antworten auf häufig gestellte Fragen zur Bereitstellung von Analytics for [!DNL Target] (A4T), mit der Sie Analytics-Berichte für [!DNL Target]-Aktivitäten verwenden können.
 title: Wo finde ich Informationen über die Erstbereitstellung von A4T?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate
 exl-id: 4b098444-3e5b-45e3-b635-1857c2c8d183
 TQID: 'https://experienceleague.adobe.com/O2NhhiytLUaXarno3zH4DHi4EechHxUCMr8QifbEltw'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 57%

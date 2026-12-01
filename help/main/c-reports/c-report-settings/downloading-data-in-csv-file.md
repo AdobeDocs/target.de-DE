@@ -3,6 +3,8 @@ keywords: Berichte; Herunterladen von Berichten; csv; Erfolgsmetriken; Bestellde
 description: Erfahren Sie, wie Sie Daten aus Adobe [!DNL Target]-Aktivitäten im CSV-Format herunterladen können, um sie schnell in Excel, Access oder andere Datenanalyseprogramme zu importieren.
 title: Wie lade ich Berichtsdaten in einer CSV-Datei herunter?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: b4387184-8730-4367-8bc3-52d8fbe2583e
 TQID: 'https://experienceleague.adobe.com/-1FEosKnw-h8hRoK-VTO9VZsi5vIghnMnZp-fUUXo2U'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '738'
 ht-degree: 35%
@@ -82,7 +84,7 @@ Der [!UICONTROL Bestelldetails] zeigt Informationen zu Ihren Bestellungen an, da
 >[!NOTE]
 >
 >* Zu den Daten des Bestellberichts gehören Daten aus vier Wochen für die Standardumgebung (Hostgruppe) und Daten aus zwei Wochen für alle nicht standardmäßigen Umgebungen.
->* Umsatzmetriken, die auf „Anzahl [!UICONTROL &#x200B; und Benutzer in der Aktivität belassen“ eingestellt sind] protokollieren Bestelldetails nur für die erste Bestellung, die von demselben Besucher getätigt wurde. Alle nachfolgenden Bestellungen erhöhen die Konversionsanzahl, erhöhen jedoch nicht den Umsatz in RPV/AOV/Sales und sind nicht im Bericht [!UICONTROL Auftragsdetails] enthalten.
+>* Umsatzmetriken, die auf „Anzahl [!UICONTROL  und Benutzer in der Aktivität belassen“ eingestellt sind] protokollieren Bestelldetails nur für die erste Bestellung, die von demselben Besucher getätigt wurde. Alle nachfolgenden Bestellungen erhöhen die Konversionsanzahl, erhöhen jedoch nicht den Umsatz in RPV/AOV/Sales und sind nicht im Bericht [!UICONTROL Auftragsdetails] enthalten.
 
 ## Best Practices
 
@@ -94,7 +96,7 @@ Der [!UICONTROL Bestelldetails] zeigt Informationen zu Ihren Bestellungen an, da
 
 Die folgenden Informationen gelten für die Option [!UICONTROL Herunterladen]:
 
-* Sie können beide Berichte für [!UICONTROL A/B-Test]-, [!UICONTROL Automated Personalization]-, [!UICONTROL Erlebnis-Targeting]- und [!UICONTROL Multivarianz]-Aktivitäten herunterladen. Sie können den Bericht [!UICONTROL Erfolgsmetriken“ &#x200B;] Aktivitäten [!UICONTROL Recommendations] nicht herunterladen.
+* Sie können beide Berichte für [!UICONTROL A/B-Test]-, [!UICONTROL Automated Personalization]-, [!UICONTROL Erlebnis-Targeting]- und [!UICONTROL Multivarianz]-Aktivitäten herunterladen. Sie können den Bericht [!UICONTROL Erfolgsmetriken“ ] Aktivitäten [!UICONTROL Recommendations] nicht herunterladen.
 * Die [!UICONTROL Download]-Option ist nicht für [!UICONTROL A/B-Test]- und [!UICONTROL Erlebnis-Targeting]-Aktivitäten verfügbar, die vor [!DNL Target] Version 15.7.1 (Juli 2015) erstellt wurden.
 * Erlebnisse ohne verknüpfte Daten werden im heruntergeladenen Bericht nicht erfasst.
 * Zielgruppen, die in der [!DNL Target] Reporting-Benutzeroberfläche angewendet wurden, werden nicht in den Download-Bericht übernommen.

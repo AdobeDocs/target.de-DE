@@ -2,8 +2,10 @@
 keywords: Optimierung;Personalisierung;Adobe Journey Optimizer;AJO;Anwendungsfälle;Szenarien;Inhaltsänderung/AB-Test;Profilattribut;Bild ändern;Bild austauschen
 description: Entsperren Sie die Geheimnisse für effektive Inhaltsänderungen bei A/B-Tests in Adobe Journey Optimizer
 title: Inhaltsänderungen durch A/B-Tests in [!DNL Adobe Journey Optimizer]
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#beta newtab=true" tooltip="Was sind Beta-Funktionen in  [!DNL Adobe Target]?"
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#beta newtab=true" tooltip="Funktionen von Beta in [!DNL Adobe Target]."
 feature: Integrations
+role: User
+level: Intermediate
 hide: true
 hidefromtoc: true
 exl-id: e5aed7cd-7701-4133-ac7c-98e528c8a763
@@ -27,13 +29,11 @@ topic_v2:
     internal-label: Personalization
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 954
+source-wordcount: '964'
 ht-degree: 1%
-
 ---
-
 # Inhaltsänderungen durch A/B-Tests in [!DNL Adobe Journey Optimizer]
 
 In diesem Anwendungsbeispiel werden die geheimen Daten für effektive Inhaltsänderungen in A/B-Tests in [!DNL Adobe Journey Optimizer] freigeschaltet.
@@ -56,7 +56,7 @@ In diesem Anwendungsbeispiel wird gezeigt, wie vertraute Aufgaben, wie z. B. A/B
 
 >[!NOTE]
 >
->Die Anweisungen in diesem Abschnitt heben die erforderlichen Schritte zum Ändern eines Bildes und zum Verwenden von Profilattributen zum Personalisieren von Textnachrichten hervor. Weitere Informationen zu den verfügbaren Optionen im [!DNL Journey Optimizer]-Web-Designer finden Sie unter [Arbeiten mit dem Web-Designer](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank} in der *Journey Optimizer-Dokumentation*.
+>Die Anweisungen in diesem Abschnitt heben die erforderlichen Schritte zum Ändern eines Bildes und zum Verwenden von Profilattributen zum Personalisieren von Textnachrichten hervor. Weitere Informationen zu den verfügbaren Optionen im [!DNL Journey Optimizer]-Web-Designer finden Sie unter [Arbeiten mit dem Web-Designer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank} in der *Journey Optimizer-Dokumentation*.
 >
 >Das Video unten auf der Seite ist besonders hilfreich.
 
@@ -72,13 +72,13 @@ So optimieren Sie eine Web-Seite, indem Sie verschiedene Bilder testen und Nachr
 
 1. (Bedingt) Klicken Sie im Abschnitt **[!UICONTROL Zielgruppe]** auf **[!UICONTROL Zielgruppe]** und wählen Sie die gewünschte Zielgruppe aus.
 
-   In diesem Anwendungsfall können Sie die Kampagne für &quot;[!UICONTROL &#x200B; Besucher“ aktivieren &#x200B;]Standard).
+   In diesem Anwendungsfall können Sie die Kampagne für &quot;[!UICONTROL  Besucher“ aktivieren ]Standard).
 
 1. Wählen Sie im **[!UICONTROL Aktion]**-Abschnitt **[!UICONTROL Web]** aus der Dropdown-Liste **[!UICONTROL Aktion]** aus und wählen oder erstellen Sie dann eine neue Web-Konfiguration.
 
    Eine Web-Konfiguration oder Kanaloberfläche ist eine Konfiguration, die von einem Systemadministrator definiert wird. Die Web-Konfiguration enthält alle technischen Parameter zum Senden der Nachricht, z. B. Kopfzeilenparameter, Subdomain, Mobile Apps usw.
 
-   Weitere Informationen finden Sie unter [Einrichten von Kanaloberflächen](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/configuration/channel-surfaces#set-up-channel-surfaces){target=_blank} in der *Journey Optimizer-Dokumentation*.
+   Weitere Informationen finden Sie unter [Einrichten von Kanaloberflächen](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/configuration/channel-surfaces#set-up-channel-surfaces){target=_blank} in der *Journey Optimizer-Dokumentation*.
 
 1. Klicken Sie im **[!UICONTROL Aktion]**-Abschnitt auf **[!UICONTROL Inhalt bearbeiten]**, um Ihre Website im [!DNL Journey Optimizer]-Web-Designer zu öffnen.
 
@@ -88,7 +88,7 @@ So optimieren Sie eine Web-Seite, indem Sie verschiedene Bilder testen und Nachr
 
 1. Um ein Experiment zu erstellen und festzustellen, welche Inhalte eine bessere Leistung erbringen, klicken Sie auf **[!UICONTROL Experiment erstellen]**.
 
-   Mit Inhaltsexperimenten können Sie den Inhalt, den Betreff oder den Absender der Nachricht variieren, um mehrere Behandlungen zu definieren und die beste Kombination für Ihre Zielgruppen zu bestimmen. Weitere Informationen finden Sie unter [Erstellen eines Inhaltsexperiments](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/content-management/content-experiment/content-experiment){target=_blank} in der *Journey Optimizer-Dokumentation*.
+   Mit Inhaltsexperimenten können Sie den Inhalt, den Betreff oder den Absender der Nachricht variieren, um mehrere Behandlungen zu definieren und die beste Kombination für Ihre Zielgruppen zu bestimmen. Weitere Informationen finden Sie unter [Erstellen eines Inhaltsexperiments](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/content-management/content-experiment/content-experiment){target=_blank} in der *Journey Optimizer-Dokumentation*.
 
 1. Wählen Sie eine Erfolgsmetrik aus und klicken Sie auf Aktion.
 
@@ -98,7 +98,7 @@ So optimieren Sie eine Web-Seite, indem Sie verschiedene Bilder testen und Nachr
 
    Für diesen Anwendungsfall können Sie die Verteilung für jedes Experiment bei 50 % belassen.
 
-1. Klicken Sie auf [!UICONTROL &#x200B; Detailseite &#x200B;]Kampagne“ unter **[!UICONTROL Aktion]** auf **[!UICONTROL Inhalt bearbeiten]**.
+1. Klicken Sie auf [!UICONTROL  Detailseite ]Kampagne“ unter **[!UICONTROL Aktion]** auf **[!UICONTROL Inhalt bearbeiten]**.
 
 1. Klicken Sie unter Abwandlung B auf Web .
 
@@ -120,13 +120,13 @@ So optimieren Sie eine Web-Seite, indem Sie verschiedene Bilder testen und Nachr
 
    ![Schaltfläche &quot;Personalization hinzufügen“](/help/main/c-integrating-target-with-mac/ajo/assets/add-personalization-button.png)
 
-   Weitere Informationen zu Profilattributen finden Sie unter [Erste Schritte mit dem Personalisierungseditor](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/content-management/personalization/expression-editor/personalization-build-expressions){target=_blank} in der *Dokumentation zu Journey Optimizer*.
+   Weitere Informationen zu Profilattributen finden Sie unter [Erste Schritte mit dem Personalisierungseditor](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/content-management/personalization/expression-editor/personalization-build-expressions){target=_blank} in der *Dokumentation zu Journey Optimizer*.
 
 1. Suchen Sie nach dem Profilattribut „Vorname“ und klicken Sie auf das Pluszeichen, um es hinzuzufügen. Passen Sie den Text nach Bedarf an und klicken Sie dann auf **[!UICONTROL Speichern]**.
 
    ![Profilattribut für Namen hinzufügen](/help/main/c-integrating-target-with-mac/ajo/assets/add-profile-attribute-for-name.png)
 
-   Weitere Informationen finden Sie unter [Erste Schritte mit dem Personalisierungseditor](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/content-management/personalization/expression-editor/personalization-build-expressions){target=_blank} in der *Dokumentation zu Journey Optimizer*.
+   Weitere Informationen finden Sie unter [Erste Schritte mit dem Personalisierungseditor](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/content-management/personalization/expression-editor/personalization-build-expressions){target=_blank} in der *Dokumentation zu Journey Optimizer*.
 
 1. Klicken Sie auf den Rückwärtspfeil in der oberen linken Ecke, um zum Web-Designer zurückzukehren.
 
@@ -141,9 +141,9 @@ Klicken Sie auf [!UICONTROL Berichte] und dann auf den gewünschten Berichtszeit
 * [!UICONTROL Alle Zeitberichte anzeigen]
 * [!UICONTROL Letzten 24-Stunden-Bericht anzeigen]
 
-Weitere Informationen finden Sie unter [Erste Schritte mit der neuen Berichterstellungsoberfläche](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/channel-report/report-gs-cja){target=_blank} in der *Dokumentation zu Journey Optimizer*.
+Weitere Informationen finden Sie unter [Erste Schritte mit der neuen Berichterstellungsoberfläche](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/channel-report/report-gs-cja){target=_blank} in der *Dokumentation zu Journey Optimizer*.
 
 >[!MORELIKETHIS]
 >
->[Arbeiten mit dem Web-Designer](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank} in der *Dokumentation zu Journey Optimizer*
->[Erstellen einer Kampagne](https://experienceleague.adobe.com/de/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank} in *Journey Optimizer-Tutorials*
+>[Arbeiten mit dem Web-Designer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank} in der Dokumentation zu *Journey Optimizer*
+>[Erstellen einer Kampagne](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank} in *Journey Optimizer-Tutorials*

@@ -3,6 +3,8 @@ keywords: Experience Cloud; Anmelden; Sprache; Standardsprache der Benutzeroberf
 description: Erfahren Sie, wie Sie über Adobe Experience Cloud auf [!DNL Target] zugreifen, Ihre Standardorganisation festlegen und die Sprache der [!DNL Target]-Benutzeroberfläche und der Dokumentation ändern können.
 title: Wie greife ich über Adobe Experience Cloud auf [!DNL Target] zu?
 feature: Overview
+role: User
+level: Beginner
 exl-id: a5ac8d33-69c3-4e21-9f0f-baab430a6b76
 TQID: 'https://experienceleague.adobe.com/VieoyNb4CtBWO7peyZlJOxfFzTUbbHJvvrcg4yyfWis'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '370'
 ht-degree: 46%

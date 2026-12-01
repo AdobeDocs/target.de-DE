@@ -3,6 +3,8 @@ keywords: Targeting;Analytics;Tracking-Server;Analytics for Target;A4T
 description: Erfahren Sie, wie Sie eine Aktivität konfigurieren, [!DNL Adobe Target] [!DNL Adobe Analytics] als Berichtsquelle (A4T) zu verwenden.
 title: Wie kann ich [!DNL Analytics] in [!DNL Target] verwenden?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 85605ff9-c09a-4a1a-9784-bdacda377e1d
 TQID: 'https://experienceleague.adobe.com/x38YsYI4a6-92oOr6Fs3RfKrJHbSaLNj0cki5CInPPg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '448'
 ht-degree: 0%
@@ -51,7 +53,7 @@ Die Berichtsquelle wird auf der Seite **[!UICONTROL Ziele und Einstellungen]** d
 
 ➡️ Die Schritte, die Report Suite-Anforderungen und die Details zum Tracking-Server finden Sie unter [Reporting Source](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#reporting-source).
 
-Wenn [!DNL Analytics] die Berichtsquelle ist, bietet die Aktivität keine Option zum Einrichten von Zielgruppen für das Reporting. [!DNL Analytics] Segmente sind stattdessen im Bericht [!DNL Target]Aktivitäten **&#x200B;**&#x200B;verfügbar.
+Wenn [!DNL Analytics] die Berichtsquelle ist, bietet die Aktivität keine Option zum Einrichten von Zielgruppen für das Reporting. [!DNL Analytics] Segmente sind stattdessen im Bericht [!DNL Target]Aktivitäten **** verfügbar.
 
 ## Legen Sie das Ziel der Aktivität fest {#set-goal}
 

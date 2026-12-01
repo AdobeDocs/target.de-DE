@@ -2,8 +2,10 @@
 keywords: Traffic-Schätzung;Automated Personalization;App;Traffic schätzen
 description: Verwenden Sie die [!UICONTROL Traffic-Schätzung] um zu beurteilen, ob genügend Traffic für eine [!UICONTROL Automated Personalization]-Aktivität vorhanden ist.
 title: Wie viel Traffic wird für eine erfolgreiche Aktivität vom Typ [!UICONTROL Automated Personalization] benötigt?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: 11f9e239-700b-45cd-bf77-39f7f8967a2e
 TQID: 'https://experienceleague.adobe.com/rLjNgDlAWK-r9Zv7083vo-PdWTPy3aHGS4fXEGeTdnY'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -49,7 +51,7 @@ Die **[!UICONTROL Traffic-Schätzung]** bestimmt, ob ausreichend Traffic vorhand
 
 Beim Erstellen einer **[!UICONTROL Automated Personalization]**-Aktivität können Sie mit der **[!UICONTROL Traffic-Schätzung]** überprüfen, ob der Traffic auf Ihrer Seite ausreicht, damit die personalisierten Modelle rechtzeitig bereit sind. Wenn Sie diese Prüfung vor dem Start der Aktivität ausführen, wird ein Test vermieden, mit dem nicht genügend Besucher erreicht werden können, um personalisierte Inhalte bereitzustellen. Außerdem erfahren Sie, wie Sie die Anzahl der Angebotskombinationen oder die Dauer der Aktivität anpassen können, wenn der Traffic nicht ausreicht.
 
-1. Rufen Sie über die **-Aktivität von** die Seite **[!UICONTROL Erlebnisse]** des **[!UICONTROL Visual Experience Composer] auf.
+1. Rufen Sie über die ]**-Aktivität von**[!UICONTROL  die Seite **[!UICONTROL Erlebnisse]** des **[!UICONTROL Visual Experience Composer] auf.
 
 1. Klicken Sie auf **[!UICONTROL Traffic]**-Symbol (![Traffic-Schätzsymbol](/help/main/assets/icons/Gauge2.svg)).
 

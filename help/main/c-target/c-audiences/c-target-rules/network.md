@@ -1,8 +1,10 @@
 ---
 keywords: Targeting; Netzwerk; Zielnetzwerk; ISP; Domänenname; Verbindungsgeschwindigkeit; Target ISP; Zieldomänenname; Zielverbindungsgeschwindigkeit
-description: Erfahren Sie, wie Sie Zielgruppen in  [!DNL Adobe Target]  basierend auf Netzwerkdetails erstellen.
+description: Erfahren Sie, wie Sie in [!DNL Adobe Target] Zielgruppen basierend auf Netzwerkdetails erstellen.
 title: Kann ich Besuchende auf der Grundlage von Netzwerkoptionen ansprechen?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 0a479d6d-ca17-43b8-9a42-8e68f31d4d54
 TQID: https://experienceleague.adobe.com/x6w2aeBu4enUJGJOFRIMidl2RaXRf-ZEwUErbB95yrY
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 507
+source-wordcount: '508'
 ht-degree: 65%
-
 ---
-
 # Netzwerk
 
 Sie können Zielgruppen in [!DNL Adobe Target] basierend auf Netzwerkdetails wie ISP, Domain-Name und Verbindungsgeschwindigkeit erstellen.
@@ -75,4 +75,4 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

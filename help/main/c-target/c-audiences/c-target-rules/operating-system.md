@@ -3,6 +3,8 @@ keywords: Targeting; Targetbetriebssystem; Betriebssystem; Target OS; OS; Target
 description: Erfahren Sie, wie Sie Besucherinnen und Besucher ansprechen können, die ein bestimmtes Betriebssystem (Linux, Macintosh oder Windows) verwenden.
 title: Kann ich Besuchende basierend auf dem Betriebssystem ansprechen?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 0d6b6b1c-5c00-49f5-ae2b-c70eb3f713fc
 TQID: https://experienceleague.adobe.com/gK1ZHjMBuGVhQdx5QMlvCGpRcl-8BYbibGLcw2UWBmw
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 138
+source-wordcount: '138'
 ht-degree: 41%
-
 ---
-
 # Betriebssystem
 
 Sie können Besucherinnen und Besucher mit [!DNL Adobe Target] ansprechen, die ein bestimmtes Betriebssystem verwenden.
@@ -48,4 +48,4 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

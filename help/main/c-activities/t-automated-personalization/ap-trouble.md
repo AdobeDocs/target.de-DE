@@ -2,8 +2,10 @@
 keywords: Automated Personalization;AP;Fehlerbehebung;Fehlerbehebung;Modell;Steigerung
 description: Entdecken Sie die potenziellen Herausforderungen, vor denen Sie bei der Verwendung von [!UICONTROL Automated Personalization] (AP)-Aktivitäten in Adobe Target stehen könnten, zusammen mit Lösungsvorschlägen.
 title: Wie kann ich Fehler bei [!UICONTROL Automated Personalization]-Aktivitäten beheben?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate, Experienced
 exl-id: bc23e5db-5b65-44be-be45-c972287a64e7
 TQID: 'https://experienceleague.adobe.com/1Qevyq-TiutN1dEZnfC1DDmUgXoHIxtBl-3RMPq-m-0'
 product_v2:
@@ -24,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 7%

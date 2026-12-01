@@ -3,8 +3,10 @@ keywords: Stichprobengrößenrechner;A/B;Automatische Zuordnung;statistische Sig
 description: Verwenden Sie den Stichprobengrößenrechner von Adobe Target, um die Experimentdauer, das Traffic-Volumen oder den minimalen nachweisbaren Effekt zu schätzen.
 title: Stichprobengrößenrechner
 feature: Activities
+role: User
+level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
-source-git-commit: 39876928cad809220f39c0ffe104edf9422e2773
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1632'
 ht-degree: 37%
@@ -163,7 +165,7 @@ Schätzen der Planungseingaben für eine A/B-Aktivität, die auf Adobe Analytics
 
    * **[!UICONTROL Varianz]**: Wie weit verstreut sind Ihre Metrikwerte? Eine Clickthrough-Rate weist in der Regel eine niedrige Varianz auf, der Umsatz pro Benutzer kann viel höher sein. Wenn Sie sich nicht sicher sind, behalten Sie den Standardwert 1 bei.
 
-     Wie Sie eine **[!UICONTROL Varianz“ berechnen]** erfahren Sie in der [Analytics-Dokumentation](https://experienceleague.adobe.com/de/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)
+     Wie Sie eine **[!UICONTROL Varianz“ berechnen]** erfahren Sie in der [Analytics-Dokumentation](https://experienceleague.adobe.com/en/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)
 
      ![](assets/calculator-cja-analytics-2.png)
 

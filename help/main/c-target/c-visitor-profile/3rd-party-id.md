@@ -3,6 +3,8 @@ keywords: Mbox;mbox3rdPartyId;Profilsynchronisierung;Profil synchronisieren
 description: Erfahren Sie, wie Sie die mbox3rdPartyId verwenden, welche die Besucher-ID Ihres Unternehmens darstellt, z. B. die Zugehörigkeits-ID oder das Treueprogramm Ihres Unternehmens.
 title: Wie verwende ich die Echtzeit-Profilsynchronisierung für mbox3rdPartyId?
 feature: Audiences
+role: Developer
+level: Intermediate, Experienced
 exl-id: ed409225-fa35-49da-87d1-1770221f2ae0
 TQID: https://experienceleague.adobe.com/72tenrUdLD52p36hO1O70-zhr1Cg0jTVLfKXUR7iNhU
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '742'
 ht-degree: 78%

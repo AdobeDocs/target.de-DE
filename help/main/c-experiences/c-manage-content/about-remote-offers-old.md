@@ -3,6 +3,8 @@ keywords: Remote-Angebot;Remote-Angebotsauswahlmatrix;zwischengespeicherte Inhal
 description: Erfahren Sie, wie Sie Remote-Angebote in Adobe [!DNL Target] verwenden, um externe Inhalte (Inhalte in einem CMS oder einem anderen System) zu hosten. Finden Sie heraus, warum Sie Remote-Angebote verwenden sollten.
 title: Wie erstelle ich Remote-Angebote?
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: 6a5283ee-c1fb-49f7-8e7f-c23ccde26ade
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1107'
 ht-degree: 37%
@@ -24,9 +26,9 @@ Verwenden Sie Remote-Angebote dazu, außerhalb von [!DNL Adobe Target] [!DNL Tar
 
 >[!NOTE]
 >
->Remote-Angebote können auf der Seite [!UICONTROL Angebote] > [!UICONTROL Code-Angebote] oder im [Forms-basierten Experience Composer erstellt &#x200B;](/help/main/c-experiences/form-experience-composer.md). Remote-Angebote können nicht im Visual Experience Composer (VEC) erstellt oder angewendet werden. Inhalte werden an den [!DNL Target] Anfragespeicherorten eingefügt, sodass diese wahrscheinlich nicht für eine globale [!DNL Target]-Anfrage geeignet sind.
+>Remote-Angebote können auf der Seite [!UICONTROL Angebote] > [!UICONTROL Code-Angebote] oder im [Forms-basierten Experience Composer erstellt ](/help/main/c-experiences/form-experience-composer.md). Remote-Angebote können nicht im Visual Experience Composer (VEC) erstellt oder angewendet werden. Inhalte werden an den [!DNL Target] Anfragespeicherorten eingefügt, sodass diese wahrscheinlich nicht für eine globale [!DNL Target]-Anfrage geeignet sind.
 >
->[!DNL Target Classic] enthielt ähnliche Funktionen: [!UICONTROL Angebot auf Ihrer &#x200B;] und [!UICONTROL Angebot außerhalb von Test&amp;Target].
+>[!DNL Target Classic] enthielt ähnliche Funktionen: [!UICONTROL Angebot auf Ihrer ] und [!UICONTROL Angebot außerhalb von Test&amp;Target].
 
 Einige Beispiele für Remote-Angebote sind:
 
@@ -67,7 +69,7 @@ Best Practices für die Verwendung von Remote-Angeboten in Ihren Aktivitäten:
 
 1. Geben Sie den Umleitungs-URL-Typ an.
 
-   Weitere Informationen finden [&#x200B; unter „Umleitungs-URL-Typ: zwischengespeichert &#x200B;](#url-type) dynamisch“.
+   Weitere Informationen finden [ unter „Umleitungs-URL-Typ: zwischengespeichert ](#url-type) dynamisch“.
 
 1. Geben Sie die Remote-URL für das Remote-Angebot an.
 
@@ -93,7 +95,7 @@ Best Practices für die Verwendung von Remote-Angeboten in Ihren Aktivitäten:
 
 1. Geben Sie den Umleitungs-URL-Typ an.
 
-   Weitere Informationen finden [&#x200B; unter „Umleitungs-URL-Typ: zwischengespeichert &#x200B;](#url-type) dynamisch“.
+   Weitere Informationen finden [ unter „Umleitungs-URL-Typ: zwischengespeichert ](#url-type) dynamisch“.
 
 1. Geben Sie die Remote-URL für das Remote-Angebot an.
 
@@ -171,4 +173,4 @@ In diesem Video erhalten Sie eine Demo des formularbasierten Composers, mit dem 
 * Wann Form-Based Experience Composer und wann Visual Experience Composer verwendet werden sollte
 * Verfeinerungen zur Ausrichtung auf einen Standort nutzen
 
->[!VIDEO](https://video.tv.adobe.com/v/3507887?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)

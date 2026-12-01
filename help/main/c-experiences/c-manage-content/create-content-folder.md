@@ -1,8 +1,10 @@
 ---
 keywords: Inhalt;Ordner erstellen;Assets;Ordner verschieben;Ordner kopieren;Ordner löschen;Ordner herunterladen;Ordner
-description: Wie erstelle ich Ordner in der [!UICONTROL Angebote] Bibliothek?
-title: Erfahren Sie, wie Sie Ordner in der [!UICONTROL Angebote]-Bibliothek erstellen, um Code- und Bildangebote sowie andere Ordner zu speichern.
+description: Erfahren Sie, wie Sie Ordner in der [!UICONTROL Angebote]-Bibliothek erstellen, um Code-Angebote, Bildangebote und andere Ordner zu speichern.
+title: Angebotsordner erstellen
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 64d1a24a-5ce1-4f64-9ff2-1c2f13a112bb
 TQID: 'https://experienceleague.adobe.com/Z-iggfiOB-GEAhHr-J-IpK6qD9T-TGoASkVwcVMP3oY'
 product_v2:
@@ -17,51 +19,55 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: '291'
-ht-degree: 6%
+source-wordcount: '321'
+ht-degree: 4%
 ---
-# Angebotsordner erstellen
+# Angebotsordner erstellen {#create-offer-folders}
 
-Erstellen Sie Ordner in der [!DNL Adobe Target] [!UICONTROL Angebot]-Bibliothek, um Code-Angebote und Bildangebote zu speichern. Sie können auch Ordner erstellen, um eine Unterordnerstruktur zu erstellen.
+>[!BEGINSHADEBOX]
 
-Der Prozess zum Erstellen von Ordnern für Code-Angebote und Bildangebote unterscheidet sich geringfügig. Weitere Informationen dazu finden Sie in den folgenden Abschnitten.
+**Auf dieser Seite:** Erfahren Sie, wie Sie Ordner in der [!UICONTROL Angebote]-Bibliothek von [!DNL Adobe Target] erstellen, um Code-Angebote, Bildangebote und andere Ordner zu organisieren.
+
+>[!ENDSHADEBOX]
+
+Ordner in der [!UICONTROL Angebote]-Bibliothek enthalten Code-Angebote und Bildangebote. Ein Ordner kann auch andere Ordner enthalten, wodurch eine Unterordnerstruktur erstellt wird.
+
+Code-Angebote und Bildangebote verwenden leicht unterschiedliche Schritte, die in den folgenden Abschnitten beschrieben werden.
 
 ## [!UICONTROL Code-Angebot] Ordner
 
-1. Klicken Sie auf **[!UICONTROL Angebote]** > **[!UICONTROL Angebote codieren]**.
+In Code-Angebotsordnern werden die Code-Angebote auf der Registerkarte [!UICONTROL Code-Angebote] organisiert. So erstellen Sie eine:
 
+1. Klicken Sie auf **[!UICONTROL Angebote]** > **[!UICONTROL Angebote codieren]**.
 1. Klicken Sie **[!UICONTROL Ordner erstellen]**.
 
-1. Geben Sie einen beschreibenden Namen für den Ordner an.
+![Angebotsseite](assets/offers-1.png)
 
-1. (Bedingt) Wenn Sie über ein [Target Premium](/help/main/c-intro/intro.md#premium)-Konto verfügen und [Arbeitsbereiche](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md##section_B82EB409B67C4D9D9D20CE30E48DB1DC) verwenden, wählen Sie einen Arbeitsbereich aus.
-
+1. Geben Sie einen Namen ein, der den Ordner beschreibt.
+1. (Bedingt) Wenn das Konto [Target Premium](/help/main/c-intro/intro.md#premium) ist und &quot;[&quot; verwendet](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC) wählen Sie den Arbeitsbereich des Ordners aus.
 1. Klicken Sie **[!UICONTROL Erstellen]**.
 
-Informationen zu den Aufgaben, die Sie mit Angeboten und Ordnern ausführen können, finden Sie unter [Arbeiten mit Inhalten in der Asset-Bibliothek](/help/main/c-experiences/c-manage-content/assets-working.md).
+Informationen zu den für Angebote und Ordner verfügbaren Aufgaben finden Sie unter [Arbeiten mit Inhalten in der Bibliothek](/help/main/c-experiences/c-manage-content/assets-working.md).
 
 ## [!UICONTROL Bildangebote] Ordner
 
+In Bildangebotsordnern werden die Bildangebote auf der Registerkarte [!UICONTROL Bildangebote] organisiert. So erstellen Sie eine:
+
 1. Klicken Sie **[!UICONTROL Angebote]** > **[!UICONTROL Bildangebote]**.
-
 1. Klicken Sie **[!UICONTROL Erstellen]** > **[!UICONTROL Ordner]**.
+1. Geben Sie einen **[!UICONTROL Titel]** ein, der den Ordner beschreibt, z. B. den Inhaltstyp, den er enthält.
 
-1. Geben Sie einen beschreibenden **[!UICONTROL Titel]** für den Ordner an.
+   Der Titel darf keines der folgenden Zeichen enthalten: Prozentzeichen `%`, Schrägstrich `/`, umgekehrter Schrägstrich `\`, `:`, Sternchen `*`, Fragezeichen `?`, `"`, eckige Klammern `[` und `]`, plus `+`, `|`, Punkt `.`, `#`, geschweifte Klammern `{` und `}`, `^` oder Semikolon `;`. Ein Bindestrich ( `-` ) kann jedes dieser Zeichen ersetzen.
 
-   Sie können beispielsweise den Inhaltstyp einbeziehen, den es enthält.
-
-   Der Name darf folgende Zeichen nicht enthalten: Prozentzeichen `%`, Schrägstrich `/`, umgekehrter Schrägstrich `\`, `:`, Sternchen `*`, Fragezeichen `?`, doppelte Anführungszeichen `"`, eckige Klammer `[`, eckige Klammer `]`, Plus-Zeichen: `+`, Pipe: `|`, Punkt: `.`, Zahlenzeichen: `#`, geschweifte Klammer: `{`, geschweifte Klammer `}`, `^` oder Semikolon `;`. Anstelle dieser Zeichen können Sie einen Bindestrich ( `- `) verwenden.
-
-1. (Optional) Geben Sie einen beschreibenden **[!UICONTROL Name]** an.
-1. (Optional) Wählen Sie **[!UICONTROL Privat]** aus, um anzugeben, dass der Ordner privat ist, sodass nur Sie ihn und seinen Inhalt sehen können.
-1. (Optional) Wählen Sie **[!UICONTROL Neu anordnen-fähig in der Listenansicht]**, um anzugeben, dass Sie und andere die Position des Ordners in der [!UICONTROL Listenansicht“ &#x200B;] können.
-
+1. (Optional) Geben Sie einen **[!UICONTROL Namen]** für den Ordner ein.
+1. (Optional) Wählen Sie **[!UICONTROL Privat]**, damit der Ordner und sein Inhalt nur für den Ersteller sichtbar sind.
+1. (Optional) Wählen Sie **[!UICONTROL In der Listenansicht neu anordnen]**, damit der Ersteller und andere die Position des Ordners in der [!UICONTROL Listenansicht“ ] können.
 1. Klicken Sie **[!UICONTROL Erstellen]**.
 
 >[!NOTE]
 >
 >Bildangebote sind nicht Teil des Modells [Enterprise-](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)&quot;.
 
-Informationen zu den Aufgaben, die Sie mit Angeboten und Ordnern ausführen können, finden Sie unter [Arbeiten mit Inhalten in der Asset-Bibliothek](/help/main/c-experiences/c-manage-content/assets-working.md).
+Informationen zu den für Angebote und Ordner verfügbaren Aufgaben finden Sie unter [Arbeiten mit Inhalten in der Bibliothek](/help/main/c-experiences/c-manage-content/assets-working.md).

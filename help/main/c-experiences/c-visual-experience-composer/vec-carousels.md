@@ -3,6 +3,8 @@ keywords: Visual Experience Composer;VEC;Karussell
 description: Erfahren Sie, wie Sie ein Karussell erstellen, das in Adobe [!DNL Target] Visual Experience Composer (VEC) bearbeitet werden kann.
 title: Wie erstelle ich Karussells im Visual Experience Composer?
 feature: Visual Experience Composer (VEC)
+role: Developer
+level: Experienced
 exl-id: 50bc11d2-c9fc-4b53-8218-49842b59269a
 TQID: 'https://experienceleague.adobe.com/RN04MJgC49BI2-h2e-i-kgSRTejpLHzKACm-hOv2VCE'
 product_v2:
@@ -14,12 +16,12 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '193'
 ht-degree: 2%
 ---
-# Erstellen von Karussells, die in [!UICONTROL Visual Experience Composer) &#x200B;] {#vec-carousels}
+# Erstellen von Karussells, die in [!UICONTROL Visual Experience Composer) ] {#vec-carousels}
 
 >[!BEGINSHADEBOX]
 

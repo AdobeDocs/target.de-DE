@@ -3,6 +3,8 @@ keywords: Inhaltsbibliothek;Assets;kommentieren;kopieren;Asset löschen;Asset he
 description: Erfahren Sie, wie Sie Code- und Bildangebote in der Adobe [!DNL Target]-Angebotsbibliothek verwalten. Erfahren Sie, wie Sie die Details eines Angebots anzeigen und Angebote bearbeiten, kopieren, verschieben oder löschen können.
 title: Wie verwende ich Inhalte in der Angebotsbibliothek?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 2668ba68-29c8-4c3f-bebc-ba62760a8a61
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '773'
 ht-degree: 31%
@@ -28,7 +30,7 @@ Informationen zu den Aufgaben, die Sie mit einem Asset in der Inhaltsbibliothek 
 
    Weitere Informationen zum Durchsuchen der Angebotsbibliothek und Erstellen intelligenter Sammlungen finden Sie unter [Filtern und Durchsuchen von Inhalten](/help/main/c-experiences/c-manage-content/filter-and-search-content.md#concept_3B59B8F025BF4CEA82ECC5199D365276).
 
-1. (Optional) Wechseln Sie zwischen [!UICONTROL Kartenansicht] und [!UICONTROL Listenansicht] und klicken Sie auf das Symbol [!UICONTROL Kartenansicht] oder das Symbol [!UICONTROL Listenansicht] in der oberen rechten Ecke der Inhaltsbibliothek. Sie können auch [!UICONTROL Ansichtseinstellungen) verwenden] um die Spalten beim Anzeigen der [!UICONTROL Listenansicht“ &#x200B;] konfigurieren.
+1. (Optional) Wechseln Sie zwischen [!UICONTROL Kartenansicht] und [!UICONTROL Listenansicht] und klicken Sie auf das Symbol [!UICONTROL Kartenansicht] oder das Symbol [!UICONTROL Listenansicht] in der oberen rechten Ecke der Inhaltsbibliothek. Sie können auch [!UICONTROL Ansichtseinstellungen) verwenden] um die Spalten beim Anzeigen der [!UICONTROL Listenansicht“ ] konfigurieren.
 
    Die folgende Abbildung zeigt die verfügbaren Optionen beim Anzeigen der [!UICONTROL Listenansicht]:
 
@@ -93,8 +95,8 @@ Die folgende Abbildung zeigt die Symbole zum Darstellen des Mauszeigers in der [
 
 In diesem Video wird beschrieben, wie Inhalte verwaltet werden. (4:56)
 
-* Zusammenhang zwischen der [Experience Cloud-Asset-Bibliothek](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html?lang=de) und der Target-Inhaltsbibliothek
+* Zusammenhang zwischen der [Experience Cloud-Asset-Bibliothek](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html) und der Target-Inhaltsbibliothek
 * Benutzerdefinierte HTML-Angebote
 * Benutzerdefinierte HTML-Angebote im Visual Experience Composer
 
->[!VIDEO](https://video.tv.adobe.com/v/3507959?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17387)

@@ -3,6 +3,8 @@ keywords: Aktivitäts-URL;URL;andere URL
 description: Erfahren Sie, wie Sie die [!UICONTROL Aktivitäts-URL] in einer A/B-, Erlebnis-Targeting- oder Multivarianz-Test-Aktivität festlegen, um Testseiten zu definieren und ein korrektes Testdesign sicherzustellen.
 title: Was ist die Aktivitäts-URL in einer A/B-, Erlebnis-Targeting- oder Multivarianz-Test-Aktivität?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 7f1b8364-790d-4767-bff3-4217ced1a77b
 reason: republish
 TQID: 'https://experienceleague.adobe.com/arQWsSfBKYtrayq9AI8ejU1T-Uor-oL5j2Sp2JKKXZE'
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aad553690f1f399177214c94a2276d038f46d9cb
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -39,9 +41,9 @@ Geben Sie die Aktivitäts-URL ein, wenn Sie während der Erstellung der Aktivit�
 
 >[!NOTE]
 >
->[!DNL Target] unterscheidet nicht zwischen URL-Protokollen ([!DNL https] und [!DNL http]). Daher stimmen [!DNL `http://www.adobe.com/de`] und [!DNL `https://www.adobe.com/de`] überein.
+>[!DNL Target] unterscheidet nicht zwischen URL-Protokollen ([!DNL https] und [!DNL http]). Daher stimmen [!DNL `http://www.adobe.com`] und [!DNL `https://www.adobe.com`] überein.
 
-Wenn Sie eine URL für eine Site angeben, die nicht die [!DNL Target]at.js[JavaScript-Bibliothek oder  [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html?lang=de){target=_blank} enthält, können Sie keine Seitenelemente auswählen.
+Wenn Sie eine URL für eine Site angeben, die nicht die [!DNL Target]at.js[JavaScript-Bibliothek oder  [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html){target=_blank} enthält, können Sie keine Seitenelemente auswählen.
 
 ## Eine andere Seite anzeigen {#different-page}
 

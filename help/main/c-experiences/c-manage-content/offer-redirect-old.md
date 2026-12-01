@@ -3,6 +3,8 @@ keywords: Umleitungsangebot;Umleitungsangebote erstellen;HTML-Angebot hinzufüge
 description: Erfahren Sie, wie Sie in Adobe [!DNL Target] Umleitungsangebote erstellen, damit ein Browser zu einer neuen Seite umleitet.
 title: Wie erstelle ich Umleitungsangebote?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: b7b960cb-5057-455b-8fab-86dd37343a04
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1212'
 ht-degree: 44%
@@ -26,7 +28,7 @@ Es kann vorkommen, dass Sie zwei vollkommen verschiedene Seiten testen müssen, 
 
 >[!NOTE]
 >
-> * Umleitungsangebote können auf der Seite [!UICONTROL Angebote] > [!UICONTROL Code-Angebote] oder im [Forms-basierten Experience Composer erstellt &#x200B;](/help/main/c-experiences/form-experience-composer.md). Umleitungsangebote können nicht im Visual Experience Composer (VEC) erstellt oder angewendet werden. Inhalte werden an den [!DNL Target] Anfragespeicherorten eingefügt, sodass diese wahrscheinlich nicht für eine globale [!DNL Target]-Anfrage geeignet sind.
+> * Umleitungsangebote können auf der Seite [!UICONTROL Angebote] > [!UICONTROL Code-Angebote] oder im [Forms-basierten Experience Composer erstellt ](/help/main/c-experiences/form-experience-composer.md). Umleitungsangebote können nicht im Visual Experience Composer (VEC) erstellt oder angewendet werden. Inhalte werden an den [!DNL Target] Anfragespeicherorten eingefügt, sodass diese wahrscheinlich nicht für eine globale [!DNL Target]-Anfrage geeignet sind.
 >
 >* Umleitungsangebote können nicht in Ajax-Mboxes (`mboxUpdate`) verwendet werden.
 >
@@ -144,4 +146,4 @@ In diesem Video erhalten Sie eine Demo des formularbasierten Composers, mit dem 
 * Wann Form-Based Experience Composer und wann Visual Experience Composer verwendet werden sollte
 * Verfeinerungen zur Ausrichtung auf einen Standort nutzen
 
->[!VIDEO](https://video.tv.adobe.com/v/3507887?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)

@@ -3,10 +3,10 @@ user-guide-title: Handbuch für Business-Anwender*innen von Adobe Target
 breadcrumb-title: Target-Anleitung
 user-guide-description: Erfahren Sie, wie Sie Kundenerlebnisse über Websites, Apps und soziale Kanäle hinweg personalisieren können, um den Umsatz zu steigern.
 feature-set: Target
-source-git-commit: d917e1b4f0d3c70eccd6c5fa1df5f799093f1f41
+source-git-commit: f9d9207b8f80db20a681fd5265a020e2f851e79f
 workflow-type: tm+mt
-source-wordcount: '1335'
-ht-degree: 71%
+source-wordcount: '1338'
+ht-degree: 70%
 ---
 
 # Handbuch für Business-Anwender*innen von Adobe Target {#using}
@@ -256,7 +256,7 @@ ht-degree: 71%
   + Angebote {#offers}
     + [Erste Schritte mit Angeboten](c-experiences/c-manage-content/manage-content.md)
     + [Erstellen von Angebotsordnern](c-experiences/c-manage-content/create-content-folder.md)
-    + [Hochladen von Inhalten](c-experiences/c-manage-content/assets-upload.md)
+    + [Hochladen oder Löschen von Bildangeboten](c-experiences/c-manage-content/assets-upload.md)
     + [Erstellen von Umleitungsangeboten](c-experiences/c-manage-content/offer-redirect.md)
     + [Remote-Angebote erstellen](c-experiences/c-manage-content/about-remote-offers.md)
     + [Erstellen von JSON-Angeboten](c-experiences/c-manage-content/create-json-offer.md)
@@ -335,4 +335,4 @@ ht-degree: 71%
   + [Beschränkungen](r-troubleshooting-target/target-limits.md)
 + Target-APIs {#apis}
   + [Erste Schritte mit den Adobe Target SDKs und APIs](/help/main/api/api-overview.md)
-+ [Ressourcen und Kontaktinformationen &#x200B;](cmp-resources-and-contact-information.md)
++ [Ressourcen und Kontaktinformationen ](cmp-resources-and-contact-information.md)

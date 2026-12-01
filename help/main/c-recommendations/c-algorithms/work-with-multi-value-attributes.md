@@ -3,6 +3,8 @@ keywords: mehrere Werte;Attribute;Recommendations;mehrere Werte;mehrere Werte;me
 description: Erfahren Sie, wie Sie in [!DNL Target Recommendations] mit einem Feld mit mehreren Werten arbeiten können, indem Sie spezielle Operatoren für mehrere Werte verwenden.
 title: Arbeiten mit Attributen mit mehreren Werten
 feature: Recommendations
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 82018a9a-0983-458c-9387-3602dab4409b
 TQID: 'https://experienceleague.adobe.com/FrjVxvYfGh2o-qomXRbVh6WS6f65Mja41gBMhejEPlE'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '502'
 ht-degree: 2%

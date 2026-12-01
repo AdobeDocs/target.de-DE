@@ -3,6 +3,8 @@ keywords: Erlebnisvorlage;benutzerdefinierter Code;Banner;Lightbox;Karussell;Cou
 description: Erfahren Sie, wie Sie Erlebnisvorlagen verwenden, die vorcodierte Beispiele mit konfigurierbaren Eingaben sind, um gängige Marketer-Anwendungsfälle in Adobe Target auszuführen.
 title: Welche Erlebnisvorlagen sind in Target verfügbar?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate
 exl-id: 83bee583-656f-47d4-8892-e41b6629696f
 TQID: 'https://experienceleague.adobe.com/0FXZ1swtrMyiz9mT8tvb9VIQxIIXsBrW0HelZ3sygm8'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '701'
 ht-degree: 21%

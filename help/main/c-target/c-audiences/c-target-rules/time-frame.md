@@ -3,6 +3,8 @@ keywords: Zeitraum; Startdatum; Enddatum; Start-/Enddatum; Zeitrahmen; Zielzeitp
 description: Erfahren Sie, wie Sie mit Start- und Enddaten und -zeiten Benutzerinnen und Benutzer ansprechen können, die Ihre Site während eines bestimmten Zeitraums besuchen.
 title: Kann ich Besucherinnen und Besucher ansprechen, die meine Website zu bestimmten Zeiten besuchen?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 814d545d-baee-4f8b-a2ed-ed68fceaeb7f
 TQID: https://experienceleague.adobe.com/EilEXJtLuzmytW8OmhGbhOTfsVxx4WuTKfT6zgmFYdc
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 454
-ht-degree: 24%
-
+source-wordcount: '456'
+ht-degree: 26%
 ---
-
 # [!UICONTROL Zeitrahmen]
 
 Sie können Start- und Enddatum sowie -zeiten [!DNL Adobe Target] hinzufügen, um Benutzerinnen und Benutzer anzusprechen, die Ihre Site während eines bestimmten Zeitraums besuchen. Sie können außerdem Optionen für die Wochen- und Tagesaufteilung festlegen, um wiederkehrende Muster für das Zielgruppen-Targeting zu erstellen.
@@ -43,7 +43,7 @@ Beispielsweise können Sie mit der [kombinierten Ad-hoc-Zielgruppenfunktion](/he
    >
    >Beachten Sie Folgendes:
    >
-   >* Die Zeitzone für das Start-/Enddatum wird als GMT +/- NN:NN angezeigt, wobei NN:NN der Versatz zum GMT ist und die Zeitzone auf Kontoebene und nicht die Zeitzone des Besuchers widerspiegelt. Beispielsweise würde die Zeitzone Kaliforniens als GMT -08:00 angezeigt.
+   >* Die Zeitzone für das Start-/Enddatum wird als GMT +/- NN:NN angezeigt, wobei NN:NN der Versatz zum GMT ist und die Zeitzone auf Kontoebene und nicht die Zeitzone des Besuchers widerspiegelt. Die Zeitzone von Kalifornien wird z. B. als GMT -08:00 angezeigt.
    >
    >* [!DNL Target]-Zielgruppen berücksichtigen keine Änderungen der Sommerzeit (Daylight Saving Time, DST). Zielgruppen müssen manuell neu gespeichert werden, um DST-Änderungen zu berücksichtigen.
 
@@ -57,7 +57,7 @@ Beispielsweise können Sie mit der [kombinierten Ad-hoc-Zielgruppenfunktion](/he
 
    >[!NOTE]
    >
-   >Die Zeitzone für [!UICONTROL Wochen- und &#x200B;]) wird als GMT +/- NN:NN angezeigt, wobei NN:NN der Versatz zum GMT ist und die Zeitzone auf Kontoebene und nicht die Zeitzone des Besuchers widerspiegelt. Beispielsweise würde die Zeitzone Kaliforniens für Pacific Daylight Time als GMT -07:00 angezeigt.
+   >Die Zeitzone für [!UICONTROL Wochen- und ]) wird als GMT +/- NN:NN angezeigt, wobei NN:NN der Versatz zum GMT ist und die Zeitzone auf Kontoebene und nicht die Zeitzone des Besuchers widerspiegelt. Beispielsweise würde die Zeitzone Kaliforniens für Pacific Daylight Time als GMT -07:00 angezeigt.
 
 1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
 
@@ -72,4 +72,4 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

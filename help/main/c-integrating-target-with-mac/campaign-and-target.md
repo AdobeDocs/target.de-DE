@@ -1,8 +1,10 @@
 ---
 keywords: Übersicht und Referenz
-description: Erfahren Sie, wie Sie mit Adobe  [!DNL Target]  Adobe Campaign E-Mail-Inhalte optimieren können.
-title: Wie kann ich Adobe Campaign  [!DNL Target] ?
+description: Erfahren Sie, wie Sie Adobe [!DNL Target] mit Adobe Campaign verwenden, um E-Mail-Inhalte zu optimieren.
+title: Wie integriere ich [!DNL Target] mit Adobe Campaign?
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 605b8fe4-e32f-43bc-9131-245008b655e1
 TQID: https://experienceleague.adobe.com/RMW9ijj8UqzrDr1-PKwwfw5aWfH4YmtSi1HR7rLDSZ4
 product_v2:
@@ -16,13 +18,11 @@ topic_v2:
     internal-label: Customer experience
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 379
-ht-degree: 35%
-
+source-wordcount: '381'
+ht-degree: 34%
 ---
-
 # Integrieren von [!DNL Target] mit Adobe Campaign
 
 Verwenden Sie [!DNL Target] mit [!DNL Adobe Campaign], um E-Mail-Inhalte zu optimieren.
@@ -84,4 +84,4 @@ Weitere Informationen finden Sie in der [!DNL Adobe Campaign].
 
 ## Video: Integrieren von [!DNL Target] mit [!DNL Campaign]
 
->[!VIDEO](https://video.tv.adobe.com/v/3508013?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/35149)

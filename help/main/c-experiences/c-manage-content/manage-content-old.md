@@ -3,6 +3,8 @@ keywords: Inhalt;Assets;Inhalt verwalten;Angebote;Assets verwalten;Auswahlmodus 
 description: Erfahren Sie, wie Sie Code- und Bildangebote mithilfe der Angebotsbibliothek in Adobe Target verwalten.
 title: Wie verwalte ich Code- und Bildangebote?
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: d8c24656-64d6-4a4b-a5f2-bcde57180007
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '471'
 ht-degree: 16%
@@ -36,7 +38,7 @@ Verwenden Sie die [!UICONTROL Angebote]-Bibliothek in [!DNL Adobe Target], um de
 
 1. (Optional) Klicken Sie auf die Dropdown-Liste **[!UICONTROL Source]**, um Angebote nach Quelle (Adobe Target, Adobe Target Classic und Adobe Experience Manager) zu filtern.
 
-1. (Optional) Führen Sie zusätzliche Aufgaben aus, indem Sie den Mauszeiger über das gewünschte Angebot oder den Ordner auf der Registerkarte [!UICONTROL Angebote &#x200B;]Code) bewegen und dann auf das gewünschte Symbol klicken.
+1. (Optional) Führen Sie zusätzliche Aufgaben aus, indem Sie den Mauszeiger über das gewünschte Angebot oder den Ordner auf der Registerkarte [!UICONTROL Angebote ]Code) bewegen und dann auf das gewünschte Symbol klicken.
 
    ![Code-Angebotsoptionen](assets/offer-picker-large.png)
 
@@ -87,7 +89,7 @@ Die folgenden Informationen sind verfügbar:
 * Typ
 * Zuletzt geändert
 
-Klicken Sie auf [!UICONTROL &#x200B; Link Vollständige Details anzeigen], um den Angebotsinhalt und die Aktivitäten anzuzeigen, die auf ein Code-Angebot verweisen. Auf diese Weise können Sie bei der Bearbeitung von Angeboten Auswirkungen auf andere Aktivitäten vermeiden. Die Informationen umfassen [!UICONTROL Live]Aktivitäten und [!UICONTROL Inaktive Aktivitäten].
+Klicken Sie auf [!UICONTROL  Link Vollständige Details anzeigen], um den Angebotsinhalt und die Aktivitäten anzuzeigen, die auf ein Code-Angebot verweisen. Auf diese Weise können Sie bei der Bearbeitung von Angeboten Auswirkungen auf andere Aktivitäten vermeiden. Die Informationen umfassen [!UICONTROL Live]Aktivitäten und [!UICONTROL Inaktive Aktivitäten].
 
 Die verfügbaren Informationen auf den einzelnen Karten variieren je nach Angebotstyp: HTML-Angebot, [Experience Fragments](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md), [Umleitungsangebot](/help/main/c-experiences/c-manage-content/offer-redirect.md), [Remote-Angebot](/help/main/c-experiences/c-manage-content/about-remote-offers.md) oder [JSON-Angebote](/help/main/c-experiences/c-manage-content/create-json-offer.md).
 
@@ -99,10 +101,10 @@ Die Funktion „offer-details“ gilt nicht für Bildangebote.
 
 This video includes information about managing offers.
 
-* Connection between the [Experience Cloud Asset Library](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html?lang=de) and the Target Content Library 
+* Connection between the [Experience Cloud Asset Library](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html) and the Target Content Library 
 * Custom HTML Offers 
 * Custom HTML Offer in the [!UICONTROL Visual Experience Composer]
 
->[!VIDEO](https://video.tv.adobe.com/v/3507959?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17387)
 
 -->

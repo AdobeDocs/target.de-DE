@@ -3,6 +3,8 @@ keywords: Targeting;Visual Experience Composer;VEC;Fehlerbehebung bei Visual Exp
 description: Erfahren Sie, wie Sie Probleme im [!UICONTROL Visual Experience Composer] (VEC) beheben.
 title: Wie behebe ich Probleme mit dem [!UICONTROL Visual Experience Composer]?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: ca251025-25e8-4e56-9b59-81310fc763c1
 TQID: 'https://experienceleague.adobe.com/VNkydzzU-WRRAL0pqQPOs-sKrY8a6DS5Go764UGh0Hs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 4%
@@ -64,7 +66,7 @@ Die folgende Fehlermeldung kann in der Konsole angezeigt werden:
 
 ![Fehlermeldung der Browser-Konsole, dass die Anzeige der Seite in einem Frame abgelehnt wurde, da X-Frame-Options auf SAMEORIGIN gesetzt ist](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/console_error_message.jpg)
 
-Wenn keiner der Composer funktioniert, ermöglicht eine Browser-Erweiterung, die die Kopfzeile „X-Frame-Options“ der Site überschreibt, z. B. &quot;[!DNL Requestly]&quot; ([!DNL Chrome] oder &quot;[!DNL Firefox]„) oder „Modify Response Headers“ ([!DNL Firefox]), das Laden der Site in iFrames und aktiviert so den VEC. Wenn Browser-Erweiterungen nicht verwendet werden können, verwenden Sie [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md). Zusätzlich zu den nachfolgenden Verfahren kann auch [[!DNL Adobe Target] **[!UICONTROL &#x200B; Erweiterung &#x200B;]**&#x200B;Visual Editing Helper](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) für [!DNL Google Chrome] verwendet werden.
+Wenn keiner der Composer funktioniert, ermöglicht eine Browser-Erweiterung, die die Kopfzeile „X-Frame-Options“ der Site überschreibt, z. B. &quot;[!DNL Requestly]&quot; ([!DNL Chrome] oder &quot;[!DNL Firefox]„) oder „Modify Response Headers“ ([!DNL Firefox]), das Laden der Site in iFrames und aktiviert so den VEC. Wenn Browser-Erweiterungen nicht verwendet werden können, verwenden Sie [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md). Zusätzlich zu den nachfolgenden Verfahren kann auch [[!DNL Adobe Target] **[!UICONTROL  Erweiterung ]**Visual Editing Helper](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) für [!DNL Google Chrome] verwendet werden.
 
 >[!NOTE]
 >
@@ -130,7 +132,7 @@ Die Seite sollte jetzt schnell in „Visual **[!UICONTROL Composer“ geladen]**
 
 Überprüfen Sie die folgenden Ursachen:
 
-* **Erweiterungsversion:** neueste Version der Erweiterung [[!DNL Adobe Experience Cloud] **[!UICONTROL Visual Editing Helper &#x200B;]**&#x200B;bietet &#x200B;](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) beste Kompatibilität mit VEC. Um die installierte Version zu überprüfen, gehen Sie zu&#x200B;**[!UICONTROL &#x200B; Erweiterungen &#x200B;]**>**[!UICONTROL &#x200B; Erweiterungen verwalten &#x200B;]**&#x200B;und klicken Sie dann auf&#x200B;**[!UICONTROL &#x200B; Details &#x200B;]**.
+* **Erweiterungsversion:** neueste Version der Erweiterung [[!DNL Adobe Experience Cloud] **[!UICONTROL Visual Editing Helper ]**bietet ](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) beste Kompatibilität mit VEC. Um die installierte Version zu überprüfen, gehen Sie zu**[!UICONTROL  Erweiterungen ]**>**[!UICONTROL  Erweiterungen verwalten ]**und klicken Sie dann auf**[!UICONTROL  Details ]**.
 * **Autorenbibliotheken:** VEC Autorenbibliotheken benötigt, um die Web-Seite zu ändern. Sie sind in die at.js-Bibliothek eingebettet, die die Erweiterung jedes Mal von [!DNL Adobe]-Servern herunterlädt, wenn VEC verwendet wird, unabhängig davon, ob at.js oder das [!DNL Adobe Experience Platform Web SDK] bereits auf der Seite vorhanden ist. Überprüfen Sie, ob die at.js-Header, die in **[!UICONTROL Administration]** > **[!UICONTROL Implementierung]** konfiguriert sind, keine ungültigen Änderungen enthalten.
 * **Blockierte Anfragen:** Die Seite darf die Anforderungen, die zum Laden erforderlich sind, wenn sie in einen iFrame eingebettet ist, nicht blockieren. Zu diesen Sperren gehören `frame-ancestors` CSP-Anweisungen, benutzerdefinierter JavaScript-Code in der Website, Meta-HTML-Tags und der `x-frame-options`-Header.
 * **Reservierte Dateinamen:** der JavaScript der Seite darf die Authoring-Bibliotheken nicht beeinträchtigen. Verwenden oder schließen Sie keine Dateien mit den folgenden reservierten Namen ein:

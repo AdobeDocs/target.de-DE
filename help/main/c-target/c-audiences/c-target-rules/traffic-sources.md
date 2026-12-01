@@ -1,8 +1,10 @@
 ---
 keywords: Targeting; Traffic-Quellen; Target-Traffic-Quellen; Target-Suchmaschine; Suchmaschine; Landingpage; Target-Zielseite; verweisende Zielseite
-description: Erfahren Sie, wie Sie in Adobe Zielgruppen erstellen [!DNL Target]  um Besucher basierend auf der Suchmaschine oder Landingpage anzusprechen, die sie auf Ihre Site verweist.
+description: Erfahren Sie, wie Sie in Adobe [!DNL Target] Zielgruppen erstellen, um Besuchende basierend auf der Suchmaschine oder Landingpage anzusprechen, die sie auf Ihre Website verweist.
 title: Kann ich Besuchende basierend auf der Suchmaschine oder der verweisenden Site ansprechen?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 61902d29-36ea-4d9a-8650-f6f6690a545b
 TQID: https://experienceleague.adobe.com/rRGb2gG1f43Y3lapuZlQMdVYx7cc-fe1IMCjLS2km5I
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 267
+source-wordcount: '268'
 ht-degree: 51%
-
 ---
-
 # Traffic-Quelle
 
 Erstellen Sie Zielgruppen in [!DNL Adobe Target], um Besucher basierend auf der Suchmaschine oder Landingpage anzusprechen, die sie auf Ihre Site verweist.
@@ -30,7 +30,7 @@ Sie können z. B. das Ziel nach dem Browser des Benutzers, der Suchmaschine ode
 Sie können mehrere Traffic-Quellen kombinieren, um eine komplexe Targeting-Regel zu erstellen.
 
 1. Klicken Sie in der [!DNL Target] auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
-1. &#x200B;
+1. 
    1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
 1. Ziehen Sie „Traffic **[!UICONTROL Quellen]** per Drag-and-Drop in den Audience Builder-Bereich.
 
@@ -60,4 +60,4 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

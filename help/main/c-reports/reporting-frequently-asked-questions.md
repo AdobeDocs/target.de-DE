@@ -3,6 +3,8 @@ keywords: Fehlerbehebung;Metrik-Diskrepanzen;FAQ;Berichte;neuer Besucher;neue Be
 description: Erkunden Sie eine Liste häufig gestellter Fragen und Antworten zu Adobe [!DNL Target] Reporting.
 title: Wo finde ich Antworten auf Fragen zu [!DNL Target]?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 1a345a67-5050-4bd3-858d-99731d2c1dd3
 TQID: 'https://experienceleague.adobe.com/Gy7-jh5QTTwq8xAkwkQKSkZ0rCnEef92NfnjeAQxnDM'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1392'
 ht-degree: 23%
@@ -76,7 +78,7 @@ Betrachten Sie das folgende Beispiel unter Berücksichtigung der oben genannten 
 
 Dieser Besucher wird in der Gesamtbesucherzahl der Aktivität als einzelner Besucher gezählt, obwohl er sowohl in den Segmenten „Neue Besucher“ als auch „Wiederkehrende Besucher“ gezählt wird.
 
-**Beispiel 2**: Abweichungen zwischen den Zahlen für neue und wiederkehrende Besucher hängen auch davon ab, wie Sie die [&#x200B; der Aktivität konfigurieren](/help/main/c-activities/r-success-metrics/success-metrics.md).
+**Beispiel 2**: Abweichungen zwischen den Zahlen für neue und wiederkehrende Besucher hängen auch davon ab, wie Sie die [ der Aktivität konfigurieren](/help/main/c-activities/r-success-metrics/success-metrics.md).
 
 Beispiel:
 

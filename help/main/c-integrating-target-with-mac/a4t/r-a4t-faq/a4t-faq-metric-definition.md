@@ -3,6 +3,8 @@ keywords: FAQ; häufig gestellte Fragen; Analytics für Target; a4T; Metrik; Met
 description: Hier finden Sie Antworten auf Fragen zu Metrikdefinitionen und zur Verwendung von Analytics for [!DNL Target] (A4T). Mit A4T können Sie Analytics-Berichte mit Adobe-[!DNL Target]-Aktivitäten verwenden.
 title: Wo finde ich Informationen zu Metrikdefinitionen mit A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 97442622-ba6d-46f8-bfac-72638875d889
 TQID: 'https://experienceleague.adobe.com/CLUm25T-5PCOzdXVL94kCgvqM-OL3dZzWXkG1qmN8IE'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '369'
 ht-degree: 34%

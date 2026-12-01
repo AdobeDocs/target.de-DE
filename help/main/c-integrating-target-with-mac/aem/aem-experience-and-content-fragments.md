@@ -3,6 +3,8 @@ keywords: AEM;Experience Manager;Adobe Experience Manager;integrieren;Integratio
 description: Erfahren Sie, wie Sie [!DNL Adobe Experience Manager] Experience Fragments und Inhaltsfragmente in [!DNL Adobe Target] Aktivitäten verwenden.
 title: Wie verwende ich [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Experience Fragments] und [!UICONTROL Inhaltsfragmente]?
 feature: Integrations
+role: User
+level: Beginner, Intermediate
 exl-id: 6f1a02da-8f59-4a8b-8e97-c20444ef53c8
 TQID: https://experienceleague.adobe.com/OlgveSjoE0rh1orFsbEZVCSbjd3TKEk8fdBbbXtLxhA
 product_v2:
@@ -24,7 +26,7 @@ topic_v2:
     internal-label: Content and assets
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '412'
 ht-degree: 35%
@@ -61,7 +63,7 @@ Beachten Sie Folgendes bei der Arbeit mit AEM [!UICONTROL Experience Fragments] 
 * Sie können [!UICONTROL Experience Fragments] in [!DNL Target] Aktivitäten mit dem [Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) (VEC) und dem [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md).
 * Sie können [!UICONTROL Inhaltsfragmente] nur in [!DNL Target] Aktivitäten aufnehmen, die den [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) verwenden.
 
-## Was ist der Unterschied zwischen [!UICONTROL Experience &#x200B;]Inhaltsfragmenten[!UICONTROL &#x200B; und &#x200B;]?
+## Was ist der Unterschied zwischen [!UICONTROL Experience ]Inhaltsfragmenten[!UICONTROL  und ]?
 
 [!DNL Adobe Experience Manager] [!UICONTROL Experience Fragments] und [!UICONTROL Inhaltsfragmente] können auf der Oberfläche ähnlich aussehen, aber jeder Fragmenttyp spielt Schlüsselrollen in verschiedenen Anwendungsfällen.
 

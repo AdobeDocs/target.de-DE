@@ -2,8 +2,10 @@
 keywords: Empfehlungsentwurf; Entwurf erstellen; Entwurf kopieren
 description: Erfahren Sie, wie Sie einen [!DNL Target Recommendations] Entwurf mit einem Standarddesign oder durch Erstellen eines benutzerdefinierten Designs erstellen, das am besten zum Layout einer Seite passt.
 title: Erstellen eines Designs
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
+role: User, Developer
+level: Intermediate
 exl-id: 0f10ee9d-7210-4e02-9342-e4f85cf46e8c
 TQID: 'https://experienceleague.adobe.com/GLWcKaQGl6TmL9i7LYUiYepg6SkAjBtL-78-zlaWCTk'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: d5030abcda38bbc6d33b88ce3bb5d64f69e4e492
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '912'
 ht-degree: 11%
@@ -74,7 +76,7 @@ Designs sind im gesamten Konto verfügbar. Die kontenübergreifende Verwendung m
 
 ## JSON-Beispiel {#json-example}
 
-Das folgende Beispiel zeigt, wie JSON-Antworten zurückgegeben werden können, wenn eine Aktivität mit dem [formularbasierten Editor“ konfiguriert &#x200B;](/help/main/c-experiences/form-experience-composer.md).
+Das folgende Beispiel zeigt, wie JSON-Antworten zurückgegeben werden können, wenn eine Aktivität mit dem [formularbasierten Editor“ konfiguriert ](/help/main/c-experiences/form-experience-composer.md).
 
 1. Erstellen Sie einen Entwurf aus der **[!UICONTROL Design-]**) oder dem formularbasierten Workflow. Ein Design, das im Workflow **[!UICONTROL Visual Experience Composer]** (VEC) erstellt wird, kann nur ein HTML-Design sein, das zu Klick-Tracking-Zwecken in eine `<div>` eingeschlossen wird.
 

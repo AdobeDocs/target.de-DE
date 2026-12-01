@@ -3,6 +3,8 @@ keywords: Aktivitätseinstellungen;A/B-Ziele und -Einstellungen;Einstellungen de
 description: Erfahren Sie, wie Sie auf der Seite [!UICONTROL Ziele und Einstellungen] A/B-Aktivitätsziele definieren können.
 title: Wie gebe ich Ziele und Einstellungen in einer [!DNL Target] A/B-Aktivität an?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 6c970289-a897-46bc-a8d2-ba8c045abe12
 TQID: 'https://experienceleague.adobe.com/X3JDvfXDHM2rAOodEY5N9TVO-tBpz4vNDUvhOpC0XZ4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%
@@ -103,7 +105,7 @@ Geben Sie an, aus welcher Lösung Daten erfasst werden:
 
   Um eine Berichtsquelle anzugeben, wählen Sie zunächst eines der [!DNL Analytics] Unternehmen aus, mit denen Ihr Konto verknüpft ist, und wählen Sie dann die entsprechende Report Suite für die Aktivität aus. Es stehen nur Report Suites zur Auswahl, die für die Verbindung mit [!DNL Adobe Target] bereitgestellt wurden. Wenn die erwarteten Report Suites nicht angezeigt werden, versuchen Sie zunächst, sich abzumelden und sich wieder bei der [!DNL Adobe Experience Cloud] anzumelden, um es dann erneut zu versuchen. Wenn die Report Suite noch immer in der Liste fehlt, wenden Sie sich an die Kundenunterstützung.
 
-  [!DNL Analytics for Target] (A4T) erfordert einen Trackingserver, um Ergebnisse korrekt zu melden. Im Feld **[!UICONTROL Tracking-Server]** wird ein standardmäßiger Tracking-Server angezeigt. Wenn Sie mehr als einen Tracking-Server verwenden, stellen Sie sicher, dass Sie den richtigen Tracking-Server in dieses Feld einbeziehen. Weitere Informationen finden [&#x200B; unter „Verwenden eines Analytics](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md)Trackingservers“.
+  [!DNL Analytics for Target] (A4T) erfordert einen Trackingserver, um Ergebnisse korrekt zu melden. Im Feld **[!UICONTROL Tracking-Server]** wird ein standardmäßiger Tracking-Server angezeigt. Wenn Sie mehr als einen Tracking-Server verwenden, stellen Sie sicher, dass Sie den richtigen Tracking-Server in dieses Feld einbeziehen. Weitere Informationen finden [ unter „Verwenden eines Analytics](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md)Trackingservers“.
   +++
 
 * [!DNL Adobe Customer Journey Analytics]

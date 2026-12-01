@@ -3,6 +3,8 @@ keywords: Targeting; Target-Bibliothek; Bibliothek
 description: Erfahren Sie mehr über das Targeting von Besuchern mithilfe vordefinierter Legacy-Zielgruppen.
 title: Kann ich Besuchende auf der Grundlage vordefinierter Targeting-Regeln ansprechen?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 7d7b7768-8da4-4c0d-9362-7c1bd6602b61
 TQID: https://experienceleague.adobe.com/CsHCC82HHrlZ44W8msuqAs3iJSk5xzv1FUg9Dsoa0ig
 product_v2:
@@ -16,18 +18,16 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 206
+source-wordcount: '206'
 ht-degree: 33%
-
 ---
-
 # Ziel-Bibliothek
 
 Verwenden Sie [!DNL Adobe Target], um Benutzer basierend auf vordefinierten Zielgruppenbestimmungsregeln anzusprechen.
 
-Die vordefinierten Zielgruppen in der Kategorie [!UICONTROL Target-Bibliothek] sind veraltete Zielgruppen und in anderen Kategorien vorhanden. Weitere Informationen und Best Practices finden Sie unter [Häufig gestellte Fragen zu Zielgruppen und &#x200B;](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D).
+Die vordefinierten Zielgruppen in der Kategorie [!UICONTROL Target-Bibliothek] sind veraltete Zielgruppen und in anderen Kategorien vorhanden. Weitere Informationen und Best Practices finden Sie unter [Häufig gestellte Fragen zu Zielgruppen und ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D).
 
 1. Klicken Sie in der [!DNL Target] auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
 1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
@@ -53,4 +53,4 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

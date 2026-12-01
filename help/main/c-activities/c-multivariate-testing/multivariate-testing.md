@@ -3,6 +3,8 @@ keywords: Multivarianz-Test;MVT;Full Factorial;MVT oder A/B;Multivarianz-A/B;Tra
 description: Erfahren Sie, wie Sie einen [!UICONTROL Multivarianz-Test] (MVT) verwenden, [!DNL Adobe Target] Kombinationen von Angeboten in Elementen auf einer Seite zu vergleichen, um zu bestimmen, welche Kombination die besten Ergebnisse erzielt.
 title: Was ist ein [!UICONTROL Multivarianz-]?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: c8b60011-cb3a-4e28-b84f-06910687b14b
 TQID: 'https://experienceleague.adobe.com/JKmjIHJuRxAXlhvUOrrmLMVLnJFhA3T4xkahgH-ozHE'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1382'
 ht-degree: 25%
@@ -97,7 +99,7 @@ In diesem Übersichtsvideo werden die in [!DNL Target] verfügbaren Aktivitätst
 * Wählen Sie den entsprechenden Aktivitätstyp aus, um Ihre Ziele zu erreichen.
 * Beschreiben Sie den angeleiteten dreistufigen Workflow, der für alle Aktivitätstypen gilt.
 
->[!VIDEO](https://video.tv.adobe.com/v/29397?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17386)
 
 ### Erstellen von Multivarianz-Tests (9:25) ![Tutorial-Badge](/help/main/assets/tutorial.png)
 
@@ -106,4 +108,4 @@ In diesem Video wird erläutert, wie Sie einen Multivarianz-Test mithilfe des [!
 * Definieren und Entwerfen eines Multivarianz-Tests
 * Erstellen Sie einen Multivarianz-Test.
 
->[!VIDEO](https://video.tv.adobe.com/v/30168?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)

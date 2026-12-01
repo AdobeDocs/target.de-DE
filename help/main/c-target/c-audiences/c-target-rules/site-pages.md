@@ -1,8 +1,10 @@
 ---
 keywords: Seiten der Site; Seiten der Ziel-Site; Targeting; aktuelle Seite; aktuelle Seite; vorige Seite; vorige Seite als Ziel; Landingpage; Ziel-Landingpage; HTTP-Kopfzeile
-description: Erfahren Sie, wie Sie Besucherinnen und  [!DNL Adobe Target]  ansprechen können, die sich auf einer bestimmten Seite Ihrer Site befinden.
+description: Erfahren Sie, wie Sie Besucherinnen und Besucher mithilfe von [!DNL Adobe Target] ansprechen können, die sich auf einer bestimmten Seite Ihrer Site befinden.
 title: Kann ich Besuchende basierend auf den Seiten der Website ansprechen?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 4c770b7b-775f-4483-aced-43f18a9a68c1
 TQID: https://experienceleague.adobe.com/ROMKabnbH3yE-W61IQk9CtNpKMg7zA6-qdxu272EVOI
 product_v2:
@@ -16,13 +18,11 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 929
+source-wordcount: '930'
 ht-degree: 19%
-
 ---
-
 # Seiten der Site
 
 Sie können Besucherinnen und Besucher mithilfe von [!DNL Adobe Target] ansprechen, die auf eine bestimmte Seite Ihrer Website zugreifen.
@@ -45,36 +45,36 @@ Sie können Besucherinnen und Besucher mithilfe von [!DNL Adobe Target] ansprech
 
      Die folgenden Optionen sind in der zweiten Dropdown-Liste verfügbar, wenn Sie diese Option auswählen:
 
-      * [!UICONTROL URL] (Weitere Informationen dazu, wie [!DNL Target] URLs auswertet, finden Sie unter [Häufig gestellte Fragen zu Zielen und &#x200B;](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md))
-      * [!UICONTROL Domain]
-      * [!UICONTROL Abfrage]
-      * [!UICONTROL Subdomain]
-      * [!UICONTROL Domain auf oberster Ebene]
-      * [!UICONTROL path]
-      * [!UICONTROL Hash (#)-Fragment]
+     * [!UICONTROL URL] (Weitere Informationen dazu, wie [!DNL Target] URLs auswertet, finden Sie unter [Häufig gestellte Fragen zu Zielen und ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md))
+     * [!UICONTROL Domain]
+     * [!UICONTROL Abfrage]
+     * [!UICONTROL Subdomain]
+     * [!UICONTROL Domain auf oberster Ebene]
+     * [!UICONTROL path]
+     * [!UICONTROL Hash (#)-Fragment]
 
    * **[!UICONTROL Vorherige Seite]:** Die Seite, die der Benutzer angesehen hat, bevor er auf die aktuelle Seite geklickt hat. Der Benutzer muss von der vorherigen Seite auf die aktuelle Seite klicken, damit die Seite verfolgt werden kann. Die vorherige Seite wird nicht verfolgt, wenn Benutzende eine neue URL im Browser eingeben. Der tatsächliche Inhalt auf dieser Seite hängt vom Design Ihrer Site ab. Wenn auf der aktuellen Seite beispielsweise Informationen zu einem bestimmten Produkt angezeigt werden, kann die vorherige Seite eine Kategorieseite sein, auf der der Besucher das bestimmte Element auswählt. Zum Beispiel eine Seite, auf der mehrere Kameras eines bestimmten Typs angezeigt werden, oder es kann die Startseite sein, die zur endgültigen Seite führt.
 
      Die folgenden Optionen sind in der zweiten Dropdown-Liste verfügbar, wenn Sie diese Option auswählen:
 
-      * [!UICONTROL URL] (Weitere Informationen dazu, wie Target URLs auswertet, finden Sie unter [Häufig gestellte Fragen zu Zielen und Zielgruppen](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
-      * [!UICONTROL Domain]
-      * [!UICONTROL Abfrage]
-      * [!UICONTROL Subdomain]
-      * [!UICONTROL Domain auf oberster Ebene]
-      * [!UICONTROL path]
+     * [!UICONTROL URL] (Weitere Informationen dazu, wie Target URLs auswertet, finden Sie unter [Häufig gestellte Fragen zu Zielen und Zielgruppen](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
+     * [!UICONTROL Domain]
+     * [!UICONTROL Abfrage]
+     * [!UICONTROL Subdomain]
+     * [!UICONTROL Domain auf oberster Ebene]
+     * [!UICONTROL path]
 
    * **[!UICONTROL Landingpage]:** Die Landingpage ist die erste Seite, die der Besucher beim Zugriff auf Ihre Site sieht. Wenn der Besucher z. B. auf einen Link in Google klickt, der zu einer Kategorieseite führt, ist die Kategorieseite die Landingpage. Wenn der Link zu Ihrer Homepage führt, ist die Homepage die Landingpage. Die Landingpage wird während der Benutzersitzung gespeichert. Sie können Ihr Ziel tiefer in die Site richten, je nachdem, welche Seite die Landingpage des Benutzers in dieser Sitzung war.
 
      Die folgenden Optionen sind in der zweiten Dropdown-Liste verfügbar, wenn Sie diese Option auswählen:
 
-      * [!UICONTROL URL] (Weitere Informationen dazu, wie Target URLs auswertet, finden Sie unter [Häufig gestellte Fragen zu Zielen und Zielgruppen](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
-      * [!UICONTROL Domain]
-      * [!UICONTROL Abfrage]
-      * [!UICONTROL Subdomain]
-      * [!UICONTROL Domain auf oberster Ebene]
-      * [!UICONTROL path]
-      * [!UICONTROL Hash (#)-Fragment]
+     * [!UICONTROL URL] (Weitere Informationen dazu, wie Target URLs auswertet, finden Sie unter [Häufig gestellte Fragen zu Zielen und Zielgruppen](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
+     * [!UICONTROL Domain]
+     * [!UICONTROL Abfrage]
+     * [!UICONTROL Subdomain]
+     * [!UICONTROL Domain auf oberster Ebene]
+     * [!UICONTROL path]
+     * [!UICONTROL Hash (#)-Fragment]
 
      >[!NOTE]
      >
@@ -84,35 +84,35 @@ Sie können Besucherinnen und Besucher mithilfe von [!DNL Adobe Target] ansprech
 
      Die folgenden Optionen sind in der zweiten Dropdown-Liste verfügbar, wenn Sie diese Option auswählen:
 
-      * [!UICONTROL Akzeptieren]
-      * [!UICONTROL Accept-Charset]
-      * [!UICONTROL Accept-Encoding]
-      * [!UICONTROL Accept-Language]
-      * [!UICONTROL Genehmigung]
-      * [!UICONTROL Cache-Steuerung]
-      * [!UICONTROL Verbindung]
-      * [!UICONTROL content-length]
-      * [!UICONTROL content-mds]
-      * [!UICONTROL Content-Type]
-      * [!UICONTROL Date]
-      * [!UICONTROL erwarten]
-      * [!UICONTROL Von]
-      * [!UICONTROL Host]
-      * [!UICONTROL If-Match]
-      * [!UICONTROL if-modified-since]
-      * [!UICONTROL If-None-Match]
-      * [!UICONTROL If-Range]
-      * [!UICONTROL If-Unmodified-Since]
-      * [!UICONTROL max-forward]
-      * [!UICONTROL Pragma]
-      * [!UICONTROL proxy-authorization]
-      * [!UICONTROL Bereich]
-      * [!UICONTROL Verweisende Stelle]
-      * [!UICONTROL TE]
-      * [!UICONTROL Upgrade]
-      * [!UICONTROL User-Agent]
-      * [!UICONTROL Über]
-      * [!UICONTROL Warnung]
+     * [!UICONTROL Akzeptieren]
+     * [!UICONTROL Accept-Charset]
+     * [!UICONTROL Accept-Encoding]
+     * [!UICONTROL Accept-Language]
+     * [!UICONTROL Genehmigung]
+     * [!UICONTROL Cache-Steuerung]
+     * [!UICONTROL Verbindung]
+     * [!UICONTROL content-length]
+     * [!UICONTROL content-mds]
+     * [!UICONTROL Content-Type]
+     * [!UICONTROL Date]
+     * [!UICONTROL erwarten]
+     * [!UICONTROL Von]
+     * [!UICONTROL Host]
+     * [!UICONTROL If-Match]
+     * [!UICONTROL if-modified-since]
+     * [!UICONTROL If-None-Match]
+     * [!UICONTROL If-Range]
+     * [!UICONTROL If-Unmodified-Since]
+     * [!UICONTROL max-forward]
+     * [!UICONTROL Pragma]
+     * [!UICONTROL proxy-authorization]
+     * [!UICONTROL Bereich]
+     * [!UICONTROL Verweisende Stelle]
+     * [!UICONTROL TE]
+     * [!UICONTROL Upgrade]
+     * [!UICONTROL User-Agent]
+     * [!UICONTROL Über]
+     * [!UICONTROL Warnung]
 
    Wenn Sie [!UICONTROL Aktuelle Seite], [!UICONTROL Vorherige Seite] oder [!UICONTROL Landingpage] auswählen, sind die Optionen [!UICONTROL Domain] und [!UICONTROL Abfrage] verfügbar. Beachten Sie bei der Auswahl dieser Optionen Folgendes:
 
@@ -128,7 +128,7 @@ Sie können Website-Zielgruppen auch mit einem eigenen „benutzerdefinierten Ab
 
 Verwenden Sie:
 
-* Abfrageparameter, wenn die vom Benutzer ausgewählte Regel &quot;[!UICONTROL &#x200B; Seite], [!UICONTROL Landingpage] oder &quot;[!UICONTROL &quot; &#x200B;]
+* Abfrageparameter, wenn die vom Benutzer ausgewählte Regel &quot;[!UICONTROL  Seite], [!UICONTROL Landingpage] oder &quot;[!UICONTROL &quot; ]
 * Kopfzeile, wenn die vom Benutzer ausgewählte Regel eine HTTP-Kopfzeile ist
 
 ## Fehlerbehebung {#ts}
@@ -137,15 +137,15 @@ Verwenden Sie:
 
   Wenn dieses Verhalten nicht Ihren Anforderungen entspricht, sollten Sie eine der folgenden Aktionen durchführen:
 
-   * Übergeben Sie [mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=de){target=_blank}Parameter) an [!DNL Target], die für Targeting-Zwecke verwendet werden sollen.
-   * Verwenden Sie eine [A/B](/help/main/c-activities/t-test-ab/test-ab.md)Testaktivität anstelle einer Landingpage -Aktivität. A/B-Test -Aktivitäten wechseln nicht die Erlebnisse desselben Besuchers.
-   * Verwenden Sie stattdessen [Besucherprofil](/help/main/c-target/c-audiences/c-target-rules/visitor-profile.md).
+  * Übergeben Sie [mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=de){target=_blank}Parameter) an [!DNL Target], die für Targeting-Zwecke verwendet werden sollen.
+  * Verwenden Sie eine [A/B](/help/main/c-activities/t-test-ab/test-ab.md)Testaktivität anstelle einer Landingpage -Aktivität. A/B-Test -Aktivitäten wechseln nicht die Erlebnisse desselben Besuchers.
+  * Verwenden Sie stattdessen [Besucherprofil](/help/main/c-target/c-audiences/c-target-rules/visitor-profile.md).
 
 * Bei Verwendung von „Beginnt/endet mit“-Auswertern für Zeichenfolgen, die Kommas enthalten, werden diese Zeichenfolgen als ein Array von Werten ausgewertet, in dem jeder durch Kommas getrennte Wert ausgewertet wird. Wenn Sie beispielsweise den Wert für eine Kopfzeile haben: `Accept-Language: en,zh;q=0.9,en-IN;q=0.8,zh-CN;q=0.7` erfüllt sie folgende Bedingungen:
-   * beginnt mit zh,
-   * beginnt mit en,
-   * Endet mit 0,7,
-   * Endet mit 0.8.
+  * beginnt mit zh,
+  * beginnt mit en,
+  * Endet mit 0,7,
+  * Endet mit 0.8.
 
 ## Schulungsvideo: Erstellen von Zielgruppen
 
@@ -154,4 +154,4 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

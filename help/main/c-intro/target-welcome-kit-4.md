@@ -3,6 +3,8 @@ keywords: Welcome Kit;Target Welcome Kit;Intro; Einführung;Erste Schritte
 description: Lesen Sie Tipps unserer Experten zur Verwendung von Adobe [!DNL Target] im Rahmen Ihrer Test- und Personalisierungsstrategie.
 title: Wo finde ich Tipps und Tricks zur Verwendung von Target?
 feature: Overview
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 86437ad1-83ea-4670-b503-6c3c1fff0c16
 TQID: 'https://experienceleague.adobe.com/c7wWYsy-0l8BCAlmPxtqthYjD1R6CiCsHEBrTYCjOR0'
 product_v2:
@@ -37,7 +39,7 @@ topic_v2:
     internal-label: Administration
   - id: ff2b9b37-92e0-45fc-b853-379d44c08c89
     internal-label: Audience segmentation
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2987'
 ht-degree: 71%
@@ -110,7 +112,7 @@ Eine schrittweise Anleitung finden Sie unter [Mehrseitige Aktivität](/help/main
 
 Mit Erlebnisversionen können Sie einen Test mit Varianzen für beliebig viele Zielgruppen ausführen. Sie können beispielsweise eine Banneranzeige für kostenlosen Versand erstellen – mit Bild- und Währungsvarianten für Kunden in den USA, Großbritannien und den Vereinigten Arabischen Emiraten –, ohne getrennte Tests für drei verschiedene Zielgruppen durchführen zu müssen.
 
-Eine [&#x200B; Anleitung finden Sie unter „Verschiedene Erlebniszielgruppen in &#x200B;](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md) A/B-Test“.
+Eine [ Anleitung finden Sie unter „Verschiedene Erlebniszielgruppen in ](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md) A/B-Test“.
 
 ## Tipp 8: Sparen Sie Zeit durch die Replizierung von Aktivitätserlebnissen auf ähnlichen Seiten.
 

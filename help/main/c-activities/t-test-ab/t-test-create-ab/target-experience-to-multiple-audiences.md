@@ -3,6 +3,8 @@ keywords: mehrere Zielgruppen;Erlebnisversionen;Erlebnisversionen auswählen
 description: Erfahren Sie, wie Sie in A/B-Aktivitäten verschiedene Zielgruppensegmente mit Versionen desselben Erlebnisses ansprechen können.
 title: Kann ich in einer A/B-Aktivität mehrere Erlebnisversionen verwenden?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 7afe36f0-ec46-4d63-bfff-45d2c8923a04
 TQID: 'https://experienceleague.adobe.com/FleyH-u5cWI5vku9E4-RMWeIc95WgPy-VQ-eytxka18'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 8%
@@ -60,7 +62,7 @@ So richten Sie die geospezifischen Versionen ein:
 
 1. Klicken Sie im **[!UICONTROL Erlebniszielgruppen]** auf das Symbol **[!UICONTROL Zielgruppe hinzufügen]** ( ![Symbol hinzufügen](/help/main/assets/icons/Add.svg) ) und wählen Sie dann die erste Zielgruppe aus, die Sie ansprechen möchten. Wiederholen Sie den Vorgang für alle weiteren Zielgruppen.
 
-   Wenn die Zielgruppe noch nicht vorhanden ist, [&#x200B; Sie „Zielgruppe erstellen](/help/main/c-target/c-audiences/create-audience.md) und richten Sie sie ein.
+   Wenn die Zielgruppe noch nicht vorhanden ist, [ Sie „Zielgruppe erstellen](/help/main/c-target/c-audiences/create-audience.md) und richten Sie sie ein.
 
 1. Fahren Sie mit der Einrichtung der Aktivität fort.
 

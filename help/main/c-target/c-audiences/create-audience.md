@@ -1,8 +1,10 @@
 ---
 keywords: Zielgruppe; Zielgruppenregeln; Zielgruppe erstellen; Erstellen von Zielgruppen
-description: Erfahren Sie, wie Sie benutzerdefinierte Zielgruppen erstellen und sie in der Bibliothek  [!DNL Adobe Target] [!UICONTROL Audiences] zur Verwendung in Aktivitäten speichern.
+description: Erfahren Sie, wie Sie benutzerdefinierte Zielgruppen erstellen und in der [!DNL Adobe Target]-Bibliothek [!UICONTROL Zielgruppen] zur Verwendung in Aktivitäten speichern.
 title: Wie erstelle ich Zielgruppen?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 59057461-d958-4d38-9725-53aacbe1f7eb
 TQID: https://experienceleague.adobe.com/-t5UqbGCl2EwCyScCq1B8X9bWxQQYWSd0e7RBoUoYQg
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 538
+source-wordcount: '539'
 ht-degree: 50%
-
 ---
-
 # Erstellen von Zielgruppen in [!DNL Target]
 
 Erstellen Sie benutzerdefinierte Zielgruppen und speichern Sie sie in der [!DNL Adobe Target] [!UICONTROL Zielgruppen]-Bibliothek zur Verwendung in Ihren Aktivitäten. Sie können auch eine vorhandene Zielgruppe kopieren, die Sie dann bearbeiten können, um eine ähnliche Zielgruppe zu erstellen und mehrere Zielgruppen zu kombinieren.
@@ -49,7 +49,7 @@ Die folgende Regel richtet sich beispielsweise an Besucherinnen und Besucher, di
 
    ![Audiences_list image](assets/audiences_list.png)
 
-1. Klicken Sie in [!UICONTROL &#x200B; Liste &#x200B;]Zielgruppen“ auf **[!UICONTROL Zielgruppe erstellen]**.
+1. Klicken Sie in [!UICONTROL  Liste ]Zielgruppen“ auf **[!UICONTROL Zielgruppe erstellen]**.
 
    Oder
 
@@ -92,4 +92,4 @@ Dieses Video enthält Informationen zur Erstellung von Zielgruppen.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

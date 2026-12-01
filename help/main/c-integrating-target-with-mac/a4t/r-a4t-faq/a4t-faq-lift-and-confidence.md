@@ -3,6 +3,8 @@ keywords: FAQ; häufig gestellte Fragen; Analytics für Target; a4T; Steigerung;
 description: Hier finden Sie Antworten auf Fragen zur Steigerung und Konfidenz bei der Verwendung von Analytics for [!DNL Target] (A4T). Mit A4T können Sie Analytics-Berichte für [!DNL Target]-Aktivitäten verwenden.
 title: Wo finde ich Informationen über Steigerung und Konfidenz mit A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: 42fd179b-944a-4a0a-b299-85ea4a7ea244
 TQID: 'https://experienceleague.adobe.com/QirHdzsM8SfNeGdQPEPM51KUqD5TDFUQmaB4th4-htY'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '550'
 ht-degree: 21%

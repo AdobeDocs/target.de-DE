@@ -4,6 +4,7 @@ description: Führen Sie die ersten Aufgaben aus, die Adobe Target-Administrator
 title: Wie kann ich beginnen, [!DNL Target] zu verwalten?
 feature: Administration & Configuration
 role: Admin
+level: Beginner
 exl-id: b60236da-20ae-4bab-b261-6a33d2f70e23
 TQID: 'https://experienceleague.adobe.com/GfadY-knTwzXCB-n1AZ9u3PtoAyJokn1OXu3elRhgXk'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 553aa8fb523a62f72f0e2be7d7fd1b4eb663da6b
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 9%
@@ -42,7 +43,7 @@ Führen Sie diese Schritte aus, nachdem Sie eine Einladung zum [!DNL Adobe Targe
 
 Ein Systemadministrator in der [!DNL Adobe Admin Console] muss Sie als Benutzer in der [!DNL Target] hinzufügen, indem er Sie einlädt, der Gruppe beizutreten. Der Administrator sollte Sie auch einem oder mehreren rollenspezifischen Produktprofilen (Benutzergruppen) hinzufügen. Beide Aufgaben werden in der [Adobe Admin Console ausgeführt](https://adminconsole.adobe.com).
 
-Eine schrittweise Anleitung finden Sie unter [Erfahren Sie, wie Sie Benutzende und Produktprofile verwalten](https://helpx.adobe.com/de/enterprise/using/users.html) in der Dokumentation zu Adobe Enterprise.
+Eine schrittweise Anleitung finden Sie unter [Erfahren Sie, wie Sie Benutzende und Produktprofile verwalten](https://helpx.adobe.com/enterprise/using/users.html) in der Dokumentation zu Adobe Enterprise.
 
 Nachdem der Administrator diese Schritte ausgeführt hat, erhalten Sie eine Einladungs-E-Mail.
 

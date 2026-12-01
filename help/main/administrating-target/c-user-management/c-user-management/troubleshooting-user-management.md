@@ -4,6 +4,7 @@ description: Informationen zur Fehlerbehebung bei der Benutzerverwaltung in Adob
 title: Wie kann ich Probleme mit der Benutzerverwaltung beheben?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 4848b811-04f8-4857-8309-f5d3f9086197
 TQID: 'https://experienceleague.adobe.com/EnqgqdxG6QiRrLCzhgq2oErL-PNsHBcXRfMbp094cxI'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 085b75c108111c88655413dfa343979e1e1483ff
 workflow-type: tm+mt
 source-wordcount: '84'
 ht-degree: 64%
@@ -34,3 +35,4 @@ Informationen zur Fehlerbehebung bei der Benutzerverwaltung in Adobe Target
 ## Ich habe einen Benutzer zu Target eingeladen, der entsprechende Name erscheint jedoch nicht in der Benutzerliste (Administration > Benutzer). {#section_13A1A9697BA44537BA569C81CF136160}
 
 Der neue Benutzer wird erst auf der Seite [!UICONTROL Benutzer] aufgeführt, wenn er sich bei seinem Adobe Experience Cloud-Konto anmeldet und sich anschließend in [!DNL Target Standard/Premium] anmeldet.
+

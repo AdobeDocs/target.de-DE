@@ -3,6 +3,8 @@ keywords: Fehlerbehebung in Target;Problembehebung in Target;Standardinhalte;Tes
 description: Sollte Ihre Adobe-[!DNL Target]-Aktivität nicht auf Ihrer Site erscheinen, finden Sie hier Vorschläge zur Fehlerbehebung.
 title: Wie kann ich Probleme in Verbindung mit Aktivitäten beheben?
 feature: Activities
+role: User, Developer
+level: Beginner, Intermediate
 exl-id: 6aa0486a-9ca3-4545-ae06-9b02e586d777
 TQID: 'https://experienceleague.adobe.com/L-011t7q6c3aICs0ZrM01m9pZByH86FKGiLG1A7Rl2s'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9621044454d3e1b47c06cac2ad5d08cba8e482c0
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%
@@ -165,13 +167,13 @@ Aktualisieren Sie die Aktivität am besten mithilfe derselben Methode (Benutzero
 Nachdem Sie in [!DNL Target] als Benutzer hinzugefügt wurden, benötigen Sie die Rolle **[!UICONTROL Genehmiger]** , um Aktivitäten zu erstellen.
 
 * Bitten Sie den Administrator Ihres Kontos, Sie zu einer genehmigenden Person zu machen.
-* Falls Sie selbst der Administrator sind, erteilen Sie sich **[!UICONTROL [!DNL Target] unter**&#x200B;[!UICONTROL &#x200B; Administration &#x200B;]&#x200B;**>**&#x200B;[!UICONTROL &#x200B; Benutzer &#x200B;]&#x200B;**die Rolle „Genehmiger]**. Siehe [Weisen Sie sich selbst die Rolle der genehmigenden Person zu](/help/main/administrating-target/start-target.md#task_15CAA437A71444E2932B333D5E66A3C7).
+* Falls Sie selbst der Administrator sind, erteilen Sie sich **[!UICONTROL [!DNL Target] unter**[!UICONTROL  Administration ]**>**[!UICONTROL  Benutzer ]**die Rolle „Genehmiger]**. Siehe [Weisen Sie sich selbst die Rolle der genehmigenden Person zu](/help/main/administrating-target/start-target.md#task_15CAA437A71444E2932B333D5E66A3C7).
 
 +++
 
 </br>
 
-+++ Sie haben über die [!DNL Target]-API eine Aktivität aktiviert, aber die Aktivität hat in der [!DNL Target]-Benutzeroberfläche  Status Inaktiv“
++++ Sie haben über die [!DNL Target]-API eine Aktivität aktiviert, aber die Aktivität hat in der [!DNL Target]-Benutzeroberfläche ] Status [!UICONTROL Inaktiv“
 
 Wenn Sie bestimmte Aktionen ausführen, wie zum Beispiel eine Aktivität außerhalb der Benutzeroberfläche über die [!DNL Target]-API zu aktivieren, kann es bis zu 10 Minuten dauern, bis die Aktualisierung bis zur Benutzeroberfläche propagiert wird.
 

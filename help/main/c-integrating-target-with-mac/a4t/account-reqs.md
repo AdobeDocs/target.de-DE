@@ -3,6 +3,8 @@ keywords: Analytics als Berichtsquelle;a4t;A4T;Anforderungen
 description: Erfahren Sie, wie Sie die Benutzerkontenanforderungen konfigurieren, die zum Erstellen einer Adobe Analytics-basierten Aktivität in Adobe [!DNL Target] mithilfe von Analytics for [!DNL Target] (A4T) erforderlich sind.
 title: Welche Benutzerberechtigungen sind für A4T erforderlich?
 feature: Analytics for Target (A4T)
+role: Admin
+level: Intermediate
 solution: Target,Analytics
 exl-id: f56fc525-92da-4814-86c1-18b3a2765f37
 TQID: 'https://experienceleague.adobe.com/SGNIoARqe3yN4WvKF4JPIp0t0JCMiSgj--zrjt-ZXJQ'
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '308'
 ht-degree: 31%
@@ -40,25 +42,25 @@ Ihre Benutzerkonten müssen wie in den folgenden Abschnitten beschrieben konfigu
 
 ## Adobe Experience Cloud {#section_3931A2FAD38F4A4FA92CC77B92AF3F0D}
 
-Führen Sie die folgenden Aufgaben in der [!DNL Adobe Experience Cloud] [Admin Console &#x200B;](https://adminconsole.adobe.com):
+Führen Sie die folgenden Aufgaben in der [!DNL Adobe Experience Cloud] [Admin Console ](https://adminconsole.adobe.com):
 
 ### Lösungskonten mit der Adobe ID verknüpfen
 
 Ihre [!DNL Analytics]- und [!DNL Target]-Benutzerkonten müssen mit Ihrer Adobe ID verknüpft sein.
 
-Weitere Informationen finden Sie unter [&#x200B; und Kontoverknüpfung](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=de).
+Weitere Informationen finden Sie unter [ und Kontoverknüpfung](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=en).
 
 ### Zugehörigkeit zu einer Experience Cloud-Gruppe
 
 Sie müssen Mitglied in mindestens einer [!DNL Experience Cloud]-Gruppe sein, die Zugriff auf [!DNL Analytics] und [!DNL Target] hat.
 
-Weitere Informationen finden Sie unter [Verwalten von Experience Cloud-Benutzern und -](https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/admin-getting-started.html?lang=de).
+Weitere Informationen finden Sie unter [Verwalten von Experience Cloud-Benutzern und -](https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/admin-getting-started.html).
 
 ## Adobe Analytics {#section_8F404FDE9A634534AB0AA4CB3075582B}
 
 Um A4T in einer bestimmten Report Suite verwenden zu können, müssen Sie Zugriff auf diese Report Suite haben und Zugriff auf die [!DNL Web Services Access] gewähren.
 
-1. Klicken Sie in **&#x200B;**&#x200B;auf ein [!DNL Analytics] Produktprofil und dann auf die Registerkarte **[!UICONTROL Berechtigungen]**.
+1. Klicken Sie in **** auf ein [!DNL Analytics] Produktprofil und dann auf die Registerkarte **[!UICONTROL Berechtigungen]**.
 
    Anschließend können Sie sehen, auf welche Report Suites das Profil Zugriff hat.
 

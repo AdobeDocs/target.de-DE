@@ -3,6 +3,8 @@ keywords: Ergebniserfassung;Ergebnis
 description: Erfahren Sie mehr über die Interaktionsmetrik „Capture Score“ in Adobe [!DNL Target], die einen aggregierten Wert basierend auf dem Wert berechnet, der den auf der Website besuchten Seiten zugewiesen wurde.
 title: Was ist die Metrik „Capture Score“?
 feature: Success Metrics
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 3446cdef-7ee0-40dd-bf17-27def56668d4
 TQID: 'https://experienceleague.adobe.com/iqCPEY9x7Lg9TlAhxn8e-B1XOnUfNgUWFdOf8Bw2F3w'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8c6f23b495228ab930e6649aa2f9e6dae506cae2
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '834'
 ht-degree: 13%

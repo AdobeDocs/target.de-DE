@@ -1,8 +1,10 @@
 ---
 keywords: Besucherprofil; Target-Besucherprofil
-description: Erfahren Sie, wie Sie Zielgruppen in erstellen [!DNL Adobe Target]  um Besuchende anzusprechen, die bestimmte Profilparameter erfüllen, z. B. neue oder wiederkehrende Besuchende, Kategorieaffinität und mehr.
+description: Erfahren Sie, wie Sie in Zielgruppen erstellen, [!DNL Adobe Target] Besuchende anzusprechen, die bestimmte Profilparameter erfüllen, z. B. neue oder wiederkehrende Besuchende, Kategorieaffinität und mehr.
 title: Kann ich Besuchende ansprechen, die bestimmte Profilparameter erfüllen?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: aca45b80-660d-4b8e-a0d7-84627b8fd77b
 TQID: https://experienceleague.adobe.com/lGNJLzHHa7aBUY3ZzJUU-9I8aPNsZgye1zmnN2mGHc4
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 250
+source-wordcount: '251'
 ht-degree: 36%
-
 ---
-
 # Besucherprofil
 
 Erstellen Sie Zielgruppen in [!DNL Adobe Target] , um Besuchende anzusprechen, die bestimmte Profilparameter erfüllen.
@@ -59,4 +59,4 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

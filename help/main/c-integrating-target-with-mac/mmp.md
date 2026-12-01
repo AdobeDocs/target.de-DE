@@ -3,6 +3,8 @@ keywords: Experience Cloud-Zielgruppen; Zielgruppen
 description: Erfahren Sie, wie Adobe Experience Cloud-Zielgruppen es Experience Cloud-Programmen ermöglichen, Informationen über Website-Besuchende mit anderen Adobe-Programmen zu kommunizieren und auszutauschen.
 title: Wie verwende ich Adobe Experience Cloud-Zielgruppen in Target?
 feature: Integrations
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 4502e77d-1310-41f3-8d14-ba69692df1af
 TQID: https://experienceleague.adobe.com/p56TdIW44Ben1VdjbBBJptKai9pHhPx4ptc8IzmbtiE
 product_v2:
@@ -18,13 +20,11 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 119
+source-wordcount: '120'
 ht-degree: 13%
-
 ---
-
 # Experience Cloud Audiences
 
 [!DNL Adobe Experience Cloud audiences] können [!DNL Experience Cloud] Anwendungen Informationen über Website-Besucher kommunizieren und freigeben, sodass von jeder Anwendung dieselben Daten verwendet werden können.

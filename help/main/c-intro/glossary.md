@@ -2,6 +2,8 @@
 description: Was bedeuten die in Adobe verwendeten Begriffe [!DNL Target]? Hier finden Sie Definitionen allgemeiner Begriffe, die Sie kennen sollten, um [!DNL Target] optimal nutzen zu können.
 title: Wo finde ich die in Target verwendeten Begriffe und deren Definitionen?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 7385844a-1472-409c-aca2-dd9f4bf95534
 TQID: 'https://experienceleague.adobe.com/3NVue96KdaSn9GJq8xVn-3wijCZofXzQzV4NYn8uDPQ'
 product_v2:
@@ -52,7 +54,7 @@ topic_v2:
     internal-label: Web experience
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2528'
 ht-degree: 95%

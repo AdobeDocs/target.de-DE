@@ -3,6 +3,8 @@ keywords: Inhalt;Inhalt aktualisieren;Assets;Inhalt hochladen;Asset hochladen
 description: Erfahren Sie, wie Sie Bilder hochladen, um sie als Bildangebote in Adobe Target zu verwenden.
 title: Wie lade ich Inhalte in die Angebotsbibliothek hoch?
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: c0fb26ca-4b98-4558-81c6-d84cf6841903
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '235'
 ht-degree: 17%
@@ -36,7 +38,7 @@ Sie können Bilder in die Liste [!UICONTROL Bildangebote] hochladen, [!DNL Adobe
 
 Um zwischen der [!UICONTROL Kartenansicht] und [!UICONTROL Listenansicht] umzuschalten, klicken Sie auf das Symbol [!UICONTROL Kartenansicht] oder das Symbol [!UICONTROL Listenansicht] in der oberen rechten Ecke der Inhaltsbibliothek.
 
-Bewegen Sie [!UICONTROL &#x200B; der &#x200B;] den Mauszeiger über das gewünschte Bildangebot oder den gewünschten Ordner und klicken Sie auf das **[!UICONTROL Auswählen]**-Symbol (Häkchen) und dann auf **[!UICONTROL Löschen]**.
+Bewegen Sie [!UICONTROL  der ] den Mauszeiger über das gewünschte Bildangebot oder den gewünschten Ordner und klicken Sie auf das **[!UICONTROL Auswählen]**-Symbol (Häkchen) und dann auf **[!UICONTROL Löschen]**.
 
 Klicken Sie in [!UICONTROL Listenansicht] auf das Miniaturbild auf der linken Seite der Liste, um das gewünschte Bildangebot oder den gewünschten Ordner auszuwählen, und klicken Sie dann auf **[!UICONTROL Löschen]**, wie unten dargestellt:
 
@@ -46,8 +48,8 @@ Klicken Sie in [!UICONTROL Listenansicht] auf das Miniaturbild auf der linken Se
 
 In diesem Video wird beschrieben, wie Inhalte verwaltet werden.
 
-* Zusammenhang zwischen der [Experience Cloud-Asset-Bibliothek](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html?lang=de) und der Target-Inhaltsbibliothek
+* Zusammenhang zwischen der [Experience Cloud-Asset-Bibliothek](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html) und der Target-Inhaltsbibliothek
 * Benutzerdefinierte HTML-Angebote
 * Benutzerdefinierte HTML-Angebote im Visual Experience Composer
 
->[!VIDEO](https://video.tv.adobe.com/v/3507959?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17387)

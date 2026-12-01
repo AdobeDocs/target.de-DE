@@ -3,6 +3,8 @@ keywords: mehrseitig;Verlaufstests;mehrseitige Aktivität
 description: Erfahren Sie, wie Sie in Adobe eine mehrseitige Aktivität erstellen, mit [!DNL Target] Sie eine Story über mehrere Seiten hinweg erstellen können, wobei das Design für jede Seite spezifisch ist.
 title: Wie erstelle ich eine mehrseitige Aktivität?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: d000cc73-4729-4ce0-ab30-756dd3ca8545
 TQID: 'https://experienceleague.adobe.com/ZFqgbNp-sLF-ahG-uXKvWY0XPcxO0oZScGkpNX8hDHY'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c18d9e03-ac7d-4811-9c92-3e92ddc70ade
     internal-label: Mobile experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '374'
 ht-degree: 13%

@@ -3,6 +3,8 @@ keywords: Empfehlungsschlüssel;Empfehlungslogik;aktuelle Kategorie;benutzerdefi
 description: Erfahren Sie, wie Sie Recommendations basierend auf Schlüsseln verwenden können, die den Kontext des Besucherverhaltens verwenden, um relevante Ergebnisse in [!UICONTROL Recommendations]-Aktivitäten anzuzeigen.
 title: Wie stütze ich die [!UICONTROL Recommendation] auf einen [!UICONTROL Recommendation-Schlüssel]?
 feature: Recommendations
+role: User
+level: Intermediate
 mini-toc-levels: 2
 exl-id: 49764f18-88fb-41be-b2a0-e7ced9de742c
 TQID: 'https://experienceleague.adobe.com/1gI3rMMf9s5ogc4BvBz4fMUqxed1Nqad0XoaR8SlU58'
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%
@@ -49,7 +51,7 @@ Verschiedene Algorithmen eignen sich für verschiedene Seitentypen. In den folge
 
 ## Warenkorb-basiert {#cart-based}
 
-Der **[!UICONTROL Warenkorb-]** Algorithmustyp empfiehlt Artikel basierend auf dem Inhalt des aktuellen Warenkorbs des Besuchers. Die Empfehlungsschlüssel werden als kommagetrennte Werte im `cartIds`[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=de){target=_blank} () bereitgestellt. Nur die ersten 10 Werte werden berücksichtigt.
+Der **[!UICONTROL Warenkorb-]** Algorithmustyp empfiehlt Artikel basierend auf dem Inhalt des aktuellen Warenkorbs des Besuchers. Die Empfehlungsschlüssel werden als kommagetrennte Werte im `cartIds`](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} ([) bereitgestellt. Nur die ersten 10 Werte werden berücksichtigt.
 
 Die auf dem Warenkorb basierende Empfehlungslogik ähnelt dem benutzerbasierten Algorithmus &quot;**[!UICONTROL Recommended For You]**&quot; und den Algorithmen &quot;**[!UICONTROL People Who Viewed This, Bought That]**&quot; und &quot;**[!UICONTROL People Who Bought This, Bought That]**&quot;.
 
@@ -121,7 +123,7 @@ Wenn Sie beispielsweise Kategorie A und dann Kategorie B in einer Sitzung anzeig
 >title="Profilattribut"
 >abstract="Sie können ein Profilattribut mithilfe von Profilskripts erstellen. Nachdem ein Profilskript erstellt und aktiviert wurde, kann das entsprechende Profilattribut mit diesem Algorithmus verwendet werden."
 
-**[!UICONTROL Am häufigsten angezeigt nach Profilattribut]** und **[!UICONTROL Topverkäufe nach Profilattribut]** hängen von einem Profilskript zum Ausfüllen des Attributs ab. Der Skriptname muss mit dem Präfix `recsAttribute` beginnen, damit [!DNL Target] ihn als `user.recsAttribute<Name>` speichert. Ein Skript kann für jedes Besuchermerkmal geschrieben werden, das für den Anwendungsfall relevant ist. Weitere Informationen zum Festlegen von Profilattributen mit Profilskripten finden Sie unter [Profilparameter](https://experienceleague.adobe.com/de/docs/target/using/audiences/visitor-profiles/profile-parameters).
+**[!UICONTROL Am häufigsten angezeigt nach Profilattribut]** und **[!UICONTROL Topverkäufe nach Profilattribut]** hängen von einem Profilskript zum Ausfüllen des Attributs ab. Der Skriptname muss mit dem Präfix `recsAttribute` beginnen, damit [!DNL Target] ihn als `user.recsAttribute<Name>` speichert. Ein Skript kann für jedes Besuchermerkmal geschrieben werden, das für den Anwendungsfall relevant ist. Weitere Informationen zum Festlegen von Profilattributen mit Profilskripten finden Sie unter [Profilparameter](https://experienceleague.adobe.com/en/docs/target/using/audiences/visitor-profiles/profile-parameters).
 
 Beispielsweise basiert das folgende Skript mit dem Namen `recsAttributeRegion` auf Empfehlungen zur Region des Besuchers:
 
@@ -165,7 +167,7 @@ Die folgenden Algorithmen sind mit dem Algorithmustyp **[!UICONTROL Benutzerbasi
 
 ### [!UICONTROL Kürzlich angezeigte Artikel] Details {#recently-viewed}
 
-Der **[!UICONTROL Kürzlich angezeigte Elemente]**-Algorithmus gibt Ergebnisse zurück, die für eine bestimmte [Umgebung) &#x200B;](/help/main/administrating-target/hosts.md). Wenn zwei Sites zu unterschiedlichen Umgebungen gehören und ein Besucher zwischen den beiden Sites wechselt, zeigt jede Site nur die jeweiligen Elemente der entsprechenden Umgebung an. Wenn sich zwei Sites in derselben Umgebung befinden und ein Besucher zwischen den beiden Sites wechselt, sieht der Besucher für beide Sites die gleichen zuletzt angezeigten Elemente.
+Der **[!UICONTROL Kürzlich angezeigte Elemente]**-Algorithmus gibt Ergebnisse zurück, die für eine bestimmte [Umgebung) ](/help/main/administrating-target/hosts.md). Wenn zwei Sites zu unterschiedlichen Umgebungen gehören und ein Besucher zwischen den beiden Sites wechselt, zeigt jede Site nur die jeweiligen Elemente der entsprechenden Umgebung an. Wenn sich zwei Sites in derselben Umgebung befinden und ein Besucher zwischen den beiden Sites wechselt, sieht der Besucher für beide Sites die gleichen zuletzt angezeigten Elemente.
 
 Die **[!UICONTROL Zuletzt angezeigte Elemente]**-Kriterien können nicht für Sicherungsempfehlungen verwendet werden.
 

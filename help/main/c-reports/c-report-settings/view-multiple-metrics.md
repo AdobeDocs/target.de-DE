@@ -3,6 +3,8 @@ keywords: Target;Berichte;Berichteinstellungen;mehrere Metriken;Metriken;angezei
 description: Erfahren Sie, wie Sie mit Adobe Target mehrere Metriken auswählen, die in einem Bericht angezeigt werden sollen.
 title: Wie kann ich mehrere Metriken in einem Bericht anzeigen?
 feature: Reports
+role: User
+level: Beginner
 exl-id: 8d8aedd8-4583-4131-8ae0-df14e071940a
 TQID: 'https://experienceleague.adobe.com/mXLlrS1wwfISfxWxq2c-sMDJP1vqxQjbqM-DsLJK9bY'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '439'
 ht-degree: 55%
@@ -47,7 +49,7 @@ Beachten Sie beim Arbeiten mit mehreren Metriken in Berichten die folgenden Info
 
    Die Liste [!UICONTROL Angezeigte Metriken] muss mindestens eine Metrik enthalten.
 
-   Sie können die Metriken neu anordnen, indem Sie sie per Drag-and-drop in der Liste [!UICONTROL Angezeigte Metriken] in die gewünschte Reihenfolge bringen. Die ausgewählte Reihenfolge wird in der [!UICONTROL Tabellenansicht“ &#x200B;] &quot;[!UICONTROL &quot; &#x200B;]. Wenn Sie eine Metrik aus der Liste [!UICONTROL Angezeigte Metriken] entfernen möchten, bewegen Sie Ihren Mauszeiger über die Metrik und klicken Sie dann auf das **X**-Symbol.
+   Sie können die Metriken neu anordnen, indem Sie sie per Drag-and-drop in der Liste [!UICONTROL Angezeigte Metriken] in die gewünschte Reihenfolge bringen. Die ausgewählte Reihenfolge wird in der [!UICONTROL Tabellenansicht“ ] &quot;[!UICONTROL &quot; ]. Wenn Sie eine Metrik aus der Liste [!UICONTROL Angezeigte Metriken] entfernen möchten, bewegen Sie Ihren Mauszeiger über die Metrik und klicken Sie dann auf das **X**-Symbol.
 
 1. Klicken Sie auf **[!UICONTROL Speichern]**, wenn Sie fertig sind.
 1. (Bedingt) Wenn Sie den Bericht in der [!UICONTROL Tabellenansicht] anzeigen, bewegen Sie den Mauszeiger über die Spaltenüberschrift einer Metrik, um einen blauen Pfeil anzuzeigen. Klicken Sie auf den Pfeil, um die Tabelle zu erweitern und [!UICONTROL Lift] und [!UICONTROL Vertrauen] für die jeweilige Metrik anzuzeigen.

@@ -3,6 +3,8 @@ keywords: FAQ; häufig gestellte Fragen; Analytics für Target; a4T; Weiterleitu
 description: Hier finden Sie Antworten auf Fragen zur Verwendung von Umleitungsangeboten bei der Verwendung von Analytics for [!DNL Target] (A4T). Mit A4T können Sie Analytics-Berichte für [!DNL Target]-Aktivitäten verwenden.
 title: Wo finde ich FAQs zu Umleitungsangeboten mit A4T?
 feature: Analytics for Target (A4T)
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 4706057f-bd8b-4562-94e0-be22b2e19297
 TQID: 'https://experienceleague.adobe.com/hB-Umhf7zuD0T13ArxfxId2JA1SAi7siLBdPQklWLmA'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1475'
 ht-degree: 46%

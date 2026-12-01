@@ -3,6 +3,8 @@ keywords: Targeting;EEC;Visual Experience Composer;Fehlerbehebung für Enhanced 
 description: Erfahren Sie, wie Sie Probleme beheben können, die unter bestimmten Bedingungen manchmal in [!DNL Adobe Target] [!UICONTROL Enhanced Experience Composer] (EEC) auftreten.
 title: Wie behebe ich Probleme mit dem [!UICONTROL Enhanced Experience Composer]?
 feature: Visual Experience Composer (VEC)
+role: Admin
+level: Intermediate
 exl-id: 7dea7707-5d9f-49c4-9ccd-618eeb7b3568
 TQID: 'https://experienceleague.adobe.com/Yan2cKWjs-u9JHQzT-PiRAFdxUJa1JSHS-fT68yxIjg'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 5%
@@ -161,14 +163,14 @@ Die folgende Fehlermeldung kann in [!DNL Target] angezeigt werden:
 
 Diese Fehlermeldung hat zwei mögliche Ursachen:
 
-* Die Website Domain (ISP) blockiert den EEC. Um dieses Problem zu beheben, ändern Sie die IP-Adressen, die unter [&#x200B; aufgeführt sind, und wählen Sie die Zulassungsliste der IP-Adressen des EEC-Proxys aus](#eec-ip-addresses).
+* Die Website Domain (ISP) blockiert den EEC. Um dieses Problem zu beheben, ändern Sie die IP-Adressen, die unter [ aufgeführt sind, und wählen Sie die Zulassungsliste der IP-Adressen des EEC-Proxys aus](#eec-ip-addresses).
 * Die IP-Adressen werden auf die Zulassungsliste gesetzt, aber die Website unterstützt TLS 1.2 nicht. Informationen zum Beheben des Problems finden Sie unter dem folgenden Punkt.
 
 +++
 
 +++ EEC wird nicht auf sicheren Seiten einer Site geladen, die TLS 1.0 verwendet
 
-Die im vorherigen Element beschriebene Fehlermeldung kann angezeigt werden, wenn die IP-Adressen auf die Zulassungsliste gesetzt werden, die Website TLS 1.2 jedoch nicht unterstützt. [!DNL Target] verwendet derzeit Version 1.2 als Standardkonfiguration. Vor [!DNL Target] 18.4.1 (25. April 2018) unterstützte die Standardkonfiguration TLS 1.0. Weitere Informationen finden Sie unter [TLS-(Transport Layer Security)-Verschlüsselungsänderungen](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html?lang=de){target=_blank}.
+Die im vorherigen Element beschriebene Fehlermeldung kann angezeigt werden, wenn die IP-Adressen auf die Zulassungsliste gesetzt werden, die Website TLS 1.2 jedoch nicht unterstützt. [!DNL Target] verwendet derzeit Version 1.2 als Standardkonfiguration. Vor [!DNL Target] 18.4.1 (25. April 2018) unterstützte die Standardkonfiguration TLS 1.0. Weitere Informationen finden Sie unter [TLS-(Transport Layer Security)-Verschlüsselungsänderungen](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html){target=_blank}.
 
 So überprüfen Sie die TLS-Version einer Website in Firefox (andere Browser führen ähnliche Schritte aus):
 
@@ -185,7 +187,7 @@ So überprüfen Sie die TLS-Version einer Website in Firefox (andere Browser fü
 
    ![Fenster mit den Firefox-Seiteninformationen, Registerkarte „Sicherheit“, wobei die TLS-Version unter „Technische Details“ hervorgehoben ist](assets/firefox_more_info_3.png)
 
-1. Wenn auf der Website TLS 1.0 angezeigt wird, finden Sie [TLS (Transport Layer Security)-Verschlüsselungsänderungen](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html?lang=de){target=_blank} Informationen zur TLS-Unterstützungsrichtlinie von [!DNL Target]. Um vorläufig Abhilfe zu schaffen (gültig bis 12. September 2018), wenden Sie sich zur Konfiguration mit der TLS[Version und der Domain an die &#x200B;](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)Kundenunterstützung“.
+1. Wenn auf der Website TLS 1.0 angezeigt wird, finden Sie [TLS (Transport Layer Security)-Verschlüsselungsänderungen](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html){target=_blank} Informationen zur TLS-Unterstützungsrichtlinie von [!DNL Target]. Um vorläufig Abhilfe zu schaffen (gültig bis 12. September 2018), wenden Sie sich zur Konfiguration mit der TLS[Version und der Domain an die ](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)Kundenunterstützung“.
 
 +++
 

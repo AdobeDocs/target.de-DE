@@ -3,6 +3,8 @@ keywords: Visual Experience Composer;Best Practices für Visual Experience Compo
 description: Erfahren Sie mehr über Best Practices, damit Ihre Erlebnisse bei der Verwendung von [!UICONTROL Visual Experience Composer] (VEC) wie erwartet funktionieren.
 title: Was sind [!UICONTROL Visual Experience Composer] Best Practices und Einschränkungen?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: cf51bfec-d7fa-4ec1-a5dc-35edefefd3e4
 TQID: 'https://experienceleague.adobe.com/upZDSyuS9VqUmYskNXrlYazhwRHmZGBpSR-cR-qliRs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2420'
 ht-degree: 7%
@@ -206,7 +208,7 @@ Jede Änderung erstellt ein neues Element in VEC. Mit der zweiten Aktion wird El
 
 Wenn ein Element mit Text und einer separaten Aktion hinzugefügt wird und dieses Element dann mit einem anderen Text bearbeitet, zeigt der Code-Editor beide Aktionen als separate Elemente an. Die Bearbeitung erstellt ein neues Element, das das ursprüngliche ändert und den bearbeiteten Text enthält. Wenn das ursprüngliche Element dann gelöscht wird, kann der bearbeitete Text das zu ändernde Element nicht finden und wird nicht angezeigt. Das zweite Element verbleibt in der Liste der Elemente, hat jedoch keine Auswirkungen auf die Seite, da das geänderte Element nicht mehr vorhanden ist.
 
-Siehe [Element-Selektoren, die im **[!UICONTROL Visual Experience Composer“ verwendet &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/vec-selectors.md#vec-selectors).
+Siehe [Element-Selektoren, die im **[!UICONTROL Visual Experience Composer“ verwendet ]**](/help/main/c-experiences/c-visual-experience-composer/vec-selectors.md#vec-selectors).
 
 +++
 
@@ -397,7 +399,7 @@ Wenn ein Bild in einem Mbox-Element ausgetauscht und dann die Größe entspreche
 
 +++
 
-+++ Nachdem ein Bild getauscht wurde, kann [!UICONTROL &#x200B; Aktion &#x200B;]Bearbeiten“ nicht mehr ausgewählt werden.
++++ Nachdem ein Bild getauscht wurde, kann [!UICONTROL  Aktion ]Bearbeiten“ nicht mehr ausgewählt werden.
 
 Nachdem das Bild getauscht wurde, kann die Scene7-URL nicht mehr bearbeitet werden.
 

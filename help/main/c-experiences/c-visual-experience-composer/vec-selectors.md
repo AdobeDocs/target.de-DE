@@ -3,6 +3,8 @@ keywords: Erlebnis-Targeting;Landingpage-Test
 description: Ein Elementselektor ist ein CSS-Ausdruck, mit dem ein oder mehrere Elemente identifiziert werden können. Erfahren Sie, wie Sie Elementauswahlen in Adobe [!DNL Target] Visual Experience Composer (VEC) verwenden.
 title: Kann ich Elementauswahlen im Visual Experience Composer (VEC) verwenden?
 feature: Visual Experience Composer (VEC)
+role: Admin, Developer
+level: Experienced
 exl-id: f4ddb30a-f599-4fe5-861c-2deeeb9a70dd
 TQID: 'https://experienceleague.adobe.com/sqvUyLFddt7HPHH62jwpOZmwTIMSg-hyLIUr8w-x7vg'
 product_v2:
@@ -18,12 +20,12 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '478'
 ht-degree: 4%
 ---
-# Element-Selektoren, die im [!UICONTROL Visual Experience Composer“ verwendet &#x200B;] {#vec-selectors}
+# Element-Selektoren, die im [!UICONTROL Visual Experience Composer“ verwendet ] {#vec-selectors}
 
 >[!BEGINSHADEBOX]
 

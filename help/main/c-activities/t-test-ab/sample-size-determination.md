@@ -3,6 +3,8 @@ keywords: AB;A/B;AB…n;Stichprobengröße;Stichprobengrößenrechner;Automatisc
 description: Erfahren Sie, wie lange ein A/B-Test ausgeführt wird. Für einen erfolgreichen A/B-Test in [!DNL Adobe Target] sind ausreichend Besucher erforderlich (Stichprobengröße), um die Konversionsrate zu verbessern.
 title: Wie lange sollte ich einen A/B-Test durchführen?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 4f4ce387-bbbe-44af-965b-affc3ee09d74
 TQID: 'https://experienceleague.adobe.com/KZ0Egi-KsoAgR7NBXsTXFXhanum8OgFEZz94lGaIQjs'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Customer experience
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '3140'
 ht-degree: 42%
@@ -46,7 +48,7 @@ Für eine erfolgreiche **[!UICONTROL A/B-]**-Aktivität in [!DNL Adobe Target] s
 
 Es ist verlockend, eine Aktivität zu stoppen, wenn eines der Angebote in den ersten Tagen der Aktivität besser oder schlechter abschneidet als die anderen. Wenn jedoch die Anzahl der Beobachtungen gering ist, ist die Wahrscheinlichkeit hoch, dass eine positive oder negative Steigerung nur zufällig beobachtet wurde, da die Konversionsrate als Durchschnitt einer geringen Besucherzahl ermittelt wurde. Wenn die Aktivität mehr Datenpunkte erfasst, nähern sich die Konversionsraten ihren eigentlichen, langfristigen Werten an.
 
-[!DNL Adobe Target] stellt Tools bereit, mit denen Sie sicherstellen können, dass Ihre Aktivität über eine ausreichend große Stichprobengröße verfügt, um Ihre Konversionsziele zu erreichen[&#x200B; nämlich &#x200B;](#auto-allocate)Automatische Zuordnung“ und den [Rechner für den Stichprobenumfang](#section_6B8725BD704C4AFE939EF2A6B6E834E6).
+[!DNL Adobe Target] stellt Tools bereit, mit denen Sie sicherstellen können, dass Ihre Aktivität über eine ausreichend große Stichprobengröße verfügt, um Ihre Konversionsziele zu erreichen[ nämlich ](#auto-allocate)Automatische Zuordnung“ und den [Rechner für den Stichprobenumfang](#section_6B8725BD704C4AFE939EF2A6B6E834E6).
 
 ## Automatische Zuordnung {#auto-allocate}
 
@@ -60,7 +62,7 @@ Bei Verwendung der **[!UICONTROL automatischen Zuordnung]** zeigt [!DNL Target] 
 
 Wenn Sie eine manuelle Aktivität vom Typ **[!UICONTROL A/B-Test]** anstelle von **[!UICONTROL Automatische Zuordnung]** verwenden, hilft Ihnen der Rechner für den [!DNL Target] Stichprobenumfang bei der Bestimmung der für einen erfolgreichen Test erforderlichen Stichprobengröße. Ein manueller A/B-Test ist ein Test mit festem Horizont, daher ist der Rechner hilfreich. Die Verwendung des Taschenrechners für eine Aktivität **[!UICONTROL Automatische Zuordnung]** ist optional, da **[!UICONTROL Automatische Zuordnung]** für Sie einen Gewinner bestimmt. Der Rechner liefert eine grobe Schätzung der benötigten Stichprobengröße. Im Folgenden finden Sie weiter Informationen zur Verwendung des Rechners.
 
-Rufen Sie vor der Einrichtung Ihres A/B-Tests den [!DNL Adobe Target] [Rechner für den Stichprobenumfang](https://experienceleague.adobe.com/tools/calculator/testcalculator.html?lang=de) auf. Sie können auch den [Stichprobengrößenrechner) in &#x200B;](/help/main/c-activities/sample-size-calculator.md) Benutzeroberfläche &quot;[!DNL Target]&quot; verwenden.
+Rufen Sie vor der Einrichtung Ihres A/B-Tests den [!DNL Adobe Target] [Rechner für den Stichprobenumfang](https://experienceleague.adobe.com/tools/calculator/testcalculator.html?lang=de) auf. Sie können auch den [Stichprobengrößenrechner) in ](/help/main/c-activities/sample-size-calculator.md) Benutzeroberfläche &quot;[!DNL Target]&quot; verwenden.
 
 ![Adobe Target-Stichprobengrößenrechner](/help/main/c-activities/t-test-ab/assets/sample_size_calculator-new.png)
 

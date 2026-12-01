@@ -3,6 +3,8 @@ keywords: responsiv;mobile Viewports;Viewport;Geräte;mobil;responsives Webdesig
 description: Mit mobilen Viewports können Sie sehen, wie Ihre Adobe-[!DNL Target] auf Screens in verschiedenen Größen aussehen. Hier finden Sie eine Liste häufig verwendeter Viewport-Größen und -Auflösungen.
 title: Wie verwende ich Mobile Viewports für responsive Erlebnisse?
 feature: Visual Experience Composer (VEC)
+role: User, Admin
+level: Intermediate
 exl-id: 1062e7a1-10b4-4746-bce9-67017978578d
 TQID: 'https://experienceleague.adobe.com/uBJtaoaCh28mRGwc-SlK-XhU6sOIK3RaT58-ZXxSsHw'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1126'
 ht-degree: 19%
@@ -78,7 +80,7 @@ Ein Viewport ist der Bereich des Bildschirms, den eine Web-Seite ausfüllt: die 
 
 +++
 
-Eine responsive Site wechselt bei bestimmten Bildschirmgrößen zu einem anderen Layout. Diese Größen werden als CSS Breakpoints oder [Medienabfragen) &#x200B;](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries). Wenn Sie die CSS Breakpoints der Website in [!DNL Target] speichern, können Sie jede Ansicht in der Vorschau anzeigen. Wenn Sie oben auf dem Display auf einen Viewport klicken, wird die Ansicht für diese Bildschirmgröße geöffnet.
+Eine responsive Site wechselt bei bestimmten Bildschirmgrößen zu einem anderen Layout. Diese Größen werden als CSS Breakpoints oder [Medienabfragen) ](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries). Wenn Sie die CSS Breakpoints der Website in [!DNL Target] speichern, können Sie jede Ansicht in der Vorschau anzeigen. Wenn Sie oben auf dem Display auf einen Viewport klicken, wird die Ansicht für diese Bildschirmgröße geöffnet.
 
 Um eine Aktivität für ein bestimmtes Gerät bereitzustellen, wählen Sie im Aktivitätsdiagramm die Zielgruppe für dieses Gerät aus und bearbeiten Sie dann die Seite für dieses Gerät im Mobile Web Composer. Mit demselben Tool können Sie eine Site anzeigen, die nicht reagiert, wenn die Aktivität auf ein bestimmtes Gerät abzielt. Um eine Aktivität auf allen Geräten auszuführen, wenden Sie kein Targeting an und zeigen Sie die Aktivität mit mobilen Viewports auf jeder Bildschirmgröße in der Vorschau an.
 
@@ -157,10 +159,10 @@ Das folgende Demovideo enthält Informationen zur Verwendung von Visual Experien
 * Erlebnisse für responsive Websites ansehen und erstellen
 * Überlagerungen zum Hervorheben von Elementtypen nutzen
 
->[!VIDEO](https://video.tv.adobe.com/v/30166?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17401)
 
 ### Kontovoreinstellungen in Adobe Target ![Übersichts-Badge](/help/main/assets/overview.png)
 
 Dieses Video enthält Informationen zum Einrichten von mobilen Viewports, beginnend um 4:40 Uhr im Video.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507632?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17379)

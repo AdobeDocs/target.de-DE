@@ -3,6 +3,8 @@ keywords: Inhaltsbibliothek;Assets;Suche;Filter
 description: Erfahren Sie, wie Sie in der Bibliothek [!UICONTROL Angebote] nach Code- und Bildangeboten suchen.
 title: Wie kann ich in der Angebotsbibliothek nach Inhalten suchen?
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 68ff0da5-4556-493e-b6b3-7bcbba320d57
 TQID: 'https://experienceleague.adobe.com/xtTQAyp8W-kfGyICiennKS-122Ltte2bZr-i0o7nkYw'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '281'
 ht-degree: 0%
@@ -52,7 +54,7 @@ Suchen nach Assets anhand von Keywords in der [!UICONTROL Angebote]-Bibliothek i
      * [!UICONTROL Multimedia]
      * [!UICONTROL Archive]
    * **[!UICONTROL Dateigröße]**: Verwenden Sie den Schieberegler, um die gewünschte Dateigröße auszuwählen: [!UICONTROL Kleinste], [!UICONTROL Klein], [!UICONTROL Medium], [!UICONTROL Groß] oder [!UICONTROL Größte].
-   * **[!UICONTROL Zuletzt geändert]**: Verwenden Sie den Schieberegler, um den Zeitraum auszuwählen: [!UICONTROL Zuletzt &#x200B;], [!UICONTROL Stunde], [!UICONTROL Tag], [!UICONTROL Woche], [!UICONTROL Monat], [!UICONTROL Jahr] oder [!UICONTROL Alle Assets].
+   * **[!UICONTROL Zuletzt geändert]**: Verwenden Sie den Schieberegler, um den Zeitraum auszuwählen: [!UICONTROL Zuletzt ], [!UICONTROL Stunde], [!UICONTROL Tag], [!UICONTROL Woche], [!UICONTROL Monat], [!UICONTROL Jahr] oder [!UICONTROL Alle Assets].
    * **[!UICONTROL Genehmigungsstatus]**: [!UICONTROL Genehmigt] oder [!UICONTROL Abgelehnt]
    * **[!UICONTROL Ablaufstatus]**: [!UICONTROL Expired].
    * **[!UICONTROL Durchschnittsbewertung]**: 1 bis 5.

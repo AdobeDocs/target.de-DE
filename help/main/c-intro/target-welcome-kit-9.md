@@ -3,6 +3,8 @@ keywords: Welcome Kit; Target Welcome Kit; Intro; Einführung; Erste Schritte
 description: Sie haben Ihre erste Aktivität in Adobe Target erstellt. Wie geht es weiter? In diesem Artikel finden Sie Links zu weiteren Ressourcen, Tutorials und Videoanleitungen.
 title: Wo finde ich weitere Ressourcen, um Target effektiver nutzen zu können?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 76bd62e6-07fa-40b9-9d81-529a825500fb
 TQID: 'https://experienceleague.adobe.com/gnPAfU7eUX1v-Ku2KYzbn4l1SNqdLLtwcnpbVbiyrQM'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '708'
 ht-degree: 77%
@@ -65,6 +67,6 @@ Wir haben Ihnen eine gut sortierte Liste nützlicher Informationen zusammengeste
 
 * **Adobe Target-Homepage**: Die Startseite von [!DNL Adobe Target] – hier erfahren Sie mehr über unsere Angebote, Features und die neuesten Kundenerfolge. Siehe [Adobe Target](https://www.adobe.com/de/marketing/target.html).
 * **Unser Blog**: Informieren Sie sich über Neuerungen und lassen Sie sich durch Tipps und Kundenerfolge inspirieren. Folgen Sie dem [Target-Blog](https://blog.adobe.com/en/topics/target).
-* **Experience League**: Entdecken Sie Anleitungen, Veranstaltungen und Schulungen für einen besseren Start Ihres Geschäfts mit Erlebnissen. Treten Sie der Target-Community bei und finden Sie Antworten auf Ihre Fragen. Siehe [Adobe Experience League-Homepage](https://experienceleague.adobe.com/de?lang=de#home).
+* **Experience League**: Entdecken Sie Anleitungen, Veranstaltungen und Schulungen für einen besseren Start Ihres Geschäfts mit Erlebnissen. Treten Sie der Target-Community bei und finden Sie Antworten auf Ihre Fragen. Siehe [Adobe Experience League-Homepage](https://experienceleague.adobe.com/?lang=de#home).
 * **Adobe Target-Zertifizierung**: Lassen Sie sich durch die neuen Adobe Target-Prüfungen als Adobe-Experte zertifizieren. Planen Sie hier Ihr Schulungen und Prüfungen. Siehe [Schulung und Zertifizierung](/help/main/c-intro/training-and-certification.md).
 * **Adobe Target-Versionshinweise**: Informationen zu den Funktionen, Verbesserungen und Fehlerbehebungen in jeder [!DNL Target Standard]- und [!DNL Target Premium]-Version. Sie finden hier auch Versionshinweise zu den APIs, SDKs und der JavaScript-Bibliothek (at.js) von Target sowie zu anderen Plattformänderungen. Siehe [Target-Versionshinweise (aktuell)](/help/main/r-release-notes/release-notes.md).
