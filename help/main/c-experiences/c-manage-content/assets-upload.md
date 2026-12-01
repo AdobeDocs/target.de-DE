@@ -32,7 +32,7 @@ ht-degree: 0%
 
 >[!ENDSHADEBOX]
 
-Bilder, die in die [!UICONTROL Bildangebote“ hochgeladen ], werden zu Bildangeboten, die von -Aktivitäten verwendet werden können. Bildangebote, die nicht mehr benötigt werden, können gelöscht werden.
+Bilder, die in die [!UICONTROL Bildangebote“ hochgeladen &#x200B;], werden zu Bildangeboten, die von -Aktivitäten verwendet werden können. Bildangebote, die nicht mehr benötigt werden, können gelöscht werden.
 
 ## Hinzufügen von Bildangeboten zur Liste
 
@@ -50,7 +50,7 @@ Beim Löschen wird ein Bildangebot oder ein Ordner aus der Bibliothek entfernt. 
 1. (Bedingt) Um zwischen der [!UICONTROL Kartenansicht] und der [!UICONTROL Listenansicht] umzuschalten, klicken Sie auf das [!UICONTROL Kartenansicht]-Symbol ( ![Kartenansichtssymbol](/help/main/assets/icons/ViewCard.svg) ) oder das [!UICONTROL Listenansicht]-Symbol ( ![Listenansicht-Symbol](/help/main/assets/icons/ViewList.svg) ) in der oberen rechten Ecke der Inhaltsbibliothek.
 1. Wählen Sie das Bildangebot oder den Ordner aus:
 
-   * Bewegen [!UICONTROL  in der ] den Mauszeiger über das Bildangebot oder den Ordner und klicken Sie dann auf das **[!UICONTROL Auswählen]**-Symbol ( ![Auswählen](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
-   * Klicken [!UICONTROL  in der ] auf die Miniaturansicht links in der Liste.
+   * Bewegen [!UICONTROL &#x200B; in der &#x200B;] den Mauszeiger über das Bildangebot oder den Ordner und klicken Sie dann auf das **[!UICONTROL Auswählen]**-Symbol ( ![Auswählen](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
+   * Klicken [!UICONTROL &#x200B; in der &#x200B;] auf die Miniaturansicht links in der Liste.
 
 1. Klicken Sie auf das **[!UICONTROL Löschen]**-Symbol ( ![Löschen-Symbol](/help/main/assets/icons/DeleteOutline.svg) ).

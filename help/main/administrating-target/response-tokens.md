@@ -209,7 +209,7 @@ Mit dem folgenden Code-Beispiel wird direkt ein benutzerdefinierter [!DNL at.js]
 
 **Welche Rolle wird zum Aktivieren oder Deaktivieren von Antwort-Token benötigt?**
 
-Antwort-Token können nur von Benutzenden mit der Rolle [!DNL Target]Administrator[!UICONTROL  aktiviert ] deaktiviert werden.
+Antwort-Token können nur von Benutzenden mit der Rolle [!DNL Target]Administrator[!UICONTROL &#x200B; aktiviert &#x200B;] deaktiviert werden.
 
 **Was passiert, wenn ich [!DNL Platform Web SDK] 2.6.0 (oder früher) verwende?**
 

@@ -111,7 +111,7 @@ Real-Time CDP-Profilattribute können für [!DNL Target] freigegeben werden, um 
 
 Beachten Sie Folgendes:
 
-* Attribute innerhalb eines Angebots müssen aus derselben [!UICONTROL Experience Platform]-Sandbox stammen. (Anders ausgedrückt: Ein Angebot darf keine Attribute aus verschiedenen [!UICONTROL Experience Platform-Sandboxes ].)
+* Attribute innerhalb eines Angebots müssen aus derselben [!UICONTROL Experience Platform]-Sandbox stammen. (Anders ausgedrückt: Ein Angebot darf keine Attribute aus verschiedenen [!UICONTROL Experience Platform-Sandboxes &#x200B;].)
 * Attribute innerhalb eines Angebots können aus verschiedenen Quellen stammen, nämlich aus dem [!DNL Target] und dem [!UICONTROL Experience Platform]Profil. (Mit anderen Worten: Sie können Attribute unabhängig davon kombinieren, ob sie aus dem [!DNL Target] oder dem [!UICONTROL Experience Platform]-Profil stammen.)
 * Bei der Definition eines Angebots können Sie Standardwerte für [!UICONTROL Real-Time CDP-Profilattribute] zuweisen, falls das Attribut keinen expliziten Wert hat. Wenn beispielsweise eine Einverständnis- oder Governance-Richtlinie das im Personalisierungsdienst verwendete Attribut blockiert, kann stattdessen der Standardwert verwendet werden.
 * [!DNL Target] unterstützt nur den Datentyp „Zeichenfolge“ für [!DNL Adobe Experience Platform] Profilattribute, die in Angeboten verwendet werden sollen. Attribute vom Typ „Zuordnung“ und „Array“ werden noch nicht unterstützt.
@@ -122,7 +122,7 @@ Als Fachkraft für Online-Marketing möchten Sie, dass das AEP/Unified Profile A
 
 So erstellen Sie ein JSON-Angebot, um AEP-/Unified Profile-Attribute für [!DNL Target] freizugeben:
 
-1. Wählen [ beim Erstellen eines JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md)Angebots in der **[!UICONTROL Quelle auswählen]** die Option **[!UICONTROL Adobe Experience Platform]** aus.
+1. Wählen [&#x200B; beim Erstellen eines JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md)Angebots in der **[!UICONTROL Quelle auswählen]** die Option **[!UICONTROL Adobe Experience Platform]** aus.
 1. Wählen Sie in **[!UICONTROL Liste Profil-Sandbox-]** auswählen die gewünschte Sandbox aus.
 1. Wählen Sie in **[!UICONTROL Liste Profilattribut]** die gewünschten Attribute aus.
 1. (Optional) Wählen Sie aus der **[!UICONTROL Standardwert einfügen]** die gewünschten Werte aus.

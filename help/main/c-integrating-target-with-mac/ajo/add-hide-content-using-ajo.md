@@ -36,7 +36,7 @@ In diesem Anwendungsbeispiel werden die geheimen Daten für effektive Inhaltsän
 
 In diesem Anwendungsbeispiel wird gezeigt, wie vertraute Aufgaben, wie z. B. A/B-Tests mit einer [A/B-Test](/help/main/c-activities/t-test-ab/test-ab.md)-Aktivität, mithilfe von [!DNL Journey Optimizer] statt [!DNL Adobe Target] durchgeführt werden können.
 
-In diesem Anwendungsbeispiel wird gezeigt, wie Sie mit [!DNL Adobe Target], A/B-Tests mit einer [A/B-Test-Aktivität, ](/help/main/c-activities/t-test-ab/test-ab.md) mit [!DNL Journey Optimizer] vertraute Aufgaben ausführen können.
+In diesem Anwendungsbeispiel wird gezeigt, wie Sie mit [!DNL Adobe Target], A/B-Tests mit einer [A/B-Test-Aktivität, &#x200B;](/help/main/c-activities/t-test-ab/test-ab.md) mit [!DNL Journey Optimizer] vertraute Aufgaben ausführen können.
 
 ## Vorteile und Nutzen
 
@@ -74,7 +74,7 @@ Führen Sie die folgenden Schritte aus, um Komponenten hinzuzufügen oder Kompon
 
 1. (Bedingt) Klicken Sie im Abschnitt **[!UICONTROL Zielgruppe]** auf **[!UICONTROL Zielgruppe]** und wählen Sie die gewünschte Zielgruppe aus.
 
-   In diesem Anwendungsfall können Sie die Kampagne für &quot;[!UICONTROL  Besucher“ aktivieren ]Standard).
+   In diesem Anwendungsfall können Sie die Kampagne für &quot;[!UICONTROL &#x200B; Besucher“ aktivieren &#x200B;]Standard).
 
 1. Wählen Sie im **[!UICONTROL Aktion]**-Abschnitt **[!UICONTROL Web]** aus der Dropdown-Liste **[!UICONTROL Aktion]** aus und wählen oder erstellen Sie dann eine neue Web-Konfiguration.
 

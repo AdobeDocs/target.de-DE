@@ -49,7 +49,7 @@ Die folgende Regel richtet sich beispielsweise an Besucherinnen und Besucher, di
 
    ![Audiences_list image](assets/audiences_list.png)
 
-1. Klicken Sie in [!UICONTROL  Liste ]Zielgruppen“ auf **[!UICONTROL Zielgruppe erstellen]**.
+1. Klicken Sie in [!UICONTROL &#x200B; Liste &#x200B;]Zielgruppen“ auf **[!UICONTROL Zielgruppe erstellen]**.
 
    Oder
 

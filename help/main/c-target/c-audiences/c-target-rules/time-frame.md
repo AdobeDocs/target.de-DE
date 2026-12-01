@@ -57,7 +57,7 @@ Beispielsweise können Sie mit der [kombinierten Ad-hoc-Zielgruppenfunktion](/he
 
    >[!NOTE]
    >
-   >Die Zeitzone für [!UICONTROL Wochen- und ]) wird als GMT +/- NN:NN angezeigt, wobei NN:NN der Versatz zum GMT ist und die Zeitzone auf Kontoebene und nicht die Zeitzone des Besuchers widerspiegelt. Beispielsweise würde die Zeitzone Kaliforniens für Pacific Daylight Time als GMT -07:00 angezeigt.
+   >Die Zeitzone für [!UICONTROL Wochen- und &#x200B;]) wird als GMT +/- NN:NN angezeigt, wobei NN:NN der Versatz zum GMT ist und die Zeitzone auf Kontoebene und nicht die Zeitzone des Besuchers widerspiegelt. Beispielsweise würde die Zeitzone Kaliforniens für Pacific Daylight Time als GMT -07:00 angezeigt.
 
 1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
 

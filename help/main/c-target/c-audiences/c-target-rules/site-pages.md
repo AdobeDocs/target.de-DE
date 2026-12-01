@@ -45,7 +45,7 @@ Sie können Besucherinnen und Besucher mithilfe von [!DNL Adobe Target] ansprech
 
      Die folgenden Optionen sind in der zweiten Dropdown-Liste verfügbar, wenn Sie diese Option auswählen:
 
-     * [!UICONTROL URL] (Weitere Informationen dazu, wie [!DNL Target] URLs auswertet, finden Sie unter [Häufig gestellte Fragen zu Zielen und ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md))
+     * [!UICONTROL URL] (Weitere Informationen dazu, wie [!DNL Target] URLs auswertet, finden Sie unter [Häufig gestellte Fragen zu Zielen und &#x200B;](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md))
      * [!UICONTROL Domain]
      * [!UICONTROL Abfrage]
      * [!UICONTROL Subdomain]
@@ -128,7 +128,7 @@ Sie können Website-Zielgruppen auch mit einem eigenen „benutzerdefinierten Ab
 
 Verwenden Sie:
 
-* Abfrageparameter, wenn die vom Benutzer ausgewählte Regel &quot;[!UICONTROL  Seite], [!UICONTROL Landingpage] oder &quot;[!UICONTROL &quot; ]
+* Abfrageparameter, wenn die vom Benutzer ausgewählte Regel &quot;[!UICONTROL &#x200B; Seite], [!UICONTROL Landingpage] oder &quot;[!UICONTROL &quot; &#x200B;]
 * Kopfzeile, wenn die vom Benutzer ausgewählte Regel eine HTTP-Kopfzeile ist
 
 ## Fehlerbehebung {#ts}

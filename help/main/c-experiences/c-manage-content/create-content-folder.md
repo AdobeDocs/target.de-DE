@@ -63,7 +63,7 @@ In Bildangebotsordnern werden die Bildangebote auf der Registerkarte [!UICONTROL
 
 1. (Optional) Geben Sie einen **[!UICONTROL Namen]** für den Ordner ein.
 1. (Optional) Wählen Sie **[!UICONTROL Privat]**, damit der Ordner und sein Inhalt nur für den Ersteller sichtbar sind.
-1. (Optional) Wählen Sie **[!UICONTROL In der Listenansicht neu anordnen]**, damit der Ersteller und andere die Position des Ordners in der [!UICONTROL Listenansicht“ ] können.
+1. (Optional) Wählen Sie **[!UICONTROL In der Listenansicht neu anordnen]**, damit der Ersteller und andere die Position des Ordners in der [!UICONTROL Listenansicht“ &#x200B;] können.
 1. Klicken Sie **[!UICONTROL Erstellen]**.
 
 >[!NOTE]

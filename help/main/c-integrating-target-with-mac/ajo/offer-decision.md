@@ -53,7 +53,7 @@ Um Angebotsentscheidungen in [!DNL Target] zu verwenden, benötigen Sie Folgende
 
   Die Funktion ist nicht verfügbar, wenn [!DNL Target] mit at.js oder anderen [!DNL Target] SDKs implementiert wird.
 
-* [!DNL Adobe Journey Optimizer Ultimate] (AJO + Offer Decisioning) oder [!DNL Adobe Experience Platform] und das Add-on {2]Offer Decisioning} Application Service .[!UICONTROL 
+* [!DNL Adobe Journey Optimizer Ultimate] (AJO + Offer Decisioning) oder [!DNL Adobe Experience Platform] und das Add-on {2Offer Decisioning} Application Service .
 
 ## Beispiele für Anwendungsfälle
 
@@ -84,11 +84,11 @@ In [!DNL Adobe Journey Optimizer] können Sie ein personalisiertes Homepage-Hero
 
    >[!NOTE]
    >
-   >Sie können auch ein Erlebnis erstellen, das [!UICONTROL Angebotsentscheidungen] im [[!UICONTROL formularbasierten Experience Composer) ]](/help/main/c-experiences/form-experience-composer.md).
+   >Sie können auch ein Erlebnis erstellen, das [!UICONTROL Angebotsentscheidungen] im [[!UICONTROL formularbasierten Experience Composer) &#x200B;]](/help/main/c-experiences/form-experience-composer.md).
 
 1. Klicken Sie **[!UICONTROL Inhalt ersetzen]** und anschließend auf **[!UICONTROL Angebotsentscheidung]**.
 
-   Die Option [!UICONTROL Angebotsentscheidung] ist nur beim Bearbeiten oder Erstellen [[!UICONTROL  manuellen A/B]](/help/main/c-activities/t-test-ab/test-ab.md#types)Tests oder [[!UICONTROL Erlebnis-Targeting]](/help/main/c-activities/t-experience-target/experience-target.md) (XT) verfügbar. Diese Option steht für andere Aktivitätstypen nicht zur Verfügung. Die verfügbaren Optionen im Menü variieren je nach ausgewähltem Element.
+   Die Option [!UICONTROL Angebotsentscheidung] ist nur beim Bearbeiten oder Erstellen [[!UICONTROL &#x200B; manuellen A/B]](/help/main/c-activities/t-test-ab/test-ab.md#types)Tests oder [[!UICONTROL Erlebnis-Targeting]](/help/main/c-activities/t-experience-target/experience-target.md) (XT) verfügbar. Diese Option steht für andere Aktivitätstypen nicht zur Verfügung. Die verfügbaren Optionen im Menü variieren je nach ausgewähltem Element.
 
    ![Optionsmenü im Visual Experience Composer](assets/options-menu.png)
 
@@ -102,13 +102,13 @@ In [!DNL Adobe Journey Optimizer] können Sie ein personalisiertes Homepage-Hero
 
    ![Dialogfeld Angebotsentscheidung auswählen](/help/main/c-integrating-target-with-mac/ajo/assets/select-offer-decision.png)
 
-   Ihre Website wird in VEC angezeigt, wo Sie die neu erstellte Angebotsentscheidung in der Leiste [!UICONTROL Änderungen] sehen können. Sie können unten in der Leiste „Angebotsentscheidung[!UICONTROL  auf ein Angebot ][!UICONTROL  Angebotsvorschau] klicken, um die Angebotsentscheidung zu untersuchen.
+   Ihre Website wird in VEC angezeigt, wo Sie die neu erstellte Angebotsentscheidung in der Leiste [!UICONTROL Änderungen] sehen können. Sie können unten in der Leiste „Angebotsentscheidung[!UICONTROL &#x200B; auf ein Angebot &#x200B;]&#x200B;[!UICONTROL &#x200B; Angebotsvorschau] klicken, um die Angebotsentscheidung zu untersuchen.
 
    <!--You can examine the various offers contained in the offer by clicking the appropriate icon at the bottom of the [!UICONTROL Offer Preview] dialog box, including the fallback offer. A fallback offer is the default offer displayed when a visitor is not eligible for any of the personalized offers in the collection.-->
 
    ![Angebotsvorschau](assets/offer-preview2.png)
 
-1. Schließen Sie die Erstellung der Aktivität ab[!UICONTROL  indem Sie die Schritte ]Zielgruppenbestimmung[!UICONTROL  und Ziele und Einstellungen] des dreiteiligen geleiteten Workflows abschließen.
+1. Schließen Sie die Erstellung der Aktivität ab[!UICONTROL &#x200B; indem Sie die Schritte &#x200B;]Zielgruppenbestimmung[!UICONTROL &#x200B; und Ziele und Einstellungen] des dreiteiligen geleiteten Workflows abschließen.
 
    >[!IMPORTANT]
    >
@@ -122,7 +122,7 @@ Beachten Sie bei der Arbeit mit Angebotsentscheidungen die folgenden Information
 
 * Die [!DNL Target]/[!DNL Adobe Journey Optimizer]-Integration unterstützt nur [manuelle [!UICONTROL A/B-]](/help/main/c-activities/t-test-ab/test-ab.md#types)- und [[!UICONTROL Experience Targeting]](/help/main/c-activities/t-experience-target/experience-target.md)-Aktivitäten (XT). Diese Funktion ist für andere Aktivitätstypen nicht verfügbar.
 
-* Sie können [[!UICONTROL Analytics) nicht als Berichtsquelle ]](/help/main/c-integrating-target-with-mac/a4t/a4t.md)A4T) verwenden, wenn Sie Angebotsentscheidungen in einer Aktivität verwenden. Wählen Sie [!DNL Target] als Berichtsquelle auf der Seite [!UICONTROL Ziele und Einstellungen] während der Aktivitätseinrichtung, wenn Sie Angebotsentscheidungen in der Aktivität verwenden.
+* Sie können [[!UICONTROL Analytics) nicht als Berichtsquelle &#x200B;]](/help/main/c-integrating-target-with-mac/a4t/a4t.md)A4T) verwenden, wenn Sie Angebotsentscheidungen in einer Aktivität verwenden. Wählen Sie [!DNL Target] als Berichtsquelle auf der Seite [!UICONTROL Ziele und Einstellungen] während der Aktivitätseinrichtung, wenn Sie Angebotsentscheidungen in der Aktivität verwenden.
 
 * Angebote mit dem Inhaltstyp text/html unterstützen nicht die Bereitstellung von deliveryURL-Inhalten. Die deliveryURL wird vom [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) nur dann unterstützt, wenn der Client für das explizite Abrufen und Erstellen des Inhalts verantwortlich ist.
 

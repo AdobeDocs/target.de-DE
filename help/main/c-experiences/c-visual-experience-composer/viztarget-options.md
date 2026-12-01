@@ -1,6 +1,6 @@
 ---
 keywords: Visual Experience Composer-Optionen;Experience Composer-Optionen;Erlebnisoptionen;Text bearbeiten;HTML bearbeiten;Text/HTML bearbeiten;Hintergrundfarbe bearbeiten;Hintergrundfarbe;Element einfügen;Link bearbeiten;Visual Experience Composer-Link;CSS-Klasse bearbeiten;CSS-Klasse;CSS-Klasse;Angebot wechseln;Angebot vertauschen;Bild vertauschen;Bild vertauschen;Element entfernen;Element entfernen;Element ausblenden;Element neu anordnen;Element verschieben;Elementgröße ändern;Element vergrößern;Auswahl erweitern;zu diesem Link navigieren;Link navigieren;navigieren;Link navigieren;Link navigieren;Link;Rückgängig;Wiederholen;Wiederholen;benutzerspezifische Ereignisse;Ereignisse;Web-Komponenten;Angebot Entscheidung;Offer Decisioning
-description: Erkunden Sie die im [!DNL Adobe Target] ([!UICONTROL  Experience Composer] (VEC) verfügbaren Optionen.
+description: Erkunden Sie die im [!DNL Adobe Target] ([!UICONTROL &#x200B; Experience Composer] (VEC) verfügbaren Optionen.
 title: Visual Experience Composer-Optionen
 feature: Visual Experience Composer (VEC)
 role: User
@@ -43,7 +43,7 @@ Der aktualisierte [!UICONTROL Visual Experience Composer] (VEC) wurde mit der [!
 
 >[!IMPORTANT]
 >
->Der aktualisierte [!UICONTROL Visual Experience ]) erfordert die Erweiterung [!DNL Adobe Experience Cloud] [[!UICONTROL Visual Editing Helper], ](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) auf der [!DNL Chrome Web Store] verfügbar ist.
+>Der aktualisierte [!UICONTROL Visual Experience &#x200B;]) erfordert die Erweiterung [!DNL Adobe Experience Cloud] [[!UICONTROL Visual Editing Helper], &#x200B;](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) auf der [!DNL Chrome Web Store] verfügbar ist.
 
 VEC wird geöffnet, wenn eine Aktivität erstellt oder bearbeitet wird.
 
@@ -59,7 +59,7 @@ Die [!UICONTROL Erlebnisse] Leiste auf der linken Seite des VEC verwaltet die Er
 
 ![Leiste „Erlebnisse“](/help/main/c-experiences/c-visual-experience-composer/assets/experiences-panel.png)
 
-Die folgenden Optionen sind in der Leiste &quot;[!UICONTROL &quot; ]:
+Die folgenden Optionen sind in der Leiste &quot;[!UICONTROL &quot; &#x200B;]:
 
 * **Erlebnis anzeigen**: Klicken Sie auf das Erlebnis, um es auf der Arbeitsfläche [!UICONTROL Design] anzuzeigen.
 * **Erlebnis hinzufügen**: Klicken Sie auf das Symbol **[!UICONTROL Hinzufügen]** ( ![Symbol hinzufügen](/help/main/assets/icons/Add.svg) ), um ein Erlebnis zu erstellen, und konfigurieren Sie es dann nach Bedarf.
@@ -133,7 +133,7 @@ So fügen Sie einem Erlebnis eine neue Komponente hinzu:
 
 ### [!UICONTROL Änderungen] Leiste
 
-Um die Leiste [!UICONTROL Änderungen] zu öffnen, klicken Sie auf das Symbol [!UICONTROL Änderungen anzeigen] ( ![Leiste „Änderungen ](/help/main/assets/icons/History.svg) anzeigen„) in der Leiste [!UICONTROL Komponenten].
+Um die Leiste [!UICONTROL Änderungen] zu öffnen, klicken Sie auf das Symbol [!UICONTROL Änderungen anzeigen] ( ![Leiste „Änderungen &#x200B;](/help/main/assets/icons/History.svg) anzeigen„) in der Leiste [!UICONTROL Komponenten].
 
 ![Leiste „Änderungen](/help/main/c-experiences/c-visual-experience-composer/assets/modifications-panel.png)
 
@@ -151,7 +151,7 @@ Klicken Sie auf das Symbol **[!UICONTROL Weitere Optionen]** ( ![Symbol Mehr Akt
 
 ### [!UICONTROL Design] Arbeitsfläche
 
-Die [!UICONTROL Design]-Arbeitsfläche ermöglicht die Auswahl von Viewports, einschließlich „Fit-to-Screen“, [!UICONTROL Desktop], [!UICONTROL Tablet], [!UICONTROL Mobile Landscape] und [!UICONTROL Mobile Portrait]. Standardmäßig passt die Arbeitsfläche die Seite zusammen mit den im Abschnitt „Administration[ definierten ](/help/main/administrating-target/visual-experience-composer-set-up.md) an den Bildschirm an.
+Die [!UICONTROL Design]-Arbeitsfläche ermöglicht die Auswahl von Viewports, einschließlich „Fit-to-Screen“, [!UICONTROL Desktop], [!UICONTROL Tablet], [!UICONTROL Mobile Landscape] und [!UICONTROL Mobile Portrait]. Standardmäßig passt die Arbeitsfläche die Seite zusammen mit den im Abschnitt „Administration[&#x200B; definierten &#x200B;](/help/main/administrating-target/visual-experience-composer-set-up.md) an den Bildschirm an.
 
 ![Viewport-Optionen](/help/main/c-experiences/c-visual-experience-composer/assets/viewports.png)
 
@@ -217,7 +217,7 @@ Wenn Text in einer [!UICONTROL A/B-Test]-Aktivität ausgewählt wird, sieht der 
 
 ![VEC mit ausgewähltem Text](/help/main/c-experiences/c-visual-experience-composer/assets/vec-text.png)
 
-Klicken Sie auf [!UICONTROL  Symbol ] anzeigen ( ![Symbol Änderungen anzeigen](/help/main/assets/icons/History.svg) ), um die Änderungen am Erlebnis anzuzeigen.
+Klicken Sie auf [!UICONTROL &#x200B; Symbol &#x200B;] anzeigen ( ![Symbol Änderungen anzeigen](/help/main/assets/icons/History.svg) ), um die Änderungen am Erlebnis anzuzeigen.
 
 Das Menü am oberen Rand des Textelements bietet die folgenden Möglichkeiten:
 
@@ -276,5 +276,5 @@ Die DOM-Pfad-Funktion ist auch verfügbar, wenn Sie das [Klick-Tracking](/help/m
 * [[!DNL Target Standard/Premium] 25.2.1 (17. Februar 2025) Versionshinweise](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): Eine Zusammenfassung der wichtigsten Änderungen an der Benutzeroberfläche in [!DNL Target] für , [!UICONTROL Recommendations] und [!UICONTROL Visual Experience Composer] (VEC).
 * [[!DNL Target Standard/Premium] 25.1.1 (9. Januar 2025) Versionshinweise](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): Eine Zusammenfassung der wichtigsten Änderungen an der Benutzeroberfläche in [!DNL Target] für die [!UICONTROL Angebotsbibliothek].
 * [Grundlegendes zur  [!DNL Target] -Benutzeroberfläche](/help/main/c-intro/understand-the-target-ui.md): Ein kurzer Überblick, um sich mit [!DNL Target] vertraut zu machen, mit Links zu detaillierteren Informationen und schrittweisen Anweisungen.
-* [[!UICONTROL Änderungen ] Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): Die Unterschiede zwischen der alten und der aktualisierten Version des VEC.
+* [[!UICONTROL Änderungen &#x200B;] Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): Die Unterschiede zwischen der alten und der aktualisierten Version des VEC.
 * [[!DNL Target] Häufig gestellte Fragen zur Aktualisierung der Benutzeroberfläche](/help/main/c-intro/updated-ui-faq.md) Antworten auf häufige Fragen zur neuen [!DNL Target]-Benutzeroberfläche und zum [!UICONTROL Visual Experience Composer] (VEC), einschließlich Navigationsänderungen, Funktionsspeicherorte und der Einstellung des Umschalters für die temporäre Benutzeroberfläche.

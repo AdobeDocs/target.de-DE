@@ -80,7 +80,7 @@ Jede Aktivität benötigt einen Namen, mindestens einen Speicherort und die Ziel
 
 1. Klicken Sie auf **[!UICONTROL Zielgruppenverfeinerungen hinzufügen]**, wählen Sie eine oder mehrere [Zielgruppen](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522) aus und klicken Sie dann auf **[!UICONTROL Fertig]**.
 
-   Im **[!UICONTROL formularbasierten Experience Composer]** wurden Verfeinerungen durch die vollständige Funktionalität von Audiences ersetzt. Verfeinerungen vorhandener Aktivitäten wurden auf [Zielgruppen nur für Aktivitäten“ ](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483).
+   Im **[!UICONTROL formularbasierten Experience Composer]** wurden Verfeinerungen durch die vollständige Funktionalität von Audiences ersetzt. Verfeinerungen vorhandener Aktivitäten wurden auf [Zielgruppen nur für Aktivitäten“ &#x200B;](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483).
 
 ## Hinzufügen von Inhalten zu einem Speicherort {#add-content}
 
@@ -129,7 +129,7 @@ Verwenden Sie diese Optionen, um ein neues Code-Angebot für den Standort zu ers
 ### Hinzufügen einer Empfehlung oder einer Angebotsentscheidung
 
 * **[!UICONTROL Empfehlung hinzufügen]**: verfügbar für **[!UICONTROL Recommendations]**-Aktivitäten. Wählen Sie den Seitentyp aus und folgen Sie dann den Schritten in der Benutzeroberfläche. Die Karte Ausgewählte Kriterien enthält auch einen direkten Link zur Bearbeitung dieser Kriterien. Siehe [Erstellen einer Recommendations-Aktivität](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity).
-* **[!UICONTROL Angebotsentscheidung hinzufügen]**: Diese Option ist nur auf der Seite **[!UICONTROL Targeting]** des dreistufigen geleiteten Workflows für manuelle **[!UICONTROL A/B-Test]**- und **[!UICONTROL Experience Targeting]** (XT)-Aktivitäten verfügbar. Fügt der Aktivität ein in [!DNL Adobe Journey Optimizer] erstelltes Angebot hinzu, um bei der Angebotsentscheidung das beste dynamische Angebot und Erlebnis zu bieten. Siehe [Verwenden von ](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md).
+* **[!UICONTROL Angebotsentscheidung hinzufügen]**: Diese Option ist nur auf der Seite **[!UICONTROL Targeting]** des dreistufigen geleiteten Workflows für manuelle **[!UICONTROL A/B-Test]**- und **[!UICONTROL Experience Targeting]** (XT)-Aktivitäten verfügbar. Fügt der Aktivität ein in [!DNL Adobe Journey Optimizer] erstelltes Angebot hinzu, um bei der Angebotsentscheidung das beste dynamische Angebot und Erlebnis zu bieten. Siehe [Verwenden von &#x200B;](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md).
 
 ## Aktivität abschließen
 

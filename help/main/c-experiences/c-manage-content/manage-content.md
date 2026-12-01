@@ -41,10 +41,10 @@ Die [!UICONTROL Angebote]-Bibliothek enthält die Angebote, die über [!DNL Targ
 Die Bibliothek bietet einen Überblick über alle Code- und Bildangebote mit den folgenden Elementen, die im Screenshot nummeriert sind:
 
 1. **Linke Navigationsleiste**: Wechselt zwischen der Anzeige von [!UICONTROL Code-Angeboten] und [!UICONTROL Bildangeboten].
-1. **[!UICONTROL Symbol ]Ordner anzeigen/[!UICONTROL Ordner ausblenden]** ( ![Symbol zum Anzeigen/Ausblenden von Filtern](/help/main/assets/icons/RailLeft.svg) ): Schaltet die Anzeige der Ordnerstruktur der Angebote ein oder aus. Weitere Informationen finden Sie unter [Erstellen von ](/help/main/c-experiences/c-manage-content/create-content-folder.md).
+1. **[!UICONTROL Symbol &#x200B;]Ordner anzeigen/[!UICONTROL Ordner ausblenden]** ( ![Symbol zum Anzeigen/Ausblenden von Filtern](/help/main/assets/icons/RailLeft.svg) ): Schaltet die Anzeige der Ordnerstruktur der Angebote ein oder aus. Weitere Informationen finden Sie unter [Erstellen von &#x200B;](/help/main/c-experiences/c-manage-content/create-content-folder.md).
 1. **[!UICONTROL Symbol „Filter anzeigen]** ( ![Symbol „Filter anzeigen](/help/main/assets/icons/Filter.svg) ): Filtert Angebote nach [!UICONTROL Typ], [!UICONTROL Source] und [!UICONTROL AEM-Typ]. Weitere Informationen finden Sie unter [Filtern der Angebotsbibliothek](#filters).
 1. **Suchfelder**: Die Felder **[!UICONTROL Suchen in]** finden schnell ein Angebot oder reduzieren die Anzahl der in der Bibliothek angezeigten Angebote. Die Suche deckt [!UICONTROL Angebotsname], [!UICONTROL AEM-Pfade] und [!UICONTROL AEM-Tags] ab. Suchoptionen sind sitzungspersistent.
-1. **[!UICONTROL Ordner erstellen]**: Erstellt Ordner zum Speichern von Code-Angeboten, Bildangeboten und anderen Ordnern, wodurch eine Unterordnerstruktur erstellt wird. Weitere Informationen finden Sie unter [Erstellen von ](/help/main/c-experiences/c-manage-content/create-content-folder.md).
+1. **[!UICONTROL Ordner erstellen]**: Erstellt Ordner zum Speichern von Code-Angeboten, Bildangeboten und anderen Ordnern, wodurch eine Unterordnerstruktur erstellt wird. Weitere Informationen finden Sie unter [Erstellen von &#x200B;](/help/main/c-experiences/c-manage-content/create-content-folder.md).
 1. **[!UICONTROL Angebot erstellen]**: Erstellt ein Angebot. Weitere Informationen zu den einzelnen Angebotstypen finden Sie unter:
 
    * HTML-Angebot
@@ -87,7 +87,7 @@ Das **[!UICONTROL Quick Info]**-Symbol ( ![Quick Info-Symbol](/help/main/assets/
 * [!UICONTROL Typ]
 * [!UICONTROL Zuletzt geändert]
 
-Der Link [!UICONTROL Vollständige Details anzeigen] der Karte zeigt die Attribute eines Code-Angebots und die Aktivitäten an, die auf das Angebot verweisen, einschließlich der [!UICONTROL Live-] und [!UICONTROL Inaktive ]. Mithilfe dieser Informationen wird verhindert, dass andere Aktivitäten bei der Bearbeitung eines Angebots beeinträchtigt werden. Dies gilt nicht für Bildangebote.
+Der Link [!UICONTROL Vollständige Details anzeigen] der Karte zeigt die Attribute eines Code-Angebots und die Aktivitäten an, die auf das Angebot verweisen, einschließlich der [!UICONTROL Live-] und [!UICONTROL Inaktive &#x200B;]. Mithilfe dieser Informationen wird verhindert, dass andere Aktivitäten bei der Bearbeitung eines Angebots beeinträchtigt werden. Dies gilt nicht für Bildangebote.
 
 ### Mehr Aktionen
 
@@ -108,7 +108,7 @@ Ausführliche Informationen zu den für Angebote und Ordner verfügbaren Aufgabe
 
 #### [!UICONTROL Bildangebot] Optionen
 
-Bewegen [!UICONTROL  auf der Registerkarte ]Bildangebote“ den Mauszeiger über das Bildangebot oder den Ordner und klicken Sie dann auf das Symbol der Aufgabe. Die folgenden Optionen sind verfügbar:
+Bewegen [!UICONTROL &#x200B; auf der Registerkarte &#x200B;]Bildangebote“ den Mauszeiger über das Bildangebot oder den Ordner und klicken Sie dann auf das Symbol der Aufgabe. Die folgenden Optionen sind verfügbar:
 
 * [!UICONTROL Auswählen]
 * [!UICONTROL Herunterladen].

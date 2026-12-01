@@ -72,7 +72,7 @@ So optimieren Sie eine Web-Seite, indem Sie verschiedene Bilder testen und Nachr
 
 1. (Bedingt) Klicken Sie im Abschnitt **[!UICONTROL Zielgruppe]** auf **[!UICONTROL Zielgruppe]** und wählen Sie die gewünschte Zielgruppe aus.
 
-   In diesem Anwendungsfall können Sie die Kampagne für &quot;[!UICONTROL  Besucher“ aktivieren ]Standard).
+   In diesem Anwendungsfall können Sie die Kampagne für &quot;[!UICONTROL &#x200B; Besucher“ aktivieren &#x200B;]Standard).
 
 1. Wählen Sie im **[!UICONTROL Aktion]**-Abschnitt **[!UICONTROL Web]** aus der Dropdown-Liste **[!UICONTROL Aktion]** aus und wählen oder erstellen Sie dann eine neue Web-Konfiguration.
 
@@ -98,7 +98,7 @@ So optimieren Sie eine Web-Seite, indem Sie verschiedene Bilder testen und Nachr
 
    Für diesen Anwendungsfall können Sie die Verteilung für jedes Experiment bei 50 % belassen.
 
-1. Klicken Sie auf [!UICONTROL  Detailseite ]Kampagne“ unter **[!UICONTROL Aktion]** auf **[!UICONTROL Inhalt bearbeiten]**.
+1. Klicken Sie auf [!UICONTROL &#x200B; Detailseite &#x200B;]Kampagne“ unter **[!UICONTROL Aktion]** auf **[!UICONTROL Inhalt bearbeiten]**.
 
 1. Klicken Sie unter Abwandlung B auf Web .
 
