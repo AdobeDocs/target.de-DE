@@ -158,6 +158,6 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppen.
 * Zuordnung einer Aktivität zu einer Zielgruppe
 * Verwenden von Zielgruppen für die passive Berichterstattung zu einer Aktivität
 
->[!VIDEO](https://video.tv.adobe.com/v/17398)
+>[!VIDEO](https://video.tv.adobe.com/v/29395?captions=ger)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-audiences.md}}
