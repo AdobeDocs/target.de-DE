@@ -8,9 +8,9 @@ level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 2a60094d269e48a76b0e19613e743038d9316d87
 workflow-type: tm+mt
-source-wordcount: '799'
+source-wordcount: '807'
 ht-degree: 2%
 ---
 
@@ -27,7 +27,7 @@ Mitarbeiter können mit ihren Fähigkeiten Adobe Target-Experten natürliche Spr
 [!DNL Adobe Target] MCP-Tools und Coworker sind separat dokumentiert und bieten verschiedene Funktionen:
 
 * [Target-MCP](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md) dokumentiert die einzelnen Tools, die vom direkten MCP-Server verfügbar gemacht werden, einschließlich der unterstützten Aktivitätstypen, Parameter, Berechtigungen und Lese- oder Schreibbereiche.
-* [Mitarbeiter](https://experienceleague.adobe.com/de/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) bietet eine separate Orchestrierungsschicht für natürliche Sprachen, die Funktionen kombinieren und zusätzliche Workflows anwenden kann.
+* [Mitarbeiter](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) bietet eine separate Orchestrierungsschicht für natürliche Sprachen, die Funktionen kombinieren und zusätzliche Workflows anwenden kann.
 
 In der folgenden Tabelle finden Sie einen allgemeinen Vergleich der zugehörigen Funktionen.
 
@@ -47,7 +47,7 @@ In der folgenden Tabelle finden Sie einen allgemeinen Vergleich der zugehörigen
 
 Unter dem Plug-in **Target** sind folgende Fähigkeiten verfügbar:
 
-* **Ziel durchsuchen**
+* **Zielentitäten durchsuchen**
 
   Ermöglicht die schreibgeschützte Erkennung, Überprüfung und Zählung von Target-Entitäten, einschließlich Aktivitäten, Zielgruppen, Angeboten und zugehöriger Konfigurationen.
 
@@ -75,7 +75,7 @@ Unter dem Plug-in **Target** sind folgende Fähigkeiten verfügbar:
 
 >[!ENDSHADEBOX]
 
-* **Target-Design**
+* **Zielentitäten verwalten**
 
   Erstellt und konfiguriert Aktivitäten und Angebote, generiert QA-URLs und verfasst oder optimiert Angebotsinhalte.
 
@@ -89,7 +89,7 @@ Unter dem Plug-in **Target** sind folgende Fähigkeiten verfügbar:
 
 >[!ENDSHADEBOX]
 
-* **Ziel-VEC**
+* **Target Visual Experience Composer**
 
   Erstellt und bearbeitet Visual Experience Composer-Aktivitäten und deren Seitenbereitstellungs-Zielgruppen.
 
@@ -103,7 +103,7 @@ Unter dem Plug-in **Target** sind folgende Fähigkeiten verfügbar:
 
 >[!ENDSHADEBOX]
 
-* **Target-Einrichtung**
+* **Target-Aktivität einrichten**
 
   Handbücher zur vollständigen Erstellung von A/B-, Erlebnis-Targeting- oder Visual Experience Composer-Aktivitäten, einschließlich Voraussetzungen, Zeitplan, Qualitätssicherung und Aktivierung.
 
@@ -131,7 +131,7 @@ Unter dem Plug-in **Target** sind folgende Fähigkeiten verfügbar:
 
 >[!ENDSHADEBOX]
 
-* **Target-Stratege**
+* **Target-Strategie**
 
   Analysiert historische Zielgruppendaten für erfolgreichste Muster und empfiehlt zukünftige Tests.
 
@@ -145,7 +145,7 @@ Unter dem Plug-in **Target** sind folgende Fähigkeiten verfügbar:
 
 >[!ENDSHADEBOX]
 
-* **Target-Testrechner**
+* **Zieltestgröße berechnen**
 
   Plant A/B/N-Stichprobengröße, -dauer und erkennbare Steigerung für Konversions- und Umsatzmetriken mit Bonferroni-Korrektur für mehrere Vergleiche.
 
@@ -173,7 +173,7 @@ Unter dem Plug-in **Target** sind folgende Fähigkeiten verfügbar:
 
 >[!ENDSHADEBOX]
 
-* **Target Audience Composer**
+* **Zielgruppe erstellen**
 
   Erstellt oder bearbeitet Target-native Zielgruppen aus Beschreibungen oder expliziten Regeln in natürlicher Sprache.
 
@@ -187,7 +187,7 @@ Unter dem Plug-in **Target** sind folgende Fähigkeiten verfügbar:
 
 >[!ENDSHADEBOX]
 
-* **Target-Empfehlungen**
+* **Target-Empfehlungen verwalten**
 
   Verwaltet und verwendet Target Recommendations-Aktivitäten und -Konfigurationen.
 
@@ -201,7 +201,7 @@ Unter dem Plug-in **Target** sind folgende Fähigkeiten verfügbar:
 
 >[!ENDSHADEBOX]
 
-* **Target Recommendations-Diagnose**
+* **Target-Empfehlungen diagnostizieren**
 
   Diagnostiziert Bereitstellungs-, Konfigurations-, Katalog- und Feed-Probleme für Recommendations.
 
