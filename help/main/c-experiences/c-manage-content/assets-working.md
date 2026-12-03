@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '756'
-ht-degree: 3%
+source-wordcount: '1028'
+ht-degree: 2%
 ---
 
 # Arbeiten mit Inhalten in der Bibliothek {#work-with-offers}
@@ -58,6 +58,23 @@ Auf der Seite **[!UICONTROL Angebote codieren]** sind die Aktionen für ein Ange
 * **[!UICONTROL Kopieren]**: Klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** > **[!UICONTROL Kopieren]**, um das Angebot zu kopieren. Eine Kopie, die dann bearbeitet wird, wird zu einem ähnlichen neuen Angebot.
 * **[!UICONTROL Löschen]**: Klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** > **[!UICONTROL Löschen]**, um das Angebot oder den Ordner zu löschen. Siehe [Überlegungen beim Löschen von Elementen](#delete).
 * **[!UICONTROL Verschieben]**: Klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** > **[!UICONTROL Verschieben]**, navigieren Sie zum Ziel des Angebots oder Ordners und klicken Sie dann auf **[!UICONTROL Verschieben]**. Wenn Sie beispielsweise einen oder mehrere Ordner in einen anderen Ordner verschieben, werden Unterordner erstellt.
+
+## Verwenden von Coworker aus der Code-Angebotsbibliothek {#coworker}
+
+Wenn Sie mit Ihrer Organisation Zugriff auf [!DNL Coworker] haben, enthält die Seite **[!UICONTROL Code-Angebote]** neben jedem Angebot ein Menü **[!UICONTROL Mitarbeiter fragen]**. Das Menü ist nicht verfügbar in der Angebotsauswahl einer Aktivität, auf der Seite **[!UICONTROL Bildangebote]** oder für [!DNL Visual] und [!DNL Offer Decisions] Angebote.
+
+![Menü „Mitarbeiter“ für die Angebotsliste](assets/offers_coworker.png){zoomable="yes"}
+
+Wählen Sie eines der folgenden Elemente aus, um [!DNL Coworker] mit einer Frage zu diesem Angebot zu öffnen:
+
+* **[!UICONTROL Überprüfen Sie dieses Angebot auf Fehler]**: Bitten Sie [!DNL Coworker], den Besuchern zu erklären, was das Angebot anzeigt, und überprüfen Sie es auf fehlerhafte HTML oder ungültige JSON, fehlende Links und Personalisierungs-Token, die nicht aufgelöst werden können. Dieses Element ist für HTML- und JSON-Angebote verfügbar, einschließlich AEM-Angeboten.
+* **[!UICONTROL A/B-Testvarianten schreiben]**: [!DNL Coworker] muss drei Varianten des Angebots für einen A/B-Test schreiben, von denen jede eine Hypothese aufweist. Dieses Element ist für HTML- und JSON-Angebote verfügbar, mit Ausnahme von AEM-Angeboten.
+* **[!UICONTROL Für meine Audiences personalisieren]**: Erkundigen Sie sich bei [!DNL Coworker] bei den drei Audiences, die am besten zu Ihrem Angebot passen, und schreiben Sie jeweils eine Version des Angebots. Dieses Element ist für HTML- und JSON-Angebote verfügbar, mit Ausnahme von AEM-Angeboten.
+* **[!UICONTROL In einen anderen Arbeitsbereich kopieren]**: [!DNL Coworker] das Angebot in einen anderen Arbeitsbereich kopieren lassen, in dem Sie es bearbeiten können. Dieses Element ist nur verfügbar, wenn Sie das Angebot und einen anderen Arbeitsbereich bearbeiten können, nicht aber für AEM-Angebote.
+* **[!UICONTROL Verwendungsort dieses Angebots überprüfen]**: [!DNL Coworker] soll die Aktivitäten und Erlebnisse auflisten, die das Angebot verwenden, und die Live-Aktivitäten kennzeichnen, die von einer Änderung des Angebots betroffen wären.
+* **[!UICONTROL Mitarbeiter zu diesem Angebot befragen]**: [!DNL Coworker] mit dem Angebot als Kontext öffnen und dann Ihre eigene Frage stellen.
+
+Weitere Informationen zu den verfügbaren Kenntnissen finden Sie unter [Mitarbeiterqualifikationen für Adobe Target](/help/main/c-intro/coworker-skills.md).
 
 ## [!UICONTROL Bildangebote] Optionen {#image-offers-options}
 

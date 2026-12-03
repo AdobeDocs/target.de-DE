@@ -29,16 +29,39 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
+source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 24%
+source-wordcount: '835'
+ht-degree: 20%
 ---
 # [!DNL Target] Versionshinweise (aktuell)
 
 Erkunden Sie die neuesten Funktionen, Verbesserungen und Fehlerbehebungen in [!DNL Adobe Target]. In diesen Versionshinweisen werden auch Aktualisierungen von [!DNL Target] APIs, SDKs, der [!DNL Adobe Experience Platform Web SDK], at.js und ggf. anderen Plattformkomponenten behandelt.
 
 Die Problemnummern, z. B. TGT-12345, dienen internen [!DNL Adobe]-Zwecken.
+
+## [!DNL Target Standard/Premium] 26.12.1 (10. Dezember 2026)
+
+<table>
+<thead>
+<tr>
+<th><strong>Menü „Mitarbeiter“ zu den Zielgruppen- und Angebotsbibliotheken hinzugefügt</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>Wenn Ihre Organisation Zugriff auf [!DNL Coworker] hat, verfügt jede Zielgruppe in der Bibliothek <strong>Zielgruppen</strong> und jedes Code-Angebot in der Bibliothek <strong>Angebote</strong> jetzt über ein Menü <strong>Mitarbeiter fragen</strong>. Wählen Sie eine Frage aus, um [!DNL Coworker] mit einer Eingabeaufforderung zur ausgewählten Zielgruppe oder zum ausgewählten Angebot zu öffnen, oder wählen Sie das letzte Element aus, um einen Chat mit der Zielgruppe oder dem Angebot als Kontext zu starten.</p>
+<ul>
+<li>Für Zielgruppen, die in [!DNL Target] erstellt wurden, hilft Ihnen das Menü, die Regeln einer Zielgruppe zu erklären, eine verbesserte Kopie zu erstellen, doppelte oder sich überschneidende Zielgruppen zu finden und zu überprüfen, wo eine Zielgruppe verwendet wird. Weitere Informationen finden Sie unter <a href="../c-target/c-audiences/audiences.md#coworker">Kollegen aus der Liste „Zielgruppen“ verwenden</a>.</li>
+<li>Bei Code-Angeboten können Sie im Menü ein Angebot auf Fehler überprüfen, A/B-Testvarianten schreiben, ein Angebot für Ihre Audiences personalisieren, ein Angebot in einen anderen Arbeitsbereich kopieren und überprüfen, wo ein Angebot verwendet wird. Weitere Informationen finden Sie unter <a href="../c-experiences/c-manage-content/assets-working.md#coworker">Verwenden von Kollegen aus der Code-Angebotsbibliothek</a>.</li>
+</ul>
+<img src="../r-release-notes/assets/offer-coworker.gif">
+<p>Anfrage-Referenz: TGT-56798</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## [!DNL Target Standard/Premium] 26.11.1 (12. November 2026)
 

@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '847'
-ht-degree: 27%
+source-wordcount: '1039'
+ht-degree: 22%
 ---
 # Erste Schritte mit dem Erstellen von Zielgruppen
 
@@ -85,6 +85,23 @@ Verwenden Sie die Schaltfläche [!UICONTROL Filter], um die Liste [!UICONTROL Zi
 Verwenden Sie das Feld [!UICONTROL Zielgruppen suchen], um Ihre Liste [!UICONTROL Zielgruppen] zu durchsuchen. Sie können nach einem beliebigen Teil des Zielgruppennamens suchen oder eine bestimmte Zeichenfolge in Anführungszeichen setzen.
 
 Sie können die [!UICONTROL Zielgruppenliste] nach Zielgruppennamen oder dem Datum der letzten Änderung sortieren. Wenn Sie eine Sortierung nach Name oder Datum vornehmen möchten, klicken Sie auf die Spaltenüberschrift und wählen Sie dann die Anzeige der Zielgruppen in aufsteigender oder absteigender Reihenfolge aus.
+
+## Verwenden von Kollegen aus der Liste „Zielgruppen“ {#coworker}
+
+Wenn Sie mit Ihrer Organisation Zugriff auf [!DNL Coworker] haben, enthält die Liste [!UICONTROL Zielgruppen] neben jeder in [!DNL Target] erstellten Zielgruppe ein Menü **[!UICONTROL Mitarbeiter fragen]**. Das Menü ist nicht für importierte Zielgruppen, reine Aktivitätszielgruppen oder die Zielgruppenauswahl einer Aktivität verfügbar.
+
+![Menü „Mitarbeiter“ für die Liste der Zielgruppen](assets/audience_coworker.png){zoomable="yes"}
+
+Wählen Sie eines der folgenden Elemente aus, um [!DNL Coworker] mit einer Frage zu dieser Zielgruppe zu öffnen:
+
+* **[!UICONTROL Die Regeln dieser Zielgruppe erläutern]**: [!DNL Coworker] die Regeln der Zielgruppe in einfacher Sprache erläutern lassen.
+* **[!UICONTROL Eine verbesserte Kopie erstellen]**: [!DNL Coworker] soll auf der Grundlage der ausgewählten eine neue Audience mit Verbesserungsvorschlägen erstellen. Dieses Element ist nur verfügbar, wenn Sie Zielgruppen bearbeiten und duplizieren können.
+* **[!UICONTROL Doppelte oder sich überschneidende Zielgruppen finden]**: Bitten Sie [!DNL Coworker], die Regeln der Zielgruppe mit den anderen Zielgruppen in der Bibliothek zu vergleichen und zu empfehlen, sie zusammenzuführen, beizubehalten oder zu löschen.
+* **[!UICONTROL Verwendungsort dieser Zielgruppe überprüfen]**: [!DNL Coworker] die Aktivitäten auflisten lassen, die diese Zielgruppe verwenden, und die Live-Aktivitäten kennzeichnen, die von einer Änderung an der Zielgruppe betroffen wären.
+* **[!UICONTROL Kollegen nach dieser Zielgruppe fragen]**: [!DNL Coworker] mit der Zielgruppe als Kontext öffnen und dann Ihre eigene Frage stellen.
+
+
+Weitere Informationen zu den verfügbaren Kenntnissen finden Sie unter [Mitarbeiterqualifikationen für Adobe Target](/help/main/c-intro/coworker-skills.md).
 
 ## Anzeigen von Zielgruppendefinitionen {#section_11B9C4A777E14D36BA1E925021945780}
 
