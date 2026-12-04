@@ -113,7 +113,7 @@ Die Menüoberfläche [!DNL Target] **[!UICONTROL Administration]** (früher **[!
 
 In diesem Video werden die in [!DNL Target Standard] verfügbaren Kontoeinstellungen beschrieben.
 
->[!VIDEO](https://video.tv.adobe.com/v/17379)
+>[!VIDEO](https://video.tv.adobe.com/v/3507632?captions=ger)
 
 +++
 

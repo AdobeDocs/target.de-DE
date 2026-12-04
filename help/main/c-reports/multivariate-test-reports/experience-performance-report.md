@@ -62,6 +62,6 @@ Sehen Sie sich die besten und schlechtesten fünf an, um den Erfolg Ihrer Erlebn
 
 In diesem Video wird gezeigt, wie Sie mit dem angeleiteten dreistufigen Workflow [!DNL Target] einen Multivarianz-Test erstellen. Der Bericht **[!UICONTROL Erlebnisleistung]** wird ab 8:20 Uhr beschrieben.
 
->[!VIDEO](https://video.tv.adobe.com/v/17395)
+>[!VIDEO](https://video.tv.adobe.com/v/30168?captions=ger)
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-experience-performance-report.md}}

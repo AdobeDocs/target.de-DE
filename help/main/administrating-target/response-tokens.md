@@ -432,7 +432,7 @@ Im folgenden Video wird erläutert, wie Sie mit Antwort-Token und benutzerdefini
 
 Die Menüoberfläche [!DNL Target] **[!UICONTROL Administration]** (früher **[!UICONTROL Setup]**) wurde neu gestaltet, um eine verbesserte Leistung zu erzielen, die Wartungszeit bei der Veröffentlichung neuer Funktionen zu reduzieren und das Benutzererlebnis im gesamten Produkt zu verbessern. Die Informationen im Video sind korrekt, aber die Optionen befinden sich an etwas anderen Stellen. Im Video wird `option.name` und `option.id` erwähnt, die durch `offer.name` bzw. `offer.id` ersetzt wurden.
 
->[!VIDEO](https://video.tv.adobe.com/v/23253/)
+>[!VIDEO](https://video.tv.adobe.com/v/33825?captions=ger)
 
 +++
 

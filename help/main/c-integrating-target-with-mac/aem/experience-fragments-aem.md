@@ -182,7 +182,7 @@ Weitere Informationen finden Sie unter [AEM 6.5: Entfernen von Clientlibs aus na
 
 Das folgende Video zeigt, wie Sie **[!UICONTROL Experience Fragments]** einrichten und verwenden:
 
->[!VIDEO](https://video.tv.adobe.com/v/22383)
+>[!VIDEO](https://video.tv.adobe.com/v/38083?captions=ger)
 
 >[!NOTE]
 >

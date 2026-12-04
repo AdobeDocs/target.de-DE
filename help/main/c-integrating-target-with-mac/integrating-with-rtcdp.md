@@ -147,7 +147,7 @@ In diesem Video wird gezeigt, wie beim nächsten Treffer mit [!DNL Real-Time Cus
 
 Weitere Informationen finden Sie unter [Personalisierung für den nächsten Treffer mit Real-Time CDP und Adobe Target](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=de){target=_blank}.
 
->[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/343070?captions=ger&quality=12&learn=on)
 
 +++
 
@@ -155,7 +155,7 @@ Weitere Informationen finden Sie unter [Personalisierung für den nächsten Tref
 
 In diesem Video wird gezeigt, wie Sie das Ziel [!DNL Adobe Target] in [!DNL Real-Time Customer Data Platform] konfigurieren können, um mit dem Senden von Segmenten und Profilattributen von [!DNL Real-Time CDP] an [!DNL Target] zu beginnen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3449802/?captions=ger&learn=on)
 
 +++
 
@@ -163,7 +163,7 @@ In diesem Video wird gezeigt, wie Sie das Ziel [!DNL Adobe Target] in [!DNL Real
 
 In diesem Video wird gezeigt, wie Segmente und Profilattribute von [!DNL Adobe Real-Time Customer Data Platform] bis [!DNL Adobe Target] aktiviert werden, um in Echtzeit personalisierte Inhalte in Websites, Mobile Apps und anderen digitalen Eigenschaften anzuzeigen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3447364/?captions=ger&learn=on)
 
 +++
 
@@ -171,7 +171,7 @@ In diesem Video wird gezeigt, wie Segmente und Profilattribute von [!DNL Adobe R
 
 In diesem Video wird gezeigt, wie [!DNL Real-Time Customer Data Platform] Segmente in [!DNL Adobe Target] verwendet werden, um personalisierte Erlebnisse auf Websites und in Mobile Apps bereitzustellen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3446836/?captions=ger&learn=on)
 
 +++
 
@@ -179,7 +179,7 @@ In diesem Video wird gezeigt, wie [!DNL Real-Time Customer Data Platform] Segmen
 
 In diesem Video wird gezeigt, wie [!DNL Adobe Real-Time Customer Data Platform] Profilattribute in [!DNL Adobe Target] verwendet werden, um personalisierte Erlebnisse auf Websites und in Mobile Apps bereitzustellen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3451902/?captions=ger&learn=on)
 
 +++
 
