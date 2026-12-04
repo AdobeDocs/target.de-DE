@@ -27,16 +27,16 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 25f5877bbdb513b3a57efbbd207b13312322b9e1
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '728'
 ht-degree: 28%
 ---
-# Handbuch für [!DNL Adobe Target] Business Practices
+# [!DNL Adobe Target] Handbuch für Unternehmensfachleute
 
 [!DNL Adobe Target] ist die [!DNL Adobe Experience Cloud]-Lösung, die Ihnen all das bietet, was Sie benötigen, um die Erlebnisse Ihrer Kunden anzupassen und zu personalisieren. So können Sie Umsätze auf Ihren Web- und mobilen Sites, in Apps, Social Media und anderen digitalen Kanälen maximieren.
 
-**Zuletzt aktualisiert: 17. Juni 2026 ([&#x200B; Änderungen ansehen](r-release-notes/doc-change.md) )**
+**Zuletzt aktualisiert: 17. Juni 2026 ( [Änderungen ansehen](r-release-notes/doc-change.md) )**
 
 >[!BEGINTABS]
 
@@ -44,13 +44,13 @@ ht-degree: 28%
 
 **[!DNL Adobe Target]MCP-Server (Public Beta)**
 
-[!DNL Adobe Target] bietet jetzt einen MCP-Server (Model Context Protocol), der Experimentier-, Personalisierungs- und Berichtsvorgänge direkt in jeder MCP-kompatiblen Anwendung, einschließlich Claude, Cursor und ChatGPT, aufzeigt.
+[!DNL Adobe Target] bietet jetzt einen MCP-Server (Model Context Protocol), der Experimentier-, Personalisierungs- und Berichtsvorgänge direkt in allen MCP-kompatiblen Anwendungen, einschließlich Claude, Cursor und ChatGPT, aufzeigt.
 
 [![Symbol „Weitere Informationen“](/help/main/assets/learn-more.svg)](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md)
 
->[!TAB Die Target-Benutzeroberfläche wurde aktualisiert]
+>[!TAB Aktualisierte Target-Benutzeroberfläche]
 
-**Erkunden Sie [!DNL Target] mit Leichtigkeit**
+**[!DNL Target] mühelos erkunden**
 
 Die Benutzeroberfläche ist auf Klarheit und Effizienz ausgelegt und hilft Ihnen, [!DNL Target] optimal zu nutzen. Informieren Sie sich über Ressourcen, die Ihnen den Einstieg erleichtern. Sie finden hier direkte Links zu detaillierten Artikeln und schrittweise Anleitungen.
 
@@ -58,23 +58,23 @@ Die Benutzeroberfläche ist auf Klarheit und Effizienz ausgelegt und hilft Ihnen
 
 Häufig gestellte Fragen zur Aktualisierung der *[!DNL *Targe]t-Benutzeroberfläche**
 
-In diesen häufig gestellten Fragen werden häufig gestellte Fragen zur neuen [!DNL Target]-Benutzeroberfläche und [!UICONTROL Visual Experience Composer] (VEC) behandelt, einschließlich Navigationsänderungen, Funktionsspeicherorte und der Einstellung des Umschalters für die temporäre Benutzeroberfläche. Unabhängig davon, ob Sie Marketing-Experte, Entwickler oder Administrator sind, hilft Ihnen diese häufig gestellte Frage dabei, den Übergang reibungslos zu gestalten und die aktualisierte Benutzeroberfläche optimal zu nutzen.
+In diesen häufig gestellten Fragen werden häufige Fragen zur neuen [!DNL Target]-Benutzeroberfläche und zu **[!UICONTROL Visual Experience Composer]** (VEC) behandelt, einschließlich Navigationsänderungen, Funktionsspeicherorte und der Einstellung des Umschalters für die temporäre Benutzeroberfläche. Unabhängig davon, ob Sie Marketing-Experte, Entwickler oder Administrator sind, hilft Ihnen diese häufig gestellte Frage dabei, den Übergang reibungslos zu gestalten und die aktualisierte Benutzeroberfläche optimal zu nutzen.
 
 [![Symbol „Weitere Informationen“](/help/main/assets/learn-more.svg)](/help/main/c-intro/updated-ui-faq.md)
 
 >[!TAB KI-Mitarbeiter]
 
-**[!DNL Coworker] in[!DNL Adobe Experience Platform]**
+**Treffen Sie [!DNL Coworker] in[!DNL Adobe Experience Platform]**
 
-[!DNL Coworker] ist Ihr intelligenter Leitfaden zum Navigieren in [!DNL Adobe Experience Cloud]. [!DNL Coworker] ist in Produkten wie [!DNL Target] verfügbar und hilft Ihnen, wichtige Konzepte und Funktionen schnell zu verstehen - und zwar direkt über die Benutzeroberfläche.
+[!DNL Coworker] ist Ihre intelligente Anleitung zum Navigieren in [!DNL Adobe Experience Cloud]. Die in Produkten wie [!DNL Target], [!DNL Coworker] verfügbaren Funktionen helfen Ihnen, wichtige Konzepte und Funktionen schnell zu verstehen - und zwar direkt über die Benutzeroberfläche.
 
 [![Symbol „Weitere Informationen“](/help/main/assets/learn-more.svg)](/help/main/c-intro/coworker-skills.md)
 
->[!TAB Target-Ressourcen]
+>[!TAB Zielressourcen]
 
 **Umfassende [!DNL Target] Ressourcen**
 
-[!DNL Target] Dokumentation in verschiedenen Formaten: Schritt-für-Schritt-Benutzeroberflächen-Handbücher, Entwicklerressourcen (einschließlich SDKs und APIs), Tutorials, Videos, Webinare und lebendige Community-Foren.
+[!DNL Target]-Dokumentation in verschiedenen Formaten: Schritt-für-Schritt-Benutzeroberflächen-Handbücher, Entwicklerressourcen (einschließlich SDKs und APIs), Tutorials, Videos, Webinare und lebendige Community-Foren.
 
 [![Symbol „Weitere Informationen“](/help/main/assets/learn-more.svg)](/help/main/r-release-notes/target-documentation.md)
 
@@ -93,14 +93,14 @@ In den folgenden Abschnitten finden Sie nützliche Links, sortiert nach der vorg
 
 Marketingexperten, Entwickler, Administratoren, Analysten und Qualitätssicherungstechniker.
 
-- [[!DNL Target] Versionshinweise](r-release-notes/release-notes.md): Enthält Informationen zur aktuellen Version, Informationen zu bekannten Problemen, die [!DNL Target] betreffen, eine Liste wichtiger Änderungen an dieser Dokumentation und ein Archiv früherer Versionshinweise.
+- [[!DNL Target] Versionshinweise](r-release-notes/release-notes.md): Enthält Informationen zur aktuellen Version, Informationen zu bekannten Problemen, die sich auf [!DNL Target] auswirken, eine Liste wichtiger Änderungen an dieser Dokumentation und ein Archiv früherer Versionshinweise.
 - [Einführung in [!DNL Target]](c-intro/intro.md): Erläutert die Kernkonzepte von [!DNL Target].
-- [Grundlegendes zur  [!DNL Target] -Benutzeroberfläche](/help/main/c-intro/understand-the-target-ui.md): Hilft Ihnen, sich mit [!DNL Target] vertraut zu machen, und stellt Links für detailliertere Informationen und schrittweise Anweisungen bereit.
-- [Coworker skills für Adobe Target](/help/main/c-intro/coworker-skills.md): Erfahren Sie mehr über Coworker-Fähigkeiten, um Aktivitäten und Zielgruppen zu untersuchen, Tests zu erstellen, die Leistung zu analysieren und Empfehlungen zur Fehlerbehebung in [!DNL Adobe Target] zu erhalten.
-- [!DNL Target] mit dem [!DNL Adobe Experience Cloud] integrieren: Hier erfahren Sie, wie Sie [!DNL Target] mit anderen [!DNL Experience Cloud]-Lösungen integrieren, einschließlich [[!UICONTROL Analytics for Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), [[!DNL Experience Cloud Audiences]](/help/main/c-integrating-target-with-mac/mmp.md) und [[!DNL Adobe Campaign]](/help/main/c-integrating-target-with-mac/campaign-and-target.md).
-- [[!DNL Adobe Target] Tutorials](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html?lang=de) Stellt Tutorials und Videos bereit, in denen Sie erfahren, wie Sie [!DNL Target] optimal nutzen.
+- [Die [!DNL Target] Benutzeroberfläche verstehen](/help/main/c-intro/understand-the-target-ui.md): Hilft Ihnen, sich mit [!DNL Target] vertraut zu machen, und stellt Links für detailliertere Informationen und schrittweise Anweisungen bereit.
+- [Mitarbeiterqualifikationen für Adobe Target](/help/main/c-intro/coworker-skills.md): Erfahren Sie mehr über Mitarbeiterqualifikationen zum Untersuchen von Aktivitäten und Zielgruppen, Erstellen von Tests, Analysieren der Leistung und Empfehlungen zur Fehlerbehebung in [!DNL Adobe Target].
+- [!DNL Target] mit [!DNL Adobe Experience Cloud] integrieren: Hier erfahren Sie, wie Sie [!DNL Target] mit anderen [!DNL Experience Cloud]-Lösungen integrieren, einschließlich [[!UICONTROL Analytics for Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), [[!DNL Experience Cloud Audiences]](/help/main/c-integrating-target-with-mac/mmp.md) und [[!DNL Adobe Campaign]](/help/main/c-integrating-target-with-mac/campaign-and-target.md).
+- [[!DNL Adobe Target] Tutorials](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html?lang=de): Stellt Tutorials und Videos bereit, in denen Sie erfahren, wie Sie [!DNL Target] optimal nutzen.
 - [Fehlerbehebung [!DNL Target]](r-troubleshooting-target/troubleshooting-target.md): Enthält Links zu Fehlerbehebungsinformationen in diesem Handbuch, einschließlich Informationen zu Zeichenbeschränkungen und anderen Beschränkungen (Angebotsgröße, Zielgruppen, Profile, Werte, Parameter usw.), die Aktivitäten und andere Elemente in [!DNL Target] betreffen.
-- [[!DNL Target] Für Mobile Apps](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/overview.html?lang=de){target=_blank}: Erklärt, wie [!DNL Target] für die Optimierung und Personalisierung von Mobile Apps verwendet werden können.
+- [[!DNL Target] Für Mobile Apps](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/overview.html?lang=de){target=_blank}: Erklärt, wie [!DNL Target] für die Optimierung und Personalisierung von Mobile Apps verwendet werden kann.
 - [Ressourcen und Kontaktinformationen](cmp-resources-and-contact-information.md): Informationen zu zusätzlichen Ressourcen, mit denen Sie die Funktionen von [!DNL Target] näher kennenlernen und erfahren, wie Sie bei [!DNL Adobe] Unterstützung für Target anfordern können.
 
 ## Marketingexperten {#marketers}
@@ -108,20 +108,20 @@ Marketingexperten, Entwickler, Administratoren, Analysten und Qualitätssicherun
 - [[!UICONTROL Aktivitäten]](c-activities/activities.md): Erklärt, wie man [!DNL Target]-Aktivitäten einrichtet und verwaltet und die Qualität sichert.
 - [[!UICONTROL Zielgruppen]](c-target/target.md): Erklärt, wie Sie festlegen, wer die Inhalte und Erlebnisse Ihrer zielgerichteten Aktivitäten sehen kann.
 - [Erlebnisse und Angebote](c-experiences/experiences.md): Erklärt, wie Sie angeben, welche Inhalte angezeigt werden, wenn ein Besucher die Zielgruppenkriterien für eine Aktivität erfüllt.
-- [[!DNL Recommendations]](c-recommendations/recommendations.md): Erklärt, wie [!DNL Recommendations] Aktivitäten automatisch Produkte oder Inhalte anzeigen, die basierend auf früheren Benutzeraktivitäten oder anderen Algorithmen für Ihre Kunden interessant sein könnten.
+- [[!DNL Recommendations]](c-recommendations/recommendations.md): Erklärt, wie [!DNL Recommendations]-Aktivitäten automatisch Produkte oder Inhalte anzeigen, die basierend auf früheren Benutzeraktivitäten oder anderen Algorithmen für Ihre Kunden interessant sein könnten.
 
 ## Entwickler {#developers}
 
-- [[!UICONTROL Adobe Target-Entwicklerhandbuch]](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=de){target=_blank}: Dieses Handbuch enthält Ressourcen und Anleitungen für [!DNL Adobe Target], einschließlich API- und SDK-Dokumentation zur Implementierung von [!DNL Target].
+- [[!UICONTROL Adobe Target-Entwicklerhandbuch]](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=de){target=_blank}: Dieses Handbuch enthält Ressourcen und Anleitungen für [!DNL Adobe Target]-Entwickler, einschließlich API- und SDK-Dokumentation zur Implementierung von [!DNL Target].
 
 ## [!DNL Target] und [!DNL Adobe Experience Cloud] Administratoren {#admins}
 
-- [Verwalten [!DNL Target]](administrating-target/administrating-target.md): Erklärt, wie Benutzende hinzugefügt und Ihr [!DNL Target]-Konto konfiguriert wird.
+- [Verwalten [!DNL Target]](administrating-target/administrating-target.md): Erklärt, wie Sie Benutzer hinzufügen und Ihr [!DNL Target]-Konto konfigurieren.
 
 ## Analysten {#analysts}
 
 - [[!UICONTROL Zielgruppen]](c-target/target.md): Erklärt, wie Sie festlegen, wer die Inhalte und Erlebnisse Ihrer zielgerichteten Aktivitäten sehen kann.
-- [[!UICONTROL Berichte]](c-reports/reports.md): Erklärt, wie die Leistung Ihrer Aktivitäten interpretiert wird.
+- [[!UICONTROL Berichte]](c-reports/reports.md): Erklärt, wie die Leistung Ihrer Aktivitäten zu interpretieren ist.
 
 ## QA-Techniker {#qa}
 

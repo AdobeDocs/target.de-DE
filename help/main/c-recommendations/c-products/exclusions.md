@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '496'
+source-wordcount: '490'
 ht-degree: 6%
 ---
 # Ausnahmen {#exclusions}
@@ -58,7 +58,7 @@ Ausschlussregeln werden einmal definiert und gelten dann für jede [!DNL Recomme
 
    >[!NOTE]
    >
-   >Die „Anzahl der Elemente“, die für jeden Ausschluss in der Listenansicht **[!UICONTROL Ausschlüsse]** gemeldet wird, ist die Anzahl der Produkte, die den Regeln für diesen Ausschluss in der konfigurierten Standard-Recommendations-[Hostgruppe](/help/main/administrating-target/hosts.md) (Umgebung) entsprechen. Informationen zum Ändern der Standard-Hostgruppe finden Sie unter [Planen und Implementieren [!DNL Recommendations]](https://experienceleague.adobe.com/de/docs/target-dev/developer/recommendations){target=_blank} im *Adobe Target-Entwicklerhandbuch*.
+   >Die „Anzahl der Elemente“, die für jeden Ausschluss in der Listenansicht **[!UICONTROL Ausschlüsse]** gemeldet wird, ist die Anzahl der Produkte, die den Regeln für diesen Ausschluss in der konfigurierten Standard-Recommendations-[Hostgruppe](/help/main/administrating-target/hosts.md) (Umgebung) entsprechen. Informationen zum Ändern der Standard-Hostgruppe finden Sie unter [Planen und Implementieren [!DNL Recommendations]](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}.
 
 
 1. Klicken Sie auf das Symbol **[!UICONTROL Filter anzeigen]** ( ![Symbol für Filter anzeigen](/help/main/assets/icons/Filter.svg) ) und wählen Sie dann die gewünschte [Umgebung](/help/main/administrating-target/environments.md) aus der Dropdown-Liste **[!UICONTROL Umgebung]** aus, um eine Vorschau des Inhalts des Ausschlusses in dieser Umgebung anzuzeigen. Standardmäßig werden Ergebnisse aus der Standardhostgruppe angezeigt.
@@ -103,6 +103,6 @@ Dieses Video enthält die folgenden Informationen:
 * Eine Sammlung erstellen
 * Einen Ausschluss erstellen
 
->[!VIDEO](https://video.tv.adobe.com/v/35308?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/27689)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-exclusions.md}}

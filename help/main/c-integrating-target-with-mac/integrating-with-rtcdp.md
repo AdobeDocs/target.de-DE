@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9c7c554226cd4d49bf99af12f26cc89abde7d3aa
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1141'
 ht-degree: 40%
@@ -54,7 +54,7 @@ Weitere Informationen zu RTCDP finden Sie unter [Übersicht über Real-Time Cust
 
 >[!NOTE]
 >
->Diese Seite konzentriert sich auf die Integration von [!DNL Target] mit RTCDP. Seit August 2026 ist das zugrunde liegende **[!UICONTROL Adobe Target]**-Ziel im Experience Platform-Zielkatalog auch für Organisationen mit [!DNL Adobe Journey Optimizer] verfügbar, die nicht über Real-Time CDP verfügen. Weitere Informationen dazu, welche Funktionen für jeden Berechtigungstyp verfügbar sind, finden Sie unter [Berechtigung](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=de#entitlement){target=_blank}.
+>Diese Seite konzentriert sich auf die Integration von [!DNL Target] mit RTCDP. Seit August 2026 ist das zugrunde liegende **[!UICONTROL Adobe Target]**-Ziel im Experience Platform-Zielkatalog auch für Organisationen mit [!DNL Adobe Journey Optimizer] verfügbar, die nicht über Real-Time CDP verfügen. Weitere Informationen dazu, welche Funktionen für jeden Berechtigungstyp verfügbar sind, finden Sie unter [Berechtigung](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html#entitlement){target=_blank}.
 
 Zu den wichtigsten Funktionen gehören:
 
@@ -68,13 +68,13 @@ Die folgende Tabelle zeigt, welcher Anwendungsfall für Personalisierung (nächs
 
 | Implementierung | „Lösungen“ | Anwendungsfall aktiviert |
 | --- | --- | --- |
-| [!UICONTROL at.js] | [!DNL Adobe Audience Manager] (AAM) und [!DNL Target] | Personalisierung der nächsten Sitzung |
-| [!UICONTROL at.js] | [!DNL RTCDP] (Premium oder Ultimate) und [!DNL Target] | Personalisierung der nächsten Sitzung |
-| [!UICONTROL at.js] | [!DNL RTCDP] (beliebige SKU), [!DNL AAM] und [!DNL Target] | Personalisierung der nächsten Sitzung |
+| **[!UICONTROL at.js]** | [!DNL Adobe Audience Manager] (AAM) und [!DNL Target] | Personalisierung der nächsten Sitzung |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (Premium oder Ultimate) und [!DNL Target] | Personalisierung der nächsten Sitzung |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (beliebige SKU), [!DNL AAM] und [!DNL Target] | Personalisierung der nächsten Sitzung |
 | [!DNL Adobe Experience Platform Web SDK] oder [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (beliebige SKU) und [!DNL Target] | <ul><li>Personalisierung der nächsten Sitzung</li><li>Personalisierung derselben Seite über Edge</li><li>Governance bei Freigabe von Segmenten erzwungen</li></ul> |
 | [!DNL Adobe Experience Platform Web SDK] oder [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (beliebige SKU), [!DNL AAM] und [!DNL Target] | <ul><li>Personalisierung der nächsten Sitzung<ul><li>[!DNL AAM] Segmente</li><li>Drittanbietersegmente über [!DNL AAM]</li></ul></li><li>Personalisierung derselben Seite über Edge<ul><li>[!DNL RTCDP] Segmente</li><li>Governance bei Freigabe von Segmenten erzwungen</li></ul></li></ul> |
-| Mischung aus [!UICONTROL at.js] und [!DNL Platform Web SDK] | [!DNL RTCDP] (beliebige SKU) und [!DNL Target] | <ul><li>Personalisierung der nächsten Sitzung<ul><li>Für alle Seiten mit [!UICONTROL at.js]</li></ul></li><li>Personalisierung derselben Seite<ul><li>Für alle Seiten mit [!DNL Platform Web SDK]</li></ul></li></ul> |
-| Mischung aus [!UICONTROL at.js] und [!DNL Platform Web SDK] | [!DNL RTCDP] (beliebige SKU), [!DNL AAM] und [!DNL Target] | <ul><li>Personalisierung der nächsten Sitzung<ul><li>Für alle Seiten mit [!UICONTROL at.js]</li><li>[!DNL AAM] Segmente</li><li>Drittanbietersegmente über [!DNL AAM]</li></ul></li></ul> |
+| Mischung aus **[!UICONTROL at.js]** und [!DNL Platform Web SDK] | [!DNL RTCDP] (beliebige SKU) und [!DNL Target] | <ul><li>Personalisierung der nächsten Sitzung<ul><li>Für alle Seiten mit **[!UICONTROL at.js]**</li></ul></li><li>Personalisierung derselben Seite<ul><li>Für alle Seiten mit [!DNL Platform Web SDK]</li></ul></li></ul> |
+| Mischung aus **[!UICONTROL at.js]** und [!DNL Platform Web SDK] | [!DNL RTCDP] (beliebige SKU), [!DNL AAM] und [!DNL Target] | <ul><li>Personalisierung der nächsten Sitzung<ul><li>Für alle Seiten mit **[!UICONTROL at.js]**</li><li>[!DNL AAM] Segmente</li><li>Drittanbietersegmente über [!DNL AAM]</li></ul></li></ul> |
 
 ## Segmentbewertungszeit {#segment-evaluation-time}
 
@@ -83,7 +83,7 @@ Die folgende Tabelle zeigt die Segmentbewertungszeit für Ereignisse aus verschi
 | Szenario | Edge-Segment (Millisekundenbewertung) | Streaming-Segment (Minutenbewertung) | Batch-Segmentbewertung |
 | --- | --- | --- | --- |
 | Ereignisse/Daten aus [!DNL Adobe Experience Platform] SDKs | Ja | Ja | K. A. |
-| Ereignisse von [!UICONTROL at.js] | Nein | Ja | K. A. |
+| Ereignisse von **[!UICONTROL at.js]** | Nein | Ja | K. A. |
 | Ereignisse aus [!DNL Target Mobile] SDKs | Nein | Ja | K. A. |
 | Ereignisse aus Batch-Upload | Nein | Nein | Ja |
 | Ereignisse aus Offline-Daten (Stream) | Nein | Ja | Ja |
@@ -135,7 +135,7 @@ Weitere Informationen finden Sie in den folgenden Themen:
 * [Adobe Target-Verbindung](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=de){target=_blank}
 * [Attribute zuordnen](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-profile-request-destinations.html?lang=de#map-attributes){target=_blank}
 * [Aktivieren von Zielgruppen für Edge-Personalisierungsziele](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html?lang=de){target=_blank}
-* [Personalisierung der gleichen und der nächsten Seite über die  [!DNL Adobe Target] - und benutzerdefinierten Personalization-Ziele](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=de#same-next-page-personalization?lang=de){target=_blank}
+* [Personalisierung der gleichen und der nächsten Seite über die  [!DNL Adobe Target] - und benutzerdefinierten Personalization-Ziele](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=en#same-next-page-personalization?lang=de){target=_blank}
 
 ## Videos und Blogposts {#videos-blogs}
 
@@ -147,7 +147,7 @@ In diesem Video wird gezeigt, wie beim nächsten Treffer mit [!DNL Real-Time Cus
 
 Weitere Informationen finden Sie unter [Personalisierung für den nächsten Treffer mit Real-Time CDP und Adobe Target](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=de){target=_blank}.
 
->[!VIDEO](https://video.tv.adobe.com/v/343070?captions=ger&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
 
 +++
 
@@ -155,7 +155,7 @@ Weitere Informationen finden Sie unter [Personalisierung für den nächsten Tref
 
 In diesem Video wird gezeigt, wie Sie das Ziel [!DNL Adobe Target] in [!DNL Real-Time Customer Data Platform] konfigurieren können, um mit dem Senden von Segmenten und Profilattributen von [!DNL Real-Time CDP] an [!DNL Target] zu beginnen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3449802/?captions=ger&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
 
 +++
 
@@ -163,7 +163,7 @@ In diesem Video wird gezeigt, wie Sie das Ziel [!DNL Adobe Target] in [!DNL Real
 
 In diesem Video wird gezeigt, wie Segmente und Profilattribute von [!DNL Adobe Real-Time Customer Data Platform] bis [!DNL Adobe Target] aktiviert werden, um in Echtzeit personalisierte Inhalte in Websites, Mobile Apps und anderen digitalen Eigenschaften anzuzeigen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3447364/?captions=ger&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
 
 +++
 
@@ -171,7 +171,7 @@ In diesem Video wird gezeigt, wie Segmente und Profilattribute von [!DNL Adobe R
 
 In diesem Video wird gezeigt, wie [!DNL Real-Time Customer Data Platform] Segmente in [!DNL Adobe Target] verwendet werden, um personalisierte Erlebnisse auf Websites und in Mobile Apps bereitzustellen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3446836/?captions=ger&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
 
 +++
 
@@ -179,7 +179,7 @@ In diesem Video wird gezeigt, wie [!DNL Real-Time Customer Data Platform] Segmen
 
 In diesem Video wird gezeigt, wie [!DNL Adobe Real-Time Customer Data Platform] Profilattribute in [!DNL Adobe Target] verwendet werden, um personalisierte Erlebnisse auf Websites und in Mobile Apps bereitzustellen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3451902/?captions=ger&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
 
 +++
 

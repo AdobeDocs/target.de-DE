@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '343'
 ht-degree: 7%
@@ -33,11 +33,11 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-Nachdem der [!UICONTROL Classifications-Importer] zum Herunterladen von Classifications verwendet wurde, kann der Wert `post_tnt_action` mit einem Aktivitätsnamen abgeglichen werden. Auf dieser Seite wird erläutert, wie und das Format der TNT-Zeichenfolge beschrieben.
+Nachdem der **[!UICONTROL Classifications-Importer]** zum Herunterladen von Classifications verwendet wurde, kann der Wert `post_tnt_action` mit einem Aktivitätsnamen abgeglichen werden. Auf dieser Seite wird erläutert, wie und das Format der TNT-Zeichenfolge beschrieben.
 
 ## Herunterladen der Klassifizierungen
 
-Die Klassifizierungen für die A4T/TNT-Zeichenfolge können vom Admin Tools [Classification Importer](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=de) heruntergeladen werden. Die Variable wird in der Exportliste als „TNT“ bezeichnet. Die heruntergeladenen Daten enthalten die Anzeigenamen für Aktivitäten, Erlebnisse usw.
+Die Klassifizierungen für die A4T/TNT-Zeichenfolge können vom Admin Tools [Classification Importer](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html) heruntergeladen werden. Die Variable wird in der Exportliste als „TNT“ bezeichnet. Die heruntergeladenen Daten enthalten die Anzeigenamen für Aktivitäten, Erlebnisse usw.
 
 Diese Lookup-Datei ist für Kunden nützlich, die den Clickstream-Daten-Feed von [!DNL Adobe] erhalten. In der Tabelle sind die Anzeigenamen für die Spalten `post_tnt` und `post_tnt_action` angegeben.
 
@@ -50,7 +50,7 @@ Das Format der TNT-Zeichenfolge hängt vom Aktivitätstyp ab.
 | Standard-**[!UICONTROL A/B-Test]** und **[!UICONTROL Erlebnis-Targeting]** (XT) | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL Automatische Zuordnung]** und **[!UICONTROL Automatisches Targeting]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-Die Werte `targettype` und `algorithmId` sind interne Kennungen, die von [!UICONTROL Aktivitäten mit automatischer Zuordnung] und [!UICONTROL automatischem Targeting] verwendet werden.
+Die Werte `targettype` und `algorithmId` sind interne Kennungen, die von **[!UICONTROL Aktivitäten mit automatischer Zuordnung]** und **[!UICONTROL automatischem Targeting]** verwendet werden.
 
 Der Wert `event` ist einer der folgenden:
 
@@ -65,6 +65,6 @@ Der Wert `event` ist einer der folgenden:
 
 ## Klassifizierungsdatei importieren
 
-Die Klassifizierungsdatei kann häufig über die Benutzeroberfläche importiert werden, indem ein [Browser-Import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=de) oder ein [FTP-Import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=de) verwendet wird. Engineering Services kann auch damit beauftragt werden, die Datei zusammen mit einem Clickstream-Daten-Feed als Lookup-Tabelle abzurufen.
+Die Klassifizierungsdatei kann häufig über die Benutzeroberfläche importiert werden, indem ein [Browser-Import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en) oder ein [FTP-Import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en) verwendet wird. Engineering Services kann auch damit beauftragt werden, die Datei zusammen mit einem Clickstream-Daten-Feed als Lookup-Tabelle abzurufen.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

@@ -2,7 +2,7 @@
 keywords: Umgebungsdaten; Sitzungsdaten; Geodaten; geografische Daten; Gerätedaten; mobile Daten; Attribute; Profilattribute; Personalisierungsalgorithmen; Algorithmen für maschinelles Lernen; Algorithmen für maschinelles Lernen
 description: Erfahren Sie, welche Daten [!DNL Adobe Target] erfasst und verwendet, um seine Algorithmen für maschinelles Lernen zu erstellen.
 title: Welche Daten werden erfasst, um Algorithmen für maschinelles Lernen zu erstellen?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization
 role: User, Developer
 level: Intermediate, Experienced
@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2038'
-ht-degree: 48%
+source-wordcount: '2034'
+ht-degree: 49%
 ---
 # Von [!DNL Target] Algorithmen für maschinelles Lernen verwendete Daten {#ap-data}
 
@@ -71,17 +71,17 @@ In der folgenden Tabelle sind die vom Kunden bereitgestellten Daten aufgeführt,
 | --- | --- | --- | --- |
 | Seitenparameter | KASTEN | Benutzerdefinierte Seitenparameter („mbox-Parameter„), die beim Aufruf an [!DNL Target] übergeben werden. | Benutzerdefiniert - Mbox-Parameter - [Parametername] |
 | [!DNL Target] Profil | PRO | Benutzerdefinierte Profilattribute werden über API- oder Seitenparameter und [!DNL Target] Profilskripte direkt in das Profil [!DNL Target] hochgeladen. | Benutzerdefiniert - Besucherprofil - [Attributname] |
-| Kundenattribute | CRS | Kundenattribute, die über das [[!DNL Adobe Experience Cloud Customer Attributes Service]](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html?lang=de){target=_blank} in das Profil [!DNL Target] hochgeladen wurden. | Benutzerdefiniert - Besucherprofil - [Attributname] |
+| Kundenattribute | CRS | Kundenattribute, die über das [[!DNL Adobe Experience Cloud Customer Attributes Service]](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html){target=_blank} in das Profil [!DNL Target] hochgeladen wurden. | Benutzerdefiniert - Besucherprofil - [Attributname] |
 | URL-Parameter | URL | URL und alle URL-Parameter der aktuell angezeigten Seite. | Benutzerdefiniert - URL-Parameter - [URL-Parameter] |
 | Verweisende URL | REF | Verweisende URL und alle URL-Parameter für die verweisende URL. | Benutzerdefiniert - [Verweisender URL-Parameter] - [Parameterwert] |
-| [!DNL Adobe Experience Cloud] freigegebene Zielgruppen | AAM | Alle Zielgruppen, die für [!DNL Target] aus anderen [!DNL Adobe Experience Cloud]-Lösungen freigegeben wurden (z. B. [!DNL Adobe Audience Manager] und [!DNL Adobe Analytics] über die [[!DNL Experience Cloud Audience Library]](https://experienceleague.adobe.com/docs/core-services/interface/services/audiences/audience-library.html?lang=de){target=_blank}). | Benutzerdefiniert - Experience Cloud-Zielgruppe - [Zielgruppenname] |
+| [!DNL Adobe Experience Cloud] freigegebene Zielgruppen | AAM | Alle Zielgruppen, die für [!DNL Target] aus anderen [!DNL Adobe Experience Cloud]-Lösungen freigegeben wurden (z. B. [!DNL Adobe Audience Manager] und [!DNL Adobe Analytics] über die [[!DNL Experience Cloud Audience Library]](https://experienceleague.adobe.com/docs/core-services/interface/services/audiences/audience-library.html){target=_blank}). | Benutzerdefiniert - Experience Cloud-Zielgruppe - [Zielgruppenname] |
 | [!DNL Adobe Experience Platform Real-time CDP] Zielgruppen | USV | Platform Real-Time CDP-Zielgruppen, die für [!DNL Target] über **[!UICONTROL Ziele]** freigegeben wurden. |  |
 
 ## Funktionen von [!DNL Target] Algorithmen für maschinelles Lernen blockieren
 
 Funktionen können für [!DNL Target] Algorithmen für maschinelles Lernen blockiert werden, sodass sie in keinem **[!UICONTROL Automated Personalization]**- oder **[!UICONTROL Modell oder keiner Aktivität für automatisches Targeting]** verwendet werden können.
 
-Weitere Informationen finden Sie unter Übersicht über die [Models-API](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=de){target=_blank} im *[!DNL Adobe Target]-Entwicklerhandbuch*.
+Weitere Informationen finden Sie unter Übersicht über die [Models-API (Blockierungsauflistung)](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html){target=_blank}.
 
 ## Geräte- und Mobilgerätedaten {#device-mobile}
 

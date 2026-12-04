@@ -2,7 +2,7 @@
 keywords: Erlebnisvorschau;Erlebnis-URLs;URLs generieren;Erlebnis-URLs anzeigen
 description: Erfahren Sie, wie Sie mit Erlebnisvorschau-URLs für Adobe [!DNL Target] Automated Personalization-Aktivitäten Erlebnisinhalte direkt auf Ihrer Site anzeigen können, bevor die Aktivität live ist.
 title: Wie kann ich Erlebnisvorschau-URLs in Automated Personalization-Aktivitäten verwenden?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate
@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: f0055dd2-93f3-4ac8-9abc-d69d4ed2d977
     internal-label: Automated personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '774'
 ht-degree: 39%
@@ -29,7 +29,7 @@ ht-degree: 39%
 
 >[!ENDSHADEBOX]
 
-Für [!DNL Target] [!UICONTROL Automated Personalization]-Aktivitäten können Erlebnisvorschau-URLs generiert werden, um Erlebnisinhalte direkt auf Ihrer Site zu sehen, bevor die Aktivität zu Vorschau- und QA-Zwecken live ist. Erlebnisvorschau-URLs umgehen die Zielgruppenbestimmung, um die Anzeige eines bestimmten Erlebnisses zu erzwingen.
+Für [!DNL Target] **[!UICONTROL Automated Personalization]**-Aktivitäten können Erlebnisvorschau-URLs generiert werden, um Erlebnisinhalte direkt auf Ihrer Site zu sehen, bevor die Aktivität zu Vorschau- und QA-Zwecken live ist. Erlebnisvorschau-URLs umgehen die Zielgruppenbestimmung, um die Anzeige eines bestimmten Erlebnisses zu erzwingen.
 
 >[!NOTE]
 >
@@ -45,8 +45,8 @@ Verwenden Sie URLs für die Erlebnisvorschau, um Erlebnisse für Team-Mitglieder
 
 1. Überprüfen bzw. geben Sie Ihre URLs an.
 
-   * Wenn Sie [!UICONTROL Visual Experience Composer] (VEC) verwenden, wird die für die Aktivität angegebene Standard-URL automatisch eingegeben und für jedes Erlebnis in Ihrer Aktivität wird ein Link generiert. Sie können diese URL nach Wunsch ändern oder weitere hinzufügen.
-   * Wenn Sie den [!UICONTROL formularbasierten Experience Composer] verwenden, wird automatisch keine Standard-URL eingegeben. Wenn Sie noch keine Erlebnisvorschau-URLs erstellt haben, klicken Sie auf **Neue URL hinzufügen**. Sie müssen alle URLs, für die Sie eine Vorschau anzeigen möchten, sowie einen Namen für jede URL angeben.
+   * Wenn Sie **[!UICONTROL Visual Experience Composer]** (VEC) verwenden, wird die für die Aktivität angegebene Standard-URL automatisch eingegeben und für jedes Erlebnis in Ihrer Aktivität wird ein Link generiert. Sie können diese URL nach Wunsch ändern oder weitere hinzufügen.
+   * Wenn Sie den **[!UICONTROL formularbasierten Experience Composer]** verwenden, wird automatisch keine Standard-URL eingegeben. Wenn Sie noch keine Erlebnisvorschau-URLs erstellt haben, klicken Sie auf **Neue URL hinzufügen**. Sie müssen alle URLs, für die Sie eine Vorschau anzeigen möchten, sowie einen Namen für jede URL angeben.
 
    Sie können mehrere URLs angeben, was besonders bei mehrseitigen Tests oder Vorlagentests nützlich ist, wenn Sie eine Vorschau der Aktivität auf mehr als einer Seite anzeigen möchten.
 
@@ -86,7 +86,7 @@ Verwenden Sie URLs für die Erlebnisvorschau, um Erlebnisse für Team-Mitglieder
 
 * Die Vorschau funktioniert für jede gespeicherte Aktivität, solange die Seite nicht geändert wurde.
 * Die Erlebnisvorschau-URL ist unabhängig davon verfügbar, ob die Aktivität aktiv oder inaktiv ist.
-* Ein Erlebnis mit dem Status [!UICONTROL Entwurf] kann nicht in der Vorschau angezeigt werden.
+* Ein Erlebnis mit dem Status **[!UICONTROL Entwurf]** kann nicht in der Vorschau angezeigt werden.
 * Die Anzeige von Erlebnisvorschau-URLs hat keinen Einfluss auf das Reporting.
 
 **Fehlerbehebung bei Erlebnisvorschau-URLs**

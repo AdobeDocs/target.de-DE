@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 5%
@@ -58,12 +58,12 @@ Eine Website wird möglicherweise aus den folgenden Gründen nicht zuverlässig 
 * Die Website befindet sich in einem iFrame.
 * Die QA- oder Staging-Site des Kunden ist intern und außerhalb des Netzwerks nicht verfügbar.
 
-Die Erweiterung löst diese Probleme beim Laden der Site, für die Kundinnen und Kunden andernfalls auf den [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) oder auf Erweiterungen von Drittanbietern wie Requestly angewiesen sind.
+Die Erweiterung löst diese Probleme beim Laden der Site, für die Kundinnen und Kunden andernfalls auf den [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) oder auf Erweiterungen von Drittanbietern wie Requestly angewiesen sind.
 
 ## Vorteile der Erweiterung
 
 * **Iframe-Busting-Kopfzeilen entfernt:** Die Erweiterung entfernt Kopfzeilen wie `X-Frame-Options` und `Content-Security-Policy` implizit von der Website, sodass keine komplizierten Requestly-Regeln erforderlich sind.
-* **at.js-Injektion:** Wenn eine Web-Seite noch nicht die [!DNL Target] at.js-Bibliothek enthält, kann sie von der Erweiterung eingefügt werden. Anschließend können Erlebnisse für die Website erstellt und die Aktivitäten mit Vorschau-Links erstellt und geprüft werden. Beim [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) (EEC) wird at.js von der Erweiterung zwar nicht eingefügt, aber die SameSite Cookie-Funktionalität bleibt erhalten. Um at.js auf der Webseite einzubinden, schalten Sie den EEC aus.
+* **at.js-Injektion:** Wenn eine Web-Seite noch nicht die [!DNL Target] at.js-Bibliothek enthält, kann sie von der Erweiterung eingefügt werden. Anschließend können Erlebnisse für die Website erstellt und die Aktivitäten mit Vorschau-Links erstellt und geprüft werden. Beim [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) (EEC) wird at.js von der Erweiterung zwar nicht eingefügt, aber die SameSite Cookie-Funktionalität bleibt erhalten. Um at.js auf der Webseite einzubinden, schalten Sie den EEC aus.
 * **Mobile Viewports:** [Mobile Viewports](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md) werden auch ohne den **[!UICONTROL Enhanced Experience Composer]** (EEC) unterstützt.
 * **Neue [!DNL Target] Kunden:** Die Erweiterung ermöglicht es, mit [!DNL Target] zu experimentieren, selbst wenn die IT-Entwickler [!DNL Target] noch nicht auf der Website implementiert haben.
 * **Partner:** Partner, die die Websites und [!DNL Target] Konten mehrerer Kunden betreuen, erhalten einen Mechanismus zur Unterstützung des Ladevorgangs von VEC anstelle mehrerer Regeln in Drittanbieter-Tools.
@@ -72,7 +72,7 @@ Die Erweiterung löst diese Probleme beim Laden der Site, für die Kundinnen und
 
 Durch das Installieren der Erweiterung in [!DNL Chrome] können Websites zuverlässig im VEC geladen werden, einschließlich Websites, die iFrames blockieren oder auf denen at.js noch nicht implementiert ist.
 
-1. Navigieren Sie zur Browser-Erweiterung [[!DNL Adobe Experience Cloud] **[!UICONTROL Visual Editing Helper &#x200B;]**&#x200B;im Chrome Web Store](https://chrome.google.com/webstore/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca){target=_blank}.
+1. Navigieren Sie zur Browser-Erweiterung [[!DNL Adobe Experience Cloud] **[!UICONTROL Visual Editing Helper ]**im Chrome Web Store](https://chrome.google.com/webstore/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca){target=_blank}.
 1. Klicken Sie auf **[!UICONTROL Zu Chrome hinzufügen]** > **[!UICONTROL Erweiterung hinzufügen]**.
 1. Öffnen Sie den VEC in [!DNL Target].
 1. Klicken Sie im VEC- oder QA-Modus auf das Symbol der Browser-Erweiterung **[!UICONTROL Visual Editing Helper]** (![Visual Editing Helper-Symbol](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/visual-editing-helper.png) ) in der Symbolleiste von [!DNL Chrome].

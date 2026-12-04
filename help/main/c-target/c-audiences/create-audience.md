@@ -16,14 +16,14 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '539'
 ht-degree: 50%
 ---
 # Erstellen von Zielgruppen in [!DNL Target]
 
-Erstellen Sie benutzerdefinierte Zielgruppen und speichern Sie sie in der [!DNL Adobe Target] [!UICONTROL Zielgruppen]-Bibliothek, um sie in Ihren Aktivitäten zu verwenden. Sie können auch eine vorhandene Zielgruppe kopieren, die Sie dann bearbeiten können, um eine ähnliche Zielgruppe zu erstellen und mehrere Zielgruppen zu kombinieren.
+Erstellen Sie benutzerdefinierte Zielgruppen und speichern Sie sie in der [!DNL Adobe Target] **[!UICONTROL Zielgruppen]**-Bibliothek, um sie in Ihren Aktivitäten zu verwenden. Sie können auch eine vorhandene Zielgruppe kopieren, die Sie dann bearbeiten können, um eine ähnliche Zielgruppe zu erstellen und mehrere Zielgruppen zu kombinieren.
 
 ## Zielgruppenüberblick
 
@@ -49,11 +49,11 @@ Die folgende Regel zielt beispielsweise auf Besucher ab, die [!DNL Chrome] *oder
 
    ![Audiences_List-Bild](assets/audiences_list.png)
 
-1. Klicken Sie in der Liste [!UICONTROL Zielgruppen] auf **[!UICONTROL Zielgruppe erstellen]**.
+1. Klicken Sie in der Liste **[!UICONTROL Zielgruppen]** auf **[!UICONTROL Zielgruppe erstellen]**.
 
    Oder
 
-   Um eine vorhandene Zielgruppe zu kopieren, klicken Sie in der Liste [!UICONTROL Zielgruppen] auf das Symbol **[!UICONTROL Mehr Aktionen]** ( Symbol ![Mehr Aktionen](/help/main/assets/icons/MoreSmallListVert.svg) ) für die Zielgruppe, die Sie kopieren möchten, und klicken Sie dann auf **[!UICONTROL Duplizieren]**. Sie können die Zielgruppe anschließend bearbeiten, um eine ähnliche Zielgruppe zu erstellen.
+   Um eine vorhandene Zielgruppe zu kopieren, klicken Sie in der Liste **[!UICONTROL Zielgruppen]** auf das Symbol **[!UICONTROL Mehr Aktionen]** ( Symbol ![Mehr Aktionen](/help/main/assets/icons/MoreSmallListVert.svg) ) für die Zielgruppe, die Sie kopieren möchten, und klicken Sie dann auf **[!UICONTROL Duplizieren]**. Sie können die Zielgruppe anschließend bearbeiten, um eine ähnliche Zielgruppe zu erstellen.
 
 1. Geben Sie einen eindeutigen, beschreibenden Zielgruppennamen und eine optionale Beschreibung ein.
 
@@ -92,6 +92,6 @@ Dieses Video enthält Informationen zur Erstellung von Zielgruppen.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

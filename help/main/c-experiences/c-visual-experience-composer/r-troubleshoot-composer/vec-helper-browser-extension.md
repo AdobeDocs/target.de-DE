@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -63,7 +63,7 @@ Eine Website wird möglicherweise aus den folgenden Gründen nicht zuverlässig 
 * Auf der Website werden [Service Workers](https://developer.mozilla.org/de/docs/Web/API/Service_Worker_API){target=_blank} (SW) verwendet, die der VEC derzeit nur mit Einschränkungen unterstützt. Siehe folgenden Abschnitt.
 * Die Website wird in [!DNL Chrome] 80 oder höher geöffnet, wodurch die SameSite-Cookie-Richtlinien erzwungen werden. Weitere Informationen finden Sie unter [SameSite-Cookie-Richtlinien für Google Chrome](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/issues-related-to-the-visual-experience-composer-vec-and-enhanced-experience-composer-eec.md#samesite).
 
-Die VEC Helper-Browser-Erweiterung für [!DNL Chrome] löst die Probleme beim Laden von Websites, für die Kundinnen und Kunden ansonsten auf den [!DNL Target] [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) oder auf Erweiterungen von Drittanbietern wie Requestly angewiesen sind.
+Die VEC Helper-Browser-Erweiterung für [!DNL Chrome] löst die Probleme beim Laden von Websites, für die Kundinnen und Kunden ansonsten auf den [!DNL Target] [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) oder auf Erweiterungen von Drittanbietern wie Requestly angewiesen sind.
 
 ### Servicemitarbeiter
 

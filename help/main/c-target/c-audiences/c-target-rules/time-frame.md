@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '456'
 ht-degree: 26%
@@ -33,7 +33,7 @@ Beispielsweise können Sie mit der [kombinierten Funktion für Ad-hoc-Zielgruppe
 
    ![target_timeframe_dialog-Bild](assets/target_timeframe_dialog.png)
 
-1. Geben Sie die Datums- und Uhrzeitangaben für [!UICONTROL Start] und [!UICONTROL Ende] für die Zielgruppe an.
+1. Geben Sie die Datums- und Uhrzeitangaben für **[!UICONTROL Start]** und **[!UICONTROL Ende]** für die Zielgruppe an.
 
    Lassen Sie das Startdatum frei, um das Targeting in Einklang mit dem Zeitplan der Aktivität zu beginnen. Lassen Sie das Enddatum frei, um so lange weiter Targeting zu betreiben, bis Enddatum und -zeit der Aktivität erreicht sind.
 
@@ -51,13 +51,13 @@ Beispielsweise können Sie mit der [kombinierten Funktion für Ad-hoc-Zielgruppe
 
    ![Wochen- und Tagesaufteilung](assets/week_and_day_parting.png)
 
-   Sie können beispielsweise die [!UICONTROL Häufigkeit]-Optionen verwenden, um Besuchern eine Option „Jetzt chatten“ nur während der Tage und Stunden anzuzeigen, an denen Ihr Callcenter besetzt ist.
+   Sie können beispielsweise die **[!UICONTROL Häufigkeit]**-Optionen verwenden, um Besuchern eine Option „Jetzt chatten“ nur während der Tage und Stunden anzuzeigen, an denen Ihr Callcenter besetzt ist.
 
    Wählen Sie einen oder mehrere Wochentage aus und legen Sie dann die Start- und Endzeiten fest. Klicken Sie auf **[!UICONTROL Häufigkeit hinzufügen]**, um nach Bedarf weitere Muster anzugeben.
 
    >[!NOTE]
    >
-   >Die Zeitzone für den [!UICONTROL Wochentag- und -unterschied] wird als GMT +/- NN:NN angezeigt, wobei NN:NN der Versatz zum GMT ist und die Zeitzone auf Kontoebene und nicht die Zeitzone des Besuchers widerspiegelt. Beispielsweise würde die Zeitzone Kaliforniens für Pacific Daylight Time als GMT -07:00 angezeigt.
+   >Die Zeitzone für den **[!UICONTROL Wochentag- und -unterschied]** wird als GMT +/- NN:NN angezeigt, wobei NN:NN der Versatz zum GMT ist und die Zeitzone auf Kontoebene und nicht die Zeitzone des Besuchers widerspiegelt. Beispielsweise würde die Zeitzone Kaliforniens für Pacific Daylight Time als GMT -07:00 angezeigt.
 
 1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
 
@@ -72,6 +72,6 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

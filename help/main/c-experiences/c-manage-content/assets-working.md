@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
+source-git-commit: 465cefb71c06567cdb9d1ec005f14704a5ecac20
 workflow-type: tm+mt
 source-wordcount: '1028'
 ht-degree: 2%
@@ -31,11 +31,11 @@ ht-degree: 2%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, welche Aufgaben für Code-Angebote, Bildangebote und Ordner in der [!UICONTROL Angebotsbibliothek] von [!DNL Adobe Target] verfügbar sind.
+**Auf dieser Seite:** Erfahren Sie, welche Aufgaben für Code-Angebote, Bildangebote und Ordner in der **[!UICONTROL Angebotsbibliothek]** von [!DNL Adobe Target] verfügbar sind.
 
 >[!ENDSHADEBOX]
 
-Code-Angebote, Bildangebote und ihre Ordner werden in der [!UICONTROL Angebotsbibliothek] von [!DNL Adobe Target] verwaltet. Zu den verfügbaren Aufgaben gehören das Kommentieren, Kopieren, Löschen, Herunterladen, Bearbeiten, Freigeben und Anzeigen von Eigenschaften.
+Code-Angebote, Bildangebote und ihre Ordner werden in der **[!UICONTROL Angebotsbibliothek]** von [!DNL Adobe Target] verwaltet. Zu den verfügbaren Aufgaben gehören das Kommentieren, Kopieren, Löschen, Herunterladen, Bearbeiten, Freigeben und Anzeigen von Eigenschaften.
 
 ## Zugriff auf die Angebotsbibliothek
 
@@ -43,9 +43,9 @@ Die Bibliothek bietet Zugriff auf alle Code-Angebote und Bildangebote, sodass si
 
 1. Klicken Sie auf **[!UICONTROL Angebote]** > **[!UICONTROL Code-Angebote]** oder **[!UICONTROL Bildangebote]**.
 
-   Informationen zum Durchsuchen der Bibliothek [!UICONTROL Angebote] finden Sie unter [Inhalt durchsuchen und filtern](/help/main/c-experiences/c-manage-content/filter-and-search-content.md).
+   Informationen zum Durchsuchen der Bibliothek **[!UICONTROL Angebote]** finden Sie unter [Inhalt durchsuchen und filtern](/help/main/c-experiences/c-manage-content/filter-and-search-content.md).
 
-1. (Bedingt) Um bei Bildangeboten zwischen der [!UICONTROL Kartenansicht] und der [!UICONTROL Listenansicht] umzuschalten, klicken Sie auf das [!UICONTROL Kartenansicht]-Symbol ( ![Kartenansichtssymbol](/help/main/assets/icons/ViewCard.svg) ) oder das [!UICONTROL Listenansicht]-Symbol ( ![Listenansichtssymbol](/help/main/assets/icons/ViewList.svg) ) in der oberen rechten Ecke der Bibliothek.
+1. (Bedingt) Um bei Bildangeboten zwischen der **[!UICONTROL Kartenansicht]** und der **[!UICONTROL Listenansicht]** umzuschalten, klicken Sie auf das **[!UICONTROL Kartenansicht]**-Symbol ( ![Kartenansichtssymbol](/help/main/assets/icons/ViewCard.svg) ) oder das **[!UICONTROL Listenansicht]**-Symbol ( ![Listenansichtssymbol](/help/main/assets/icons/ViewList.svg) ) in der oberen rechten Ecke der Bibliothek.
 
 Die verfügbaren Aktionen werden in den [Optionen für Code-Angebote](#code-offers-options) und den [Optionen für Bild-Angebote](#image-offers-options) beschrieben.
 
@@ -104,6 +104,6 @@ Die folgenden Punkte gelten für das Löschen von Angeboten und Ordnern. Anweisu
 
 * Ein ganzer Ordner kann gelöscht werden, wobei sich eine beliebige Anzahl von Assets und Unterordnern darin befindet. Diese Funktion ist in der Benutzeroberfläche von [!DNL Target] und in der Benutzeroberfläche von [!DNL Adobe Experience Cloud Assets] verfügbar.
 * Wenn ein Ordner mit einer großen Anzahl von Bildern gelöscht wird, kann es mehrere Minuten dauern, bis der Hintergrundprozess aktualisiert wird und den endgültigen Status anzeigt. Die Zeit hängt von der Anzahl der Bilder ab, nicht von ihrer Größe: Eine gute Schätzung ist zehn Minuten für 2.000 Bilder. Andere Arbeiten können in der Zwischenzeit fortgesetzt werden. Der endgültige Status kann später überprüft werden, um die Löschung zu überprüfen.
-* Nicht leere Ordner in der Bibliothek [!UICONTROL Bildangebote] können gelöscht werden. Wenn in einer Aktivität nicht auf ein Bild im Ordner verwiesen wird, werden der gesamte Ordner und sein Inhalt gelöscht. Wenn in einer Aktivität auf einige Bilder im Ordner verwiesen wird, werden alle nicht referenzierten Bilder gelöscht und die referenzierten Bilder und die Ordner, die sie enthalten, bleiben erhalten.
+* Nicht leere Ordner in der Bibliothek **[!UICONTROL Bildangebote]** können gelöscht werden. Wenn in einer Aktivität nicht auf ein Bild im Ordner verwiesen wird, werden der gesamte Ordner und sein Inhalt gelöscht. Wenn in einer Aktivität auf einige Bilder im Ordner verwiesen wird, werden alle nicht referenzierten Bilder gelöscht und die referenzierten Bilder und die Ordner, die sie enthalten, bleiben erhalten.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

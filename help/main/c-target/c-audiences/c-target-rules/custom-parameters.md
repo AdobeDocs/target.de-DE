@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 39%
@@ -36,13 +36,13 @@ Wenn Sie eine benutzerdefinierte Zielgruppe basierend auf einem erstellen, erhal
    So wählen Sie den gewünschten Parameter aus:
 
    * Wählen Sie beim Erstellen einer Zielgruppe einen Parameternamen aus der Liste aus, geben Sie die ersten Zeichen des gewünschten Parameternamen ein oder geben Sie den vollständigen Namen des gewünschten Parameters ein.
-   * Wenn Sie sich an den Mbox-Namen, aber nicht an den Parameternamen erinnern, verwenden Sie die Dropdown-Liste [!UICONTROL Filtern nach], um nach einer bekannten Mbox zu filtern, die den gewünschten Parameter übergibt.
+   * Wenn Sie sich an den Mbox-Namen, aber nicht an den Parameternamen erinnern, verwenden Sie die Dropdown-Liste **[!UICONTROL Filtern nach]**, um nach einer bekannten Mbox zu filtern, die den gewünschten Parameter übergibt.
 
    Bei keiner der Methoden gibt es eine Verbindung zwischen Mbox und Parameter. Die Zielgruppe funktioniert basierend auf dem Parameter in allen Mboxes, die diesen Parameter übergeben.
 
    >[!NOTE]
    >
-   >Die mBox, die Sie aus der Dropdown-Liste [!UICONTROL Filtern nach] auswählen, wird bei der Erstellung einer Aktivität nicht gespeichert. Mit dieser Option können Sie die Parameter je nach der ausgewählten mbox filtern.
+   >Die mBox, die Sie aus der Dropdown-Liste **[!UICONTROL Filtern nach]** auswählen, wird bei der Erstellung einer Aktivität nicht gespeichert. Mit dieser Option können Sie die Parameter je nach der ausgewählten mbox filtern.
 
    Wenn Sie eine bestehende Zielgruppe bearbeiten, werden die Filterkriterien mit dem Mbox-Namen angezeigt, der bei der Erstellung angegeben wurde.
 
@@ -70,7 +70,7 @@ Wenn Sie eine benutzerdefinierte Zielgruppe basierend auf einem erstellen, erhal
 1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
 1. Klicken Sie auf **[!UICONTROL Fertig]**.
 
-Die Popup-Karte [&#128279;](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780) mit den Definitionsdetails der Zielgruppe zeigt den Parameternamen im Abschnitt **[!UICONTROL Regeln]** an. Auf die Mbox, die zum Filtern verwendet wird, wird nicht verwiesen.
+Die Popup-Karte ](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780) mit den [Definitionsdetails der Zielgruppe zeigt den Parameternamen im Abschnitt **[!UICONTROL Regeln]** an. Auf die Mbox, die zum Filtern verwendet wird, wird nicht verwiesen.
 
 >[!NOTE]
 >
@@ -88,6 +88,6 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-custom-parameters.md}}

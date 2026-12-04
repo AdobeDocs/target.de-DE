@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -51,11 +51,11 @@ Die Zielgruppen-URL-Zielgruppenbestimmung sucht nach einer exakten URL-Übereins
 
 Über die Audience-Bestimmung auf der URL hinaus können Sie auch bestimmte Werte angeben, die in der Abfrage verwendet werden können.
 
-Zielgruppen-URL-Targeting und URL-Targeting, die über [!UICONTROL Vorlagenregeln] hinzugefügt wurden, werden als URL-Targeting ausgewertet (siehe URL-Targeting unten).
+Zielgruppen-URL-Targeting und URL-Targeting, die über **[!UICONTROL Vorlagenregeln]** hinzugefügt wurden, werden als URL-Targeting ausgewertet (siehe URL-Targeting unten).
 
 ### URL-Targeting {#url-targeting}
 
-Um das URL-Targeting beim Erstellen einer Zielgruppe anzuwenden, klicken Sie auf **[!UICONTROL Seiten der Website]** ziehen und ziehen Sie sie in den Fensterbereich [!UICONTROL Zielgruppen erstellen], klicken Sie auf **[!UICONTROL Seiten der Website]**, wählen Sie eine Option aus der ersten Dropdown-Liste ([!UICONTROL Aktuelle Seite], [!UICONTROL Vorherige Seite] oder [!UICONTROL Landingpage]), wählen Sie [!UICONTROL URL] aus der zweiten Dropdown-Liste aus, geben Sie einen Auswerter an und geben Sie dann die gewünschte URL an.
+Um das URL-Targeting beim Erstellen einer Zielgruppe anzuwenden, klicken Sie auf **[!UICONTROL Seiten der Website]** ziehen und ziehen Sie sie in den Fensterbereich **[!UICONTROL Zielgruppen erstellen]**, klicken Sie auf **[!UICONTROL Seiten der Website]**, wählen Sie eine Option aus der ersten Dropdown-Liste (**[!UICONTROL Aktuelle Seite]**, **[!UICONTROL Vorherige Seite]** oder **[!UICONTROL Landingpage]**), wählen Sie **[!UICONTROL URL]** aus der zweiten Dropdown-Liste aus, geben Sie einen Auswerter an und geben Sie dann die gewünschte URL an.
 
 ![Seiten der Site > Aktuelle Seite > URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/site-url.png)
 
@@ -92,7 +92,7 @@ Standardmäßig wird Traffic gleichmäßig zwischen Erlebnissen aufgeteilt. Sie 
 
 ## Welches Erlebnis wird angezeigt, wenn sich ein Benutzer für eine Aktivität qualifiziert, in der mehrere Erlebnisse mit verschiedenen qualifizierten Zielgruppen enthalten sind? {#section_94A60B11212D48FD8AB0803C6C7E7253}
 
-Der Benutzer qualifiziert sich für das erste Erlebnis/die erste Zielgruppe, das/die auf der [!UICONTROL Target]-Seite der Aktivität angezeigt wird.
+Der Benutzer qualifiziert sich für das erste Erlebnis/die erste Zielgruppe, das/die auf der **[!UICONTROL Target]**-Seite der Aktivität angezeigt wird.
 
 Angenommen, in Erlebnis/Zielgruppe werden Windows als Erlebnis A, iOS als Erlebnis B und Kalifornien als Erlebnis C aufgeführt. Ein Benutzer aus Kalifornien, der ein Windows-Gerät verwendet, qualifiziert sich sowohl für Experience A (Windows-Zielgruppe) als auch für Experience C (Kalifornische Zielgruppe). Dem Benutzer wird in diesem Fall Erlebnis A angezeigt, da es in der Liste auf der Target-Seite vor Erlebnis C aufgeführt wird.
 
@@ -108,7 +108,7 @@ Einige Zielgruppen wurden vorab eingerichtet, darunter „Neue Besucher“ und �
 
 ## Warum werden nicht alle Profilparameter in der Benutzeroberfläche von [!DNL Target] angezeigt? {#section_3CD947D15C984EE9AD19550220E0E8BD}
 
-[!DNL Target] erlaubt pro Mbox-Aufruf maximal 50 eindeutige Profilattribute. Wenn Sie mehr als 50 Profilattribute an [!DNL Target] übergeben müssen, können Sie sie mit der API-Methode [!UICONTROL Profil-Update] übergeben. Weitere Informationen finden Sie unter [Profilupdate](https://developers.adobetarget.com/api/#authentication-tokens) in der Dokumentation zur Adobe Target-API.
+[!DNL Target] erlaubt pro Mbox-Aufruf maximal 50 eindeutige Profilattribute. Wenn Sie mehr als 50 Profilattribute an [!DNL Target] übergeben müssen, können Sie sie mit der API-Methode **[!UICONTROL Profil-Update]** übergeben. Weitere Informationen finden Sie unter [Profilupdate](https://developers.adobetarget.com/api/#authentication-tokens) in der Dokumentation zur Adobe Target-API.
 
 ## Warum sehen Besucher Erlebnisse für eine AP-Aktivität, die sie nicht sehen sollten? {#section_41CECEAE0881446A8D9F3B016857914B}
 

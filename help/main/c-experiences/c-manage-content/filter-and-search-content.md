@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '373'
 ht-degree: 0%
@@ -28,15 +28,15 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, wie Sie in der [!UICONTROL Angebotsbibliothek] von [!DNL Adobe Target] nach Code-Angeboten und Bildangeboten nach Keyword suchen und die Ergebnisse mit Filtern verfeinern können.
+**Auf dieser Seite:** Erfahren Sie, wie Sie in der **[!UICONTROL Angebotsbibliothek]** von [!DNL Adobe Target] nach Code-Angeboten und Bildangeboten nach Keyword suchen und die Ergebnisse mit Filtern verfeinern können.
 
 >[!ENDSHADEBOX]
 
-Die [!UICONTROL Angebotsbibliothek] von [!DNL Adobe Target] kann nach Keywords durchsucht werden, um Code-Angebote und Bildangebote zu finden. Filter verfeinern dann die Ergebnisse.
+Die **[!UICONTROL Angebotsbibliothek]** von [!DNL Adobe Target] kann nach Keywords durchsucht werden, um Code-Angebote und Bildangebote zu finden. Filter verfeinern dann die Ergebnisse.
 
 ## Nach Code-Angeboten nach Keyword suchen
 
-Eine Keyword-Suche auf der Seite [!UICONTROL Code-Angebote] findet Code-Angebote nach Namen oder nach ihren AEM-Pfaden und -Tags.
+Eine Keyword-Suche auf der Seite **[!UICONTROL Code-Angebote]** findet Code-Angebote nach Namen oder nach ihren AEM-Pfaden und -Tags.
 
 1. Klicken Sie auf **[!UICONTROL Angebote]** > **[!UICONTROL Angebote codieren]**.
 1. Geben Sie die Keywords in das Feld **[!UICONTROL Suchen in]** ein.
@@ -49,10 +49,10 @@ Eine Keyword-Suche auf der Seite [!UICONTROL Code-Angebote] findet Code-Angebote
 
 ## Bildangebote nach Keyword suchen {#section_2465A71BC95942588F586B1EC8B9E5DB}
 
-Eine Keyword-Suche auf der Seite [!UICONTROL Bildangebote] findet Bildangebote, und die Filter des Suchbereichs grenzen die Ergebnisse nach Dateieigenschaften, Status und Bewertungen ein.
+Eine Keyword-Suche auf der Seite **[!UICONTROL Bildangebote]** findet Bildangebote, und die Filter des Suchbereichs grenzen die Ergebnisse nach Dateieigenschaften, Status und Bewertungen ein.
 
 1. Klicken Sie auf **[!UICONTROL Angebote]** > **[!UICONTROL Bildangebote]**.
-1. (Optional) Um zwischen der [!UICONTROL Kartenansicht] und der [!UICONTROL Listenansicht] zu wechseln, klicken Sie auf das [!UICONTROL Kartenansicht]-Symbol ( ![Kartenansichtssymbol](/help/main/assets/icons/ViewCard.svg) ) oder das [!UICONTROL Listenansicht]-Symbol ( ![Listenansichtssymbol](/help/main/assets/icons/ViewList.svg) ) in der oberen rechten Ecke der [!UICONTROL Angebotsbibliothek].
+1. (Optional) Um zwischen der **[!UICONTROL Kartenansicht]** und der **[!UICONTROL Listenansicht]** zu wechseln, klicken Sie auf das **[!UICONTROL Kartenansicht]**-Symbol ( ![Kartenansichtssymbol](/help/main/assets/icons/ViewCard.svg) ) oder das **[!UICONTROL Listenansicht]**-Symbol ( ![Listenansichtssymbol](/help/main/assets/icons/ViewList.svg) ) in der oberen rechten Ecke der **[!UICONTROL Angebotsbibliothek]**.
 1. Klicken Sie auf das Symbol **[!UICONTROL Nur Inhalt]** ( ![Nur Inhalt](/help/main/assets/icons/RailLeft.svg) ) in der oberen linken Ecke, um das Suchfeld anzuzeigen.
 1. Geben Sie im Suchfeld einen Suchbegriff für die zu suchenden Assets ein und drücken Sie dann die **[!UICONTROL Eingabetaste]**.
 1. (Bedingt) Um die Suche zu verfeinern, verwenden Sie den Bereich **[!UICONTROL Filter und Optionen]** auf der linken Seite.

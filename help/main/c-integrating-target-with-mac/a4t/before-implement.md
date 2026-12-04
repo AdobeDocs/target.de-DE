@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '929'
+source-wordcount: '924'
 ht-degree: 8%
 ---
 # Vor der Implementierung von Analytics for Target (A4T) mit at.js {#before-implement-a4t}
@@ -56,7 +56,7 @@ Die Aktivierung von [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe T
 
 >[!NOTE]
 >
->Diese Seite gilt nur für at.js-Implementierungen. Informationen zur Implementierung von [!UICONTROL Analytics for Target] (A4T) mit dem [!DNL Adobe Experience Platform Web SDK] finden Sie unter [Protokollierung von Adobe Analytics for Target (A4T) in der Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=de){target=_blank}.
+>Diese Seite gilt nur für at.js-Implementierungen. Informationen zur Implementierung von **[!UICONTROL Analytics for Target]** (A4T) mit dem [!DNL Adobe Experience Platform Web SDK] finden Sie unter [Protokollierung von Adobe Analytics for Target (A4T) in der Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html){target=_blank}.
 
 ## Implementierungsanforderungen {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
@@ -88,15 +88,15 @@ Das Einrichten von [!DNL Analytics] als Berichtsquelle für [!DNL Target] umfass
 
 ### Freigegebene Zielgruppen {#shared-audiences}
 
-Das Bereitstellungsformular enthält die Option **[!UICONTROL Freigegebene Zielgruppen]** unter &quot;[!UICONTROL Für welche Funktionen fordern Sie die Bereitstellung an]?“. Beachten Sie die folgenden Informationen, bevor Sie das Formular ausfüllen.
+Das Bereitstellungsformular enthält die Option **[!UICONTROL Freigegebene Zielgruppen]** unter &quot;**[!UICONTROL Für welche Funktionen fordern Sie die Bereitstellung an]**?“. Beachten Sie die folgenden Informationen, bevor Sie das Formular ausfüllen.
 
 ![Anfrageformular](/help/main/c-integrating-target-with-mac/a4t/assets/request-form.png)
 
-Durch das Anfordern von **[!UICONTROL freigegebenen Zielgruppen]** können [!UICONTROL Target] und [!UICONTROL Adobe Audience Manager] (AAM) Informationen freigeben, in diesem Fall Zielgruppen.
+Durch das Anfordern von **[!UICONTROL freigegebenen Zielgruppen]** können **[!UICONTROL Target]** und **[!UICONTROL Adobe Audience Manager]** (AAM) Informationen freigeben, in diesem Fall Zielgruppen.
 
 >[!IMPORTANT]
 >
->Diese Integration zwischen [!UICONTROL Target] und AAM verursacht zusätzliche Kosten. Jeder [!UICONTROL Target]-Aufruf in AAM wird in Rechnung gestellt.
+>Diese Integration zwischen **[!UICONTROL Target]** und AAM verursacht zusätzliche Kosten. Jeder **[!UICONTROL Target]**-Aufruf in AAM wird in Rechnung gestellt.
 
 ## Änderungen an der Datenerfassung {#data-collection-changes}
 
@@ -123,7 +123,7 @@ Die Latenzsteigerung beginnt nach der Implementierung des Besucher-ID-Service [!
 
 Damit A4T ordnungsgemäß funktioniert, muss jeder [!DNL Target]-Aufruf, den eine A4T-Aktivität zum Bereitstellen von Inhalten oder Aufzeichnen der Zielmetrik verwendet, über einen entsprechenden [!DNL Analytics]-Treffer verfügen, der die zusätzliche ID teilt.
 
-Treffer, die Daten aus [!DNL Analytics] und [!DNL Target] enthalten, haben eine zusätzliche Daten-ID. Diese ID ist im [Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html?lang=de) als `sdid`-Parameter sichtbar, z. B. `sdid=2F3C18E511F618CC-45F83E994AEE93A0`. Die ID wird immer dann generiert, wenn die folgenden Kriterien erfüllt sind:
+Treffer, die Daten aus [!DNL Analytics] und [!DNL Target] enthalten, haben eine zusätzliche Daten-ID. Diese ID ist im [Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html) als `sdid`-Parameter sichtbar, z. B. `sdid=2F3C18E511F618CC-45F83E994AEE93A0`. Die ID wird immer dann generiert, wenn die folgenden Kriterien erfüllt sind:
 
 * Der Besucher-ID-Dienst ist implementiert.
 
@@ -133,6 +133,6 @@ Bestätigen Sie bei der [Fehlerbehebung](/help/main/c-integrating-target-with-ma
 
 Wenn sich at.js, [!DNL Experience Cloud Visitor ID Service] und appMeasurement.js auf der Seite befinden, fügen [!DNL Analytics] und [!DNL Target] Ereignisse zu Reporting- und Analysezwecken im Backend korrekt zusammen, sofern die richtige zusätzliche ID von der Seite stammt. Damit A4T ordnungsgemäß funktioniert, sind keine zusätzlichen Vorgänge erforderlich.
 
-In einigen Fällen ist möglicherweise eine bessere Kontrolle darüber erforderlich, wann und wie Analysedaten, die sich auf [!DNL Target] beziehen, an [!DNL Analytics] gesendet werden. Beispielsweise kann ein internes Analysetool für interne Zwecke verwendet werden, während die Daten über dieses Tool auch an [!DNL Analytics] gesendet werden müssen, damit andere Mitglieder des Unternehmens [!DNL Analytics] weiterhin als visuelle Berichtsquelle verwenden können. Weitere Informationen finden Sie im Schritt „at.js“ auf allen Seiten der Site in [Implementierungsschritte für at.js](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#section_73961BAD5BB4430A95E073DE5C026277) in *Analytics for Target-Implementierung*&quot;.
+In einigen Fällen ist möglicherweise eine bessere Kontrolle darüber erforderlich, wann und wie Analysedaten, die sich auf [!DNL Target] beziehen, an [!DNL Analytics] gesendet werden. Beispielsweise kann ein internes Analysetool für interne Zwecke verwendet werden, während die Daten über dieses Tool auch an [!DNL Analytics] gesendet werden müssen, damit andere Mitglieder des Unternehmens [!DNL Analytics] weiterhin als visuelle Berichtsquelle verwenden können. Weitere Informationen finden Sie im Schritt „at.js“ auf allen Seiten der Site in [Implementierungsschritte für at.js](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#section_73961BAD5BB4430A95E073DE5C026277).
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-before-implement.md}}

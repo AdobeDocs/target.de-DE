@@ -21,7 +21,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1079'
 ht-degree: 40%
@@ -40,18 +40,18 @@ Mit Geolokalisierungsparametern können Sie Aktivitäten und Erlebnisse basieren
 
 1. Klicken Sie auf **[!UICONTROL Auswählen]** und wählen Sie anschließend eine der folgenden Optionen aus:
 
-   * [!UICONTROL Land/Region]
-   * [!UICONTROL Bundesland]
-   * [!UICONTROL Stadt]
-   * [!UICONTROL Postleitzahl]
-   * [!UICONTROL Längengrad]
-   * [!UICONTROL Breitengrad]
-   * [!UICONTROL DMA]
-   * [!UICONTROL Mobilnetzbetreiber]
+   * **[!UICONTROL Land/Region]**
+   * **[!UICONTROL Bundesland]**
+   * **[!UICONTROL Stadt]**
+   * **[!UICONTROL Postleitzahl]**
+   * **[!UICONTROL Längengrad]**
+   * **[!UICONTROL Breitengrad]**
+   * **[!UICONTROL DMA]**
+   * **[!UICONTROL Mobilnetzbetreiber]**
 
    Die Geoinformationen eines Besuchers werden anhand der Ursprungs-IP-Adresse einer [!DNL Target]-Standortanfrage (mBox-Anfrage) bestimmt. Die IP-zu-Geo-Auflösung erfolgt beim ersten Aufruf einer neuen Sitzung. Das bedeutet: Wenn sich die IP-Adresse eines Besuchers während einer Besuchssitzung ändert, basieren die Geoinformationen weiterhin auf der IP-Adresse des ersten Aufrufs.
 
-   Für [!UICONTROL Mobilnetzbetreiber] verwendet [!DNL Target] die IP-Adressregistrierungsdaten (der Eigentümer des Blocks von IP-Adressen ist), um den entsprechenden Mobilnetzbetreiber mithilfe von [Ländercodes für Mobilgeräte (MCC) und Mobilfunknetzcodes (MNC)](https://www.mcc-mnc.com) zu ermitteln.
+   Für **[!UICONTROL Mobilnetzbetreiber]** verwendet [!DNL Target] die IP-Adressregistrierungsdaten (der Eigentümer des Blocks von IP-Adressen ist), um den entsprechenden Mobilnetzbetreiber mithilfe von [Ländercodes für Mobilgeräte (MCC) und Mobilfunknetzcodes (MNC)](https://www.mcc-mnc.com) zu ermitteln.
 
 1. Geben Sie einen Operator und den entsprechenden Wert an.
 1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
@@ -196,6 +196,6 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}

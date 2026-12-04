@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '938'
 ht-degree: 0%
@@ -25,15 +25,15 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, wie sich der aktualisierte [!UICONTROL Visual Experience Composer] (VEC), der in der Version [!DNL Adobe Target Standard/Premium] 25.2.1 eingeführt wurde, von der vorherigen Version unterscheidet.
+**Auf dieser Seite:** Erfahren Sie, wie sich der aktualisierte **[!UICONTROL Visual Experience Composer]** (VEC), der in der Version [!DNL Adobe Target Standard/Premium] 25.2.1 eingeführt wurde, von der vorherigen Version unterscheidet.
 
 >[!ENDSHADEBOX]
 
-Mit der Version [!DNL Adobe Target Standard/Premium] 25.2.1 (17. Februar 2025) wird ein aktualisierter [!UICONTROL Visual Experience Composer] (VEC) eingeführt. In diesem Artikel werden die Unterschiede zwischen der vorherigen und der aktualisierten Version des VEC erläutert.
+Mit der Version [!DNL Adobe Target Standard/Premium] 25.2.1 (17. Februar 2025) wird ein aktualisierter **[!UICONTROL Visual Experience Composer]** (VEC) eingeführt. In diesem Artikel werden die Unterschiede zwischen der vorherigen und der aktualisierten Version des VEC erläutert.
 
 >[!IMPORTANT]
 >
->Für den aktualisierten [!UICONTROL Visual Experience Composer] ist die Erweiterung [!DNL Adobe Experience Cloud] [**[!UICONTROL Visual Editing Helper &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) erforderlich, die in [!DNL Chrome Web Store] verfügbar ist.
+>Für den aktualisierten **[!UICONTROL Visual Experience Composer]** ist die Erweiterung [!DNL Adobe Experience Cloud] [**[!UICONTROL Visual Editing Helper ]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) erforderlich, die in [!DNL Chrome Web Store] verfügbar ist.
 
 Der VEC wird angezeigt, wenn eine Aktivität erstellt oder eine vorhandene Aktivität bearbeitet wird.
 
@@ -133,7 +133,7 @@ Die folgende Abbildung zeigt die Änderungen an der Benutzeroberfläche auf hohe
 
 ## Weitere Informationen zur aktualisierten Benutzeroberfläche
 
-* [[!DNL Target Standard/Premium] 25.2.1 (17. Februar 2025) Versionshinweise](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): Bietet eine Zusammenfassung der wichtigsten Änderungen an der Benutzeroberfläche in [!DNL Target] für **[!UICONTROL Aktivitäten]**, **[!UICONTROL Recommendations]** und den [!UICONTROL Visual Experience Composer] (VEC).
+* [[!DNL Target Standard/Premium] 25.2.1 (17. Februar 2025) Versionshinweise](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): Bietet eine Zusammenfassung der wichtigsten Änderungen an der Benutzeroberfläche in [!DNL Target] für **[!UICONTROL Aktivitäten]**, **[!UICONTROL Recommendations]** und den **[!UICONTROL Visual Experience Composer]** (VEC).
 
 * [[!DNL Target Standard/Premium] 25.1.1 (9. Januar 2025) Versionshinweise](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): Enthält eine Zusammenfassung der wichtigsten Änderungen an der Benutzeroberfläche in [!DNL Target] für die **[!UICONTROL Angebotsbibliothek]**.
 
@@ -141,6 +141,6 @@ Die folgende Abbildung zeigt die Änderungen an der Benutzeroberfläche auf hohe
 
 * [[!UICONTROL Visual Experience Composer]-Optionen](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): Erläutert die aktualisierte VEC-Benutzeroberfläche und ihre Optionen.
 
-* Häufig gestellte Fragen zur Aktualisierung der [[!DNL Target] Benutzeroberfläche](/help/main/c-intro/updated-ui-faq.md): Behandelt häufige Fragen zur neuen [!DNL Target] Benutzeroberfläche und zu [!UICONTROL Visual Experience Composer] (VEC), einschließlich Navigationsänderungen, Funktionsspeicherorte und der Einstellung des Umschalters für die temporäre Benutzeroberfläche.
+* Häufig gestellte Fragen zur Aktualisierung der [[!DNL Target] Benutzeroberfläche](/help/main/c-intro/updated-ui-faq.md): Behandelt häufige Fragen zur neuen [!DNL Target] Benutzeroberfläche und zu **[!UICONTROL Visual Experience Composer]** (VEC), einschließlich Navigationsänderungen, Funktionsspeicherorte und der Einstellung des Umschalters für die temporäre Benutzeroberfläche.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-changes.md}}

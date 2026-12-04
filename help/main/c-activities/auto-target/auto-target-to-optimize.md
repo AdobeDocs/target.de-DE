@@ -2,7 +2,7 @@
 keywords: Automatisches Targeting;Targeting;Traffic-Zuordnung;häufig gestellte Fragen;FAQ;Fehlerbehebung;Fehlerbehebung
 description: Erfahren Sie, wie eine Aktivität vom Typ [!UICONTROL Automatisches Targeting] jedem Besucher das passendste Erlebnis bereitstellt, basierend auf Kundenprofilen und dem Verhalten ähnlicher Besucher.
 title: Was ist eine Aktivität vom Typ [!UICONTROL Automatisches Targeting]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Auto-Target
 role: User
 level: Intermediate
@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -51,7 +51,7 @@ ht-degree: 12%
 
 >[!ENDSHADEBOX]
 
-**[!UICONTROL Aktivitäten mit automatischem Targeting]** in [!DNL Adobe Target] verwenden fortschrittliche Machine Learning-Algorithmen zur Auswahl eines maßgeschneiderten Erlebnisses aus mehreren leistungsstarken, von Marketingexperten definierten Erlebnissen, um Inhalte zu personalisieren und Konversionen zu fördern. Das automatische Targeting von **[!UICONTROL 1&rbrace; stellt jedem Besucher das passendste Erlebnis bereit, basierend auf dem individuellen Kundenprofil und dem Verhalten früherer Besucher mit ähnlichen Profilen.]**
+**[!UICONTROL Aktivitäten mit automatischem Targeting]** in [!DNL Adobe Target] verwenden fortschrittliche Machine Learning-Algorithmen zur Auswahl eines maßgeschneiderten Erlebnisses aus mehreren leistungsstarken, von Marketingexperten definierten Erlebnissen, um Inhalte zu personalisieren und Konversionen zu fördern. Das automatische Targeting von **[!UICONTROL 1} stellt jedem Besucher das passendste Erlebnis bereit, basierend auf dem individuellen Kundenprofil und dem Verhalten früherer Besucher mit ähnlichen Profilen.]**
 
 >[!NOTE]
 >
@@ -63,7 +63,7 @@ Wenn Sie [eine A/B-Aktivität](/help/main/c-activities/t-test-ab/t-test-create-a
 
 ![Einstellungen für die Traffic-Zuordnungsmethode](/help/main/c-activities/automated-traffic-allocation/assets/auto-target.png)
 
-Mit dieser Option innerhalb des A/B-Aktivitätsflusses können Sie maschinelles Lernen verwenden, um Inhalte basierend auf einer Reihe von Erlebnissen, die von Marketing-Experten definiert werden, mit einem Klick zu personalisieren. Das automatische Targeting von **[!UICONTROL 1&rbrace; ermöglicht im Vergleich zu herkömmlichen A/B-Tests oder**&#x200B;[!UICONTROL &#x200B; automatisierter Zuordnung &#x200B;]&#x200B;**maximale Optimierung. Dabei wird bestimmt, welches Erlebnis für jeden Besucher angezeigt werden soll.]** Im Gegensatz zu einer A/B-Aktivität, bei der das Ziel darin besteht, einen einzelnen Gewinner zu finden, bestimmt **[!UICONTROL Automatisches Targeting]** automatisch das beste Erlebnis für einen bestimmten Besucher. Das beste Erlebnis basiert auf dem Besucherprofil und anderen kontextuellen Informationen.
+Mit dieser Option innerhalb des A/B-Aktivitätsflusses können Sie maschinelles Lernen verwenden, um Inhalte basierend auf einer Reihe von Erlebnissen, die von Marketing-Experten definiert werden, mit einem Klick zu personalisieren. Das automatische Targeting von **[!UICONTROL 1} ermöglicht im Vergleich zu herkömmlichen A/B-Tests oder**[!UICONTROL  automatisierter Zuordnung ]**maximale Optimierung. Dabei wird bestimmt, welches Erlebnis für jeden Besucher angezeigt werden soll.]** Im Gegensatz zu einer A/B-Aktivität, bei der das Ziel darin besteht, einen einzelnen Gewinner zu finden, bestimmt **[!UICONTROL Automatisches Targeting]** automatisch das beste Erlebnis für einen bestimmten Besucher. Das beste Erlebnis basiert auf dem Besucherprofil und anderen kontextuellen Informationen.
 
 Ähnlich wie **[!UICONTROL Automated Personalization]** verwendet **[!UICONTROL Automatisches Targeting]** einen [Random-Forest-Algorithmus](/help/main/c-activities/t-automated-personalization/algo-random-forest.md), eine führende Datenwissenschafts-Ensemble-Methode, um das beste Erlebnis zu ermitteln, das einem Besucher angezeigt werden soll. **[!UICONTROL Automatisches Targeting]** kann sich an Änderungen im Besucherverhalten anpassen, sodass es dauerhaft ausgeführt werden kann, um eine Steigerung zu ermöglichen. Diese Methode wird auch als „Always-on“-Modus bezeichnet.
 
@@ -148,7 +148,7 @@ Sie können [ein bestimmtes Erlebnis zur Verwendung als Kontrolle auswählen](/h
 
 Erwägen Sie **[!UICONTROL Automatisches Targeting]** anstelle von **[!UICONTROL Automated Personalization]**, wenn Sie das gesamte Erlebnis definieren, den vollständigen Satz von **[!UICONTROL Funktionen von Visual Experience Composer]** (VEC) verwenden oder strukturelle Änderungen an Ihrer Seite vornehmen möchten.
 
-| | [!UICONTROL Automatisches Targeting] | [!UICONTROL Automatisierte Personalisierung] |
+| | **[!UICONTROL Automatisches Targeting]** | **[!UICONTROL Automatisierte Personalisierung]** |
 |---|---|---|
 | **Erlebnisdefinition** | Sie definieren das gesamte Erlebnis, das mehrere Änderungen enthalten kann. | Einzelne Angebote werden automatisch zu einem Erlebnis kombiniert. |
 | **[!UICONTROL Funktionen von Visual Experience Composer]** | Das **[!UICONTROL automatische Targeting]** ist in den A/B-Aktivitäts-Workflow eingebettet und profitiert daher von dem ausgereifteren und vollwertigeren VEC. Sie können auch [QA-Links](/help/main/c-activities/c-activity-qa/activity-qa.md) verwenden. | Der Editor für benutzerspezifischen Code, mehrere Erlebniszielgruppen und andere Funktionen werden nicht unterstützt. |
@@ -158,7 +158,7 @@ Erwägen Sie **[!UICONTROL Automatisches Targeting]** anstelle von **[!UICONTROL
 
 Der zum Erstellen der Modelle erforderliche Traffic *pro Erlebnis* ist für beide Aktivitätstypen gleich. **[!UICONTROL Automatisches Targeting]** erfordert häufig weniger Traffic insgesamt, da es normalerweise über weniger Erlebnisse verfügt.
 
-Eine **[!UICONTROL Automated Personalization]**-Aktivität mit zwei Angeboten pro Standort und zwei Standorten weist beispielsweise insgesamt vier (2 × 2 = 4) Erlebnisse in der Aktivität auf (ohne Ausschlüsse). In **[!UICONTROL Automatisches Targeting]** können Sie Erlebnis 1 so einrichten, dass Angebot 1 an Standort 1 und Angebot 2 an Standort 2 einbezogen wird, und Erlebnis 2 so, dass Angebot 2 an Standort 1 und Angebot 1 an Standort 2 einbezogen werden. Das automatische Targeting von **[!UICONTROL 1&rbrace; ermöglicht mehrere Änderungen in einem Erlebnis, sodass Sie die Gesamtzahl der Erlebnisse in Ihrer Aktivität reduzieren können.]**
+Eine **[!UICONTROL Automated Personalization]**-Aktivität mit zwei Angeboten pro Standort und zwei Standorten weist beispielsweise insgesamt vier (2 × 2 = 4) Erlebnisse in der Aktivität auf (ohne Ausschlüsse). In **[!UICONTROL Automatisches Targeting]** können Sie Erlebnis 1 so einrichten, dass Angebot 1 an Standort 1 und Angebot 2 an Standort 2 einbezogen wird, und Erlebnis 2 so, dass Angebot 2 an Standort 1 und Angebot 1 an Standort 2 einbezogen werden. Das automatische Targeting von **[!UICONTROL 1} ermöglicht mehrere Änderungen in einem Erlebnis, sodass Sie die Gesamtzahl der Erlebnisse in Ihrer Aktivität reduzieren können.]**
 
 ### Traffic-Anforderungen für [!UICONTROL Automatisches Targeting] {#traffic-requirements}
 

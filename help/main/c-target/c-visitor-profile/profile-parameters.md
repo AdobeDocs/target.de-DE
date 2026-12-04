@@ -24,10 +24,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '2523'
-ht-degree: 86%
+source-wordcount: '2513'
+ht-degree: 87%
 ---
 # Profilattribute
 
@@ -51,7 +51,7 @@ So richten Sie Profilattribute ein:
 
    | Parametertyp | Beschreibung |
    |--- |--- |
-   | mbox | Direkt über den Seiten-Code beim Erstellen der Mbox weitergegeben Siehe [Parameter an eine globale Mbox übergeben](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=de){target=_blank} im *Target-Entwicklerhandbuch*.<P>**Hinweis**: [!DNL Target] erlaubt pro Mbox-Aufruf maximal 50 eindeutige Profilattribute. Wenn Sie mehr als 50 Profilattribute an [!DNL Target] übergeben müssen, verwenden Sie dazu die Methode [!UICONTROL API zur Aktualisierung von Profilen]. Weitere Informationen finden Sie unter [Aktualisieren von Profilen](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=de){target=_blank} im *Target-Entwicklerhandbuch*. |
+   | mbox | Direkt über den Seiten-Code beim Erstellen der Mbox weitergegeben Siehe [Parameter an eine globale Mbox übergeben](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=de){target=_blank}.<P>**Hinweis**: [!DNL Target] erlaubt pro Mbox-Aufruf maximal 50 eindeutige Profilattribute. Wenn Sie mehr als 50 Profilattribute an [!DNL Target] übergeben müssen, verwenden Sie dazu die Methode **[!UICONTROL API zur Aktualisierung von Profilen]**. Weitere Informationen finden Sie unter [Profile aktualisieren](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=de){target=_blank}. |
    | Profil | Direkt mit einem JavaScript-Code-Snippet definiert. Mit diesen Snippets können laufende Gesamtsummen wie das insgesamt von Verbrauchenden ausgegebene Geld gespeichert werden. Die Skripte werden bei jeder mBox-Anfrage ausgeführt. Siehe *Profilskriptattribute* unten. |
 
 ## Profilskriptattribute {#concept_8C07AEAB0A144FECA8B4FEB091AED4D2}
@@ -64,13 +64,13 @@ Profilskripte sind nicht das Gleiche wie Profilparameter. Profilparameter zeichn
 
 ## Profilskripte erstellen {#section_CB02F8B97CAF407DA84F7591A7504810}
 
-Profilskripte sind auf der Registerkarte [!UICONTROL Zielgruppen] in der Benutzeroberfläche von [!DNL Target] verfügbar.
+Profilskripte sind auf der Registerkarte **[!UICONTROL Zielgruppen]** in der Benutzeroberfläche von [!DNL Target] verfügbar.
 
 Um ein Profilskript hinzuzufügen, klicken Sie auf die Registerkarte **[!UICONTROL Profilskripte]** und **[!UICONTROL Skript erstellen]**. Schreiben Sie dann Ihr Skript.
 
 Oder
 
-Um ein vorhandenes Profilskript zu kopieren, klicken Sie in der Liste [!UICONTROL Profilskripte] auf das Auslassungssymbol für das gewünschte Skript und dann auf **[!UICONTROL Duplizieren]**.
+Um ein vorhandenes Profilskript zu kopieren, klicken Sie in der Liste **[!UICONTROL Profilskripte]** auf das Auslassungssymbol für das gewünschte Skript und dann auf **[!UICONTROL Duplizieren]**.
 
 Sie können die Zielgruppe anschließend bearbeiten, um eine ähnliche Zielgruppe zu erstellen.
 
@@ -103,9 +103,9 @@ Berücksichtigen Sie Folgendes:
 
 Sie können Popupkarten mit Profilskriptinformationen (ähnlich den Karten mit Angebotsinformationen) anzeigen. Auf diesen Karten mit Profilskriptinformationen können Sie die Liste der Aktivitäten, die auf das ausgewählte Profilskript verweisen, sowie weitere nützliche Metadaten anzeigen.
 
-Beispielsweise kann die folgende Profilskript-Informationskarte durch Klicken auf das Symbol [!UICONTROL Info] für das gewünschte Profilskript in der Liste aufgerufen werden ([!UICONTROL Zielgruppen] > [!UICONTROL Profilskripte]).
+Beispielsweise kann die folgende Profilskript-Informationskarte durch Klicken auf das Symbol **[!UICONTROL Info]** für das gewünschte Profilskript in der Liste aufgerufen werden (**[!UICONTROL Zielgruppen]** > **[!UICONTROL Profilskripte]**).
 
-Die Registerkarte [!UICONTROL Skript-Info] enthält die folgenden Informationen: Name, Beschreibung und Skript-Code.
+Die Registerkarte **[!UICONTROL Skript-Info]** enthält die folgenden Informationen: Name, Beschreibung und Skript-Code.
 
 ![Informationskarte „Profilskript“](assets/profile_script_info_card.png)
 
@@ -115,9 +115,9 @@ Klicken Sie auf **[!UICONTROL Vollständige Details anzeigen]**, um die Zielgrup
 
 >[!NOTE]
 >
->Auf der Registerkarte [!UICONTROL Skriptnutzung] werden in folgenden Situationen keine Aktivitäten angezeigt, die auf das ausgewählte Profilskript verweisen:
+>Auf der Registerkarte **[!UICONTROL Skriptnutzung]** werden in folgenden Situationen keine Aktivitäten angezeigt, die auf das ausgewählte Profilskript verweisen:
 >
-> * Die Aktivität befindet sich im Status [!UICONTROL Entwurf].
+> * Die Aktivität befindet sich im Status **[!UICONTROL Entwurf]**.
 > * Die in der Aktivität verwendeten Inhalte oder Angebote verwenden Skriptvariablen (entweder ein Inline-Angebot innerhalb der Aktivität oder ein Angebot in der Angebotsbibliothek).
 
 ## Target deaktiviert in bestimmten Situationen Profilskripte {#section_C0FCB702E60D4576AD1174D39FBBE1A7}
@@ -182,7 +182,7 @@ Folgende Methoden können Sie zum Debugging von Profilskripten verwenden:
 
 * **Verwenden Sie das mboxTrace-Debugging-Tool, um Profilskripte zu debuggen:**
 
-  Diese Methode erfordert ein Autorisierungs-Token, das Sie generieren können, indem Sie auf **[!UICONTROL Target]** > **[!UICONTROL Administration]** > **[!UICONTROL Implementierung]** > **[!UICONTROL Autorisierungs-Token erstellen]** im Abschnitt [!UICONTROL Debugger-Tools] klicken.
+  Diese Methode erfordert ein Autorisierungs-Token, das Sie generieren können, indem Sie auf **[!UICONTROL Target]** > **[!UICONTROL Administration]** > **[!UICONTROL Implementierung]** > **[!UICONTROL Autorisierungs-Token erstellen]** im Abschnitt **[!UICONTROL Debugger-Tools]** klicken.
 
   Fügen Sie anschließend diese beiden Parameter Ihrer Seiten-URL nach dem „?“ hinzu: `mboxTrace=window&authorization=YOURTOKEN`.
 
@@ -194,7 +194,7 @@ Folgende Methoden können Sie zum Debugging von Profilskripten verwenden:
 
 **Kann ich mit Profilskripten Informationen von einer Seite erfassen, die sich im Daten-Layer befindet?**
 
-Profilskripte können die Seite nicht direkt lesen, da sie serverseitig ausgeführt werden. Die Daten müssen über eine Mbox-Anfrage oder andere [&#x200B; Methoden übergeben werden, um Daten in Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank} zu importieren. Sobald die Daten in [!DNL Target] verfügbar sind, können sie von Profilskripten als Mbox- oder Profil-Parameter ausgelesen werden.
+Profilskripte können die Seite nicht direkt lesen, da sie serverseitig ausgeführt werden. Die Daten müssen über eine Mbox-Anfrage oder andere [ Methoden übergeben werden, um Daten in Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank} zu importieren. Sobald die Daten in [!DNL Target] verfügbar sind, können sie von Profilskripten als Mbox- oder Profil-Parameter ausgelesen werden.
 
 ## JavaScript-Referenz für Skript-Profilparameter
 
@@ -303,6 +303,6 @@ In diesem Video erfahren Sie, wie Profilskripte erstellt und verwendet werden.
 * Verwenden des Menüs „Verfügbare Token“ für den Zugriff auf verfügbare Optionen
 * Aktivieren und Deaktivieren von Profilskripten
 
->[!VIDEO](https://video.tv.adobe.com/v/3507914?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17394)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 22%
@@ -64,7 +64,7 @@ Wenn Ihr Unternehmen ausschließlich VEC verwendet, können Inhalte aus mehreren
 
 ## [!UICONTROL Form-Based Experience Composer] und VEC {#section_4620253E1CE942DD830724C7822B175F}
 
-Wenn Ihr Unternehmen den [!UICONTROL formularbasierten Experience Composer] *und* den VEC verwendet, können Inhalte aus mehreren [!UICONTROL formularbasierten Experience Composer]- und VEC-Aktivitäten bereitgestellt werden. Zuvor konnte nur eine Aktivität aus dem formularbasierten Workflow eine Bereitstellung vornehmen. Die Anzahl der formularbasierten Aktivitäten, die eine Bereitstellung vornehmen können, ist jetzt nicht mehr begrenzt.
+Wenn Ihr Unternehmen den **[!UICONTROL formularbasierten Experience Composer]** *und* den VEC verwendet, können Inhalte aus mehreren **[!UICONTROL formularbasierten Experience Composer]**- und VEC-Aktivitäten bereitgestellt werden. Zuvor konnte nur eine Aktivität aus dem formularbasierten Workflow eine Bereitstellung vornehmen. Die Anzahl der formularbasierten Aktivitäten, die eine Bereitstellung vornehmen können, ist jetzt nicht mehr begrenzt.
 
 Die Aktivitätsbereitstellung wird anhand des folgenden Entscheidungsablaufs bestimmt:
 
@@ -74,7 +74,7 @@ Die Aktivitätsbereitstellung wird anhand des folgenden Entscheidungsablaufs bes
 
    {{visitor-matching}}
 
-1. [!DNL Target] prüft, welche der übereinstimmenden Aktivitäten die höchste Priorität hat und ob diese Aktivität im [!UICONTROL formularbasierten Experience Composer] oder in VEC erstellt wurde.
+1. [!DNL Target] prüft, welche der übereinstimmenden Aktivitäten die höchste Priorität hat und ob diese Aktivität im **[!UICONTROL formularbasierten Experience Composer]** oder in VEC erstellt wurde.
 1. Wenn eine formularbasierte Aktivität die höchste Priorität hat, wird ihr Inhalt zusammen mit dem Inhalt aller entsprechenden VEC-Aktivitäten zurückgegeben.
 1. Wenn eine VEC-Aktivität die höchste Priorität hat, wird der Inhalt aller passenden VEC-Aktivitäten zurückgegeben, jedoch kein formularbasierter Aktivitätsinhalt.
 1. Die Ergebnisse sämtlicher Aktivitäten, die auf der Seite ausgeführt werden, werden in den Berichten gezählt und dargestellt.
@@ -128,6 +128,6 @@ In diesem Video erhalten Sie Informationen zu Aktivitätseinstellungen.
 * Hinzufügen von Zielgruppen für Berichterstellung und zur Erstellung von Berichtsfiltern
 * Eingeben von Notizen zu Aktivitäten
 
->[!VIDEO](https://video.tv.adobe.com/v/3507950?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17381)
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-priority.md}}

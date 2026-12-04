@@ -18,37 +18,51 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 35%
+source-wordcount: '370'
+ht-degree: 10%
 ---
-# [!UICONTROL Standortbeitrag]-Bericht (MVT)
+# [!UICONTROL Standortbeitrag]-Bericht (MVT) {#location-contribution-report}
 
-Der Bericht [!UICONTROL Standortbeitrag] zeigt die Leistung der einzelnen Elemente und Angebote an.
+>[!BEGINSHADEBOX]
 
-Oben im Bericht werden Metrik, Beginn- und Enddatum sowie die Zielgruppe angezeigt, die in dem Bericht verwendet werden. Sie können jeden dieser Faktoren ändern.
+**Auf dieser Seite:** Erfahren Sie, wie Sie den **[!UICONTROL Location Contribution]**-Bericht eines Multivarianz-Tests lesen können, einschließlich der Elementtabelle und der Angebotstabelle.
 
->[!NOTE]
->
->Beachten Sie bei der Arbeit mit dem Bericht [!UICONTROL Standortbeitrag] die folgenden Informationen:
->
->* Die Zielgruppen- und Metrikauswahl sind nur verfügbar, wenn [!DNL Analytics] als Berichtsquelle (A4T) verwendet wird.
->
->* Daten für den Bericht [!UICONTROL Standortbeitrag] werden auch dann aus dem Backend [!DNL Target] abgerufen, wenn die Aktivität für die Verwendung von [!UICONTROL Analytics als Berichtsquelle] (A4T) konfiguriert ist.
->
->* Daten für den Bericht [!UICONTROL Standortbeitrag] werden für die „Produktionsumgebung“ abgerufen, auch wenn auf Kontoebene [!DNL Target] eine andere Standardumgebung definiert ist.
+>[!ENDSHADEBOX]
 
-Der Bericht [!UICONTROL Standortbeitrag] enthält zwei Tabellen.
+Der Bericht **[!UICONTROL Standortbeitrag]** zeigt die Leistung der einzelnen Elemente und Angebote einer Multivarianz-Test(MVT)-Aktivität an. Oben im Bericht werden die Metrik, das Start- und Enddatum und die im Bericht verwendete Zielgruppe angezeigt. Sie können jeden dieser Faktoren ändern.
 
-Die erste Tabelle zeigt den relativen Einfluss jedes einzelnen Elements an. Diese Tabelle zeigt, welche der Elemente, denen Sie Angebote hinzugefügt haben, zu den meisten Konversionen führt.
+Um den Bericht anzuzeigen, klicken Sie auf das Symbol **[!UICONTROL Standortbeitrag]** ( ![Standortbeitragssymbol](/help/main/assets/icons/LocationContribution.svg) ) auf der Registerkarte **[!UICONTROL Berichte]** der Aktivität. Die anderen Ansichten und Berichte finden Sie unter [Anzeigen eines Berichts](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B).
 
-Die zweite Tabelle liefert einen Bericht auf Angebotsebene. Sie zeigt die Konversionsrate, die Steigerung und die Konfidenz für jedes Angebot in jedem Element. Anhand dieser Tabelle können Sie ermitteln, welche Angebote am erfolgreichsten sind. Die zweite Spalte zeigt die Werte für die ausgewählte Metrik (Konversionsrate, RPV, AOV, Bestellungen oder Interaktionsmetriken) des Angebotes und eine Standardisierung.
+## Zu beachten
+
+Beachten Sie bei der Arbeit mit dem Bericht **[!UICONTROL Standortbeitrag]** die folgenden Informationen:
+
+* Die Zielgruppen- und Metrikauswahl sind nur verfügbar, wenn [!DNL Analytics] als Berichtsquelle (A4T) verwendet wird.
+* Die Daten für den Bericht werden aus dem Backend [!DNL Target] abgerufen, auch wenn die Aktivität für die Verwendung von **[!UICONTROL Analytics als Berichtsquelle]** (A4T) konfiguriert ist.
+* Die Daten für den Bericht werden für die „Produktionsumgebung“ abgerufen, auch wenn auf Kontoebene [!DNL Target] eine andere Standardumgebung definiert ist.
+
+## Berichtstabellen
+
+Der Bericht **[!UICONTROL Standortbeitrag]** enthält zwei Tabellen.
+
+### Elementtabelle
+
+Die erste Tabelle zeigt den relativen Einfluss jedes einzelnen Elements an. Es zeigt an, welche der Elemente, denen Sie Angebote hinzugefügt haben, zu den meisten Konversionen führen.
+
+![Location Contribution-Bericht mit Einflussdiagramm und Elementtabelle](/help/main/c-reports/assets/locationcontributiontop.png)
+
+### Angebotstabelle
+
+Die zweite Tabelle liefert einen Bericht auf Angebotsebene. Es zeigt die Konversionsrate, die Steigerung und die Konfidenz jedes Angebots in jedem Element an. Anhand dieser Tabelle können Sie ermitteln, welche Angebote am erfolgreichsten sind. In der zweiten Spalte werden die Werte der ausgewählten Metrik (Konversionsrate, RPV, AOV, Bestellungen oder Interaktionsmetriken) für das Angebot und eine Standardisierung angezeigt.
+
+![Location Contribution-Bericht mit der Tabelle mit Angeboten](/help/main/c-reports/assets/locationcontributionbottom.png)
 
 ## Schulungsvideo: Erstellen eines Multivarianz-Tests
 
-In diesem Video wird gezeigt, wie Sie mit dem angeleiteten dreistufigen Workflow [!DNL Target] einen Multivarianz-Test erstellen. Der Location Contribution-Bericht wird ab 8:45 beschrieben.
+In diesem Video wird gezeigt, wie Sie mit dem angeleiteten dreistufigen Workflow [!DNL Target] einen Multivarianz-Test erstellen. Der Bericht **[!UICONTROL Standortbeitrag]** wird ab 8:45 Uhr beschrieben.
 
->[!VIDEO](https://video.tv.adobe.com/v/30168?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-location-contribution-report.md}}

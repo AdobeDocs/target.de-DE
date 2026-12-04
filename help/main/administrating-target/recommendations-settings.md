@@ -1,8 +1,8 @@
 ---
 keywords: Recommendations; Implementieren von Recommendations; Client-Code; Authentifizierungstoken; Branche; vertikaler Filter; inkompatibler Modus; Standard-Hostgruppe; Miniaturansicht; Authentifizierungstoken generieren; Authentifizierungstoken;
-description: Erfahren Sie, wie Sie Einstellungen für [!DNL Adobe Target Recommendations] konfigurieren.
-title: Wie konfiguriere ich die Einstellungen für Recommendations?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+description: Erfahren Sie, wie Sie Einstellungen für Adobe Target Recommendations konfigurieren.
+title: Konfigurieren von Einstellungen für Recommendations
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -26,27 +26,35 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '133'
-ht-degree: 0%
+source-wordcount: '155'
+ht-degree: 4%
 ---
-# Einstellungen für [!DNL Recommendations] konfigurieren
+# Einstellungen für [!DNL Recommendations] konfigurieren {#recommendations-settings}
 
-Erfahren Sie, wie Sie Einstellungen für [!DNL Adobe Target Recommendations] konfigurieren.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die [!DNL Recommendations] Einstellungen öffnen und welche Einstellungen für [!DNL Adobe Target Recommendations] konfiguriert werden können.
+
+>[!ENDSHADEBOX]
+
+Die Einstellungen von [!DNL Recommendations] definieren die von [!DNL Adobe Target Recommendations] verwendeten Standardwerte, z. B. den Client-Code, das Autorisierungs-Token für die APIs und die Hostgruppe.
 
 {{permissions-update}}
 
-Um auf die [!DNL Recommendations] zuzugreifen, öffnen Sie [!DNL Target] im [!DNL Adobe Experience Cloud] und klicken Sie dann auf [!UICONTROL Administration] > [!UICONTROL Recommendations].
+Um auf die [!DNL Recommendations] Einstellungen zuzugreifen, öffnen Sie [!DNL Target] im [!DNL Adobe Experience Cloud] und klicken Sie dann auf **[!UICONTROL Administration]** > **[!UICONTROL Recommendations]**.
 
-Sie können die folgenden Einstellungen konfigurieren:
+![Produktprofil auswählen](assets/recommendation.png)
 
-* Geben Sie Ihren Clientcode an
-* Generieren eines Autorisierungs-Tokens für [!DNL Target] APIs
-* Branche oder Vertikale angeben
-* Inkompatible Kriterien filtern
-* Festlegen der Standard-Hostgruppe
-* Angeben der Basis-URL für Miniaturansichten
-* Konfigurieren von benutzerdefinierten Attributschlüsseln
+Die folgenden Einstellungen können konfiguriert werden:
 
-Detaillierte Informationen finden Sie unter [Planen und Implementieren von &#x200B;](https://experienceleague.adobe.com/de/docs/target-dev/developer/recommendations){target=_blank}) im **[!DNL Adobe Target]Entwicklerhandbuch**.
+* Clientcode
+* Autorisierungs-Token für [!DNL Target] APIs
+* Branche oder vertikal
+* Nach inkompatiblen Kriterien filtern
+* Standard-Hostgruppe
+* Miniaturansicht-Basis-URL
+* Benutzerdefinierte Attributschlüssel
+
+Detaillierte Informationen finden Sie unter [Planen und Implementieren von Recommendations](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}.

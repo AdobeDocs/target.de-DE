@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 24%
@@ -36,7 +36,7 @@ ht-degree: 24%
 
 >[!ENDSHADEBOX]
 
-Verwenden Sie Metriken in einer [!DNL Adobe Target] A/B-, [!UICONTROL Erlebnis-Targeting] (XT)- oder [!UICONTROL Multivarianz-Test] (MVT)-Aktivität, um zu bestimmen, wann ein Besuch erfolgreich ist. Detaillierte Informationen zu Erfolgsmetriken finden Sie unter [Erfolgsmetriken](/help/main/c-activities/r-success-metrics/success-metrics.md#overview).
+Verwenden Sie Metriken in einer [!DNL Adobe Target] A/B-, **[!UICONTROL Erlebnis-Targeting]** (XT)- oder **[!UICONTROL Multivarianz-Test]** (MVT)-Aktivität, um zu bestimmen, wann ein Besuch erfolgreich ist. Detaillierte Informationen zu Erfolgsmetriken finden Sie unter [Erfolgsmetriken](/help/main/c-activities/r-success-metrics/success-metrics.md#overview).
 
 >[!NOTE]
 >

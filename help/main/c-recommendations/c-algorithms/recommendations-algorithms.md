@@ -2,7 +2,7 @@
 keywords: Recommendations-Algorithmen; Modellschulung; Modellbereitstellung; Inhaltsbereitstellung; artikelbasiert; benutzerbasiert; Beliebtheitsbasiert; Warenkorbbasiert; benutzerdefinierte Kriterien
 description: Erfahren Sie mehr über die in [!DNL Target Recommendations] verwendeten Algorithmen, einschließlich Modellschulung und Modellbereitstellung.
 title: Die Wissenschaft hinter den Empfehlungsalgorithmen von Target
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: User
 level: Experienced
@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -94,7 +94,7 @@ Das folgende Diagramm zeigt den logischen Ablauf der Algorithmimplementierung:
 
 Die Schritte lauten wie folgt:
 
-* **Eingabedaten**: Verhaltensdaten in Form von Besucheransichten und Käufen, die bei der [Implementierung von Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=de){target=_blank} oder von [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank} erfasst werden.
+* **Eingabedaten**: Verhaltensdaten in Form von Besucheransichten und Käufen, die bei der [Implementierung von Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} oder von [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank} erfasst werden.
 
 * **Modellschulung**:
 
@@ -102,7 +102,7 @@ Die Schritte lauten wie folgt:
   * **Berechnung der Artikelähnlichkeit**: Der grundlegende Berechnungsschritt. [!DNL Target] berechnet die Ähnlichkeit des Log-Likelihood-Verhältnisses zwischen allen möglichen Elementpaaren und ordnet die Paare nach diesem Wert.
   * **Offline-Filterung**: Alle weiteren anwendbaren dynamischen Filter werden angewendet (z. B. dynamische Kategorieausschlüsse). Die vorberechneten Empfehlungen werden dann global zwischengespeichert und können bereitgestellt werden.
 
-* **Modellbereitstellung**: Die Empfehlungen werden vom [globalen &quot;Edge&quot;-Netzwerk](/help/main/c-intro/how-target-works.md#concept_0AE2ED8E9DE64288A8B30FCBF1040934) von [!DNL Target] bereitgestellt. Wenn eine Mbox-Anfrage an [!DNL Target] gesendet wird und festgestellt wird, dass Empfehlungsinhalte an die Seite gesendet werden sollen, wird der für den Algorithmus erforderliche [Elementschlüssel](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys) entweder aus der Anfrage analysiert oder aus dem Besucherprofil nachgeschlagen. [!DNL Target] verwendet diesen Schlüssel zum Abrufen der in den vorherigen Schritten berechneten Empfehlungen, wendet weitere dynamische Filter an und rendert dann das entsprechende [Design](/help/main/c-recommendations/c-design-overview/create-design.md).
+* **Modellbereitstellung**: Die Empfehlungen werden vom [globalen &quot;Edge&quot;-Netzwerk](/help/main/c-intro/how-target-works.md#edge-network) von [!DNL Target] bereitgestellt. Wenn eine Mbox-Anfrage an [!DNL Target] gesendet wird und festgestellt wird, dass Empfehlungsinhalte an die Seite gesendet werden sollen, wird der für den Algorithmus erforderliche [Elementschlüssel](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys) entweder aus der Anfrage analysiert oder aus dem Besucherprofil nachgeschlagen. [!DNL Target] verwendet diesen Schlüssel zum Abrufen der in den vorherigen Schritten berechneten Empfehlungen, wendet weitere dynamische Filter an und rendert dann das entsprechende [Design](/help/main/c-recommendations/c-design-overview/create-design.md).
 
 ## Ähnlichkeit des Inhalts
 
@@ -118,7 +118,7 @@ Die Modellbereitstellung und Inhaltsbereitstellung für Inhaltsähnlichkeits-Alg
 
 Die Schritte lauten wie folgt:
 
-* **Eingabedaten**: Dieser Algorithmus verwendet nur Katalogdaten, die über einen [Katalog-Feed, die Entitäten-API oder Seitenaktualisierungen in [!DNL Target] aufgenommen werden](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=de){target=_blank}.
+* **Eingabedaten**: Dieser Algorithmus verwendet nur Katalogdaten, die über einen [Katalog-Feed, die Entitäten-API oder Seitenaktualisierungen in [!DNL Target] aufgenommen werden](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.
 
 * **Modellschulung**:
 
@@ -156,7 +156,7 @@ Das folgende Diagramm zeigt die Logik der Schritte zum Modell-Training und zur B
 
 Die Schritte lauten wie folgt:
 
-* **Eingabedaten**: Identisch mit den Methoden zum kollaborativen Filtern (CF) nach Elementen. Sowohl **[!UICONTROL Empfohlen für Sie]** als auch Warenkorbalgorithmen verwenden Verhaltensdaten in Form von Benutzeransichten und Käufen, die bei der [Implementierung von Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=de){target=_blank} oder von [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank} erfasst werden.
+* **Eingabedaten**: Identisch mit den Methoden zum kollaborativen Filtern (CF) nach Elementen. Sowohl **[!UICONTROL Empfohlen für Sie]** als auch Warenkorbalgorithmen verwenden Verhaltensdaten in Form von Benutzeransichten und Käufen, die bei der [Implementierung von Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} oder von [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank} erfasst werden.
 
 * **Modellschulung**:
 

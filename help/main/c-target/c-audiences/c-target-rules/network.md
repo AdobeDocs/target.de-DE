@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 65%
@@ -64,7 +64,7 @@ Zielgruppen können in [!DNL Adobe Target] basierend auf Netzwerkdetails wie ISP
 1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
 1. Klicken Sie auf **[!UICONTROL Fertig]**.
 
-Die folgende Abbildung zeigt eine Zielgruppe, die Besuchende mit AT&amp;T mit einer Verbindungsgeschwindigkeit von [!UICONTROL Mobile] anspricht.
+Die folgende Abbildung zeigt eine Zielgruppe, die Besuchende mit AT&amp;T mit einer Verbindungsgeschwindigkeit von **[!UICONTROL Mobile]** anspricht.
 
 ![Netzwerk als Zielgruppe](assets/target_network.png)
 
@@ -75,6 +75,6 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-network.md}}

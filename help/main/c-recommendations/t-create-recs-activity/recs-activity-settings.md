@@ -2,7 +2,7 @@
 keywords: Empfehlungen; Einstellungen; Name; Ziel; Priorität; Dauer; Berichterstellungseinstellungen; andere Metadaten
 description: Erfahren Sie, wie Sie die Einstellungen konfigurieren, die zur Beschreibung und Steuerung einer Recommendations-Aktivität in Adobe Target verwendet werden.
 title: Wie konfiguriere ich Einstellungen für Recommendations-Aktivitäten?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 13%
@@ -47,7 +47,7 @@ Klicken Sie auf das Symbol Mehr Aktionen ( ![Symbol Mehr Aktionen](/help/main/as
 
 Folgende Zeichen sind in einem Aktivitätsnamen nicht zulässig: `/`, `?`, `#`, `:`, `=`, `+`, `-` und `@`.
 
-Wenn der Name einer [!DNL Recommendations]-Aktivität bereits für eine andere Aktivität in [!UICONTROL Recommendations Classic] vorhanden ist, wird die neue Aktivität mit einem neuen Namen neu synchronisiert. Der neue Name ist der ursprüngliche Name mit einem Zeitstempel, der angehängt wird, um ihn eindeutig zu machen. Er wird sowohl in [!DNL Target Standard/Premium] als auch in [!UICONTROL Recommendations Classic] angezeigt.
+Wenn der Name einer [!DNL Recommendations]-Aktivität bereits für eine andere Aktivität in **[!UICONTROL Recommendations Classic]** vorhanden ist, wird die neue Aktivität mit einem neuen Namen neu synchronisiert. Der neue Name ist der ursprüngliche Name mit einem Zeitstempel, der angehängt wird, um ihn eindeutig zu machen. Er wird sowohl in [!DNL Target Standard/Premium] als auch in **[!UICONTROL Recommendations Classic]** angezeigt.
 
 ## Ziel
 
@@ -97,6 +97,6 @@ In diesem Video werden die folgenden Aktivitätseinstellungen behandelt:
 * Audiences für das Reporting hinzufügen, um Berichtsfilter zu erstellen.
 * Notizen für die Aktivität eingeben.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507950?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17381)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-recs-activity-settings.md}}

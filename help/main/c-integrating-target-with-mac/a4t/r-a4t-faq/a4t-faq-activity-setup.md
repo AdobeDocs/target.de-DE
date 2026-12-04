@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '641'
 ht-degree: 9%
@@ -47,7 +47,7 @@ Eine vollständige Liste finden Sie unter „Unterstützte Aktivitätstypen“ i
 
 Verwenden Sie nicht denselben Aktivitätsnamen für zwei Aktivitäten aus separaten [Arbeitsbereichen](/help/main/administrating-target/c-user-management/property-channel/property-channel.md), die A4T-Berichte verwenden.
 
-Dies wird zwar unterstützt, wenn [!DNL Target] die Berichtsquelle ist, die Verwendung desselben Aktivitätsnamens für zwei Aktivitäten wird jedoch nicht unterstützt, wenn [!UICONTROL Analytics for Target] die Berichtsquelle ist.
+Dies wird zwar unterstützt, wenn [!DNL Target] die Berichtsquelle ist, die Verwendung desselben Aktivitätsnamens für zwei Aktivitäten wird jedoch nicht unterstützt, wenn **[!UICONTROL Analytics for Target]** die Berichtsquelle ist.
 
 +++
 
@@ -102,7 +102,7 @@ Wenn die Prozentsätze nicht während der Aktivität angepasst werden, wird ein 
 
 +++ Binomiale Analytics-Metrik mit einem Segment als Optimierungsziel in einer automatischen Zuordnungsaktivität
 
-Eine [!DNL Analytics]-Metrik mit angewendetem Segment kann nicht als Optimierungsziel in einer [!UICONTROL Aktivität zur automatischen Zuordnung] verwendet werden. Definieren Sie als Problemumgehung ein benutzerspezifisches Ereignis, mit dem dasselbe Ziel erreicht wird, und verwenden Sie es als Zielmetrik für die Optimierung.
+Eine [!DNL Analytics]-Metrik mit angewendetem Segment kann nicht als Optimierungsziel in einer **[!UICONTROL Aktivität zur automatischen Zuordnung]** verwendet werden. Definieren Sie als Problemumgehung ein benutzerspezifisches Ereignis, mit dem dasselbe Ziel erreicht wird, und verwenden Sie es als Zielmetrik für die Optimierung.
 
 +++
 

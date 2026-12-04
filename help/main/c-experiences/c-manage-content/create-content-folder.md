@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 4%
@@ -28,17 +28,17 @@ ht-degree: 4%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, wie Sie in der [!UICONTROL Angebotsbibliothek] von [!DNL Adobe Target] Ordner erstellen können, um Code-Angebote, Bildangebote und andere Ordner zu organisieren.
+**Auf dieser Seite:** Erfahren Sie, wie Sie in der **[!UICONTROL Angebotsbibliothek]** von [!DNL Adobe Target] Ordner erstellen können, um Code-Angebote, Bildangebote und andere Ordner zu organisieren.
 
 >[!ENDSHADEBOX]
 
-Ordner in der Bibliothek [!UICONTROL Angebote] enthalten Code-Angebote und Bildangebote. Ein Ordner kann auch andere Ordner enthalten, wodurch eine Unterordnerstruktur erstellt wird.
+Ordner in der Bibliothek **[!UICONTROL Angebote]** enthalten Code-Angebote und Bildangebote. Ein Ordner kann auch andere Ordner enthalten, wodurch eine Unterordnerstruktur erstellt wird.
 
 Code-Angebote und Bildangebote verwenden leicht unterschiedliche Schritte, die in den folgenden Abschnitten beschrieben werden.
 
 ## [!UICONTROL Angebote codieren] Ordner
 
-In Code-Angebotsordnern werden die Code-Angebote der Registerkarte [!UICONTROL Code-Angebote] organisiert. So erstellen Sie eine:
+In Code-Angebotsordnern werden die Code-Angebote der Registerkarte **[!UICONTROL Code-Angebote]** organisiert. So erstellen Sie eine:
 
 1. Klicken Sie auf **[!UICONTROL Angebote]** > **[!UICONTROL Angebote codieren]**.
 1. Klicken Sie auf **[!UICONTROL Ordner erstellen]**.
@@ -46,14 +46,14 @@ In Code-Angebotsordnern werden die Code-Angebote der Registerkarte [!UICONTROL C
    ![Angebotsseite](assets/offers-1.png)
 
 1. Geben Sie einen Namen ein, der den Ordner beschreibt.
-1. (Bedingt) Wenn das Konto [Target Premium](/help/main/c-intro/intro.md#premium) ist und [Arbeitsbereiche](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC) verwendet, wählen Sie den Arbeitsbereich des Ordners aus.
+1. (Bedingt) Wenn das Konto [Target Premium](/help/main/c-intro/intro.md#premium) ist und [Arbeitsbereiche](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace) verwendet, wählen Sie den Arbeitsbereich des Ordners aus.
 1. Klicken Sie auf **[!UICONTROL Erstellen]**.
 
 Die für Angebote und Ordner verfügbaren Aufgaben finden Sie unter [Arbeiten mit Inhalten in der Bibliothek](/help/main/c-experiences/c-manage-content/assets-working.md).
 
 ## [!UICONTROL Bildangebotsordner]
 
-Bildangebotsordner organisieren die Bildangebote der Registerkarte [!UICONTROL Bildangebote]. So erstellen Sie eine:
+Bildangebotsordner organisieren die Bildangebote der Registerkarte **[!UICONTROL Bildangebote]**. So erstellen Sie eine:
 
 1. Klicken Sie auf **[!UICONTROL Angebote]** > **[!UICONTROL Bildangebote]**.
 1. Klicken Sie auf **[!UICONTROL Erstellen]** > **[!UICONTROL Ordner]**.
@@ -63,7 +63,7 @@ Bildangebotsordner organisieren die Bildangebote der Registerkarte [!UICONTROL B
 
 1. (Optional) Geben Sie einen **[!UICONTROL Namen]** für den Ordner ein.
 1. (Optional) Wählen Sie **[!UICONTROL Privat]** aus, damit der Ordner und sein Inhalt nur für den Ersteller sichtbar sind.
-1. (Optional) Wählen Sie **[!UICONTROL Neu anordnen-fähig in der Listenansicht]** aus, damit der Ersteller und andere die Position des Ordners in der [!UICONTROL Listenansicht] ändern können.
+1. (Optional) Wählen Sie **[!UICONTROL Neu anordnen-fähig in der Listenansicht]** aus, damit der Ersteller und andere die Position des Ordners in der **[!UICONTROL Listenansicht]** ändern können.
 1. Klicken Sie auf **[!UICONTROL Erstellen]**.
 
 >[!NOTE]

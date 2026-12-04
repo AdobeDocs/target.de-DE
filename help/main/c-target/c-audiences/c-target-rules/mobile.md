@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 31%
@@ -32,7 +32,7 @@ ht-degree: 31%
 
 Erstellen Sie Zielgruppen in [!DNL Adobe Target], um Mobilgeräte auf der Grundlage von Parametern wie Mobilgerät, Gerätetyp, Geräteanbieterfirma, Bildschirmabmessungen und mehr auszuwählen.
 
-Beispielsweise können Sie Benutzern, die Ihre Seite mit einem Smartphone besuchen, andere Inhalte anzeigen als Benutzern, die mit einem Computer kommen. In diesem Fall können Sie die Zielgruppe [!UICONTROL Mobiltelefon] und dann die Option **[!UICONTROL Ist Mobiltelefon]** auswählen. Sie können dann alle spezifischen Details hinzufügen, die für Sie wichtig sind, z. B. den Typ des Telefons, die Größe des Bildschirms (in Pixeln) usw.
+Beispielsweise können Sie Benutzern, die Ihre Seite mit einem Smartphone besuchen, andere Inhalte anzeigen als Benutzern, die mit einem Computer kommen. In diesem Fall können Sie die Zielgruppe **[!UICONTROL Mobiltelefon]** und dann die Option **[!UICONTROL Ist Mobiltelefon]** auswählen. Sie können dann alle spezifischen Details hinzufügen, die für Sie wichtig sind, z. B. den Typ des Telefons, die Größe des Bildschirms (in Pixeln) usw.
 
 Das mobile Targeting wird von [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester), einem Service von DotMobi bereitgestellt. DeviceAtlas ist eine umfassende Datenbank mobiler Geräte, die auf Daten beruht, die aus zahlreichen Quellen zusammengefasst wurden, einschließlich von Herstellern und Netzwerkbetreibern. Diese Daten wurden dann geprüft, referenziert und validiert, um eine große, genaue Datenbank der verfügbaren mobilen Geräte zu erstellen.
 
@@ -50,7 +50,7 @@ Um dieses Problem zu beheben, erfasst [!DNL Target] zusätzliche Daten, um iPhon
 
 >[!NOTE]
 >
->Kundinnen und Kunden, die die Mobile SDK verwenden, müssen nichts tun, um diese Funktion anzuwenden. Kunden, die at.js verwenden, müssen auf at.js Version 1.5.0[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=de){target=_blank} (oder höher)  aufrüsten.
+>Kundinnen und Kunden, die die Mobile SDK verwenden, müssen nichts tun, um diese Funktion anzuwenden. Kunden, die at.js verwenden, müssen auf at.js Version 1.5.0](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=de){target=_blank} (oder höher) [ aufrüsten.
 
 Sie können mehr als eine Geräteeigenschaft auswählen. Mehrere Auswahlen werden mit einem OR-Operator verbunden.
 
@@ -88,7 +88,7 @@ Beachten Sie beim Targeting von Mobilgeräten die folgenden Informationen:
 
 ### Targeting von Geräten mit iOS 12.2 oder höher
 
-Aufgrund der neuen Änderungen in iOS 12.2 ist die Erstellung einer Zielgruppe mit Regeln, die durch [!UICONTROL Device Marketing Name] und [!UICONTROL Device Model] definiert sind und iPhone-Modelle angeben, betroffen. [!DNL Target] kann keine Benutzer mehr ansprechen, auf denen iPhones mit iOS 12.2 (oder höher) installiert sind. Wenn diese Benutzenden jedoch nicht über iOS 12.2 (oder höher) verfügen, funktioniert das iPhone-Modell-Targeting weiterhin ordnungsgemäß.
+Aufgrund der neuen Änderungen in iOS 12.2 ist die Erstellung einer Zielgruppe mit Regeln, die durch **[!UICONTROL Device Marketing Name]** und **[!UICONTROL Device Model]** definiert sind und iPhone-Modelle angeben, betroffen. [!DNL Target] kann keine Benutzer mehr ansprechen, auf denen iPhones mit iOS 12.2 (oder höher) installiert sind. Wenn diese Benutzenden jedoch nicht über iOS 12.2 (oder höher) verfügen, funktioniert das iPhone-Modell-Targeting weiterhin ordnungsgemäß.
 
 Das Update von iOS 12.2 (oder höher) wirkt sich nicht auf die Identifizierung der folgenden Modelle aus, da diese das Upgrade auf iOS 12.2 nicht unterstützen: iPhone, iPhone 3G, iPhone 3GS, iPhone 4, iPhone 4s, iPhone 5, iPhone 5c, iPad, iPad 2, iPad / Retina-Display, iPad Retina (4. Generation), iPod Touch 4 und iPod Touch 5.
 
@@ -111,6 +111,6 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-mobile.md}}

@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '569'
 ht-degree: 17%
@@ -32,7 +32,7 @@ ht-degree: 17%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, wie Sie im [!UICONTROL Visual Experience Composer] (VEC) Seitenbereitstellungsregeln verwenden können, um dasselbe Erlebnis auf Seiten mit ähnlicher Struktur einzubeziehen.
+**Auf dieser Seite:** Erfahren Sie, wie Sie im **[!UICONTROL Visual Experience Composer]** (VEC) Seitenbereitstellungsregeln verwenden können, um dasselbe Erlebnis auf Seiten mit ähnlicher Struktur einzubeziehen.
 
 >[!ENDSHADEBOX]
 
@@ -57,7 +57,7 @@ Die Seiten, auf denen ein Erlebnis angezeigt wird, werden mit Seitenbereitstellu
 
 1. Erstellen oder bearbeiten Sie eine Aktivität wie in [Aktivitäten](/help/main/c-activities/activities.md) beschrieben.
 
-1. Klicken Sie im [!UICONTROL Visual Experience Composer] (VEC) auf das Symbol **[!UICONTROL Konfigurieren]** (Symbol ![Konfigurieren](/help/main/assets/icons/Setting.svg) ) und wählen Sie dann **[!UICONTROL Seitenbereitstellung]** aus.
+1. Klicken Sie im **[!UICONTROL Visual Experience Composer]** (VEC) auf das Symbol **[!UICONTROL Konfigurieren]** (Symbol ![Konfigurieren](/help/main/assets/icons/Setting.svg) ) und wählen Sie dann **[!UICONTROL Seitenbereitstellung]** aus.
 
    ![Aktivitäten](assets/vec_edit_1.png)
 
@@ -99,7 +99,7 @@ Vorlagenregeln können dieselbe Aktivität für die gesamte Domain rendern, z. B
 
 1. Erstellen oder bearbeiten Sie eine Aktivität wie in [Aktivitäten](/help/main/c-activities/activities.md) beschrieben.
 
-1. Um die Domain anzugeben, in der das Erlebnis angezeigt wird, klicken Sie im [!UICONTROL Visual Experience Composer] auf das Symbol **[!UICONTROL Konfigurieren]** (![Symbol „Konfigurieren“](/help/main/assets/icons/Setting.svg) ) und wählen Sie dann **[!UICONTROL Seitenbereitstellung]** aus.
+1. Um die Domain anzugeben, in der das Erlebnis angezeigt wird, klicken Sie im **[!UICONTROL Visual Experience Composer]** auf das Symbol **[!UICONTROL Konfigurieren]** (![Symbol „Konfigurieren“](/help/main/assets/icons/Setting.svg) ) und wählen Sie dann **[!UICONTROL Seitenbereitstellung]** aus.
 
 1. Klicken Sie auf **[!UICONTROL Regel hinzufügen]** > **[!UICONTROL Domäne]**.
 

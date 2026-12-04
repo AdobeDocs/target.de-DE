@@ -20,37 +20,48 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '333'
-ht-degree: 74%
+source-wordcount: '407'
+ht-degree: 13%
 ---
-# [!UICONTROL Bericht zur Erlebnisleistung] (MVT)
+# [!UICONTROL Bericht zur Erlebnisleistung] (MVT) {#experience-performance-report}
 
-Der Bericht [!UICONTROL Erlebnisleistung] zeigt, wie jedes Erlebnis in der Aktivität funktioniert. Dieser Bericht enthält Informationen über die Anzahl der Teilnehmer, die Konversionsrate, die Steigerung und die Konfidenz.
+>[!BEGINSHADEBOX]
 
-Sie können ein Erlebnis oder mehrere Erlebnisse zum Vergleich auswählen. Klicken Sie auf ein Erlebnis und wählen Sie **[!UICONTROL Vorschau]** aus, um das Erlebnis in einer Browser-Registerkarte zu öffnen.
+**Auf dieser Seite:** Erfahren Sie, wie Sie den **[!UICONTROL Bericht zur Erlebnisleistung]** eines Multivarianz-Tests lesen können, einschließlich seines Diagramms, seiner Tabelle und der Erlebnisfilter.
 
-Oben im Bericht werden Metrik, Beginn- und Enddatum sowie die Zielgruppe angezeigt, die in dem Bericht verwendet werden. Sie können jeden dieser Faktoren ändern.
+>[!ENDSHADEBOX]
+
+Der Bericht **[!UICONTROL Erlebnisleistung]** zeigt die Leistung der einzelnen Erlebnisse in einer Aktivität des Typs Multivariater Test (MVT). Sie enthält Informationen zur Anzahl der Teilnehmer, zur Konversionsrate, zur Steigerung und zur Konfidenz.
+
+Um den Bericht anzuzeigen, klicken Sie auf das Symbol **[!UICONTROL Erlebnisleistung]** ( ![Erlebnisleistung-Symbol](/help/main/assets/icons/Experience.svg) ) auf der Registerkarte **[!UICONTROL Berichte]** der Aktivität. Die anderen Ansichten und Berichte finden Sie unter [Anzeigen eines Berichts](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B).
+
+## Berichtselemente
+
+In der folgenden Tabelle werden die Elemente des Berichts von oben nach unten beschrieben:
+
+| Element | Details |
+|--- |--- |
+| Anfang des Berichts | Zeigt die Metrik, das Start- und Enddatum und die im Bericht verwendete Zielgruppe. Sie können jeden dieser Faktoren ändern.<br>Die Auswahl für Zielgruppe und Metrik ist nur verfügbar, wenn [!DNL Analytics] als Berichtsquelle verwendet wird. |
+| Liniendiagramm | Bietet einen visuellen Vergleich der einzelnen Erlebnisse in bestimmten Zeitintervallen. Mithilfe dieses Diagramms können Sie sehen, wie die einzelnen Erlebnisse abschneiden und welchen Einfluss die Tageszeit auf die Leistung hat. |
+| Tabelle | Zeigt an, wie viele Teilnehmer jedes Erlebnis gesehen haben, sowie andere Informationen, die für Ihre Erfolgsmetrik relevant sind. |
+| Erlebnisse | Ein oder mehrere Erlebnisse zum Vergleichen in Select. Klicken Sie auf ein Erlebnis und wählen Sie **[!UICONTROL Vorschau]** aus, um das Erlebnis in einer Browser-Registerkarte zu öffnen. |
+
+## Die besten fünf, die schlechtesten fünf oder alle Erlebnisse
+
+Sie können die besten fünf, die schlechtesten fünf oder alle Erlebnisse im Diagramm anzeigen. Die besten und schlechtesten fünf werden durch Steigerung bestimmt und enthalten ein sechstes Erlebnis, das die Kontrolle zum Vergleich zeigt.
+
+Sehen Sie sich die besten und schlechtesten fünf an, um den Erfolg Ihrer Erlebnisse zu bestimmen. Wenn Sie alle Erlebnisse anzeigen, ist es schwierig, die gewünschten Informationen zu extrahieren, und es können nicht alle Erlebnisse im Diagramm angezeigt werden. Verwenden Sie „Alle Anzeigen“, wenn Sie ein spezifisches Erlebnis betrachten möchten, das nicht zu den besten oder schlechtesten fünf zählt.
 
 >[!NOTE]
 >
->Die Zielgruppen- und Metrikauswahl sind nur verfügbar, wenn [!DNL Analytics] als Berichtsquelle verwendet wird.
-
-Danach ermöglicht ein Liniendiagramm einen visuellen Vergleich der einzelnen Erlebnisse zu bestimmten Zeitintervallen. Mithilfe dieses Diagramms können Sie sehen, wie die einzelnen Erlebnisse abschneiden und welchen Einfluss die Tageszeit auf die Leistung hat.
-
-Sie können jeweils die besten oder die schlechtesten fünf bzw. alle Erlebnisse einblenden. Die besten und schlechtesten fünf Erlebnisse werden durch die Steigerung ermittelt und enthalten zu Kontroll- und Vergleichszwecken ein sechstes Erlebnis. Es wird empfohlen, jeweils die besten und die schlechtesten fünf Erlebnisse anzuzeigen, um den Erfolg Ihrer Erlebnisse zu ermitteln. Die Anzeige aller Erlebnisse erschwert die Gewinnung der gewünschten Information und es ist nicht möglich, alle Erlebnisse im Diagramm anzuzeigen. Verwenden Sie „Alle Anzeigen“, wenn Sie ein spezifisches Erlebnis betrachten möchten, das nicht zu den besten oder schlechtesten fünf zählt.
-
->[!NOTE]
->
->Berichte mit Multivarianz-Tests zeigen keine ausgeschlossenen Erlebnisse an, wenn der Filter „Beste fünf“ oder „Schlechteste fünf“ ausgewählt ist.
-
-Unter dem Diagramm zeigt eine Tabelle an, wie viele Teilnehmer die einzelnen Erlebnisse angesehen haben. Außerdem werden weitere Informationen angezeigt, die für Ihre Erfolgsmetrik relevant sind.
+>Multivarianz-Testberichte zeigen keine ausgeschlossenen Erlebnisse, wenn entweder der beste oder der schlechteste Fünf-Filter ausgewählt ist.
 
 ## Schulungsvideo: Erstellen eines MVT-Tests ![Tutorial-Badge](/help/main/assets/tutorial.png)
 
-In diesem Video wird gezeigt, wie mithilfe des geleiteten Target-Arbeitsablaufs mit drei Schritten ein Multivarianz-Test erstellt wird. Der Experience Performance-Bericht wird ab 8:20 beschrieben.
+In diesem Video wird gezeigt, wie Sie mit dem angeleiteten dreistufigen Workflow [!DNL Target] einen Multivarianz-Test erstellen. Der Bericht **[!UICONTROL Erlebnisleistung]** wird ab 8:20 Uhr beschrieben.
 
->[!VIDEO](https://video.tv.adobe.com/v/30168?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-experience-performance-report.md}}

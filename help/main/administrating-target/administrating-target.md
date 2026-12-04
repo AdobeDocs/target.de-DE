@@ -1,7 +1,7 @@
 ---
 keywords: Einrichten;Setup;Einrichtung;Einrichten;Administration
 description: Richten Sie Adobe Target ein, einschließlich Voreinstellungen, Implementierung, Benutzerverwaltung, Eigenschaften, Scene7-Konfiguration, Host-Verwaltung und Antwort-Token.
-title: Wie wird Target verwaltet?
+title: Erste Schritte mit der Verwaltung von [!DNL Target]
 feature: Administration & Configuration
 role: Admin
 exl-id: 89023213-b109-4d07-af4e-4b8da481806d
@@ -30,29 +30,35 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
-source-wordcount: '240'
-ht-degree: 5%
+source-wordcount: '250'
+ht-degree: 4%
 ---
-# Erste Schritte mit der Verwaltung von [!DNL Target]
+# Erste Schritte mit der Verwaltung von [!DNL Target] {#administer-target}
 
-Verwenden Sie **[!UICONTROL Administration]**, um kontenweite Standardeinstellungen für [!UICONTROL Visual Experience Composer] (VEC), Reporting, Bereitstellungsinfrastruktur, Zugriffssteuerung und [!DNL Recommendations] zu konfigurieren.
+>[!BEGINSHADEBOX]
 
-Wenn Sie [!DNL Target] zum ersten Mal einrichten, beginnen Sie mit [Erste Schritte für Administratoren](/help/main/administrating-target/start-target.md). Hilfe beim Auffinden von **[!UICONTROL Administration]** in der aktualisierten Benutzeroberfläche finden Sie unter [Grundlegendes zur  [!DNL Target] -Benutzeroberfläche](/help/main/c-intro/understand-the-target-ui.md).
+**Auf dieser Seite:** Erfahren Sie, wo Sie die Einstellungen für die **[!UICONTROL Administration]** finden und was jede Registerkarte konfiguriert.
 
-Um eine Seite Administration zu öffnen, klicken Sie **[!UICONTROL der oberen Menüleiste auf]** Administration) und dann auf die gewünschte Registerkarte auf der linken Seite:
+>[!ENDSHADEBOX]
+
+Verwenden Sie **[!UICONTROL Administration]**, um kontenweite Standardeinstellungen für den **[!UICONTROL Visual Experience Composer]** (VEC), die Berichterstellung, die Bereitstellungsinfrastruktur, die Zugriffssteuerung und [!DNL Recommendations] zu konfigurieren.
+
+Beim erstmaligen Einrichten von [!DNL Target] beginnen Sie mit den ersten Schritten des [Administrators](/help/main/administrating-target/start-target.md). Hilfe beim Auffinden von **[!UICONTROL Administration]** in der aktualisierten Oberfläche finden Sie unter [Grundlegendes zur [!DNL Target] Benutzeroberfläche](/help/main/c-intro/understand-the-target-ui.md).
+
+Um eine Verwaltungsseite zu öffnen, klicken Sie in der oberen Menüleiste auf **[!UICONTROL Administration]** und anschließend auf die Registerkarte auf der linken Seite:
 
 | Registerkarte Administration | Beschreibung |
-| --- | --- |
+|---|---|
 | [Visual Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md) | Legen Sie die standardmäßige Seiten-URL und Optionen fest, die beim Erstellen von Erlebnissen in Visual Experience Composer verwendet werden. |
-| [Berichterstellung](/help/main/administrating-target/reporting.md) | Wählen Sie die Reporting-Lösung, die Zeitzone, die Währung und andere Reporting-Standardwerte für Ihre Organisation aus. Siehe auch [Schätzen der Umsatzsteigerung](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md). |
-| [Konfiguration für Scene7](/help/main/administrating-target/scene7-settings.md) | Verbinden Sie [!DNL Dynamic Media] (Scene7) für die Bildbereitstellung in Angeboten und Erlebnissen. |
-| [Implementierung](/help/main/administrating-target/implementation.md) | Überprüfen Sie die globalen Implementierungseinstellungen auf der Seite **[!UICONTROL Administration]** . Eine vollständige Implementierungsanleitung finden Sie unter [Target implementieren](/help/main/c-implementing-target/implementing-target.md). |
-| [Hosts](/help/main/administrating-target/hosts.md) | Organisieren Sie die Sites und Vorproduktionsumgebungen, an die [!DNL Target] Anforderungen sendet. |
+| [Berichterstellung](/help/main/administrating-target/reporting.md) | Wählen Sie die Reporting-Lösung, Zeitzone, Währung und andere Reporting-Standardwerte für die Organisation aus. Siehe auch [Umsatzsteigerung schätzen](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md). |
+| [Scene7-Konfiguration](/help/main/administrating-target/scene7-settings.md) | [!DNL Dynamic Media] (Scene7) für die Bildbereitstellung in Angeboten und Erlebnissen verbinden. |
+| [Implementierung](/help/main/administrating-target/implementation.md) | Überprüfen Sie die globalen Implementierungseinstellungen auf der Seite **[!UICONTROL Administration]**. Eine vollständige Implementierungsanleitung finden Sie unter [Target-Implementierung](/help/main/c-implementing-target/implementing-target.md). |
+| [Hosts](/help/main/administrating-target/hosts.md) | Organisieren Sie die Sites und Vorproduktionsumgebungen, an die [!DNL Target] Anforderungen empfängt. |
 | [Umgebungen](/help/main/administrating-target/environments.md) | Gruppieren Sie Hosts in Umgebungen wie Produktion, Staging und Entwicklung. |
 | [Auf die Zulassungsliste gesetzt URLs](/help/main/administrating-target/allowlisted-urls.md) | Verwalten Sie vertrauenswürdige URL-Muster für Remote-Angebote und zugehörige Validierungen. |
-| [Antwort-Token](/help/main/administrating-target/response-tokens.md) | Fügen Sie Profil- und Aktivitätsdaten in [!DNL Target] für Debugging und Integrationen ein. |
-| [Eigenschaften](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) | Erstellen Sie Arbeitsbereiche und weisen Sie Unternehmensrollen zu (nur [Target Premium](/help/main/c-intro/intro.md#premium)). |
-| [Benutzer](/help/main/administrating-target/c-user-management/user-management.md) | Fügen Sie Benutzer hinzu und weisen Sie [!DNL Target] Rollen und Berechtigungen zu. |
+| [Antwort-Token](/help/main/administrating-target/response-tokens.md) | Profil- und Aktivitätsdaten in [!DNL Target]-Antworten für Debugging und Integrationen einschließen. |
+| [Eigenschaften](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) | Arbeitsbereiche erstellen und Unternehmensrollen zuweisen (nur [Target Premium](/help/main/c-intro/intro.md#premium)). |
+| [Benutzer](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) | Benutzer hinzufügen und [!DNL Target] Rollen und Berechtigungen zuweisen. |
 | [Recommendations](/help/main/administrating-target/recommendations-settings.md) | Standardeinstellungen für [!DNL Recommendations] Aktivitäten konfigurieren. |

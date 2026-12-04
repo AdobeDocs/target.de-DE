@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -33,7 +33,7 @@ ht-degree: 25%
 
 >[!ENDSHADEBOX]
 
-Die [!UICONTROL Aktivitäts-URL] bestimmt die Seite, die in der Aktivität verwendet wird. Dies ist die Seite, die im [!UICONTROL Visual Experience Composer] (VEC) oder im [!UICONTROL formularbasierten Experience Composer] geöffnet wird, wenn die Aktivität in [!DNL Adobe Target] entworfen wurde.
+Die **[!UICONTROL Aktivitäts-URL]** bestimmt die Seite, die in der Aktivität verwendet wird. Dies ist die Seite, die im **[!UICONTROL Visual Experience Composer]** (VEC) oder im **[!UICONTROL formularbasierten Experience Composer]** geöffnet wird, wenn die Aktivität in [!DNL Adobe Target] entworfen wurde.
 
 ## Angeben der Aktivitäts-URL {#specify-url}
 
@@ -41,9 +41,9 @@ Geben Sie die Aktivitäts-URL ein, wenn Sie während der Erstellung der Aktivit�
 
 >[!NOTE]
 >
->[!DNL Target] unterscheidet nicht zwischen URL-Protokollen ([!DNL https] und [!DNL http]). Daher stimmen [!DNL `http://www.adobe.com/de`] und [!DNL `https://www.adobe.com/de`] überein.
+>[!DNL Target] unterscheidet nicht zwischen URL-Protokollen ([!DNL https] und [!DNL http]). Daher stimmen [!DNL `http://www.adobe.com`] und [!DNL `https://www.adobe.com`] überein.
 
-Wenn Sie eine URL für eine Site angeben, die nicht die JavaScript-Bibliothek [!DNL Target] [at.js oder  [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html?lang=de){target=_blank} enthält, können Sie keine Seitenelemente auswählen.
+Wenn Sie eine URL für eine Site angeben, die nicht die JavaScript-Bibliothek [!DNL Target] [at.js oder  [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html){target=_blank} enthält, können Sie keine Seitenelemente auswählen.
 
 ## Eine andere Seite anzeigen {#different-page}
 
