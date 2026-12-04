@@ -1,6 +1,6 @@
 ---
 keywords: Targeting;Erlebnis-Targeting;XT;Landingpage;Landingpage-Kampagne
-description: Erfahren Sie, wie Sie mithilfe von [!UICONTROL Erlebnis-Targeting](XT)-Aktivitäten in [!DNL Adobe Target] Inhalte für eine bestimmte Zielgruppe basierend auf einem Satz aus Regeln und Kriterien, die von den Werbungtreibenden definiert werden, bereitstellen können.
+description: Erfahren Sie, wie Sie mithilfe von [!UICONTROL Erlebnis-Targeting] (XT)-Aktivitäten in [!DNL Adobe Target] Inhalte für eine bestimmte Zielgruppe basierend auf einem Satz aus Regeln und Kriterien, die von den Werbungtreibenden definiert werden, bereitstellen können.
 title: Was ist eine [!UICONTROL Erlebnis-Targeting] (XT)-Aktivität?
 feature: Experience Targeting
 role: User

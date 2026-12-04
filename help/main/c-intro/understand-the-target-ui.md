@@ -118,7 +118,7 @@ Die Bedienfelder **[!UICONTROL Anfragen]**, **[!UICONTROL Benachrichtigungen]** 
 
 Klicken Sie auf das Symbol **[!UICONTROL Benachrichtigungen]** ( ![Benachrichtigungssymbol](/help/main/assets/icons/Bell.svg) ) in der Kopfzeile, um das Bedienfeld zu öffnen, das Registerkarten für **[!UICONTROL Anfragen]**, **[!UICONTROL Benachrichtigungen]** und **[!UICONTROL Ankündigungen]** enthält.
 
-![ Benachrichtigungen ](assets/notifications.png)
+![&#x200B; Benachrichtigungen &#x200B;](assets/notifications.png)
 
 ### [!UICONTROL Anfragen]
 

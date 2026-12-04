@@ -71,7 +71,7 @@ Gehen Sie wie folgt vor, um die Einladung anzunehmen und [!DNL Target] mit dem K
 1. Sehen Sie sich optional das Video an, in dem das [!DNL Adobe Experience Cloud] vorgestellt wird.
 1. Um die Berechtigungen zu aktualisieren und das Produkt zu öffnen, melden Sie sich von [!DNL Adobe Experience Cloud] ab und dann wieder an.
 
-Die nächste Aufgabe besteht darin, [ die Rolle des Genehmigers zuzuweisen](#assign-approver).
+Die nächste Aufgabe besteht darin, [&#x200B; die Rolle des Genehmigers zuzuweisen](#assign-approver).
 
 ## Genehmigende Person zuweisen {#assign-approver}
 

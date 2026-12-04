@@ -120,7 +120,7 @@ Das 95-%-Konfidenzintervall der Steigerung beträgt dann:
 
 <p style="text-align:center;"><img width="40%" src="img/lift_CI.png"></p>
 
-Diese Berechnung verwendet die „Delta“-Methode, die [ in diesem Dokument](/help/main/assets/confidence_interval_lift.pdf) näher beschrieben wird.
+Diese Berechnung verwendet die „Delta“-Methode, die [&#x200B; in diesem Dokument](/help/main/assets/confidence_interval_lift.pdf) näher beschrieben wird.
 
 ### [!UICONTROL Konfidenz]
 
@@ -140,7 +140,7 @@ Die Berechnung erfolgt in vier Schritten:
 
    <p style="text-align:center;"><img width="150px" src="img/standard_error_diff.png"></p>
 
-   Hier sind *<sup>2</sup><sub>v</sub>* und *<sup>2</sup><sub>v<sub>0</sub></sub>* die Varianzen der beiden Erlebnisse ** bzw. *<sub>0</sub>* und *N<sub>v</sub>* und *N<sub>v<sub>0</sub></sub>* die Stichprobengrößen von ** und *</sub>* bzw.<sub>
+   Hier sind *<sup>2</sup><sub>v</sub>* und *<sup>2</sup><sub>v<sub>0</sub></sub>* die Varianzen der beiden Erlebnisse **&#x200B; bzw. *<sub>0</sub>* und *N<sub>v</sub>* und *N<sub>v<sub>0</sub></sub>* die Stichprobengrößen von &#x200B;** und *</sub>* bzw.<sub>
 
 1. Berechnet die Freiheitsgrade. Für Welchs t-Test werden die Freiheitsgrade wie folgt berechnet:
 

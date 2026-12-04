@@ -70,7 +70,7 @@ Wenn Sie eine benutzerdefinierte Zielgruppe basierend auf einem erstellen, erhal
 1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
 1. Klicken Sie auf **[!UICONTROL Fertig]**.
 
-Die Popup-Karte ](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780) mit den [Definitionsdetails der Zielgruppe zeigt den Parameternamen im Abschnitt **[!UICONTROL Regeln]** an. Auf die Mbox, die zum Filtern verwendet wird, wird nicht verwiesen.
+Die Popup-Karte [&#128279;](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780) mit den Definitionsdetails der Zielgruppe zeigt den Parameternamen im Abschnitt **[!UICONTROL Regeln]** an. Auf die Mbox, die zum Filtern verwendet wird, wird nicht verwiesen.
 
 >[!NOTE]
 >

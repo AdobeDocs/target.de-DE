@@ -53,8 +53,8 @@ Der Bericht ist auf der Registerkarte **[!UICONTROL Berichte]** der Aktivität v
    |--- |--- |
    | **[!UICONTROL Tabellenansicht]** ( ![Tabellenansichtssymbol](/help/main/assets/icons/Table.svg) ) | Der Bericht als Tabelle. Siehe [Tabellenansicht](#table-view). |
    | **[!UICONTROL Diagrammansicht]** ( ![Symbol für Diagrammansicht](/help/main/assets/icons/GraphTrend.svg) ) | Der Bericht als Diagramm. Siehe [Diagrammansicht](#graph-view). |
-   | **[!UICONTROL Automatisierte Segmente]** ( ![Bericht zu automatisierten Segmenten](/help/main/assets/icons/AutomatedSegment.svg) ) | Der Bericht [**[!UICONTROL Automatisierte Segmente ]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md). |
-   | **[!UICONTROL Wichtige Attribute]** ( ![Symbol für wichtige Attribute](/help/main/assets/icons/ViewList.svg) ) | Der Bericht [**[!UICONTROL Wichtige Attribute ]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). |
+   | **[!UICONTROL Automatisierte Segmente]** ( ![Bericht zu automatisierten Segmenten](/help/main/assets/icons/AutomatedSegment.svg) ) | Der Bericht [**[!UICONTROL Automatisierte Segmente &#x200B;]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md). |
+   | **[!UICONTROL Wichtige Attribute]** ( ![Symbol für wichtige Attribute](/help/main/assets/icons/ViewList.svg) ) | Der Bericht [**[!UICONTROL Wichtige Attribute &#x200B;]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). |
 
 ## Tabellenansicht {#table-view}
 
