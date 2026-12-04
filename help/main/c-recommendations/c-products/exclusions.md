@@ -58,7 +58,7 @@ Ausschlussregeln werden einmal definiert und gelten dann für jede [!DNL Recomme
 
    >[!NOTE]
    >
-   >Die „Anzahl der Elemente“, die für jeden Ausschluss in der Listenansicht **[!UICONTROL Ausschlüsse]** gemeldet wird, ist die Anzahl der Produkte, die den Regeln für diesen Ausschluss in der konfigurierten Standard-Recommendations-[Hostgruppe](/help/main/administrating-target/hosts.md) (Umgebung) entsprechen. Informationen zum Ändern der Standard-Hostgruppe finden Sie unter [Planen und Implementieren [!DNL Recommendations]](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}.
+   >Die „Anzahl der Elemente“, die für jeden Ausschluss in der Listenansicht **[!UICONTROL Ausschlüsse]** gemeldet wird, ist die Anzahl der Produkte, die den Regeln für diesen Ausschluss in der konfigurierten Standard-Recommendations-[Hostgruppe](/help/main/administrating-target/hosts.md) (Umgebung) entsprechen. Informationen zum Ändern der Standard-Hostgruppe finden Sie unter [Planen und Implementieren [!DNL Recommendations]](https://experienceleague.adobe.com/de/docs/target-dev/developer/recommendations){target=_blank}.
 
 
 1. Klicken Sie auf das Symbol **[!UICONTROL Filter anzeigen]** ( ![Symbol für Filter anzeigen](/help/main/assets/icons/Filter.svg) ) und wählen Sie dann die gewünschte [Umgebung](/help/main/administrating-target/environments.md) aus der Dropdown-Liste **[!UICONTROL Umgebung]** aus, um eine Vorschau des Inhalts des Ausschlusses in dieser Umgebung anzuzeigen. Standardmäßig werden Ergebnisse aus der Standardhostgruppe angezeigt.

@@ -50,4 +50,4 @@ Das [Adobe Target-Entwicklerhandbuch](https://experienceleague.adobe.com/docs/ta
 * Reporting-APIs
 * Recommendations-APIs
 
-Weitere Informationen finden Sie unter Übersicht über die [Target-API](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html){target=_blank}.
+Weitere Informationen finden Sie unter Übersicht über die [Target-API](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=de){target=_blank}.

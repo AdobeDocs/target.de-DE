@@ -154,7 +154,7 @@ Die verfügbaren Optionen variieren je nach ausgewähltem Aktivitätstyp. So kon
 
    Die für den Bericht zu verwendende Select-Umgebung (Hostgruppe). Weitere Informationen finden Sie unter [Hosts](/help/main/administrating-target/hosts.md#hosts).
 
-   Wenn Ihr Unternehmen [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP) verwendet, um Metrikdaten an [!DNL Target] zu senden, muss die Umgebung im AEP-Datenstrom mit der Umgebung in Ihren [!DNL Target] Berichteinstellungen übereinstimmen.
+   Wenn Ihr Unternehmen [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=de){target=_blank} (AEP) verwendet, um Metrikdaten an [!DNL Target] zu senden, muss die Umgebung im AEP-Datenstrom mit der Umgebung in Ihren [!DNL Target] Berichteinstellungen übereinstimmen.
 
    +++
 

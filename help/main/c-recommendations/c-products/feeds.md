@@ -2,7 +2,7 @@
 keywords: Recommendations-Feed;Feed;SAINT;FTP;SFTP;CSV;Klassifizierungen;Analytics-Klassifizierungen
 description: Erfahren Sie, wie -Feeds Entitäten mithilfe von CSV-Dateien, dem [!DNL Google Product Search]-Feed-Format und [!DNL Analytics]-Produktklassifizierungen in [!DNL Adobe Target] [!DNL Recommendations] importieren.
 title: Wie verwende ich [!UICONTROL Feeds] in [!DNL Target Recommendations]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
@@ -233,7 +233,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 ### [!DNL Analytics] Produktklassifizierungen {#section_79E430D2C75443BEBC9AA0916A337E0A}
 
-Die [!DNL Adobe Analytics]-Produktklassifizierung ist die einzige für Recommendations verfügbare Klassifizierung. Weitere Informationen zu dieser Klassifizierungsdatei finden Sie unter [Informationen zu Klassifizierungen](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html). Es ist möglich, dass in Ihrer aktuellen Implementierung nicht alle Informationen verfügbar sind, die Sie für Recommendations benötigen. Befolgen Sie daher dieses Benutzerhandbuch, wenn Sie zu Ihrer Classifications-Datei hinzufügen möchten.
+Die [!DNL Adobe Analytics]-Produktklassifizierung ist die einzige für Recommendations verfügbare Klassifizierung. Weitere Informationen zu dieser Klassifizierungsdatei finden Sie unter [Informationen zu Klassifizierungen](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=de). Es ist möglich, dass in Ihrer aktuellen Implementierung nicht alle Informationen verfügbar sind, die Sie für Recommendations benötigen. Befolgen Sie daher dieses Benutzerhandbuch, wenn Sie zu Ihrer Classifications-Datei hinzufügen möchten.
 
 >[!IMPORTANT]
 >

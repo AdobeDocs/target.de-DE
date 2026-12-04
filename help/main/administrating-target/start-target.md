@@ -44,7 +44,7 @@ Informationen zum Konfigurieren der Kontostandardeinstellungen finden Sie unter 
 
 Ein Systemadministrator in [!DNL Adobe Admin Console] muss den Administrator als Benutzer in [!DNL Target] hinzufügen, indem er sie einlädt, ihm beizutreten. Der Systemadministrator sollte sie auch einem oder mehreren rollenspezifischen Produktprofilen (Benutzergruppen) hinzufügen. Beide Aufgaben werden in der [Adobe Admin Console](https://adminconsole.adobe.com) ausgeführt.
 
-Eine schrittweise Anleitung finden Sie unter [Verwalten von Benutzern und Produktprofilen](https://helpx.adobe.com/enterprise/using/users.html) in der Dokumentation zu Adobe Enterprise.
+Eine schrittweise Anleitung finden Sie unter [Verwalten von Benutzern und Produktprofilen](https://helpx.adobe.com/de/enterprise/using/users.html) in der Dokumentation zu Adobe Enterprise.
 
 Nachdem der Systemadministrator diese Schritte ausgeführt hat, wird eine Einladungs-E-Mail gesendet.
 

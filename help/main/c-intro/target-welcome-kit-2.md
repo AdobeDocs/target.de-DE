@@ -108,7 +108,7 @@ Weitere Informationen zu diesen Funktionen, deren Anwendungsbereichen und deren 
 
 ### Clientseitig
 
-Bei einer Client-seitigen Implementierung stellt [!DNL Target] die mit einer Aktivität verknüpften Erlebnisse direkt dem Client-Browser bereit. Der Browser entscheidet, welches Erlebnis angezeigt werden soll, und zeigt es an. Erlebnisse können mit einem WYSIWYG-Editor, dem **[!UICONTROL Visual Experience Composer]** (VEC) oder einer nicht visuellen Schnittstelle, dem **[!UICONTROL formularbasierten Experience Composer]**, erstellt werden. [Mehr Info](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}.
+Bei einer Client-seitigen Implementierung stellt [!DNL Target] die mit einer Aktivität verknüpften Erlebnisse direkt dem Client-Browser bereit. Der Browser entscheidet, welches Erlebnis angezeigt werden soll, und zeigt es an. Erlebnisse können mit einem WYSIWYG-Editor, dem **[!UICONTROL Visual Experience Composer]** (VEC) oder einer nicht visuellen Schnittstelle, dem **[!UICONTROL formularbasierten Experience Composer]**, erstellt werden. [Mehr Info](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=de){target=_blank}.
 
 ### Serverseitig
 

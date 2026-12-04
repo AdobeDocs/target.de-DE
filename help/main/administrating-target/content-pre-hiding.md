@@ -56,7 +56,7 @@ Das Vorab-Ausblenden von Inhalten ist für die Instanz deaktiviert, bis sie akti
 
 1. Aktualisieren Sie bei Bedarf die Zeitüberschreitung **[!UICONTROL vor dem Ausblenden]** in Sekunden.
 1. Klicken Sie auf **[!UICONTROL Speichern]**, um die Flimmerverwaltungseinstellungen auf die Instanz anzuwenden.
-1. Klicken Sie auf **[!UICONTROL Herunterladen]** und fügen Sie dann die Datei der Seite `<head>` hinzu, sodass sie vor [!DNL at.js] oder [!DNL Web SDK] geladen wird. Vollständige Implementierungsanweisungen finden Sie unter [SDK zum Vorab-Ausblenden von Inhalten](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/prehide-sdk).
+1. Klicken Sie auf **[!UICONTROL Herunterladen]** und fügen Sie dann die Datei der Seite `<head>` hinzu, sodass sie vor [!DNL at.js] oder [!DNL Web SDK] geladen wird. Vollständige Implementierungsanweisungen finden Sie unter [SDK zum Vorab-Ausblenden von Inhalten](https://experienceleague.adobe.com/de/docs/target-dev/developer/client-side/prehide-sdk).
 
    ![](assets/content-pre-hiding-2.png)
 

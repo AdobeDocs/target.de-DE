@@ -56,7 +56,7 @@ Die Aktivierung von [!DNL Adobe Analytics] als Berichtsquelle für [!DNL Adobe T
 
 >[!NOTE]
 >
->Diese Seite gilt nur für at.js-Implementierungen. Informationen zur Implementierung von **[!UICONTROL Analytics for Target]** (A4T) mit dem [!DNL Adobe Experience Platform Web SDK] finden Sie unter [Protokollierung von Adobe Analytics for Target (A4T) in der Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html){target=_blank}.
+>Diese Seite gilt nur für at.js-Implementierungen. Informationen zur Implementierung von **[!UICONTROL Analytics for Target]** (A4T) mit dem [!DNL Adobe Experience Platform Web SDK] finden Sie unter [Protokollierung von Adobe Analytics for Target (A4T) in der Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=de){target=_blank}.
 
 ## Implementierungsanforderungen {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
@@ -123,7 +123,7 @@ Die Latenzsteigerung beginnt nach der Implementierung des Besucher-ID-Service [!
 
 Damit A4T ordnungsgemäß funktioniert, muss jeder [!DNL Target]-Aufruf, den eine A4T-Aktivität zum Bereitstellen von Inhalten oder Aufzeichnen der Zielmetrik verwendet, über einen entsprechenden [!DNL Analytics]-Treffer verfügen, der die zusätzliche ID teilt.
 
-Treffer, die Daten aus [!DNL Analytics] und [!DNL Target] enthalten, haben eine zusätzliche Daten-ID. Diese ID ist im [Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html) als `sdid`-Parameter sichtbar, z. B. `sdid=2F3C18E511F618CC-45F83E994AEE93A0`. Die ID wird immer dann generiert, wenn die folgenden Kriterien erfüllt sind:
+Treffer, die Daten aus [!DNL Analytics] und [!DNL Target] enthalten, haben eine zusätzliche Daten-ID. Diese ID ist im [Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html?lang=de) als `sdid`-Parameter sichtbar, z. B. `sdid=2F3C18E511F618CC-45F83E994AEE93A0`. Die ID wird immer dann generiert, wenn die folgenden Kriterien erfüllt sind:
 
 * Der Besucher-ID-Dienst ist implementiert.
 

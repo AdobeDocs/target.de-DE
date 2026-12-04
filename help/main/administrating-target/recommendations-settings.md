@@ -2,7 +2,7 @@
 keywords: Recommendations; Implementieren von Recommendations; Client-Code; Authentifizierungstoken; Branche; vertikaler Filter; inkompatibler Modus; Standard-Hostgruppe; Miniaturansicht; Authentifizierungstoken generieren; Authentifizierungstoken;
 description: Erfahren Sie, wie Sie Einstellungen für Adobe Target Recommendations konfigurieren.
 title: Konfigurieren von Einstellungen für Recommendations
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -57,4 +57,4 @@ Die folgenden Einstellungen können konfiguriert werden:
 * Miniaturansicht-Basis-URL
 * Benutzerdefinierte Attributschlüssel
 
-Detaillierte Informationen finden Sie unter [Planen und Implementieren von Recommendations](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}.
+Detaillierte Informationen finden Sie unter [Planen und Implementieren von Recommendations](https://experienceleague.adobe.com/de/docs/target-dev/developer/recommendations){target=_blank}.

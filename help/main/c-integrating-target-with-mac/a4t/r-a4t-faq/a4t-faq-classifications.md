@@ -37,7 +37,7 @@ Nachdem der **[!UICONTROL Classifications-Importer]** zum Herunterladen von Clas
 
 ## Herunterladen der Klassifizierungen
 
-Die Klassifizierungen für die A4T/TNT-Zeichenfolge können vom Admin Tools [Classification Importer](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html) heruntergeladen werden. Die Variable wird in der Exportliste als „TNT“ bezeichnet. Die heruntergeladenen Daten enthalten die Anzeigenamen für Aktivitäten, Erlebnisse usw.
+Die Klassifizierungen für die A4T/TNT-Zeichenfolge können vom Admin Tools [Classification Importer](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=de) heruntergeladen werden. Die Variable wird in der Exportliste als „TNT“ bezeichnet. Die heruntergeladenen Daten enthalten die Anzeigenamen für Aktivitäten, Erlebnisse usw.
 
 Diese Lookup-Datei ist für Kunden nützlich, die den Clickstream-Daten-Feed von [!DNL Adobe] erhalten. In der Tabelle sind die Anzeigenamen für die Spalten `post_tnt` und `post_tnt_action` angegeben.
 
@@ -65,6 +65,6 @@ Der Wert `event` ist einer der folgenden:
 
 ## Klassifizierungsdatei importieren
 
-Die Klassifizierungsdatei kann häufig über die Benutzeroberfläche importiert werden, indem ein [Browser-Import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en) oder ein [FTP-Import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en) verwendet wird. Engineering Services kann auch damit beauftragt werden, die Datei zusammen mit einem Clickstream-Daten-Feed als Lookup-Tabelle abzurufen.
+Die Klassifizierungsdatei kann häufig über die Benutzeroberfläche importiert werden, indem ein [Browser-Import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=de) oder ein [FTP-Import](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=de) verwendet wird. Engineering Services kann auch damit beauftragt werden, die Datei zusammen mit einem Clickstream-Daten-Feed als Lookup-Tabelle abzurufen.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

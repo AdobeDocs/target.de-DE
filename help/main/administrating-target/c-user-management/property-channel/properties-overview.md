@@ -2,7 +2,7 @@
 keywords: Benutzer hinzufügen;Projekt;Benutzergruppe;Eigenschaften;Arbeitsbereich;Eigenschaft verwalten;Eigenschaft;at_property;Rollen;Berechtigungen
 description: Erfahren Sie, wie Sie Benutzende zu Adobe Target hinzufügen, Arbeitsbereiche, Benutzergruppen und Eigenschaften erstellen, die Implementierung aktualisieren und Rollen und Berechtigungen festlegen.
 title: Konfigurieren von Unternehmensberechtigungen
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Administration & Configuration
 role: Admin
 level: Intermediate, Experienced
@@ -103,7 +103,7 @@ Unternehmen können die Vorteile der Enterprise-Berechtigungsfunktion nutzen, in
 
    * **Neue Arbeitsbereiche (Produktprofile):** Um die neuen Berechtigungsfunktionen nutzen zu können, erstellen Sie neue Arbeitsbereiche innerhalb von [!DNL Admin Console for Enterprise] und weisen den Arbeitsbereichen [!DNL Target] Eigenschaften zu.
 
-1. Befolgen Sie die Anweisungen in [Produktkonfigurationen erstellen und verwalten](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html).
+1. Befolgen Sie die Anweisungen in [Produktkonfigurationen erstellen und verwalten](https://helpx.adobe.com/de/enterprise/help/manage-products-and-configurations.html).
 
 >[!NOTE]
 >
@@ -123,7 +123,7 @@ Die Workspace-ID muss übergeben werden, um Enterprise-Berechtigungen in [Target
 Es können Benutzergruppen wie Entwickler, Analysten, Marketing-Experten, Führungskräfte usw. erstellt und dann Berechtigungen für mehrere Adobe-Produkte und -Arbeitsbereiche zugewiesen werden. Die Zuweisung eines neuen Teammitglieds mit allen entsprechenden Berechtigungen für verschiedene Adobe-Produkte kann so einfach sein wie das Hinzufügen des Teammitglieds zu einer bestimmten Benutzergruppe.
 
 1. Klicken Sie in der Admin Console oben auf der Seite auf die Registerkarte **[!UICONTROL Benutzer]** > **[!UICONTROL Benutzergruppen]**, um neue Benutzergruppen zu erstellen oder bestehende Gruppen zu bearbeiten.
-1. Befolgen Sie die Anweisungen in [Benutzer und Gruppen einer Produktkonfiguration verwalten](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html).
+1. Befolgen Sie die Anweisungen in [Benutzer und Gruppen einer Produktkonfiguration verwalten](https://helpx.adobe.com/de/enterprise/help/manage-products-and-configurations.html).
 
 ## Schritt 4: Erstellen Sie Eigenschaften {#create-properties}
 
@@ -160,7 +160,7 @@ Abrufen des `at_property`-Parameter-Codes:
 
 1. Aktualisieren Sie die Implementierung [!DNL Target] mit dem Implementierungs-Code, der im vorherigen Schritt abgerufen wurde. Es gibt mehrere Möglichkeiten, die Implementierung [!DNL Target] zu aktualisieren. Für Webseiten können beispielsweise die folgenden Verfahren angewendet werden:
 
-   * **Über einen „benutzerdefinierten Parameter“ in Tags innerhalb von [!DNL Adobe Experience Platform]:** Weitere Informationen finden Sie unter [Mbox-Parameter hinzufügen](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=en#add-mbox-params).
+   * **Über einen „benutzerdefinierten Parameter“ in Tags innerhalb von [!DNL Adobe Experience Platform]:** Weitere Informationen finden Sie unter [Mbox-Parameter hinzufügen](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=de#add-mbox-params).
    * **Über die Funktion targetPageParamsAll():** Fügen Sie den folgenden Code in die `<head>` Tags über der at.js-Referenz ein.
 
      ```javascript
@@ -173,7 +173,7 @@ Abrufen des `at_property`-Parameter-Codes:
      </script>
      ```
 
-     Weitere Informationen dazu, wie Sie dies mit at.js durchführen, finden Sie unter [targetPageParamsAll](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparamsall.html?lang=en){target=_blank}.
+     Weitere Informationen dazu, wie Sie dies mit at.js durchführen, finden Sie unter [targetPageParamsAll](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparamsall.html?lang=de){target=_blank}.
 
 ## Schritt 6: Festlegen von Rollen und Berechtigungen {#specify-roles}
 

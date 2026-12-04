@@ -54,7 +54,7 @@ Mit den folgenden Schritten wird die Integration auf einer Site bereitgestellt, 
 
 1. Erstellen Sie mithilfe des Edge-Konfigurations-Tools eine Edge-Konfiguration in [!DNL Adobe Experience Platform]. Informationen zur Konfiguration finden Sie unter [Erstellen und Konfigurieren von Datenströmen](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=de).
 
-1. [Installieren](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html) und [Konfigurieren](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html) von Platform Web SDK auf den Seiten der Site. Die SDK stellt [!DNL Target] Erlebnisse bereit und wendet [!DNL Analytics] für Tracking- und Analysezwecke an.
+1. [Installieren](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=de) und [Konfigurieren](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html?lang=de) von Platform Web SDK auf den Seiten der Site. Die SDK stellt [!DNL Target] Erlebnisse bereit und wendet [!DNL Analytics] für Tracking- und Analysezwecke an.
 
 1. Aktivieren der Reporting-Optionen. Klicken Sie in der Benutzeroberfläche von [!DNL Target] auf **[!UICONTROL Administration]** > **[!UICONTROL Berichterstellung]** und wählen Sie dann entweder **[!UICONTROL Pro Aktivität auswählen]** oder **[!UICONTROL Adobe Analytics]**.
 
@@ -71,11 +71,11 @@ Mit den folgenden Schritten wird die Integration für eine Site bereitgestellt, 
 
 1. Implementieren Sie den Besucher-ID-Service von Experience Cloud, der Benutzer über [!DNL Adobe Experience Cloud] Lösungen hinweg identifiziert. Implementieren oder migrieren Sie zur erforderlichen Version der Experience Cloud-Besucher-ID.
 
-   Setup-Anweisungen finden Sie unter [Implementieren des Experience Cloud ID-Service für Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html).
+   Setup-Anweisungen finden Sie unter [Implementieren des Experience Cloud ID-Service für Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=de).
 
 1. Aktualisieren von AppMeasurement für JavaScript oder s_code. Implementieren oder migrieren Sie zur erforderlichen Version von appMeasurement.js.
 
-   Eine neue Implementierung finden Sie unter [Übersicht über die JavaScript-Implementierung](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html). Weitere Informationen zur Migration finden Sie unter [Migration zu AppMeasurement for JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html).
+   Eine neue Implementierung finden Sie unter [Übersicht über die JavaScript-Implementierung](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=de). Weitere Informationen zur Migration finden Sie unter [Migration zu AppMeasurement for JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=de).
 
 1. Herunterladen und Aktualisieren von at.js. Implementieren oder migrieren Sie mithilfe des Produktionskontos zur erforderlichen Version von at.js. Der Code muss nicht geändert werden.
 
@@ -115,13 +115,13 @@ Mit den folgenden Schritten wird die Integration für eine Site bereitgestellt, 
    }
    ```
 
-   Die Payload kann dann über die [Dateneinfüge-API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) an [!DNL Analytics] weitergeleitet werden. Bei Aktivitäten der automatischen Zuordnung und des automatischen Targetings muss die Sitzungs-ID ebenfalls weitergeleitet werden. Weitere Informationen finden Sie unter [Berichterstellung von Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}.
+   Die Payload kann dann über die [Dateneinfüge-API](https://helpx.adobe.com/de/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) an [!DNL Analytics] weitergeleitet werden. Bei Aktivitäten der automatischen Zuordnung und des automatischen Targetings muss die Sitzungs-ID ebenfalls weitergeleitet werden. Weitere Informationen finden Sie unter [Berichterstellung von Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=de){target=_blank}.
 
    +++
 
    +++ Payload für einen einzigen Aufruf senden (on demand)
 
-   Wenn eine globale Einstellung nicht gewünscht ist und ein eher bedarfsorientierter Ansatz vorzuziehen ist, verwenden Sie die Funktion at.js [getOffers()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffers-atjs-2.html){target=_blank} und übergeben Sie **analyticsLogging: „client_side“**. Die Analytics-Payload wird nur für diesen Aufruf zurückgegeben und das Backend [!DNL Target] leitet die Payload nicht an [!DNL Analytics] weiter. Bei diesem Ansatz wird die Payload nur zurückgegeben, wenn sie angegeben wird, und nicht standardmäßig für jede at.js-[!DNL Target]-Anfrage.
+   Wenn eine globale Einstellung nicht gewünscht ist und ein eher bedarfsorientierter Ansatz vorzuziehen ist, verwenden Sie die Funktion at.js [getOffers()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffers-atjs-2.html?lang=de){target=_blank} und übergeben Sie **analyticsLogging: „client_side“**. Die Analytics-Payload wird nur für diesen Aufruf zurückgegeben und das Backend [!DNL Target] leitet die Payload nicht an [!DNL Analytics] weiter. Bei diesem Ansatz wird die Payload nur zurückgegeben, wenn sie angegeben wird, und nicht standardmäßig für jede at.js-[!DNL Target]-Anfrage.
 
    Beispiel:
 
@@ -175,7 +175,7 @@ Mit den folgenden Schritten wird die Integration für eine Site bereitgestellt, 
    }
    ```
 
-   Die Payload kann dann über die [Dateneinfüge-API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) an [!DNL Analytics] weitergeleitet werden.
+   Die Payload kann dann über die [Dateneinfüge-API](https://helpx.adobe.com/de/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) an [!DNL Analytics] weitergeleitet werden.
 
    +++
 

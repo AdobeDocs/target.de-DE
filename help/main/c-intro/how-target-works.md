@@ -68,19 +68,19 @@ Das Verständnis der Funktionsweise von [!DNL Adobe Target] hilft bei der Implem
 
 [!DNL Target] lässt sich über [!DNL Experience Platform Web SDK] oder at.js mit Websites integrieren:
 
-* **[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}:** Diese Client-seitige JavaScript-Bibliothek ermöglicht es [!DNL Adobe Experience Cloud]-Kunden, über [!DNL Experience Platform Edge Network] mit verschiedenen Services zu interagieren. [!DNL Adobe] empfiehlt neuen [!DNL Target]-Kunden, [!DNL Experience Platform Web SDK] zu implementieren.
-* **[at.js](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/how-to-deployatjs){target=_blank}:** Diese Implementierungsbibliothek für [!DNL Target] verbessert die Seitenladezeiten für Web-Implementierungen und bietet bessere Optionen für Single Page Applications (SPA). Die Bibliothek wird häufig mit neuen Funktionen aktualisiert. Daher empfiehlt [!DNL Adobe], dass alle at.js-Benutzer [auf die neueste Version](https://experienceleague-review.corp.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank} aktualisieren.
+* **[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/de/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}:** Diese Client-seitige JavaScript-Bibliothek ermöglicht es [!DNL Adobe Experience Cloud]-Kunden, über [!DNL Experience Platform Edge Network] mit verschiedenen Services zu interagieren. [!DNL Adobe] empfiehlt neuen [!DNL Target]-Kunden, [!DNL Experience Platform Web SDK] zu implementieren.
+* **[at.js](https://experienceleague.adobe.com/de/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/how-to-deployatjs){target=_blank}:** Diese Implementierungsbibliothek für [!DNL Target] verbessert die Seitenladezeiten für Web-Implementierungen und bietet bessere Optionen für Single Page Applications (SPA). Die Bibliothek wird häufig mit neuen Funktionen aktualisiert. Daher empfiehlt [!DNL Adobe], dass alle at.js-Benutzer [auf die neueste Version](https://experienceleague-review.corp.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank} aktualisieren.
 
 >[!NOTE]
 >
 >Die Bibliothek „mbox.js“ ist eine veraltete Implementierung für [!DNL Target] und wird nach dem 31. März 2021 nicht mehr unterstützt. Aktualisieren Sie auf **[!UICONTROL Experience Platform Web SDK]** (empfohlen) oder auf die neueste Version von at.js.
 
-Verweisen Sie auf jeder Seite der Site auf **[!UICONTROL Experience Platform Web SDK]** oder at.js, z. B. in der globalen Kopfzeile. Verwenden Sie alternativ [Tags in Adobe Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home){target=_blank}, um [!DNL Target] zu implementieren.
+Verweisen Sie auf jeder Seite der Site auf **[!UICONTROL Experience Platform Web SDK]** oder at.js, z. B. in der globalen Kopfzeile. Verwenden Sie alternativ [Tags in Adobe Experience Platform](https://experienceleague.adobe.com/de/docs/experience-platform/tags/home){target=_blank}, um [!DNL Target] zu implementieren.
 
 Die folgenden Ressourcen enthalten detaillierte Informationen zur Implementierung von [!DNL Experience Platform Web SDK] oder „at.js“:
 
 * [[!DNL Adobe Experience Platform Web SDK]-Erweiterung](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=de){target=_blank}
-* [&#x200B; [!DNL Target] implementieren mit [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch){target=_blank}
+* [&#x200B; [!DNL Target] implementieren mit [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/de/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch){target=_blank}
 
 Jedes Mal, wenn ein Besucher eine für [!DNL Target] optimierte Seite anfordert, wird eine Echtzeit-Anfrage an das Targeting-System gesendet, um den bereitzustellenden Inhalt zu bestimmen. Diese Anfrage wird jedes Mal beim Laden einer Seite gestellt und erfüllt. Sie wird durch Aktivitäten und Erlebnisse gesteuert, die vom Marketing-Experten gesteuert werden. Die Inhalte sind auf die einzelnen Besucher der Website ausgerichtet, wodurch die Antwort- und Akquiseraten sowie der Umsatz maximiert werden. Personalisierte Inhalte helfen sicherzustellen, dass Besucher reagieren, interagieren oder Käufe tätigen.
 
@@ -197,7 +197,7 @@ Zum Schutz vor Dienstunterbrechungen und Verbindungsproblemen werden an allen St
 
 * **Verwenden Sie rel=„canonical“:** Manchmal erfordert ein A/B-Test unterschiedliche URLs für Varianten. In diesen Fällen sollten alle Varianzen das Tag rel=„canonical“ enthalten, das auf die ursprüngliche (Kontroll-)URL verweist. Wenn [!DNL Adobe] beispielsweise seine Startseite mit verschiedenen URLs für jede Variante testet, sollte das folgende kanonische Tag für die Startseite im `<head>`-Tag jeder Variante platziert werden:
 
-  `<link rel="canonical" href="https://www.adobe.com" />`
+  `<link rel="canonical" href="https://www.adobe.com/de" />`
 
 * **302-Umleitungen (temporär) verwenden:** Wenn für Varianz-Seiten in einem Test separate URLs verwendet werden, empfiehlt [!DNL Google] die Verwendung einer 302-Umleitung, um Traffic an die Testvarianzen umzuleiten. Die 302-Umleitung informiert Suchmaschinen darüber, dass die Umleitung temporär und nur während des Tests aktiv ist.
 

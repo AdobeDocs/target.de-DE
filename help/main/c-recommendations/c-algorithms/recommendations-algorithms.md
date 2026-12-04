@@ -2,7 +2,7 @@
 keywords: Recommendations-Algorithmen; Modellschulung; Modellbereitstellung; Inhaltsbereitstellung; artikelbasiert; benutzerbasiert; Beliebtheitsbasiert; Warenkorbbasiert; benutzerdefinierte Kriterien
 description: Erfahren Sie mehr über die in [!DNL Target Recommendations] verwendeten Algorithmen, einschließlich Modellschulung und Modellbereitstellung.
 title: Die Wissenschaft hinter den Empfehlungsalgorithmen von Target
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 feature: Recommendations
 role: User
 level: Experienced
@@ -94,7 +94,7 @@ Das folgende Diagramm zeigt den logischen Ablauf der Algorithmimplementierung:
 
 Die Schritte lauten wie folgt:
 
-* **Eingabedaten**: Verhaltensdaten in Form von Besucheransichten und Käufen, die bei der [Implementierung von Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} oder von [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank} erfasst werden.
+* **Eingabedaten**: Verhaltensdaten in Form von Besucheransichten und Käufen, die bei der [Implementierung von Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=de){target=_blank} oder von [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank} erfasst werden.
 
 * **Modellschulung**:
 
@@ -118,7 +118,7 @@ Die Modellbereitstellung und Inhaltsbereitstellung für Inhaltsähnlichkeits-Alg
 
 Die Schritte lauten wie folgt:
 
-* **Eingabedaten**: Dieser Algorithmus verwendet nur Katalogdaten, die über einen [Katalog-Feed, die Entitäten-API oder Seitenaktualisierungen in [!DNL Target] aufgenommen werden](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.
+* **Eingabedaten**: Dieser Algorithmus verwendet nur Katalogdaten, die über einen [Katalog-Feed, die Entitäten-API oder Seitenaktualisierungen in [!DNL Target] aufgenommen werden](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=de){target=_blank}.
 
 * **Modellschulung**:
 
@@ -156,7 +156,7 @@ Das folgende Diagramm zeigt die Logik der Schritte zum Modell-Training und zur B
 
 Die Schritte lauten wie folgt:
 
-* **Eingabedaten**: Identisch mit den Methoden zum kollaborativen Filtern (CF) nach Elementen. Sowohl **[!UICONTROL Empfohlen für Sie]** als auch Warenkorbalgorithmen verwenden Verhaltensdaten in Form von Benutzeransichten und Käufen, die bei der [Implementierung von Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} oder von [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank} erfasst werden.
+* **Eingabedaten**: Identisch mit den Methoden zum kollaborativen Filtern (CF) nach Elementen. Sowohl **[!UICONTROL Empfohlen für Sie]** als auch Warenkorbalgorithmen verwenden Verhaltensdaten in Form von Benutzeransichten und Käufen, die bei der [Implementierung von Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=de){target=_blank} oder von [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank} erfasst werden.
 
 * **Modellschulung**:
 

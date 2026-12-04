@@ -99,7 +99,7 @@ Um die Standardumgebung für das Reporting festzulegen, klicken Sie in der Liste
 >
 >[!DNL Recommendations]-Benutzer müssen ihre Verhaltens- und Produktdatenbank neu erstellen, wenn Hosts die Hostgruppen wechseln.
 >
->Wenn in einem  [!DNL Adobe Experience Platform] Datenstrom[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank} eine Standardumgebung angegeben wird, überschreibt diese Einstellung die Einstellung in [!DNL Target].
+>Wenn in einem  [!DNL Adobe Experience Platform] Datenstrom[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=de#target){target=_blank} eine Standardumgebung angegeben wird, überschreibt diese Einstellung die Einstellung in [!DNL Target].
 
 ## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."} Recommendations: Filtern von Sammlungen und Ausschlüssen nach Umgebung (Hostgruppe) {#recs-environment}
 

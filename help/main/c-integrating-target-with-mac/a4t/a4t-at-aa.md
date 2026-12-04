@@ -57,7 +57,7 @@ Die [!DNL Adobe Target]-zu-[!DNL Adobe Analytics]-Integration, bekannt als [Anal
 
 ## Bevor Sie beginnen {#before-you-begin}
 
-A4T muss für die Verwendung mit A/B-Test- und Erlebnis-Targeting-Aktivitäten [&#x200B; implementiert sein.](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md) Wenn `analyticsLogging = client_side` verwendet wird, muss der Wert `sessionId` auch an [!DNL Analytics] übergeben werden. Weitere Informationen finden Sie unter [Berichterstellung von Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}.
+A4T muss für die Verwendung mit A/B-Test- und Erlebnis-Targeting-Aktivitäten [&#x200B; implementiert sein.](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md) Wenn `analyticsLogging = client_side` verwendet wird, muss der Wert `sessionId` auch an [!DNL Analytics] übergeben werden. Weitere Informationen finden Sie unter [Berichterstellung von Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=de){target=_blank}.
 
 ## Einrichten der Aktivität {#set-up-activity}
 
@@ -189,7 +189,7 @@ Erwägen Sie die Verwendung von **[!UICONTROL automatisierter Zuordnung]** anste
 
 Wenn [!DNL Analytics] die Datenquelle für eine **[!UICONTROL Aktivität vom Typ Automatisches Targeting]** ist, enden Sitzungen nach Ablauf von sechs Stunden. Konversionen, die nach sechs Stunden auftreten, werden nicht gezählt.
 
-Weitere Informationen finden Sie unter [Attributionsmodelle und Lookback-Fenster](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html).
+Weitere Informationen finden Sie unter [Attributionsmodelle und Lookback-Fenster](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=de).
 
 +++
 

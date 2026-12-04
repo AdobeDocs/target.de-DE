@@ -105,7 +105,7 @@ Standardmäßig registriert sich jeder Host, der eine [!DNL Target]-Anfrage enth
 
 >[!IMPORTANT]
 >
->**Best Practices für die Sicherheit:** Wenn die Ubox-Funktion von [!DNL Target] verwendet wird, steuert diese Zulassungsliste auch die Liste der Domains, zu denen die [Weiterleitungen](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html){target=_blank} navigieren können. Fügen Sie alle Domains hinzu, zu denen Umleitungen gewünscht werden, wenn ubox Teil der Implementierung ist. Wenn die Zulassungsliste nicht angegeben ist, kann [!DNL Adobe] die Umleitungs-URLs nicht überprüfen und vor potenziellen böswilligen Umleitungen schützen.
+>**Best Practices für die Sicherheit:** Wenn die Ubox-Funktion von [!DNL Target] verwendet wird, steuert diese Zulassungsliste auch die Liste der Domains, zu denen die [Weiterleitungen](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html?lang=de){target=_blank} navigieren können. Fügen Sie alle Domains hinzu, zu denen Umleitungen gewünscht werden, wenn ubox Teil der Implementierung ist. Wenn die Zulassungsliste nicht angegeben ist, kann [!DNL Adobe] die Umleitungs-URLs nicht überprüfen und vor potenziellen böswilligen Umleitungen schützen.
 >
 >Die Zulassungsliste hat Vorrang vor Umgebungen. Löschen Sie alle Hosts, bevor Sie die Funktion Zulassungsliste verwenden, sodass nur die von der Zulassungsliste zugelassenen Hosts in der Liste der Hosts angezeigt werden. Die Hosts können dann in die gewünschte Umgebung verschoben werden.
 

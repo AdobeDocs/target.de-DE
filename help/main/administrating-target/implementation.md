@@ -51,4 +51,4 @@ ht-degree: 11%
 
    ![Berichterstellungsseite](/help/main/administrating-target/assets/implementation.png)
 
-1. Informationen zu den Einstellungen auf dieser Seite finden Sie unter [Target ohne Tag-Manager implementieren](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}.
+1. Informationen zu den Einstellungen auf dieser Seite finden Sie unter [Target ohne Tag-Manager implementieren](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=de){target=_blank}.

@@ -54,7 +54,7 @@ Weitere Informationen zu RTCDP finden Sie unter [Übersicht über Real-Time Cust
 
 >[!NOTE]
 >
->Diese Seite konzentriert sich auf die Integration von [!DNL Target] mit RTCDP. Seit August 2026 ist das zugrunde liegende **[!UICONTROL Adobe Target]**-Ziel im Experience Platform-Zielkatalog auch für Organisationen mit [!DNL Adobe Journey Optimizer] verfügbar, die nicht über Real-Time CDP verfügen. Weitere Informationen dazu, welche Funktionen für jeden Berechtigungstyp verfügbar sind, finden Sie unter [Berechtigung](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html#entitlement){target=_blank}.
+>Diese Seite konzentriert sich auf die Integration von [!DNL Target] mit RTCDP. Seit August 2026 ist das zugrunde liegende **[!UICONTROL Adobe Target]**-Ziel im Experience Platform-Zielkatalog auch für Organisationen mit [!DNL Adobe Journey Optimizer] verfügbar, die nicht über Real-Time CDP verfügen. Weitere Informationen dazu, welche Funktionen für jeden Berechtigungstyp verfügbar sind, finden Sie unter [Berechtigung](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=de#entitlement){target=_blank}.
 
 Zu den wichtigsten Funktionen gehören:
 
@@ -135,7 +135,7 @@ Weitere Informationen finden Sie in den folgenden Themen:
 * [Adobe Target-Verbindung](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=de){target=_blank}
 * [Attribute zuordnen](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-profile-request-destinations.html?lang=de#map-attributes){target=_blank}
 * [Aktivieren von Zielgruppen für Edge-Personalisierungsziele](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html?lang=de){target=_blank}
-* [Personalisierung der gleichen und der nächsten Seite über die  [!DNL Adobe Target] - und benutzerdefinierten Personalization-Ziele](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=en#same-next-page-personalization?lang=de){target=_blank}
+* [Personalisierung der gleichen und der nächsten Seite über die  [!DNL Adobe Target] - und benutzerdefinierten Personalization-Ziele](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=de#same-next-page-personalization?lang=de){target=_blank}
 
 ## Videos und Blogposts {#videos-blogs}
 

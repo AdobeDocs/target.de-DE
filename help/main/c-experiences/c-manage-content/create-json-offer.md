@@ -50,10 +50,10 @@ Die folgenden Informationen gelten für JSON-Angebote:
 
 * JSON-Angebote sind derzeit nur für die Aktivitäten **[!UICONTROL A/B-Test]**, **[!UICONTROL Automated Personalization]** (AP) und **[!UICONTROL Erlebnis-Targeting]** (XT) verfügbar.
 * JSON-Angebote können nur in [formularbasierten Aktivitäten](/help/main/c-experiences/form-experience-composer.md) verwendet werden.
-* JSON-Angebote können direkt mit den [Server-seitigen APIs und den mobilen Node.js-, Java-, .NET- und Python-SDKs](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview){target=_blank} abgerufen werden.
-* Im Browser können JSON-Angebote nur mit at.js 1.2.3 oder höher über [getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank} abgerufen werden, indem die Aktionen für die Aktion `setJson` gefiltert werden.
+* JSON-Angebote können direkt mit den [Server-seitigen APIs und den mobilen Node.js-, Java-, .NET- und Python-SDKs](https://experienceleague.adobe.com/de/docs/target-dev/developer/server-side/server-side-overview){target=_blank} abgerufen werden.
+* Im Browser können JSON-Angebote nur mit at.js 1.2.3 oder höher über [getOffer()](https://experienceleague.adobe.com/de/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank} abgerufen werden, indem die Aktionen für die Aktion `setJson` gefiltert werden.
 * JSON-Angebote werden als native JSON-Objekte und nicht als Zeichenfolgen ausgeliefert. Verbraucher dieser Objekte müssen sie nicht mehr als Zeichenfolgen behandeln und in JSON-Objekte konvertieren.
-* Im Gegensatz zu anderen Angeboten, z. B. HTML-Angeboten, werden JSON-Angebote nicht automatisch angewendet, da sie nicht visuell sind. Entwickler müssen Code schreiben, der das Angebot explizit mit [getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank} abruft.
+* Im Gegensatz zu anderen Angeboten, z. B. HTML-Angeboten, werden JSON-Angebote nicht automatisch angewendet, da sie nicht visuell sind. Entwickler müssen Code schreiben, der das Angebot explizit mit [getOffer()](https://experienceleague.adobe.com/de/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank} abruft.
 
 ## Erstellen eines JSON-Angebots {#section_BB9C72D59DEA4EFB97A906AE7569AD7A}
 
