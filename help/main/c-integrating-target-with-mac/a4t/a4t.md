@@ -35,7 +35,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1113'
 ht-degree: 17%
@@ -91,7 +91,7 @@ In der folgenden Tabelle sind die Aktivitätstypen aufgeführt, die A4T mit [!DN
 | [A/B-Aktivität mit automatisierter Zuordnung](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | Ja | Siehe [A4T-Unterstützung für automatische Zuordnungs- und automatische Targeting-Aktivitäten](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md) |
 | [A/B-Aktivität mit automatischem Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | Ja | A4T-Unterstützung für automatische Targeting-Aktivitäten ist sowohl für [!DNL Platform Web SDK] als auch für at.js verfügbar. |
 | [Erlebnis-Targeting (XT)](/help/main/c-activities/t-experience-target/experience-target.md) | Ja |  |
-| [Multivarianz-Tests (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | Ja | Der Bericht [!UICONTROL Elementbeitrag] erfordert eine mbox-basierte Zielmetrik. Der Bericht [!UICONTROL Elementbeitrag] unterstützt derzeit keine [!DNL Analytics] Metriken. |
+| [Multivarianz-Tests (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | Ja | Der Bericht **[!UICONTROL Elementbeitrag]** erfordert eine mbox-basierte Zielmetrik. Der Bericht **[!UICONTROL Elementbeitrag]** unterstützt derzeit keine [!DNL Analytics] Metriken. |
 | [AP-Aktivität (Automated Personalization)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | Nein |  |
 | [Recommendations-Aktivität](/help/main/c-recommendations/recommendations.md) | Ja |  |
 | [Jede Aktivität mit einem Umleitungsangebot](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md) | Ja |  |
@@ -110,11 +110,11 @@ Um A4T-Berichte in [!DNL Target] anzuzeigen, klicken Sie auf **[!UICONTROL Aktiv
 
 Um zwischen der **[!UICONTROL Tabellenansicht]** und der **[!UICONTROL Diagrammansicht]** des Berichts zu wechseln, klicken Sie auf das entsprechende Symbol oben rechts im Bericht.
 
-Die folgende Abbildung zeigt die [!UICONTROL Diagrammansicht] eines A4T-Berichts, wobei in der Dropdown-Liste [!UICONTROL Berichtsmetrik] die verfügbaren [!DNL Analytics] Zielmetriken angezeigt werden:
+Die folgende Abbildung zeigt die **[!UICONTROL Diagrammansicht]** eines A4T-Berichts, wobei in der Dropdown-Liste **[!UICONTROL Berichtsmetrik]** die verfügbaren [!DNL Analytics] Zielmetriken angezeigt werden:
 
 ![Diagrammansicht eines A4T-Berichts mit geöffneter Dropdown-Liste Berichtsmetrik in der Liste der Analytics-Zielmetriken](assets/a4t_report_graph2.png)
 
-Die folgende Abbildung zeigt die [!UICONTROL Tabellenansicht] eines A4T-Berichts:
+Die folgende Abbildung zeigt die **[!UICONTROL Tabellenansicht]** eines A4T-Berichts:
 
 ![Tabellenansicht eines A4T-Berichts mit den Spalten „Unique Visitors“, „Konversionsrate“, „Steigerung“ und „Konfidenz“ für jedes Erlebnis](assets/a4t_report_graph1.png)
 

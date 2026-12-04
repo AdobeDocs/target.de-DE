@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '343'
 ht-degree: 7%
@@ -33,7 +33,7 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-Nachdem der [!UICONTROL Classifications-Importer] zum Herunterladen von Classifications verwendet wurde, kann der Wert `post_tnt_action` mit einem Aktivitätsnamen abgeglichen werden. Auf dieser Seite wird erläutert, wie und das Format der TNT-Zeichenfolge beschrieben.
+Nachdem der **[!UICONTROL Classifications-Importer]** zum Herunterladen von Classifications verwendet wurde, kann der Wert `post_tnt_action` mit einem Aktivitätsnamen abgeglichen werden. Auf dieser Seite wird erläutert, wie und das Format der TNT-Zeichenfolge beschrieben.
 
 ## Herunterladen der Klassifizierungen
 
@@ -50,7 +50,7 @@ Das Format der TNT-Zeichenfolge hängt vom Aktivitätstyp ab.
 | Standard-**[!UICONTROL A/B-Test]** und **[!UICONTROL Erlebnis-Targeting]** (XT) | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL Automatische Zuordnung]** und **[!UICONTROL Automatisches Targeting]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-Die Werte `targettype` und `algorithmId` sind interne Kennungen, die von [!UICONTROL Aktivitäten mit automatischer Zuordnung] und [!UICONTROL automatischem Targeting] verwendet werden.
+Die Werte `targettype` und `algorithmId` sind interne Kennungen, die von **[!UICONTROL Aktivitäten mit automatischer Zuordnung]** und **[!UICONTROL automatischem Targeting]** verwendet werden.
 
 Der Wert `event` ist einer der folgenden:
 

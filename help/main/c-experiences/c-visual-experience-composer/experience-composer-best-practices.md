@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2420'
-ht-degree: 7%
+source-wordcount: '2411'
+ht-degree: 8%
 ---
 # [!UICONTROL Best Practices und Einschränkungen von Visual Experience Composer] {#vec-best-practices}
 
@@ -65,7 +65,7 @@ Wenn auch der **[!UICONTROL Besucher-API-Dienst]** verwendet wird, platzieren Si
 
 +++ Zulassungsliste der IP-Adressen, wenn der [!UICONTROL Enhanced Experience Composer] nicht auf sicheren Seiten der Site geladen wird.
 
-Durch die Zulassungsauflistung der IP-Adressen der [!DNL Adobe] Server, die für den **[!UICONTROL Enhanced Experience Composer]**-Proxy verwendet werden, werden Ladeprobleme behoben. Diese IP-Adressen sind nur für die Bearbeitung von Aktivitäten erforderlich. Besucherinnen und Besucher der Website benötigen sie nicht. Die IP-Adressen sind in [aufgelistet. Der EEC lädt keine interne QA-URL, auf die über öffentliche IP nicht zugegriffen werden kann](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses), in *Fehlerbehebung bei Problemen mit Enhanced Experience Composer*.
+Durch die Zulassungsauflistung der IP-Adressen der [!DNL Adobe] Server, die für den **[!UICONTROL Enhanced Experience Composer]**-Proxy verwendet werden, werden Ladeprobleme behoben. Diese IP-Adressen sind nur für die Bearbeitung von Aktivitäten erforderlich. Besucherinnen und Besucher der Website benötigen sie nicht. Die IP-Adressen sind in [aufgeführt. Der EEC lädt keine interne QA-URL, auf die über öffentliche IPs nicht zugegriffen werden kann](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses).
 
 +++
 
@@ -415,7 +415,7 @@ Fügen Sie ein Ankerelement innerhalb des `customHeaderMessage`-div mit einem Pl
 </a>
 ```
 
-Wählen Sie diesen Div mit der Aktion **[!UICONTROL Element einfügen]** aus, um ein Bild als gleichrangiges Element des Platzhaltertextes einzufügen.
+Select verwendet diesen Div mit der Aktion **[!UICONTROL Element einfügen]**, um ein Bild als gleichrangiges Element des Platzhaltertextes einzufügen.
 
 Nach dem Einfügen des Bildes sieht der Code wie folgt aus:
 

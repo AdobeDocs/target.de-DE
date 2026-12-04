@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -51,7 +51,7 @@ Erlebnisse werden von [!DNL Target] nach dem Zufallsprinzip bereitgestellt, bis 
 
 Beim Erstellen einer **[!UICONTROL Automated Personalization]**-Aktivität können Sie mit der **[!UICONTROL Traffic-Schätzung]** überprüfen, ob der Traffic auf Ihrer Seite ausreicht, damit die personalisierten Modelle rechtzeitig bereit sind. Wenn Sie diese Prüfung vor dem Start der Aktivität ausführen, wird ein Test vermieden, mit dem nicht genügend Besucher erreicht werden können, um personalisierte Inhalte bereitzustellen. Außerdem erfahren Sie, wie Sie die Anzahl der Angebotskombinationen oder die Dauer der Aktivität anpassen können, wenn der Traffic nicht ausreicht.
 
-1. Greifen Sie über Ihre Aktivität **[!UICONTROL Automated Personalization]** auf die Seite **[!UICONTROL Erlebnisse]** des **[!UICONTROL Visual Experience Composer] zu.
+1. Greifen Sie über Ihre Aktivität **[!UICONTROL Automated Personalization]** auf die Seite **[!UICONTROL Erlebnisse]** des **[!UICONTROL Visual Experience Composer]** zu.
 
 1. Klicken Sie auf das Symbol **[!UICONTROL Traffic]** (![Symbol für die Traffic-Schätzung](/help/main/assets/icons/Gauge2.svg)).
 

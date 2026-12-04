@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '965'
 ht-degree: 58%
@@ -33,7 +33,7 @@ Kombinieren Sie mehrere Zielgruppen (einschließlich [!DNL Adobe Experience Clou
 >
 >Weitere Informationen finden Sie unter [Verwenden von Zielgruppen aus Adobe Experience Platform](/help/main/c-target/c-audiences/audiences.md#aep).
 
-Nehmen wir einmal an, Sie hätten die Zielgruppen „Neue Besucher“ und „Chrome-Anwender“ erstellt. Im Falle einer bestimmten Aktivität möchten Sie diese beiden Zielgruppen möglicherweise miteinander kombinieren, um neue Besucher mit dem Browser Chrome anzusprechen. Anstatt eine neue Zielgruppe zu erstellen und sie in der [!UICONTROL Zielgruppenbibliothek] zu speichern, können Sie die beiden Zielgruppen im Zuge der Aktivitätserstellung oder bei der Bearbeitung einer bereits bestehenden Aktivität miteinander kombinieren.
+Nehmen wir einmal an, Sie hätten die Zielgruppen „Neue Besucher“ und „Chrome-Anwender“ erstellt. Im Falle einer bestimmten Aktivität möchten Sie diese beiden Zielgruppen möglicherweise miteinander kombinieren, um neue Besucher mit dem Browser Chrome anzusprechen. Anstatt eine neue Zielgruppe zu erstellen und sie in der **[!UICONTROL Zielgruppenbibliothek]** zu speichern, können Sie die beiden Zielgruppen im Zuge der Aktivitätserstellung oder bei der Bearbeitung einer bereits bestehenden Aktivität miteinander kombinieren.
 
 Ein weiteres Beispiel: Sie können alle Kundinnen und Kunden ansprechen, die am Kundenbindungsprogramm teilnehmen. Sie können beispielsweise eine bestimmte [!DNL Audience Manager] Zielgruppe für den Treuestatus einbeziehen und sie mit einer [!DNL Target] Zielgruppe kombinieren, die aus Personen besteht, die sich während der aktuellen Sitzung für Ihr Treueprogramm angemeldet haben. Die Kombination dieser beiden Zielgruppen ist einfacher als die Erstellung einer dritten, permanenten Zielgruppe.
 
@@ -43,7 +43,7 @@ Sie können kombinierte Zielgruppen an verschiedenen Stellen der [!DNL Target]-O
 
 ## Kombinierte Zielgruppe beim Erstellen einer Aktivität erstellen {#section_2F1CE9434CC04174B4BA2BFC89B85D77}
 
-Sie können auf der [!UICONTROL Target]-Seite der Aktivität eine kombinierte Ad-hoc-Zielgruppe erstellen, während Sie durch den dreistufigen Prozess geleitet werden.
+Sie können auf der **[!UICONTROL Target]**-Seite der Aktivität eine kombinierte Ad-hoc-Zielgruppe erstellen, während Sie durch den dreistufigen Prozess geleitet werden.
 
 1. Beim Erstellen einer [Aktivität](/help/main/c-activities/activities.md) klicken Sie auf der Seite **[!UICONTROL Zielgruppenbestimmung]** auf die drei vertikalen Ellipsen und dann auf **[!UICONTROL Zielgruppe ersetzen]**.
 
@@ -51,7 +51,7 @@ Sie können auf der [!UICONTROL Target]-Seite der Aktivität eine kombinierte Ad
 
 1. Aktivieren Sie auf der Seite **[!UICONTROL Zielgruppe auswählen]** diejenigen Kontrollkästchen neben den gewünschten Zielgruppen, die als Teil der kombinierten Zielgruppe dienen sollen.
 
-   Verwenden Sie das Feld [!UICONTROL Zielgruppen suchen], um die Suche auf die gewünschte Zielgruppe einzugrenzen.
+   Verwenden Sie das Feld **[!UICONTROL Zielgruppen suchen]**, um die Suche auf die gewünschte Zielgruppe einzugrenzen.
 
    ![Schrittergebnis](assets/combine_multiple_audiences1.png)
 
@@ -61,7 +61,7 @@ Sie können auf der [!UICONTROL Target]-Seite der Aktivität eine kombinierte Ad
 
 1. (Bedingt) Bearbeiten Sie die neue kombinierte Zielgruppe nach Wunsch.
 
-   Im Dialogfeld [!UICONTROL Zielgruppe bearbeiten] können Sie weitere Bausteine für Zielgruppen von links in die neue kombinierte Zielgruppe ziehen. Sie können auch Ausschlussregeln hinzufügen und Zielgruppen ausschließen.
+   Im Dialogfeld **[!UICONTROL Zielgruppe bearbeiten]** können Sie weitere Bausteine für Zielgruppen von links in die neue kombinierte Zielgruppe ziehen. Sie können auch Ausschlussregeln hinzufügen und Zielgruppen ausschließen.
 
    1. Verwenden Sie die Drag-and-Drop-Funktion zum Hinzufügen von Audiences innerhalb eines vorhandenen Abschnitts als Baustein der Ebene 2.
 
@@ -69,7 +69,7 @@ Sie können auf der [!UICONTROL Target]-Seite der Aktivität eine kombinierte Ad
 
       ![Kombinieren_mehrerer_Zielgruppen3 Bild](assets/combine_multiple_audiences3.png)
 
-      In diesem Fall lautet der Operator für die beiden Browsertypen „AND“. Wählen Sie die Dropdown-Liste [!UICONTROL Und] aus und ändern Sie sie in „Oder“, um eine neue kombinierte Zielgruppe für neue Besucher zu erstellen, die entweder Firefox oder Safari verwenden. Achten Sie darauf, dass Ihre Regeln nicht alle Mitglieder der Zielgruppe ausschließen. So ist es beispielsweise nicht möglich, dass ein Besucher eine Seite mit Safari und gleichzeitig mit Firefox besucht.
+      In diesem Fall lautet der Operator für die beiden Browsertypen „AND“. Wählen Sie die Dropdown-Liste **[!UICONTROL Und]** aus und ändern Sie sie in „Oder“, um eine neue kombinierte Zielgruppe für neue Besucher zu erstellen, die entweder Firefox oder Safari verwenden. Achten Sie darauf, dass Ihre Regeln nicht alle Mitglieder der Zielgruppe ausschließen. So ist es beispielsweise nicht möglich, dass ein Besucher eine Seite mit Safari und gleichzeitig mit Firefox besucht.
 
       >[!NOTE]
       >
@@ -93,7 +93,7 @@ Sie können auf der [!UICONTROL Target]-Seite der Aktivität eine kombinierte Ad
 
 ## Kombinierte Zielgruppe zur Verwendung beim Metrik-Targeting erstellen {#section_A42E795AFCBD4575809C5942039910F0}
 
-Sie können eine kombinierte Ad-hoc-Zielgruppe, die Sie im Metrik-Targeting verwenden möchten, auf der Seite [!UICONTROL Ziele und Einstellungen] der Aktivität erstellen. So erstellen Sie beispielsweise ein Targeting basierend auf Konversionen mithilfe einer kombinierten Zielgruppe:
+Sie können eine kombinierte Ad-hoc-Zielgruppe, die Sie im Metrik-Targeting verwenden möchten, auf der Seite **[!UICONTROL Ziele und Einstellungen]** der Aktivität erstellen. So erstellen Sie beispielsweise ein Targeting basierend auf Konversionen mithilfe einer kombinierten Zielgruppe:
 
 1. Wählen Sie beim Bearbeiten oder Erstellen einer [Aktivität](/help/main/c-activities/activities.md) auf der Seite **[!UICONTROL Ziele und Einstellungen]** für die Erfolgsmetrik **[!UICONTROL Konversion]** und dann **[!UICONTROL Eine Mbox anzeigen]** als Aktion aus.
 1. Wählen Sie die gewünschte Mbox aus dem Feld **[!UICONTROL Mbox suchen]** aus.
@@ -101,7 +101,7 @@ Sie können eine kombinierte Ad-hoc-Zielgruppe, die Sie im Metrik-Targeting verw
    ![Kombinieren_mehrerer_Zielgruppen4 Bild](assets/combine_multiple_audiences4.png)
 
 1. Klicken Sie auf das Zahnradsymbol und anschließend auf **[!UICONTROL Zielgruppen-Targeting hinzufügen]**.
-1. Klicken Sie auf den Link **[!UICONTROL Zielgruppe/Targetingbedingung hinzufügen]**, um das Dialogfeld [!UICONTROL Zielgruppe wählen] zu öffnen.
+1. Klicken Sie auf den Link **[!UICONTROL Zielgruppe/Targetingbedingung hinzufügen]**, um das Dialogfeld **[!UICONTROL Zielgruppe wählen]** zu öffnen.
 
    ![Kombinieren_mehrerer_Zielgruppen5 Bild](assets/combine_multiple_audiences5.png)
 
@@ -109,9 +109,9 @@ Sie können eine kombinierte Ad-hoc-Zielgruppe, die Sie im Metrik-Targeting verw
 
 ## Kombinierte Zielgruppe zur Verwendung in Berichten erstellen {#section_4682D342EFBB43C38E54B99B3A1E14CD}
 
-Sie können eine kombinierte Ad-hoc-Zielgruppe auch auf der Seite [!UICONTROL Ziele und Einstellungen] der Aktivität erstellen, um sie für Berichterstellungen zu nutzen.
+Sie können eine kombinierte Ad-hoc-Zielgruppe auch auf der Seite **[!UICONTROL Ziele und Einstellungen]** der Aktivität erstellen, um sie für Berichterstellungen zu nutzen.
 
-1. Beim Bearbeiten oder Erstellen einer [Aktivität](/help/main/c-activities/activities.md) klicken Sie auf der Seite **[!UICONTROL Ziele und Einstellungen]** auf das Symbol **[!UICONTROL Zielgruppe hinzufügen]** unter [!UICONTROL Zielgruppen für das Reporting], um die Seite [!UICONTROL Zielgruppe auswählen] anzuzeigen.
+1. Beim Bearbeiten oder Erstellen einer [Aktivität](/help/main/c-activities/activities.md) klicken Sie auf der Seite **[!UICONTROL Ziele und Einstellungen]** auf das Symbol **[!UICONTROL Zielgruppe hinzufügen]** unter **[!UICONTROL Zielgruppen für das Reporting]**, um die Seite **[!UICONTROL Zielgruppe auswählen]** anzuzeigen.
 
    ![Kombinieren_mehrerer_Zielgruppen6 Bild](assets/combine_multiple_audiences6.png)
 
@@ -121,7 +121,7 @@ Sie können eine kombinierte Ad-hoc-Zielgruppe auch auf der Seite [!UICONTROL Zi
 
 Sie können eine kombinierte Ad-hoc-Zielgruppe erstellen, während Sie eine bestehende Aktivität bearbeiten.
 
-1. Fahren Sie auf der Seite [!UICONTROL Aktivitäten] mit dem Mauszeiger über die gewünschte Aktivität und klicken Sie anschließend auf das **[!UICONTROL Bearbeitungssymbol]**.
+1. Fahren Sie auf der Seite **[!UICONTROL Aktivitäten]** mit dem Mauszeiger über die gewünschte Aktivität und klicken Sie anschließend auf das **[!UICONTROL Bearbeitungssymbol]**.
 
    Oder
 

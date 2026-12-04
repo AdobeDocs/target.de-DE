@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1076'
 ht-degree: 1%
@@ -44,13 +44,13 @@ ht-degree: 1%
 >
 >Konsultieren Sie den Implementierungsberater, bevor Sie Tests starten, die Umleitungsangebote verwenden.
 
-Ein Umleitungsangebot sendet Besucher zu einer anderen Seite, anstatt Inhaltselemente innerhalb einer Seite zu ändern. Er eignet sich für den Vergleich zweier völlig unterschiedlicher Seiten, bei denen ein A/B-Test Seite A mit Seite B vergleicht. Die Aktivität [!UICONTROL A/B-Test] verfügt über zwei Erlebnisse: eine verweist auf die Standardseite A, und die andere verwendet ein Umleitungsangebot, um den Besucher auf Seite B zu senden.
+Ein Umleitungsangebot sendet Besucher zu einer anderen Seite, anstatt Inhaltselemente innerhalb einer Seite zu ändern. Er eignet sich für den Vergleich zweier völlig unterschiedlicher Seiten, bei denen ein A/B-Test Seite A mit Seite B vergleicht. Die Aktivität **[!UICONTROL A/B-Test]** verfügt über zwei Erlebnisse: eine verweist auf die Standardseite A, und die andere verwendet ein Umleitungsangebot, um den Besucher auf Seite B zu senden.
 
 Das Umleitungsangebot führt JavaScript-Code aus, der den Browser umleitet. Der Code verwendet die Methode `window.location.replace();`, sodass die Seite, von der der Besucher umgeleitet wird, nicht im Browser-Verlauf gespeichert wird. Besucher können daher weiterhin die Schaltfläche Zurück des Browsers verwenden. Um den Referrer-Wert der Landingpage zu übergeben, verwenden Sie ein HTML-Angebot anstelle eines Umleitungsangebots.
 
 >[!NOTE]
 >
->* Umleitungsangebote können auf der Seite **[!UICONTROL Angebote]** > **[!UICONTROL Code-Angebote]** oder im [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) erstellt werden. Sie können nicht in [!UICONTROL Visual Experience Composer] (VEC) erstellt oder angewendet werden, da Inhalte an den [!DNL Target] Anfragespeicherorten eingefügt werden, die für eine globale [!DNL Target]-Anfrage höchstwahrscheinlich nicht geeignet sind.
+>* Umleitungsangebote können auf der Seite **[!UICONTROL Angebote]** > **[!UICONTROL Code-Angebote]** oder im [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) erstellt werden. Sie können nicht in **[!UICONTROL Visual Experience Composer]** (VEC) erstellt oder angewendet werden, da Inhalte an den [!DNL Target] Anfragespeicherorten eingefügt werden, die für eine globale [!DNL Target]-Anfrage höchstwahrscheinlich nicht geeignet sind.
 >
 >* Umleitungsangebote können nicht in AJAX-Mboxes (`mboxUpdate`) verwendet werden.
 >
@@ -81,7 +81,7 @@ Die folgenden Optionen passen ein Umleitungsangebot an:
 
 ## Erstellen eines Umleitungsangebots über die Seite [!UICONTROL Code-Angebote] {#create-from-code-offers}
 
-Ein auf der Seite [!UICONTROL Code-Angebote] erstelltes Umleitungsangebot sendet Besucher zu einer anderen Seite, um beispielsweise zwei völlig verschiedene Seiten in einem A/B-Test zu vergleichen.
+Ein auf der Seite **[!UICONTROL Code-Angebote]** erstelltes Umleitungsangebot sendet Besucher zu einer anderen Seite, um beispielsweise zwei völlig verschiedene Seiten in einem A/B-Test zu vergleichen.
 
 1. Klicken Sie auf **[!UICONTROL Angebote]** und wählen Sie anschließend die Registerkarte **[!UICONTROL Code-Angebote]** aus.
 
@@ -91,9 +91,9 @@ Ein auf der Seite [!UICONTROL Code-Angebote] erstelltes Umleitungsangebot sendet
 
 1. Geben Sie einen beschreibenden Namen für das Angebot ein.
 
-   Ein beschreibender Name hilft Benutzenden, das Angebot schnell in der Bibliothek [!UICONTROL Assets] zu finden.
+   Ein beschreibender Name hilft Benutzenden, das Angebot schnell in der Bibliothek **[!UICONTROL Assets]** zu finden.
 
-1. (Bedingt) Wählen Sie für ein [[!DNL Target Premium] Konto](/help/main/c-intro/intro.md#premium) den [Arbeitsbereich](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC) aus.
+1. (Bedingt) Wählen Sie für ein [[!DNL Target Premium] Konto](/help/main/c-intro/intro.md#premium) den [Arbeitsbereich](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace) aus.
 
 1. Geben Sie die absolute URL des Inhalts oder Ziels ein, zu dem umgeleitet werden soll.
 
@@ -119,7 +119,7 @@ Ein Umleitungsangebot kann auch erstellt werden, während eine Aktivität im [fo
 
 1. Geben Sie einen beschreibenden Namen für das Angebot ein.
 
-   Ein beschreibender Name hilft Benutzenden, das Angebot schnell in der Bibliothek [!UICONTROL Assets] zu finden.
+   Ein beschreibender Name hilft Benutzenden, das Angebot schnell in der Bibliothek **[!UICONTROL Assets]** zu finden.
 
 1. Geben Sie die absolute URL des Inhalts oder Ziels ein, zu dem umgeleitet werden soll.
 
@@ -131,9 +131,9 @@ Ein Umleitungsangebot kann auch erstellt werden, während eine Aktivität im [fo
 
 ## Verwenden von Umleitungsangeboten in -Aktivitäten {#use-redirect-offers}
 
-Umleitungsangebote werden mit dem [[!UICONTROL formularbasierten Experience Composer]](/help/main/c-experiences/form-experience-composer.md) angewendet, einer nicht visuellen Benutzeroberfläche zum Erstellen von Erlebnissen und Angeboten. Der Composer ist nützlich bei [!UICONTROL A/B-Tests], [!UICONTROL Erlebnis-Targeting] (XT), [!UICONTROL Automated Personalization] (AP) und [!UICONTROL Recommendations], wenn der [!UICONTROL Visual Experience Composer] nicht verfügbar oder praktisch ist, z. B. um Erlebnisse zu erstellen, die Umleitungsangebote verwenden. Umleitungsangebote können derzeit nicht in [!UICONTROL Visual Experience Composer] (VEC) angewendet werden.
+Umleitungsangebote werden mit dem [[!UICONTROL formularbasierten Experience Composer]](/help/main/c-experiences/form-experience-composer.md) angewendet, einer nicht visuellen Benutzeroberfläche zum Erstellen von Erlebnissen und Angeboten. Der Composer ist nützlich bei **[!UICONTROL A/B-Tests]**, **[!UICONTROL Erlebnis-Targeting]** (XT), **[!UICONTROL Automated Personalization]** (AP) und **[!UICONTROL Recommendations]**, wenn der **[!UICONTROL Visual Experience Composer]** nicht verfügbar oder praktisch ist, z. B. um Erlebnisse zu erstellen, die Umleitungsangebote verwenden. Umleitungsangebote können derzeit nicht in **[!UICONTROL Visual Experience Composer]** (VEC) angewendet werden.
 
-1. Erstellen oder bearbeiten Sie eine Aktivität im [!UICONTROL formularbasierten Experience Composer].
+1. Erstellen oder bearbeiten Sie eine Aktivität im **[!UICONTROL formularbasierten Experience Composer]**.
 
    Eine detaillierte schrittweise Anleitung finden Sie unter [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md).
 

@@ -1,7 +1,7 @@
 ---
 keywords: Visual Experience Composer;VEC;Standard-URL;Enhanced Experience Composer;EEC;gemischte Inhalte;Erlebnis-Snapshots;mobiler Viewport;CSS;CSS-Selektoren
 description: Erfahren Sie, wie Sie den Adobe [!DNL Target] Visual Experience Composer (VEC) konfigurieren, indem Sie seine allgemeinen Einstellungen, die Konfiguration mobiler Viewports und CSS-Selektoren angeben.
-title: Wie konfiguriere ich Visual Experience Composer (VEC)?
+title: Konfigurieren von Visual Experience Composer (VEC)
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -36,20 +36,20 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '777'
-ht-degree: 32%
+source-wordcount: '751'
+ht-degree: 9%
 ---
-# Konfigurieren von Visual Experience Composer (VEC)
+# Konfigurieren von Visual Experience Composer (VEC) {#vec-set-up}
 
-Verwenden Sie die Registerkarte **[!UICONTROL Visual Experience Composer]** unter **[!UICONTROL Administration]**, um kontenweite Standardeinstellungen für den [!DNL Adobe Target] [!UICONTROL Visual Experience Composer] (VEC) festzulegen. Diese Einstellungen gelten immer dann, wenn Autoren Erlebnisse in Visual Experience Composer erstellen oder in der Vorschau anzeigen.
+>[!BEGINSHADEBOX]
 
-**Konfigurationsübersicht**
+**Auf dieser Seite:** Erfahren Sie, wie Sie die kontoweiten Standardeinstellungen von **[!UICONTROL Visual Experience Composer]** festlegen: die allgemeinen Einstellungen, die mobilen Viewports und die CSS-Selektoren.
 
-1. [Allgemeine Einstellungen](#general-settings): Standard-URL, Enhanced Experience Composer, gemischte Inhalte und Erlebnis-Momentaufnahmen.
-1. [Konfiguration mobiler Viewports](#mobile-viewport-configuration): Vorschau von Geräten für responsive Erlebnisse anzeigen ([nur Target Premium](/help/main/c-intro/intro.md#premium)).
-1. [CSS-Selektoren](#css): So generiert Target Selektoren für die Inhaltsbereitstellung.
+>[!ENDSHADEBOX]
+
+Verwenden Sie die Registerkarte **[!UICONTROL Visual Experience Composer]** unter **[!UICONTROL Administration]**, um kontenweite Standardeinstellungen für den [!DNL Adobe Target] **[!UICONTROL Visual Experience Composer]** (VEC) festzulegen. Diese Einstellungen gelten immer dann, wenn Autoren Erlebnisse in Visual Experience Composer erstellen oder in der Vorschau anzeigen.
 
 Um die Konfigurationsseite zu öffnen, klicken Sie auf **[!UICONTROL Administration]** > **[!UICONTROL Visual Experience Composer]**.
 
@@ -65,32 +65,12 @@ Konfigurieren Sie im Abschnitt **[!UICONTROL Allgemeine Einstellungen]** die bei
 
 Die folgenden Einstellungen sind verfügbar:
 
-* **Standard-URL**
-
-  Die Standard-URL, die von [!UICONTROL Visual Experience Composer] verwendet wird. Dies ist die Standardseite, wie Ihre Startseite, die verwendet wird, wenn Sie ein Erlebnis für jede neue Aktivität einrichten. Sollten Sie keine Standard-URL festlegen, müssen Sie für jede Aktivität bei deren Erstellung eine eigene URL eingeben.
-
-* **Enhanced Experience Composer aktivieren**
-
-  Ermöglicht die Bearbeitung auf Sites, die iFrames zerstören, sowie auf Seiten mit gemischten Inhalten. Einige Sites sind möglicherweise nicht mit der erweiterten Version kompatibel. Deaktivieren Sie diese Option, um zum ursprünglichen [!UICONTROL Visual Experience Composer] zurückzukehren. Die Aktivitätenbereitstellung auf Sites wird durch diese Auswahl nicht beeinträchtigt.
-
-  Beachten Sie, dass der [!UICONTROL Enhanced Experience Composer] in [!DNL Safari] nicht unterstützt wird.
-
-  Weitere Informationen finden Sie unter [Fehlerbehebung beim Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md).
-
-  Sie können den [!UICONTROL Enhanced Experience Composer] auch auf der Aktivitätsebene aktivieren. Siehe [Erfahren Sie, wie Sie Enhanced Experience Composer auf Aktivitätsebene aktivieren](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md).
-
-* **Gemischten Inhalt laden**
-
-  Gemischten Inhalt beim Öffnen einer Website mit dem [!UICONTROL Enhanced Experience Composer] (EEC) aktivieren. Durch Aktivierung dieser Option wird der zusätzliche Mehraufwand beim Laden statischer Ressourcen über [!DNL Target] Proxy-Server vermieden.
-
-  Diese Option ist beispielsweise hilfreich, wenn:
-
-  * Ihre CSP-Header (Content Security Policy) ermöglichen das Laden gemischter Inhalte ohne die Verwendung von Proxy-Servern mit aktiviertem EEC.
-  * Die Ladezeit Ihrer HTTP-Website in AEM wurde verlängert, da das Laden von JavaScript, Bildern usw. über einen Proxy länger dauert.
-
-* **Erlebnis-Momentaufnahmen im Aktivitätsflussdiagramm erstellen**
-
-  Bei der Aktivierung von Erlebnismomentaufnahmen werden Miniaturen Ihrer Erlebnisse in der Übersicht des Aktivitätsarbeitsablaufs generiert. Die Deaktivierung von Momentaufnahmen kann bei einigen Benutzern zu einer Beschleunigung der Performance führen.
+* **Standard-URL:** Die Standardseite, z. B. die Startseite, auf der der **[!UICONTROL Visual Experience Composer]** geöffnet wird, wenn ein Erlebnis für eine neue Aktivität eingerichtet wird. Wenn keine Standard-URL festgelegt ist, muss bei der Erstellung für jede Aktivität eine URL eingegeben werden.
+* **Enhanced Experience Composer aktivieren:** Ermöglicht die Bearbeitung auf iFrame-Busting-Sites und Sites mit gemischtem Inhalt. Einige Sites sind möglicherweise nicht mit der erweiterten Version kompatibel. Deaktivieren Sie diese Option, um zum ursprünglichen **[!UICONTROL Visual Experience Composer]** zurückzukehren. Die Aktivitätenbereitstellung auf Sites wird durch diese Auswahl nicht beeinträchtigt. **[!UICONTROL Enhanced Experience Composer]** wird in [!DNL Safari] nicht unterstützt. Weitere Informationen finden Sie unter [Fehlerbehebung beim Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md). Der **[!UICONTROL Enhanced Experience Composer]** kann auch auf Aktivitätsebene aktiviert werden. Siehe [Erfahren Sie, wie Sie Enhanced Experience Composer auf Aktivitätsebene aktivieren](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md).
+* **Gemischten Inhalt laden:** Aktiviert gemischte Inhalte beim Öffnen einer Website mit dem **[!UICONTROL Enhanced Experience Composer]** (EEC). Durch Aktivierung dieser Option wird der zusätzliche Mehraufwand beim Laden statischer Ressourcen über [!DNL Target] Proxy-Server vermieden. Diese Option ist beispielsweise in folgenden Fällen hilfreich:
+  * Die CSP-Kopfzeilen (Content Security Policy) der Site ermöglichen das Laden von gemischtem Inhalt ohne Proxy-Server, wenn der EEC aktiviert ist.
+  * Die Ladezeit einer HTTP-Website in AEM wurde verlängert, da das Laden von JavaScript, Bildern usw. über den Proxy länger dauert.
+* **Erlebnis-Momentaufnahmen im Aktivitätsflussdiagramm generieren:** Generiert Miniaturansichten der Erlebnisse im Aktivitäts-Workflow-Diagramm. Die Deaktivierung von Momentaufnahmen kann bei einigen Benutzern zu einer Beschleunigung der Performance führen.
 
 ## Konfigurieren von mobilen Viewports {#mobile-viewport-configuration}
 
@@ -116,32 +96,25 @@ Geben Sie an, wie [!DNL Target] CSS-Selektoren generiert.
 
 ![Abschnitt zu CSS-Selektoren](/help/main/administrating-target/assets/css-selectors.png)
 
-Diese Optionen helfen [!DNL Target] dabei, die Struktur Ihrer Site zu verstehen, um bessere CSS-Selektoren für die Bereitstellung von Inhalten zu erzeugen. Standardmäßig erstellt [!DNL Target] die Selektoren auf Basis der Element-IDs auf der Seite. Wenn auf Ihrer Site nur wenige IDs verwendet werden oder IDs auf derselben Seite dupliziert werden, ist die Verwendung von Klassen wahrscheinlich die bessere Option.
+Diese Optionen helfen [!DNL Target], die Struktur der Site zu verstehen, um bessere CSS-Selektoren für die Inhaltsbereitstellung zu generieren. Standardmäßig erstellt [!DNL Target] die Selektoren auf Basis der Element-IDs auf der Seite. Wenn die Site nur wenige IDs verwendet oder IDs auf derselben Seite dupliziert, ist die Verwendung von -Klassen möglicherweise eine bessere Option.
 
-Sie können eine oder beide der folgenden Optionen verwenden:
+Es können eine oder beide der folgenden Optionen ausgewählt werden:
 
-* **Element-IDs verwenden**
+* **Element-IDs verwenden:** Deaktivieren Sie diese Option, wenn dieselbe ID für mehrere Elemente verwendet wird oder wenn sich die Element-ID beim Laden der Seite ändern könnte.
+* **Elementklassen verwenden:** Standardmäßig verwendet [!DNL Target] nur Elementkennungen. Wenn die Seite jedoch so konzipiert ist, dass sie Klassen zur Identifizierung von Elementen verwendet, z. B. eine mit [!DNL Adobe Experience Manager] erstellte Seite, wählen Sie auch **[!UICONTROL Elementklassen verwenden]** aus. Die Selektorgenauigkeit ist im Allgemeinen am höchsten bei der Verwendung von IDs, niedriger bei der Verwendung von Klassen und am niedrigsten, wenn keine der Optionen ausgewählt ist. Testen Sie die Seite in VEC, um sicherzustellen, dass die Selektoren korrekt sind.
 
-  Deaktivieren Sie diese Option, wenn die gleiche ID für mehrere Elemente verwendet wird oder sich die Element-ID beim Laden der Seite möglicherweise ändert.
+  Die Einstellung kann pro Aktivität überschrieben werden, indem Sie auf das Zahnradsymbol **[!UICONTROL Einstellungen]** klicken und **[!UICONTROL CSS-Selektoren]** auswählen. Dies ist nützlich, wenn Sites im selben Konto anders konfiguriert sind. Überschreibungen pro Aktivität sind in **[!UICONTROL Automated Personalization]**- oder **[!UICONTROL Multivariate Testing]**-Aktivitäten nicht verfügbar. Informationen zum Selektorverhalten und zur Fehlerbehebung finden Sie unter [Element-Selektoren, die im Visual Experience Composer verwendet werden](/help/main/c-experiences/c-visual-experience-composer/vec-selectors.md).
 
-* **Elementklassen verwenden**
+## Schulungsvideo {#training-video}
 
-  Standardmäßig verwendet [!DNL Target] nur Element-IDs. Wenn Ihre Seite jedoch so konzipiert ist, dass sie Klassen zur Identifizierung von Elementen verwendet, z. B. eine mit [!DNL Adobe Experience Manager] erstellte Seite, sollten Sie auch **[!UICONTROL Elementklassen verwenden]** auswählen. Die Selektorgenauigkeit ist im Allgemeinen am höchsten bei der Verwendung von IDs, niedriger bei der Verwendung von Klassen und am niedrigsten, wenn keine der Optionen ausgewählt ist. Testen Sie Ihre Seite in Visual Experience Composer, um zu überprüfen, ob die Selektoren korrekt sind.
++++ Kontovoreinstellungen (7:33)
 
-  Sie können diese Einstellung für jede Aktivität überschreiben, indem Sie auf das Zahnradsymbol **[!UICONTROL Einstellungen]** klicken und **[!UICONTROL CSS-Selektoren]** auswählen. Dies ist nützlich, wenn Sites im selben Konto anders konfiguriert sind. Überschreibungen pro Aktivität sind in **[!UICONTROL Automated Personalization]**- oder **[!UICONTROL Multivariate Testing]**-Aktivitäten nicht verfügbar. Informationen zum Selektorverhalten und zur Fehlerbehebung finden Sie unter [Element-Selektoren, die im Visual Experience Composer verwendet werden](/help/main/c-experiences/c-visual-experience-composer/vec-selectors.md).
+Die Menüoberfläche [!DNL Target] **[!UICONTROL Administration]** (früher **[!UICONTROL Setup]**) wurde neu gestaltet, um eine verbesserte Leistung zu erzielen, die Wartungszeit bei der Veröffentlichung neuer Funktionen zu reduzieren und das Benutzererlebnis im gesamten Produkt zu verbessern. Die Informationen im folgenden Video sind im Allgemeinen korrekt, aber die Optionen können sich an etwas anderen Stellen befinden. Aktualisierte Videos werden bald veröffentlicht.
 
-## Schulungsvideo: Kontovoreinstellungen (7:33) ![Übersichts-Badge](/help/main/assets/overview.png)
-
->[!BEGINSHADEBOX]
-
-Die Menüoberfläche [!DNL Target] **[!UICONTROL Administration]** (früher **[!UICONTROL Setup]**) wurde neu gestaltet, um eine verbesserte Leistung zu erzielen, die Wartungszeit bei der Veröffentlichung neuer Funktionen zu reduzieren und das Benutzererlebnis im gesamten Produkt zu verbessern. Die Informationen im folgenden Video sind im Allgemeinen korrekt, allerdings können sich Optionen an etwas anderen Orten befinden. Aktualisierte Videos werden bald veröffentlicht.
-
->[!ENDSHADEBOX]
-
-In diesem Video finden Sie Informationen zu Kontovoreinstellungen.
-
-* Beschreibung der in [!DNL Target Standard] verfügbaren Kontoeinstellungen
+In diesem Video werden die in [!DNL Target Standard] verfügbaren Kontoeinstellungen beschrieben.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507632?captions=ger)
+
++++
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-visual-experience-composer-set-up.md}}

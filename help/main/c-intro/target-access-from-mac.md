@@ -19,22 +19,29 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '370'
-ht-degree: 46%
+source-wordcount: '471'
+ht-degree: 21%
 ---
-# Zugriff auf [!DNL Target] über Adobe Experience Cloud
+# Zugriff auf [!DNL Target] über Adobe Experience Cloud {#access-target}
 
-Informationen über den Zugriff auf [!DNL Adobe Target] von [!DNL Adobe Experience Cloud], das Festlegen der standardmäßigen Landingpage und das Ändern der Sprache der Benutzeroberfläche von [!DNL Target].
+>[!BEGINSHADEBOX]
 
-## Melden Sie sich bei Adobe [!DNL Target] an und legen Sie Ihre Standardorganisation fest.
+**Auf dieser Seite:** Erfahren Sie, wie Sie sich von [!DNL Adobe Experience Cloud] bei [!DNL Adobe Target] anmelden, Ihre Standardorganisation festlegen und die Sprache der Benutzeroberfläche und Dokumentation von [!DNL Target] ändern können.
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target] ist bei [!DNL Adobe Experience Cloud] verfügbar, wo Sie auch festlegen können, welche Organisation standardmäßig geöffnet wird, wenn Sie sich anmelden. Sie können die Sprache für die Benutzeroberfläche von [!DNL Target] auswählen und die Produktdokumentation in Ihrer bevorzugten Sprache lesen.
+
+## Melden Sie sich bei Target an und legen Sie Ihre Standardorganisation fest
+
+Melden Sie sich bei [!DNL Experience Cloud] an, um [!DNL Target] zu öffnen. Sie können auch die Standardorganisation festlegen, die bei der Anmeldung verwendet wird.
 
 1. Melden Sie sich bei [Adobe Experience Cloud](https://experience.adobe.com/) an.
-
 1. Klicken Sie in der Navigationsleiste auf das Symbol **[!UICONTROL App]** und dann auf **[!UICONTROL Target]**.
 
-   Sie können auch auf das [!DNL Target]-Bedienfeld im Hauptfenster klicken, um auf [!DNL Target] zuzugreifen (genauso wie auf jede andere [!DNL Adobe Experience Cloud]-Lösung, auf die Sie Zugriff haben).
+   Sie können auch auf das [!DNL Target]-Bedienfeld im Hauptfenster klicken, um auf [!DNL Target] oder eine andere [!DNL Adobe Experience Cloud]-Lösung zuzugreifen, auf die Sie Zugriff haben.
 
    ![Anwendungssymbol](/help/main/c-intro/assets/appmenu-new.png)
 
@@ -42,56 +49,49 @@ Informationen über den Zugriff auf [!DNL Adobe Target] von [!DNL Adobe Experien
 
    ![Landingpage](/help/main/c-intro/assets/pagepref-new.png)
 
-## Standardsprache für die Benutzeroberfläche von [!DNL Target] ändern {#language}
+## Standardsprache der Target-Benutzeroberfläche ändern {#language}
+
+Die Sprache der Benutzeroberfläche von [!DNL Target] ist die bevorzugte Sprache Ihres [!DNL Adobe]-Profils. So ändern Sie sie:
 
 1. Nachdem Sie sich bei [!DNL Adobe Experience Cloud] oder [!DNL Target] angemeldet haben, klicken Sie auf Ihren Profilavatar und dann auf **[!UICONTROL Voreinstellungen]**.
-
 1. Klicken Sie auf **[!UICONTROL Adobe-Konto]**, um auf Ihr [!DNL Adobe]-Profil zuzugreifen.
 
    ![Adobe-Konto](/help/main/c-intro/assets/adobe-account.png)
 
-1. Im Abschnitt **[!UICONTROL Bevorzugte Sprachen]** auf der Seite [!UICONTROL Konto], **[!UICONTROL Hinzufügen]**.
+1. Klicken Sie im Abschnitt **[!UICONTROL Bevorzugte Sprachen]** auf der Seite **[!UICONTROL Konto]** auf **[!UICONTROL Hinzufügen]**.
 
-   Der Text gibt an, dass dies die Sprache ist, die [!DNL Adobe] verwenden soll, wenn Adobe sich an Sie wendet. Diese Sprache wird auch in der Benutzeroberfläche für [!DNL Target] und andere [!DNL Adobe Experience Cloud]-Lösungen verwendet. Sie können mehr als eine Sprache auswählen.
+   Die ausgewählte Sprache ist die Sprache, die [!DNL Adobe] verwenden soll, wenn Adobe die Verbindung zu Ihnen herstellt. Diese Sprache wird auch in der Benutzeroberfläche für [!DNL Target] und die anderen [!DNL Adobe Experience Cloud]-Lösungen verwendet. Sie können mehr als eine Sprache auswählen.
 
 1. Wählen Sie Ihre erste (primäre) Sprache aus und wählen Sie dann ggf. eine zweite Sprache aus.
 
-   Die Benutzeroberfläche von [!DNL Target] ist in den folgenden Sprachen verfügbar (die Benachrichtigungen werden in weiteren Sprachen bereitgestellt):
-
-   * Englisch
-   * Spanisch
-   * Französisch
-   * Deutsch
-   * Japanisch
-   * Italienisch
-   * Portugiesisch (Brasilien)
-   * Vereinfachtes Chinesisch
-   * Traditionelles Chinesisch
-   * Koreanisch
+   Die Benutzeroberfläche von [!DNL Target] ist in den Sprachen verfügbar, die in [Unterstützten Sprachen](#supported-languages) aufgeführt sind. Benachrichtigungen sind in weiteren Sprachen verfügbar.
 
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
+1. Melden Sie sich von [!DNL Adobe Experience Cloud] oder [!DNL Target] ab und melden Sie sich dann erneut an, damit Ihre Änderungen wirksam werden.
 
-1. Melden Sie sich von [!DNL Adobe Experience Cloud] oder [!DNL Target] ab und melden Sie sich wieder neu an, damit die Änderungen wirksam werden.
+## Ändern der Sprache der Target-Dokumentation {#doc-lang}
 
-## Ändern der Sprache für die [!DNL Target]-Produktdokumentation {#doc-lang}
+Ihr Betriebssystem oder Ihre Browser-Einstellungen sollten Ihre bevorzugte Sprache erkennen und die Dokumentation in dieser Sprache anzeigen (falls verfügbar). Die [!DNL Target]-Dokumentation wird automatisch übersetzt und ist innerhalb von Stunden nach Änderungen an der englischen Dokumentation mit der englischen Version synchronisiert.
 
-Ihr Betriebssystem oder Ihre Browser-Einstellungen sollten Ihre bevorzugte Sprache erkennen und die Dokumentation in dieser Sprache anzeigen (falls verfügbar). Die [!DNL Target]-Dokumentation wird automatisch übersetzt und ist innerhalb von Stunden nach den Änderungen an der englischen Dokumentation mit der englischen Version synchronisiert.
-
-Sie können die Sprache schnell in eine beliebige unterstützte Sprache ändern, indem Sie auf das Globe-Symbol oben rechts in der Kopfzeile der Seite klicken ( ![Sprachumschalter](/help/main/assets/icons/GlobeGrid.svg) ).
+Um die Sprache in eine unterstützte Sprache zu ändern, klicken Sie auf das Symbol **Globe** ( ![Sprachumschalter](/help/main/assets/icons/GlobeGrid.svg) ) oben rechts in der Kopfzeile der Seite.
 
 ![Sprache ändern](/help/main/c-intro/assets/mt-original.png)
 
-Die Dokumentation von [!DNL Target] ist in den folgenden Sprachen verfügbar:
+## Unterstützte Sprachen {#supported-languages}
 
-* Englisch
-* Spanisch
-* Französisch
-* Deutsch
-* Japanisch
-* Italienisch
-* Portugiesisch (Brasilien)
-* Vereinfachtes Chinesisch
-* Traditionelles Chinesisch
-* Koreanisch
+Die Benutzeroberfläche von [!DNL Target] und die Dokumentation zu [!DNL Target] sind in den folgenden Sprachen verfügbar:
+
+| Sprache | [!DNL Target]-Benutzeroberfläche | Dokumentation zu [!DNL Target] |
+|--- |--- |--- |
+| Englisch | Ja | Ja |
+| Spanisch | Ja | Ja |
+| Französisch | Ja | Ja |
+| Deutsch | Ja | Ja |
+| Japanisch | Ja | Ja |
+| Italienisch | Ja | Ja |
+| Portugiesisch (Brasilien) | Ja | Ja |
+| Vereinfachtes Chinesisch | Ja | Ja |
+| Traditionelles Chinesisch | Ja | Ja |
+| Koreanisch | Ja | Ja |
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-access-from-mac.md}}

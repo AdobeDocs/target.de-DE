@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '743'
+source-wordcount: '735'
 ht-degree: 6%
 ---
 # Erste Schritte mit [!UICONTROL Kriterien] {#get-started-criteria}
@@ -61,7 +61,7 @@ Der ausgewählte Algorithmustyp bestimmt die verfügbaren Algorithmen. In der fo
 
 | Algorithmustyp | Verwendungszeitpunkt | Verfügbare Algorithmen |
 | --- | --- | --- |
-| **[!UICONTROL Warenkorbbasiert]** | Empfehlungen auf der Grundlage des Warenkorbinhalts des Benutzers aussprechen. | <ul><li>**[!UICONTROL Personen, die diese angesehen haben, haben auch angesehen]**</li><li>**[!UICONTROL Personen, die diese angesehen haben, haben auch gekauft]**</li><li>**[!UICONTROL Personen, die diese gekauft haben, kauften auch]**</li></ul>Weitere Informationen finden Sie unter [Warenkorbbasiert](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based) in *Stützen der Empfehlung auf einen Empfehlungsschlüssel*. |
+| **[!UICONTROL Warenkorbbasiert]** | Empfehlungen auf der Grundlage des Warenkorbinhalts des Benutzers aussprechen. | <ul><li>**[!UICONTROL Personen, die diese angesehen haben, haben auch angesehen]**</li><li>**[!UICONTROL Personen, die diese angesehen haben, haben auch gekauft]**</li><li>**[!UICONTROL Personen, die diese gekauft haben, kauften auch]**</li></ul>Weitere Informationen finden Sie unter [Warenkorbbasiert](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based). |
 | **[!UICONTROL Beliebtheitsbasiert]** | Empfehlungen auf der Grundlage der allgemeinen Popularität eines Elements auf der gesamten Website oder der Popularität von Elementen innerhalb der bevorzugten oder am häufigsten angezeigten Kategorie, Marke, Genre usw. des Benutzers geben. | <ul><li>**[!UICONTROL Am häufigsten auf der Website angezeigt]**</li><li>**[!UICONTROL Am häufigsten angezeigt nach Kategorie]**</li><li>**[!UICONTROL Am häufigsten angezeigt nach Elementattribut]**</li><li>**[!UICONTROL Meist gesehen nach Profilattribut]**</li><li>**[!UICONTROL Topverkäufe auf der Website]**</li><li>**[!UICONTROL Topverkäufe nach Kategorie]**</li><li>**[!UICONTROL Topverkäufe nach Artikelattribut]**</li><li>**[!UICONTROL Topverkäufe nach Profilattribut]**</li><li>**[!UICONTROL Am besten nach Analytics-Metrik]**</li></ul> |
 | **[!UICONTROL Elementbasiert]** | Empfehlungen auf der Grundlage von Elementen geben, die einem Element ähneln, das der Benutzer gerade anzeigt oder kürzlich angeschaut hat. | <ul><li>**[!UICONTROL Personen, die dies angesehen haben, haben dies angesehen]**</li><li>**[!UICONTROL Personen, die dies angesehen haben, haben dies gekauft]**</li><li>**[!UICONTROL Personen, die dies gekauft haben, haben dies gekauft]**</li><li>**[!UICONTROL Elemente mit ähnlichen Attributen]**</li></ul> |
 | **[!UICONTROL Benutzerbasiert]** | Empfehlungen auf der Grundlage des Benutzerverhaltens aussprechen. | <ul><li>**[!UICONTROL Vor Kurzem aufgerufene Artikel]**</li><li>**[!UICONTROL Empfohlen für Sie]**</li></ul> |
@@ -83,9 +83,9 @@ Empfehlungen können auch auf dem Wert eines benutzerdefinierten Profilattributs
 
 1. Wählen Sie im Abschnitt [Empfohlener Algorithmus](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#rec-algo) die Option **[!UICONTROL Elementbasiert]** aus der Liste **[!UICONTROL Algorithmustyp]**.
 
-1. Wählen Sie **[!UICONTROL Personen, die dies angesehen haben, haben dies]** in der Liste **[!UICONTROL Algorithmus]** angezeigt.
+1. Select **[!UICONTROL Personen, die dies angesehen haben, haben dies]** in der Liste **[!UICONTROL Algorithmus]** angezeigt.
 
-1. Wählen Sie das benutzerdefinierte Profilattribut aus der Liste **[!UICONTROL Empfehlungsschlüssel]** aus (z. B. **[!UICONTROL Zuletzt angezeigt zur Watchlist hinzugefügt]**).
+1. Select verwendet das benutzerdefinierte Profilattribut aus der Liste **[!UICONTROL Empfehlungsschlüssel]** (z. B. **[!UICONTROL Zuletzt angezeigt zur Watchlist hinzugefügt]**).
 
    >[!NOTE]
    >

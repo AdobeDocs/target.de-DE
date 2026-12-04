@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 35%
@@ -27,12 +27,12 @@ Sie können Benutzer, die einen speziellen Browser oder spezielle Browseroptione
 
 Die folgenden Browser können als Ziel ausgewählt werden:
 
-* [!UICONTROL Chrome]
-* [!UICONTROL Firefox]
-* [!UICONTROL Safari]
-* [!UICONTROL Internet Explorer]
-* [!UICONTROL Microsoft Edge]
-* [!UICONTROL Oper]
+* **[!UICONTROL Chrome]**
+* **[!UICONTROL Firefox]**
+* **[!UICONTROL Safari]**
+* **[!UICONTROL Internet Explorer]**
+* **[!UICONTROL Microsoft Edge]**
+* **[!UICONTROL Oper]**
 * [!DNL iPad]
 * [!DNL iPhone]
 
@@ -85,8 +85,8 @@ Schließen Sie einen bestimmten Browser als Ziel ein oder aus.
 
 Wählen Sie **[!UICONTROL Typ]** und entscheiden Sie, ob gleich oder nicht gleich.
 
-* [!UICONTROL Gleich]: Targeting der ausgewählten Browser.
-* [!UICONTROL Ist nicht gleich]: Ausgewählte Browser ausschließen.
+* **[!UICONTROL Gleich]**: Targeting der ausgewählten Browser.
+* **[!UICONTROL Ist nicht gleich]**: Ausgewählte Browser ausschließen.
 
 Wählen Sie einen oder mehrere Browser aus. Mehrfachoptionen sind mit einem ODER verbunden.
 
@@ -100,8 +100,8 @@ In Fällen, in denen die Sprache wichtiger als der Standort ist, bietet das Ein-
 
 Wählen Sie **[!UICONTROL Sprache]** aus und entscheiden Sie dann, ob gleich oder nicht gleich.
 
-* [!UICONTROL Gleich]: Wählen Sie die ausgewählten Browser-Sprachen aus.
-* [!UICONTROL Ist nicht gleich]: Ausgewählte Browser-Sprachen ausschließen.
+* **[!UICONTROL Gleich]**: Wählen Sie die ausgewählten Browser-Sprachen aus.
+* **[!UICONTROL Ist nicht gleich]**: Ausgewählte Browser-Sprachen ausschließen.
 
 Wählen Sie eine oder mehrere Sprachen aus. Mehrfachoptionen sind mit einem ODER verbunden.
 
@@ -125,12 +125,12 @@ Wenn Ihre Seite beispielsweise in [!DNL Internet Explorer] Version 11 oder früh
 
 Wählen Sie **[!UICONTROL Version]** und anschließend einen Betreiber aus:
 
-* [!UICONTROL Gleich]
-* [!UICONTROL Ist nicht gleich]
-* [!UICONTROL Ist größer als]
+* **[!UICONTROL Gleich]**
+* **[!UICONTROL Ist nicht gleich]**
+* **[!UICONTROL Ist größer als]**
 * Größer als oder gleich
-* [!UICONTROL Ist kleiner als]
-* [!UICONTROL Ist kleiner oder gleich]
+* **[!UICONTROL Ist kleiner als]**
+* **[!UICONTROL Ist kleiner oder gleich]**
 
 Geben Sie die Versionsnummer ein. Es können nur Hauptversionen in das Textfeld eingegeben werden. Die angegebene Version enthält alle kleineren Versionen dieser Version. Wenn Sie beispielsweise Version 10 angeben, werden auch Besucher in Version 10.1 einbezogen.
 
@@ -161,29 +161,29 @@ JavaScript-Zielgruppen sind veraltete Zielgruppen, die [!DNL Target] Ausdrücke 
 
 Die folgenden Einstellungen können in Zukunft verwendet werden:
 
-* **Für Browser-Übereinstimmungen[!DNL Apple]**: [!UICONTROL Mobile] > [!UICONTROL Geräteanbieter] [!UICONTROL Stimmt überein] [!DNL Apple]
+* **Für Browser-Übereinstimmungen[!DNL Apple]**: **[!UICONTROL Mobile]** > **[!UICONTROL Geräteanbieter]** **[!UICONTROL Stimmt überein]** [!DNL Apple]
 
   ![Apple](/help/main/r-release-notes/assets/apple.png)
 
-* **Für Browser stimmt überein mit Tablet**: [!UICONTROL Mobile] > [!UICONTROL ist Tablet] > [!UICONTROL true]
+* **Für Browser stimmt überein mit Tablet**: **[!UICONTROL Mobile]** > **[!UICONTROL ist Tablet]** > **[!UICONTROL true]**
 
   ![Mobil ist Tablet](/help/main/r-release-notes/assets/is-tablet.png)
 
-* **Für Browser stimmt überein mit iPad**: [!UICONTROL Mobile] > [!UICONTROL Gerätemarketing-Name] [!UICONTROL stimmt überein mit] [!DNL iPad] mit einem Und-Container mit [!UICONTROL Mobile] > [!UICONTROL Ist Tablet] ist [!DNL true]
+* **Für Browser stimmt überein mit iPad**: **[!UICONTROL Mobile]** > **[!UICONTROL Gerätemarketing-Name]** **[!UICONTROL stimmt überein mit]** [!DNL iPad] mit einem Und-Container mit **[!UICONTROL Mobile]** > **[!UICONTROL Ist Tablet]** ist [!DNL true]
 
   ![iPad](/help/main/r-release-notes/assets/ipad.png)
 
-* **Für Browser stimmt überein mit iPhone**: [!UICONTROL Mobile] > [!UICONTROL Geräte-Marketing-Name] [!UICONTROL stimmt überein mit] [!DNL iPhone] mit einem Und-Container mit [!UICONTROL Mobile] > [!UICONTROL Ist Mobiltelefon] ist [!DNL true]
+* **Für Browser stimmt überein mit iPhone**: **[!UICONTROL Mobile]** > **[!UICONTROL Geräte-Marketing-Name]** **[!UICONTROL stimmt überein mit]** [!DNL iPhone] mit einem Und-Container mit **[!UICONTROL Mobile]** > **[!UICONTROL Ist Mobiltelefon]** ist [!DNL true]
 
   ![iPhone](/help/main/r-release-notes/assets/iphone.png)
 
 Es gibt viele andere mögliche Einstellungen, die verwendet werden können, zum Beispiel wenn Bedingungen negiert werden. Beispiele für negierte Bedingungen könnten wie folgt aussehen:
 
-* **Für Browser stimmt nicht mit iPhone überein**: [!UICONTROL Mobile] > [!UICONTROL Geräteanbieter] [!UICONTROL stimmt nicht überein mit] [!UICONTROL Apple] mit einem ODER-Container mit [!UICONTROL Mobile] > [!UICONTROL Ist Mobiltelefon] ist [!UICONTROL falsch]
+* **Für Browser stimmt nicht mit iPhone überein**: **[!UICONTROL Mobile]** > **[!UICONTROL Geräteanbieter]** **[!UICONTROL stimmt nicht überein mit]** **[!UICONTROL Apple]** mit einem ODER-Container mit **[!UICONTROL Mobile]** > **[!UICONTROL Ist Mobiltelefon]** ist **[!UICONTROL falsch]**
 
   ![Kein Mobiltelefon](/help/main/r-release-notes/assets/mobile-phone-false.png)
 
-* **Für Browser stimmt nicht mit iPad überein**: [!UICONTROL Mobile] > [!UICONTROL Geräteanbieter] [!UICONTROL stimmt nicht überein mit] [!UICONTROL Apple] mit einem ODER-Container mit [!UICONTROL Mobile] > [!UICONTROL Ist Tablet] ist [!UICONTROL falsch].
+* **Für Browser stimmt nicht mit iPad überein**: **[!UICONTROL Mobile]** > **[!UICONTROL Geräteanbieter]** **[!UICONTROL stimmt nicht überein mit]** **[!UICONTROL Apple]** mit einem ODER-Container mit **[!UICONTROL Mobile]** > **[!UICONTROL Ist Tablet]** ist **[!UICONTROL falsch]**.
 
   ![Nicht Tablet](/help/main/r-release-notes/assets/tablet-false.png)
 

@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c18d9e03-ac7d-4811-9c92-3e92ddc70ade
     internal-label: Mobile experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '374'
 ht-degree: 13%
@@ -59,6 +59,6 @@ Jede zur Aktivität hinzugefügte Seite kann ein eigenes Design des Angebots auf
 
    Klicken Sie auf **[!UICONTROL Seite hinzufügen]** ( ![Symbol hinzufügen](/help/main/assets/icons/Add.svg) ), um eine zusätzliche Seite hinzuzufügen, geben Sie den Seitennamen und die URL an und klicken Sie dann auf **[!UICONTROL Speichern]**.
 
-1. Verwenden Sie den [!UICONTROL Visual Experience Composer], um das Aussehen des Angebots auf jeder Seite zu gestalten.
+1. Verwenden Sie den **[!UICONTROL Visual Experience Composer]**, um das Aussehen des Angebots auf jeder Seite zu gestalten.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-multipage-activity.md}}

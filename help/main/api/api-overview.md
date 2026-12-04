@@ -1,7 +1,7 @@
 ---
 keywords: API;APIs;Admin-API;Bereitstellungs-API;Reporting-API;Profil-API
 description: Suchen Sie nach Adobe [!DNL Target]-APIs, einschließlich der Admin-, Bereitstellungs-, Reporting- und Profil-APIs.
-title: Wo finde ich [!DNL Target] API- und SDK-Dokumentation?
+title: Wo finde ich die Dokumentation zur [!DNL Target]-API und zu SDK?
 feature: APIs/SDKs
 role: Developer
 level: Intermediate
@@ -28,30 +28,26 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: ba0ce3db805626226821c736087e32443243ea4e
 workflow-type: tm+mt
-source-wordcount: '186'
-ht-degree: 3%
+source-wordcount: '137'
+ht-degree: 5%
 ---
-# Erste Schritte mit den [!DNL Adobe Target] SDKs und APIs
 
-Bevor Sie [!DNL Adobe Target] verwenden, müssen Sie es auf Ihrer Site implementieren.
+# Erste Schritte mit den [!DNL Adobe Target] SDKs und APIs {#get-started-api}
 
-Das [Adobe Target-](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=de){target=_blank} enthält Informationen, die Sie vor der Implementierung von [!DNL Target] kennen sollten.
+>[!BEGINSHADEBOX]
 
-Das Entwicklerportal enthält Informationen zu den folgenden Implementierungstypen:
+**Auf dieser Seite:** Erfahren Sie, wo Sie die [!DNL Adobe Target] SDK- und API-Dokumentation finden und welche API-Typen verfügbar sind.
 
-* Client-seitig, einschließlich Informationen zur Implementierung mithilfe der [!DNL Adobe Experience Platform Web SDK] oder der [!DNL Target Web SDK] (at.js).
-* Server-seitig, einschließlich Informationen zur Implementierung der Node.js-, JAVA-, .NET- und Python-SDKs.
-* Hybrid-Informationen, die Sie bei der Implementierung unterstützen, wenn Sie eine Kombination aus Client- und Server-seitigen Implementierungen verwenden.
-* Empfehlungen, Informationen zur Implementierung von [!DNL Recommendations], einem [Target Premium](/help/main/c-intro/intro.md#premium)-Angebot.
-* Mobile Apps.
-* E-Mail
+>[!ENDSHADEBOX]
 
-[!DNL Adobe Target]-APIs können nach Typ gruppiert werden:
+Das [Adobe Target-Entwicklerhandbuch](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=de){target=_blank} enthält die Informationen, die Sie zur Implementierung von [!DNL Target] und zur Verwendung der SDKs und APIs benötigen. Informationen zu den Implementierungstypen (Client-, Server-seitig, Hybrid, Recommendations, Mobile Apps und E-Mail) finden Sie unter [Erste Schritte bei der Implementierung von Target](/help/main/c-implementing-target/implementing-target.md#get-started-implementing).
 
-* Admin- und Profil-APIs.
-* Reporting-APIs.
-* Recommendations-APIs.
+[!DNL Adobe Target] APIs können nach Typ gruppiert werden:
 
-Weitere Informationen finden Sie unter [Target-API - &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=de){target=_blank} im [Adobe Target-Entwicklerhandbuch](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=de){target=_blank}.
+* Admin- und Profil-APIs
+* Reporting-APIs
+* Recommendations-APIs
+
+Weitere Informationen finden Sie unter Übersicht über die [Target-API](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=de){target=_blank}.

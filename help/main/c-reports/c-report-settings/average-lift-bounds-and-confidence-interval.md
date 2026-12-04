@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -23,11 +23,11 @@ Berichte enthalten mehrere Datenpunkte und Visualisierungsdarstellungen, die Ihn
 
 >[!NOTE]
 >
->Diese Funktion ist nur beim Anzeigen von Berichten in der Ansicht [!UICONTROL Tabelle] verfügbar. Diese Funktion steht nicht für Aktivitäten zur Verfügung, die [Analytics als Berichtsquelle verwenden (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t).
+>Diese Funktion ist nur beim Anzeigen von Berichten in der Ansicht **[!UICONTROL Tabelle]** verfügbar. Diese Funktion steht nicht für Aktivitäten zur Verfügung, die [Analytics als Berichtsquelle verwenden (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t).
 
 ## Interpretieren der Daten {#section_62C0D7E76F3D49A7B3C371C82AEF27D5}
 
-Die folgende Abbildung zeigt Informationen zu [!UICONTROL Steigerungsgrenzen und Konfidenzniveau]:
+Die folgende Abbildung zeigt Informationen zu **[!UICONTROL Steigerungsgrenzen und Konfidenzniveau]**:
 
 ![Bericht zum durchschnittlichen Steigerungs- und Konfidenzniveau](/help/main/c-reports/c-report-settings/assets/lift-screenshot-new.png)
 
@@ -122,6 +122,6 @@ Daher würden die Steigerungsgrenzen für Erlebnis B wie folgt lauten:
 In bestimmten Fällen zeigt [!DNL Target] keine Steigerungsgrenzen an:
 
 * Für Aktivitäten, wenn die Gesamtanzahl der Besuche oder Besucher niedriger als 30 ist.
-* Für [!UICONTROL Aktivitäten mit automatischer Zuordnung] werden keine Steigerungsgrenzen angezeigt, bis ein Erlebnis eine Konfidenz von 60 % erreicht hat.
+* Für **[!UICONTROL Aktivitäten mit automatischer Zuordnung]** werden keine Steigerungsgrenzen angezeigt, bis ein Erlebnis eine Konfidenz von 60 % erreicht hat.
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

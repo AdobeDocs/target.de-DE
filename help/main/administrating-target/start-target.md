@@ -1,7 +1,7 @@
 ---
 keywords: Administration;Genehmiger-Rolle;Genehmiger
 description: Führen Sie die ersten Aufgaben aus, die Adobe Target-Administratoren nach Erhalt der per E-Mail an Adobe Experience Cloud gesendeten Einladung ausführen sollten.
-title: Wie kann ich mit der Verwaltung von [!DNL Target] beginnen?
+title: Erste Schritte für Administratoren
 feature: Administration & Configuration
 role: Admin
 level: Beginner
@@ -23,76 +23,65 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
-source-wordcount: '556'
-ht-degree: 9%
+source-wordcount: '421'
+ht-degree: 4%
 ---
-# Erste Schritte für Administratoren
+# Erste Schritte für Administratoren {#start-target}
 
-Führen Sie diese Schritte aus, nachdem Sie über die [!DNL Adobe Experience Cloud] eine Einladung zur Teilnahme an [!DNL Adobe Target] erhalten haben. Wenn Sie bereit sind, die Kontostandardeinstellungen zu konfigurieren, lesen Sie [Wie verwalte ich Target?](/help/main/administrating-target/administrating-target.md). Hilfe bei der Suche nach **[!UICONTROL Administration]** in der Benutzeroberfläche finden Sie unter [Grundlegendes zur  [!DNL Target] Benutzeroberfläche](/help/main/c-intro/understand-the-target-ui.md).
+>[!BEGINSHADEBOX]
 
-**Workflow-Übersicht**
+**Auf dieser Seite:** Erfahren Sie, welche ersten Aufgaben ein [!DNL Target]-Administrator nach Erhalt der Einladung für [!DNL Adobe Experience Cloud] abschließt.
 
-1. [Zu Target eingeladen](#task_3E0817630774431983FAA3D2CB2E75BD): Ein Systemadministrator fügt Sie in der [!DNL Adobe Admin Console] hinzu.
-1. [Einladung annehmen](#task_24FE66659E634B24AB61DB8497772E17): Bei [!DNL Experience Cloud] anmelden und [!DNL Target]-Konto verknüpfen.
-1. [Sich selbst die Rolle des Genehmigers zuweisen](#task_15CAA437A71444E2932B333D5E66A3C7): Bestätigen Sie den Zugriff und die Berechtigungen für Ihren Lizenztyp.
-1. [Benutzerverwaltung](/help/main/administrating-target/c-user-management/user-management.md): Fügen Sie Benutzer hinzu und weisen Sie ihnen Rollen für [!DNL Target Standard] oder [!DNL Target Premium] zu.
+>[!ENDSHADEBOX]
 
-## Einladung zu [!DNL Target] {#task_3E0817630774431983FAA3D2CB2E75BD}
+Die ersten Aufgaben bestehen darin, eingeladen zu werden, die Einladung anzunehmen, das [!DNL Target]-Konto zu verknüpfen und die Rolle **[!UICONTROL Genehmigende Person]** zuzuweisen. Richten Sie nach diesen Aufgaben die Benutzer für [!DNL Target Standard] oder [!DNL Target Premium] ein, wie unter [Benutzer verwalten](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) beschrieben.
 
-Ein Systemadministrator in [!DNL Adobe Admin Console] muss Sie als Benutzer in [!DNL Target] hinzufügen, indem er Sie einlädt, der Seite beizutreten. Der Administrator sollte Sie auch einem oder mehreren rollenspezifischen Produktprofilen (Benutzergruppen) hinzufügen. Beide Aufgaben werden in der [Adobe Admin Console](https://adminconsole.adobe.com) ausgeführt.
+Informationen zum Konfigurieren der Kontostandardeinstellungen finden Sie unter [Erste Schritte bei der Verwaltung von Target](/help/main/administrating-target/administrating-target.md). Hilfe bei der Suche nach **[!UICONTROL Administration]** in der Benutzeroberfläche finden Sie unter [Grundlegendes zur  [!DNL Target] Benutzeroberfläche](/help/main/c-intro/understand-the-target-ui.md).
+
+## Einladung zu [!DNL Target] {#get-invited}
+
+Ein Systemadministrator in [!DNL Adobe Admin Console] muss den Administrator als Benutzer in [!DNL Target] hinzufügen, indem er sie einlädt, ihm beizutreten. Der Systemadministrator sollte sie auch einem oder mehreren rollenspezifischen Produktprofilen (Benutzergruppen) hinzufügen. Beide Aufgaben werden in der [Adobe Admin Console](https://adminconsole.adobe.com) ausgeführt.
 
 Eine schrittweise Anleitung finden Sie unter [Verwalten von Benutzern und Produktprofilen](https://helpx.adobe.com/de/enterprise/using/users.html) in der Dokumentation zu Adobe Enterprise.
 
-Nachdem der Administrator diese Schritte ausgeführt hat, erhalten Sie eine Einladungs-E-Mail.
+Nachdem der Systemadministrator diese Schritte ausgeführt hat, wird eine Einladungs-E-Mail gesendet.
 
-## Annehmen der Einladung {#task_24FE66659E634B24AB61DB8497772E17}
+## Annehmen der Einladung {#accept-invitation}
 
-Nachdem Sie die Einladung zum Beitritt zu [!DNL Adobe Experience Cloud] erhalten haben, akzeptieren Sie sie, melden Sie sich an und akzeptieren Sie den [!UICONTROL Endbenutzer-Lizenzvertrag] (EULA).
+Nachdem die Einladung zum Beitritt zu [!DNL Adobe Experience Cloud] eingeht, akzeptieren Sie sie, melden Sie sich an und akzeptieren Sie den **[!UICONTROL Endbenutzer-Lizenzvertrag]** (EULA).
 
-Gehen Sie wie folgt vor, um die Einladung anzunehmen und [!DNL Target] mit Ihrem [!DNL Experience Cloud]-Konto zu verknüpfen:
+Gehen Sie wie folgt vor, um die Einladung anzunehmen und [!DNL Target] mit dem Konto [!DNL Experience Cloud] zu verknüpfen:
 
 1. Nehmen Sie die Einladung in [!DNL Adobe Experience Cloud] an.
-1. Wenn Sie noch keine Adobe ID besitzen, werden Sie aufgefordert, eine zu erstellen.
-
-   Wenn Sie bereits über eine Adobe ID verfügen, melden Sie sich bei Aufforderung an.
-
-1. Akzeptieren Sie die [!UICONTROL Nutzungsbedingungen].
-
-1. Überprüfen Sie die Zusammenfassung Ihrer bisherigen Aktivitäten und klicken Sie dann auf **[!UICONTROL Weiter zu Experience Cloud]**.
-
+1. Wenn Sie dazu aufgefordert werden, erstellen Sie eine Adobe ID, falls noch keine vorhanden ist, oder melden Sie sich mit der bestehenden Adobe ID an.
+1. Akzeptieren Sie die **[!UICONTROL Nutzungsbedingungen]**.
+1. Überprüfen Sie die Zusammenfassung der bisher abgeschlossenen Schritte und klicken Sie dann auf **[!UICONTROL Weiter zu Experience Cloud]**.
 1. Melden Sie sich bei [!DNL Adobe Experience Cloud] an und klicken Sie auf **[!UICONTROL Konto verknüpfen]**.
 
    >[!NOTE]
    >
-   >Wenn Sie Ihr Konto nicht verknüpfen, können Sie nicht auf [!DNL Target] zugreifen.
+   >Wenn das Konto nicht verknüpft ist, kann auf [!DNL Target] nicht zugegriffen werden.
 
-   Alle [!UICONTROL Experience Cloud]-Produkte werden auf der Verknüpfungsseite angezeigt. Klicken Sie auf **[!UICONTROL Ziel verknüpfen]** und geben Sie dann Ihren [!DNL Target] Benutzernamen und Ihr Kennwort ein.
+   Alle **[!UICONTROL Experience Cloud]**-Produkte werden auf der Verknüpfungsseite angezeigt. Klicken Sie auf **[!UICONTROL Ziel verknüpfen]**, und geben Sie dann den [!DNL Target] Benutzernamen und das Kennwort ein.
 1. Klicken Sie auf **[!UICONTROL Weiter zu Experience Cloud]**.
 
-   Zu diesem Zeitpunkt verfügen Sie möglicherweise noch nicht über Produktprofile mit Berechtigungen zum Verknüpfen. Ihr Systemadministrator kann diese in der [!DNL Adobe Admin Console] zuweisen.
+   Zu diesem Zeitpunkt gibt es möglicherweise noch keine Produktprofile mit Berechtigungen zum Verknüpfen. Der Systemadministrator kann diese in der [!DNL Adobe Admin Console] zuweisen.
 1. Sehen Sie sich optional das Video an, in dem das [!DNL Adobe Experience Cloud] vorgestellt wird.
-1. Um Ihre Berechtigungen zu aktualisieren und das Produkt zu öffnen, melden Sie sich von [!DNL Adobe Experience Cloud] ab und dann wieder an.
-1. Fahren Sie fort, [sich selbst die Rolle der genehmigenden Person zuzuweisen](#task_15CAA437A71444E2932B333D5E66A3C7).
+1. Um die Berechtigungen zu aktualisieren und das Produkt zu öffnen, melden Sie sich von [!DNL Adobe Experience Cloud] ab und dann wieder an.
 
-## Zuweisen der Rolle „Genehmiger“ {#task_15CAA437A71444E2932B333D5E66A3C7}
+Die nächste Aufgabe besteht darin, [&#x200B; die Rolle des Genehmigers zuzuweisen](#assign-approver).
 
-Nachdem Sie die Einladung angenommen und sich angemeldet haben, bestätigen Sie, dass [!DNL Target] in Ihrem [!DNL Experience Cloud]-Konto angezeigt wird, und weisen Sie sich dann die Rolle [!UICONTROL Genehmiger] für [!DNL Target] zu.
+## Genehmigende Person zuweisen {#assign-approver}
 
-Wählen Sie die Ihrer Lizenz entsprechende Anleitung aus:
+Nachdem Sie die Einladung angenommen und sich angemeldet haben, bestätigen Sie, dass [!DNL Target] im Konto [!DNL Experience Cloud] angezeigt wird, und weisen Sie dann die Rolle **[!UICONTROL Genehmiger]** für [!DNL Target] zu.
 
-* Wenn Ihr Unternehmen über eine [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905)-Lizenz verfügt, lesen Sie [Erfahren Sie, wie Sie in *Benutzern* Rollen und Berechtigungen angeben](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions).
-* Wenn Ihr Unternehmen über eine [Target Premium](/help/main/c-intro/intro.md#premium)-Lizenz verfügt, lesen Sie [Schritt 6: Rollen und Berechtigungen festlegen](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_8C425E43E5DD4111BBFC734A2B7ABC80) im Abschnitt *Konfigurieren von Unternehmensberechtigungen*.
+Die Anleitung hängt von der Lizenz der Organisation ab:
 
-Anschließend können Sie Benutzer für [!DNL Target Standard] oder [!DNL Target Premium] einrichten. Unter [Benutzerverwaltung](/help/main/administrating-target/c-user-management/user-management.md) finden Sie einen Überblick und Links zum richtigen Workflow für Ihre Lizenz.
+* Für eine [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905)-Lizenz siehe [Erfahren Sie, wie Sie Rollen und Berechtigungen angeben](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions).
+* Eine [Target Premium](/help/main/c-intro/intro.md#premium)-Lizenz finden Sie unter [Schritt 6: Festlegen von Rollen und Berechtigungen](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#specify-roles).
 
-## Für die Bearbeitung der Einstellungen der [!UICONTROL Administration] erforderliche Berechtigungen {#admin-permissions}
 
-**Vor dem 22. April 2025**: Benutzer mit [!UICONTROL Rechten für genehmigende Personen] in [!DNL Adobe Admin Console] konnten alle Einstellungen auf den [[!UICONTROL Administrations-]](/help/main/administrating-target/administrating-target.md)-Seiten in [!DNL Target] bearbeiten oder ändern, unabhängig von ihrer [!DNL Target]-Rolle.
-
-**Wirksam ab 22. April 2025**: Nur [!UICONTROL Produkt]- und [!UICONTROL Lösungen]-Administratoren können die Einstellungen in den Abschnitten [[!UICONTROL Administration]](/help/main/administrating-target/administrating-target.md) aktualisieren, unabhängig von ihren Rollen in [!DNL Target] Arbeitsbereichen. Benutzende ohne diese Berechtigung haben schreibgeschützten Zugriff auf die [!UICONTROL Administrations-]-Abschnitte.
-
-Diese Änderung verbessert die organisatorische Kontrolle über die Konfiguration der [!DNL Target]-Instanz und hilft dabei, versehentliche Aktualisierungen zu verhindern, die die Bereitstellung von Aktivitäten in den Test- und Personalisierungs-Teams beeinträchtigen könnten.
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-start-target.md}}

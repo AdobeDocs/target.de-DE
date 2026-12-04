@@ -1,7 +1,7 @@
 ---
 keywords: Welcome Kit; Target Welcome Kit; Intro; Einführung; Erste Schritte
-description: Verwenden Sie zur Kommunikation Ihrer mit Adobe-[!DNL Target]-Aktivitäten erzielten Erfolge die Vorlage „Executive Summary Results“.
-title: Wie kann ich die Ergebnisse meiner [!DNL Target]-Aktivitäten in meiner Organisation kommunizieren?
+description: Verwenden Sie die Vorlage „Executive Summary Results“, um Ihre Erfolge mit Ihren Adobe-[!DNL Target]-Aktivitäten zu kommunizieren.
+title: 'Kapitel 8: Kommunikation Ihrer Aktivitätsergebnisse'
 feature: Overview
 role: User
 level: Beginner
@@ -21,17 +21,35 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '221'
-ht-degree: 61%
+source-wordcount: '230'
+ht-degree: 10%
 ---
-# Kapitel 8: Kommunikation Ihrer Aktivitätsergebnisse
 
-Wenn Sie mit einer Aktivität erstaunliche Ergebnisse erzielen, müssen Sie diese Ergebnisse in Ihrer Organisation kommunizieren. Vielleicht ist es Ihnen gelungen, mehr Kunden zu gewinnen oder die Umsätze zu steigern. Vielleicht haben Sie dem Unternehmen auch durch Reduzierung der Callcenter-Anrufe Geld gespart oder den durchschnittlichen Bestellwert erhöht. Zeigen Sie den Verantwortlichen, was Sie durch Optimierung und Personalisierung mit [!DNL Target] für das Unternehmen erreichen können.
+# Kapitel 8: Kommunikation Ihrer Aktivitätsergebnisse {#welcome-kit-8}
 
-Wenn Sie diese Ergebnisse kommunizieren, ist es hilfreich, sie so anzugehen, als würden Sie eine Geschichte erzählen. Ihr Bericht sollte interessant klingen, und es sollte klar herausgestellt werden, was aus welchem Grund getestet oder personalisiert wurde und welche Ergebnisse erreicht wurden. Passen Sie sich in Sprache und Fachbegriffen denjenigen an, die den Bericht lesen, um sicherzustellen, dass er verstanden wird.
+>[!BEGINSHADEBOX]
 
-Zu diesem Zweck haben wir Ihnen die Microsoft PowerPoint-Vorlage [Executive Summary Results](/help/main/assets/executive-summary.zip) vorbereitet. Versehen Sie die Vorlage mit den Farben und dem Logo Ihrer Organisation und präsentieren Sie mit ihr die Ergebnisse Ihrer ersten Test- oder Personalisierungsaktivität. Wie schon der Aktivitätsplaner ist auch die Vorlage als eigenständige Datei im Welcome Kit enthalten. Wir möchten sie Ihnen an dieser Stelle aber auch abbilden - zusammen mit einem Beispiel der Informationen, die in den einzelnen Vorlagenbereichen enthalten sein sollten.
+**Auf dieser Seite:** Erfahren Sie, wie Sie der Organisation die Ergebnisse einer Aktivität mit der Vorlage „Executive Summary Results“ kommunizieren.
+
+>[!ENDSHADEBOX]
+
+Die Ergebnisse einer Aktivität, insbesondere die starker Aktivitäten, müssen mit der Organisation geteilt werden. Sie können beispielsweise Folgendes anzeigen:
+
+* Mehr Kunden akquiriert
+* Umsatzsteigerung
+* Durch die Reduzierung von Callcenter-Anrufen eingespartes Geld
+* Ein höherer durchschnittlicher Bestellwert
+
+Die Weitergabe dieser Ergebnisse zeigt den Verantwortlichen, was durch Optimierung und Personalisierung mit [!DNL Target] für das Unternehmen erreicht werden kann.
+
+Bei der Kommunikation der Ergebnisse ist es hilfreich, sich der Aufgabe zu nähern und eine Geschichte zu erzählen:
+
+* Machen Sie die Geschichte interessant.
+* Erläutern Sie klar, was getestet oder personalisiert wurde, warum und welche Ergebnisse erzielt wurden.
+* Verwenden Sie die Sprache und Terminologie, die von den Personen, die die Ergebnisse überprüfen, verstanden wird.
+
+Das Welcome Kit enthält eine Vorlage [Executive Summary Results](/help/main/assets/executive-summary.zip) in Microsoft PowerPoint. Versehen Sie die Vorlage mit dem Farbschema und Logo der Organisation und präsentieren Sie mit ihr die Ergebnisse einer ersten Test- oder Personalisierungsaktivität. Wie beim Aktivitätsplaner ist die Vorlage als eigenständige Datei im Welcome Kit enthalten. Die folgende Abbildung zeigt die Vorlage mit einem Beispiel für den Typ der Informationen, die in den einzelnen Bereichen enthalten sein sollen.
 
 ![Executive Summary-Bericht](/help/main/c-intro/assets/executive-summary-report.png)

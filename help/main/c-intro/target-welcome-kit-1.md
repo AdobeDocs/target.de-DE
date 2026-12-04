@@ -1,7 +1,7 @@
 ---
 keywords: Welcome Kit; Target Welcome Kit; Intro; Einführung; Erste Schritte
 description: Starten Sie reibungslos in Ihr Optimierungs- und Personalisierungsprogramm mit Adobe Target. Das Adobe [!DNL Target] Welcome Kit ist ein guter Ausgangspunkt.
-title: Die ersten Schritte mit Target
+title: 'Kapitel 1: Einführung'
 feature: Overview
 role: User, Leader
 level: Beginner
@@ -23,27 +23,37 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '387'
-ht-degree: 71%
+source-wordcount: '332'
+ht-degree: 22%
 ---
-# Kapitel 1: Einführung
 
-Wie die meisten heutigen Unternehmen haben Sie Ihre digitalen Marketing-Kanäle modernisiert. Jetzt suchen Sie nach Möglichkeiten, Ihre Marke zu differenzieren - um sich aus dem Rudel zu befreien und dadurch Umsatz, Konversionsraten und andere wichtige Geschäftsmetriken zu steigern. Ein guter Weg ist die Optimierung und Personalisierung der digitalen Erlebnisse, die Sie Ihren Kunden bieten. Nutzen Sie dazu das, was Sie über Ihre Kunden wissen, für eine optimale Interaktion mit ihnen auf Ihrer Website oder mobilen Site, in Ihrer mobilen App oder auf einem anderen Touchpoint Ihrer Marke. Vielleicht möchten Sie diese Optimierung und Personalisierung sogar über Ihre herkömmlichen digitalen Touchpoints hinaus auf Touchpoints wie Kiosks, IoT-Geräte, Call-Center-Interaktionen und Sprachassistenten wie Alexa erweitern. Unternehmen, die [!DNL Target] bereits zum Testen und Personalisieren ihrer digitalen Erlebnisse nutzen, erzielen erstaunliche Ergebnisse.
+# Kapitel 1: Einführung {#welcome-kit-1}
 
-Beispiel:
+>[!BEGINSHADEBOX]
 
-* Eine große Bank testete und optimierte ihr Kreditantragsformular. Seither verzeichnet die Bank die dreifache Menge an Antragseinreichungen, wobei sich die Antragsabschlüsse um mehr als 50 Prozent erhöht haben.
-* Ein großes B2B-Technologieunternehmen personalisierte Produktseiten mit Ressourcen wie Handbüchern und Whitepapers. Die Klicks auf diese Ressourcen stiegen um mehr als 25 Prozent.
-* Eine große Hotelkette personalisierte die Inhalte ihrer mobilen App. Die Konversionsraten verdoppelten sich gegenüber ihrer mobilen Site, wobei über die App Buchungen im Wert von 1,5 Milliarden Dollar eingingen.
+**Auf dieser Seite:** Erfahren Sie, warum die Optimierung und Personalisierung digitaler Erlebnisse wichtig ist und wie das Welcome Kit zum Starten einer ersten [!DNL Target]-Aktivität beiträgt.
 
-Eine derartige Interaktion mit Kunden setzt eine Lösung voraus, die auf nahezu jedem Touchpoint mit praktisch jeder Datenquelle eingesetzt werden kann. Diese Lösung ist [!DNL Adobe Target] – eine Komponente der [!DNL Adobe Experience Cloud]. [!DNL Target] bietet die Optimierungs- und Personalisierungsfunktionen, die Sie benötigen, um Ihren Kunden zum richtigen Zeitpunkt wirklich relevante Erlebnisse bereitzustellen. Sie wiederum erzielen dadurch mehr Umsätze und eine höhere Konversionsrate.
+>[!ENDSHADEBOX]
 
-Sie befinden sich gerade am Anfang unseres Welcome Kit. Daher gehen wir davon aus, dass Sie sich bereits entschieden haben, Ihr Optimierungs- und Personalisierungsprogramm mit [!DNL Adobe Target] zu entwickeln. Wir sind froh, dass du es getan hast.
+Viele Unternehmen haben ihre digitalen Marketing-Kanäle modernisiert und suchen nun nach Möglichkeiten, ihre Marke zu unterscheiden, sich von der Konkurrenz zu lösen und Umsätze, Konversionsraten und andere wichtige Geschäftsmetriken zu steigern.
 
-Jetzt möchten wir sicherstellen, dass Sie Target von Beginn an optimal nutzen.
+Eine Möglichkeit hierfür besteht darin, die digitalen Erlebnisse für Kunden zu optimieren und zu personalisieren. Dabei werden die vorhandenen Kenntnisse über Kunden genutzt, um ihre Interaktionen optimal zu nutzen. Dieser Ansatz gilt für:
 
-Um Sie dabei zu unterstützen, haben wir dieses Welcome Kit mit den wichtigsten Informationen, Tools und Ressourcen zusammengestellt. Damit gelingt Ihnen die Vorbereitung und Ausführung Ihrer ersten [!DNL Target]-Aktivität im Handumdrehen. Aber auch darüber hinaus bilden diese Inhalte langfristig die Grundlage für die Entwicklung Ihres erfolgreichen Optimierungs- und Personalisierungsprogramm.
+* **Herkömmliche digitale Touchpoints:** eine Website, eine mobile Site, eine mobile App oder ein beliebiger anderer Marken-Touchpoint.
+* **Andere Kontaktpunkte:** Kiosks, IoT-Geräte (Internet of Things), Callcenter-Interaktionen und Sprachassistenten wie Alexa.
+
+Marken, die [!DNL Target] zum Testen und Personalisieren ihrer digitalen Erlebnisse verwenden, haben hervorragende Ergebnisse erzielt:
+
+| Unternehmen | Aktivität | Ergebnis |
+|---|---|---|
+| Eine Großbank | hat ein Kreditantragsformular getestet und optimiert. | Die Anwendung startet um das Dreifache und die Zahl der abgeschlossenen Anwendungen stieg um mehr als 50 Prozent. |
+| Ein großes B2B-Technologieunternehmen | Personalisierte Produktseiten mit Assets wie Handbüchern und Whitepapers. | Die Klicks auf diese Ressourcen stiegen um mehr als 25 Prozent. |
+| Eine große Hotelkette | Inhalt der mobilen App personalisiert. | Die Konversionsraten verdoppelten sich gegenüber ihrer mobilen Site, wobei über die App Buchungen im Wert von 1,5 Milliarden Dollar eingingen. |
+
+Eine solche Interaktion mit Kunden erfordert eine Lösung, die auf nahezu jedem Touchpoint funktioniert und nahezu jede Datenquelle verwendet, um Kunden zu verstehen. Diese Lösung ist [!DNL Adobe Target] – eine Komponente der [!DNL Adobe Experience Cloud]. [!DNL Target] bietet die Optimierungs- und Personalisierungsfunktionen, die erforderlich sind, um hochrelevante und zeitnahe Erlebnisse bereitzustellen, die mehr Umsatz und höhere Konversionen erzielen.
+
+Das Welcome Kit enthält wichtige Informationen, Tools und Ressourcen, die erforderlich sind, um eine erste [!DNL Target]-Aktivität vorzubereiten und zu starten und [!DNL Target] von Anfang an korrekt zu verwenden. Aber auch darüber hinaus bilden diese Inhalte langfristig die Grundlage für die Entwicklung Ihres erfolgreichen Optimierungs- und Personalisierungsprogramm.
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-1.md}}

@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1357'
+source-wordcount: '1347'
 ht-degree: 3%
 ---
 # Interpretieren der [!UICONTROL Berichte zur automatischen Zuordnung] {#interpret-auto-allocate-reports}
@@ -106,7 +106,7 @@ Einer der folgenden Gründe beschreibt, warum 0 % in der Spalte **[!UICONTROL Ko
 
 Die Abzeichen „Noch kein Gewinner“ und „Gewinner“ werden im Popup-Fenster mit Aktivitätsinformationen in der Liste **[!UICONTROL Aktivitäten]** angezeigt. Sie werden nicht im Bedienfeld **[!UICONTROL A4T]** in [!DNL Analysis Workspace] angezeigt oder wenn Sie denselben Bericht in [!DNL Target] anzeigen. Wenn ein [!DNL Target]-Bericht für eine A4T-**[!UICONTROL Aktivität mit automatisierter Zuordnung]** ein Gewinner-Abzeichen „Stern“ aufweist, ignorieren Sie es.
 
-Weitere Informationen zu dieser und anderen Einschränkungen und Hinweise finden Sie unter [Automatische Zuordnung](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa) in *A4T-Unterstützung für [!UICONTROL Aktivitäten mit automatisierter Zuordnung] und [!UICONTROL automatischem Targeting]*.
+Weitere Informationen zu dieser und anderen Einschränkungen und Hinweisen finden Sie unter [Automatische Zuordnung](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa).
 
 +++
 

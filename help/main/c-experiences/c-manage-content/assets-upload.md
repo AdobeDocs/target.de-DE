@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '266'
 ht-degree: 0%
@@ -28,11 +28,11 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, wie Sie Bilder in die [!UICONTROL Bildangebote]-Bibliothek von [!DNL Adobe Target] hochladen können, um sie als Bildangebote in Aktivitäten zu verwenden, und wie Sie nicht mehr benötigte Bildangebote oder Ordner löschen können.
+**Auf dieser Seite:** Erfahren Sie, wie Sie Bilder in die **[!UICONTROL Bildangebote]**-Bibliothek von [!DNL Adobe Target] hochladen können, um sie als Bildangebote in Aktivitäten zu verwenden, und wie Sie nicht mehr benötigte Bildangebote oder Ordner löschen können.
 
 >[!ENDSHADEBOX]
 
-Bilder, die in die Bibliothek [!UICONTROL Bildangebote] hochgeladen wurden, werden zu Bildangeboten, die von -Aktivitäten verwendet werden können. Bildangebote, die nicht mehr benötigt werden, können gelöscht werden.
+Bilder, die in die Bibliothek **[!UICONTROL Bildangebote]** hochgeladen wurden, werden zu Bildangeboten, die von -Aktivitäten verwendet werden können. Bildangebote, die nicht mehr benötigt werden, können gelöscht werden.
 
 ## Hinzufügen von Bildangeboten zur Liste
 
@@ -47,11 +47,11 @@ Beim Hochladen eines Bildes wird es der Bibliothek als Bildangebot hinzugefügt.
 
 Beim Löschen wird ein Bildangebot oder ein Ordner aus der Bibliothek entfernt. So löschen Sie ein Bildangebot oder einen Ordner:
 
-1. (Bedingt) Um zwischen der [!UICONTROL Kartenansicht] und der [!UICONTROL Listenansicht] zu wechseln, klicken Sie auf das [!UICONTROL Kartenansicht]-Symbol ( ![Kartenansichtssymbol](/help/main/assets/icons/ViewCard.svg) ) oder das [!UICONTROL Listenansicht]-Symbol ( ![Listenansichtssymbol](/help/main/assets/icons/ViewList.svg) ) in der oberen rechten Ecke der Inhaltsbibliothek.
-1. Wählen Sie das Bildangebot oder den Ordner aus:
+1. (Bedingt) Um zwischen der **[!UICONTROL Kartenansicht]** und der **[!UICONTROL Listenansicht]** zu wechseln, klicken Sie auf das **[!UICONTROL Kartenansicht]**-Symbol ( ![Kartenansichtssymbol](/help/main/assets/icons/ViewCard.svg) ) oder das **[!UICONTROL Listenansicht]**-Symbol ( ![Listenansichtssymbol](/help/main/assets/icons/ViewList.svg) ) in der oberen rechten Ecke der Inhaltsbibliothek.
+1. Das Bildangebot oder der Bildordner in Select:
 
-   * Bewegen Sie in der [!UICONTROL Kartenansicht] den Mauszeiger über das Bildangebot oder den Ordner und klicken Sie dann auf das Symbol **[!UICONTROL Auswählen]** ( Symbol ![Auswählen](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
-   * Klicken Sie in der [!UICONTROL Listenansicht] auf die Miniaturansicht links in der Liste.
+   * Bewegen Sie in der **[!UICONTROL Kartenansicht]** den Mauszeiger über das Bildangebot oder den Ordner und klicken Sie dann auf das Symbol **[!UICONTROL Select]** (![Select-Symbol](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
+   * Klicken Sie in der **[!UICONTROL Listenansicht]** auf die Miniaturansicht links in der Liste.
 
 1. Klicken Sie auf das Symbol **[!UICONTROL Löschen]** ( Symbol ![Löschen](/help/main/assets/icons/DeleteOutline.svg) ).
 

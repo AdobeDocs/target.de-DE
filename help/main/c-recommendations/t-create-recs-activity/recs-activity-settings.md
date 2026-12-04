@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 13%
@@ -47,7 +47,7 @@ Klicken Sie auf das Symbol Mehr Aktionen ( ![Symbol Mehr Aktionen](/help/main/as
 
 Folgende Zeichen sind in einem Aktivitätsnamen nicht zulässig: `/`, `?`, `#`, `:`, `=`, `+`, `-` und `@`.
 
-Wenn der Name einer [!DNL Recommendations]-Aktivität bereits für eine andere Aktivität in [!UICONTROL Recommendations Classic] vorhanden ist, wird die neue Aktivität mit einem neuen Namen neu synchronisiert. Der neue Name ist der ursprüngliche Name mit einem Zeitstempel, der angehängt wird, um ihn eindeutig zu machen. Er wird sowohl in [!DNL Target Standard/Premium] als auch in [!UICONTROL Recommendations Classic] angezeigt.
+Wenn der Name einer [!DNL Recommendations]-Aktivität bereits für eine andere Aktivität in **[!UICONTROL Recommendations Classic]** vorhanden ist, wird die neue Aktivität mit einem neuen Namen neu synchronisiert. Der neue Name ist der ursprüngliche Name mit einem Zeitstempel, der angehängt wird, um ihn eindeutig zu machen. Er wird sowohl in [!DNL Target Standard/Premium] als auch in **[!UICONTROL Recommendations Classic]** angezeigt.
 
 ## Ziel
 

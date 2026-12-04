@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '736'
+source-wordcount: '730'
 ht-degree: 1%
 ---
 # [!DNL Adobe Analytics] mit [!DNL Recommendations] verwenden {#use-analytics-with-recommendations}
@@ -66,7 +66,7 @@ Implementieren Sie Produktvariablen in [!DNL Analytics] mit den Attributen, die 
 >
 >Wenn es sich um eine Inhalts-Site handelt, müssen die entsprechenden Inhaltselemente als „Produkte“ behandelt werden, und die zugehörigen Attribute dieses Inhalts müssen als Attribute übergeben werden. Zu diesen Attributen gehören u. a. der Name des Autors, das Veröffentlichungsdatum, der Titel des Inhalts, der Monat der Veröffentlichung usw. Das Unternehmen sollte die Granularität der Kategorieebene oder der Kategorietypen basierend auf den Anforderungen des Anwendungsfalls entscheiden.
 
-Weitere Informationen zum Einrichten von Produktvariablen finden Sie unter [Produkte](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html?lang=de) im *Handbuch zur Implementierung von Adobe Analytics*. Einige Hinweise in dieser Dokumentation, z. B. zur Kategorie, erfordern das Urteilsvermögen des Teams, das sie bereitstellt. Beratung [!DNL Adobe] vor dieser Aktivität wird empfohlen.
+Weitere Informationen zum Einrichten von Produktvariablen finden Sie unter [Produkte](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html?lang=de). Einige Hinweise in dieser Dokumentation, z. B. zur Kategorie, erfordern das Urteilsvermögen des Teams, das sie bereitstellt. Beratung [!DNL Adobe] vor dieser Aktivität wird empfohlen.
 
 ### Zu beachten {#considerations}
 
@@ -91,7 +91,7 @@ Die Produktvariablen werden in [!DNL Target] zugeordnet, um eine kontinuierliche
 
    Seite ![Feeds mit hervorgehobener Schaltfläche „Feed erstellen“](../assets/feeds_1.png)
 
-1. Wählen Sie **[!UICONTROL Analytics Classifications]** aus und geben Sie dann die Report Suite an.
+1. Select **[!UICONTROL Analytics Classifications]** und geben Sie dann die Report Suite an.
 
 1. Klicken Sie auf **[!UICONTROL Weiter]**, um zu den **[!UICONTROL Zeitplan]**-Einstellungen zu wechseln, und wählen Sie dann eine Häufigkeit für den Feed aus: **[!UICONTROL Täglich]**, **[!UICONTROL Wöchentlich]**, **[!UICONTROL Alle 2 Wochen]** oder **[!UICONTROL Nie]**. Die Tageszeit, zu der der Feed verarbeitet werden soll, kann ebenfalls ausgewählt werden.
 

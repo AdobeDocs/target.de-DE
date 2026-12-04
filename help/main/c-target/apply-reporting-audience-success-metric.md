@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '407'
 ht-degree: 43%
@@ -32,13 +32,13 @@ ht-degree: 43%
 
 Wählen Sie eine Erfolgsmetrik, die den Benutzer für die Berichterstellungs-Zielgruppe in [!DNL Adobe Target] qualifiziert.
 
-Mit der Dropdownliste [!UICONTROL Angewendet am] können Sie Zielgruppen bei allen Aktivitäten Erfolgsmetriken zuordnen. Somit können Sie die Berichtszahlen anzeigen, nachdem die Metrik erreicht wurde. Dasselbe gilt auch für nachfolgende Aktionen.
+Mit der Dropdownliste **[!UICONTROL Angewendet am]** können Sie Zielgruppen bei allen Aktivitäten Erfolgsmetriken zuordnen. Somit können Sie die Berichtszahlen anzeigen, nachdem die Metrik erreicht wurde. Dasselbe gilt auch für nachfolgende Aktionen.
 
 Bild zu ![success_metric](assets/success_metric.png)
 
 Ein Beispiel: Angenommen, Sie haben eine Aktivität für alle Besucher erstellt, die über Ihre Homepage die Konversionsseite erreichen, aber Sie möchten sich auch stärker auf Besucher konzentrieren, die im Vorfeld ihrer Konversion einen Wert von mehr als 50 $ zum Warenkorb hinzugefügt haben.
 
-Die Dropdown-Liste [!UICONTROL Angewendet um] enthält möglicherweise drei Kategorien:
+Die Dropdown-Liste **[!UICONTROL Angewendet um]** enthält möglicherweise drei Kategorien:
 
 * Alle Besucher der Aktivität
 * Nur Besucher, die einen bestimmten Schritt in der Aktivität erreichen
@@ -48,7 +48,7 @@ Oder, anders gesagt, Sie können festlegen, dass ein Besucher eine Mbox auf der 
 
 >[!NOTE]
 >
->[Erfolgsmetriken](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) sind nur verfügbar, wenn Sie sie für Ihre Aktivität konfiguriert haben. Wenn Sie keine Erfolgsmetriken definiert haben, sehen Sie nur zwei Optionen aus der Dropdown-Liste: [!UICONTROL Kampagneneintrag] und [!UICONTROL Konversion].
+>[Erfolgsmetriken](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) sind nur verfügbar, wenn Sie sie für Ihre Aktivität konfiguriert haben. Wenn Sie keine Erfolgsmetriken definiert haben, sehen Sie nur zwei Optionen aus der Dropdown-Liste: **[!UICONTROL Kampagneneintrag]** und **[!UICONTROL Konversion]**.
 
 
 ## Zu beachten
@@ -57,11 +57,11 @@ Bedenken Sie folgende Informationen, wenn Sie einer Erfolgsmetrik eine Berichter
 
 * Nur Erfolgsmetriken, die mit der Metrik beginnen, auf die die Zielgruppe angewendet wird, zeigen Berichtsdaten an, die nach Zielgruppe segmentiert sind
 * Erfolgsmetriken, die denjenigen vorausgehen, auf die die Zielgruppe angewendet wird, werden nicht nach Zielgruppe segmentiert und zeigen alle Besucherdaten an
-* Die Metriken werden anhand ihrer Reihenfolge in der Aktivitätsdefinition berücksichtigt, wobei das [!UICONTROL Primäre Ziel] das letzte ist.
+* Die Metriken werden anhand ihrer Reihenfolge in der Aktivitätsdefinition berücksichtigt, wobei das **[!UICONTROL Primäre Ziel]** das letzte ist.
 
 ## Anzeigen der Segmentierung in Berichten
 
-Um die Segmentierung im Reporting anzuzeigen, wählen Sie die gewünschte Zielgruppe aus der Dropdownliste [!UICONTROL Zielgruppe] im Bericht der Aktivität aus.
+Um die Segmentierung im Reporting anzuzeigen, wählen Sie die gewünschte Zielgruppe aus der Dropdownliste **[!UICONTROL Zielgruppe]** im Bericht der Aktivität aus.
 
 ![reporting_audience_dropdown image](assets/reporting_audience_dropdown.png)
 

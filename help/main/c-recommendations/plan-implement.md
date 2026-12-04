@@ -20,19 +20,19 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b31c0a47b82e0b96fa061075f1b8d388b6c0b567
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '134'
-ht-degree: 18%
+source-wordcount: '127'
+ht-degree: 19%
 ---
-# Planen und Implementieren von [!DNL Recommendations] {#plan-implement}
+# [!DNL Recommendations] planen und implementieren {#plan-implement}
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, wo Sie die Anweisungen zum Planen und Implementieren von [!DNL Adobe Target Recommendations] auf Ihrer Site finden.
+**Auf dieser Seite:** Erfahren Sie, wo Sie die Anweisungen zur Planung und Implementierung von [!DNL Adobe Target Recommendations] auf Ihrer Site finden.
 
 >[!ENDSHADEBOX]
 
-Bevor Sie mit der Verwendung von [!DNL Adobe Target Recommendations] beginnen, müssen Sie mehrere Schritte auf Ihrer Site ausführen. Im [Adobe Target-Entwicklerhandbuch](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=de){target=_blank} wird beschrieben, wie Sie [!DNL Recommendations] auf Ihrer Site implementieren und wie Sie [!DNL Target] implementieren.
+Es müssen mehrere Schritte auf Ihrer Site ausgeführt werden, bevor Sie [!DNL Adobe Target Recommendations] verwenden. Im [Adobe Target-Entwicklerhandbuch](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=de){target=_blank} wird beschrieben, wie [!DNL Recommendations] auf Ihrer Site implementiert wird und wie [!DNL Target] implementiert wird.
 
-Weitere Informationen und schrittweise Anweisungen finden Sie unter [Planen und Implementieren von Recommendations](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=de){target=_blank} im *Adobe Target-*.
+Weitere Informationen und schrittweise Anweisungen finden Sie unter [Empfehlungen planen und implementieren](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=de){target=_blank}.

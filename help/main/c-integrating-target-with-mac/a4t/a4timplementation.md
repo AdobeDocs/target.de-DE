@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1048'
-ht-degree: 4%
+source-wordcount: '1025'
+ht-degree: 5%
 ---
 # Implementierung von Analytics für [!DNL Target] {#a4t-implementation}
 
@@ -71,11 +71,11 @@ Mit den folgenden Schritten wird die Integration für eine Site bereitgestellt, 
 
 1. Implementieren Sie den Besucher-ID-Service von Experience Cloud, der Benutzer über [!DNL Adobe Experience Cloud] Lösungen hinweg identifiziert. Implementieren oder migrieren Sie zur erforderlichen Version der Experience Cloud-Besucher-ID.
 
-   Einrichtungsanweisungen finden Sie unter [Implementieren des Experience Cloud ID-Service für Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=de) in der Dokumentation *Experience Cloud-Besucher-ID-Service*.
+   Setup-Anweisungen finden Sie unter [Implementieren des Experience Cloud ID-Service für Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=de).
 
 1. Aktualisieren von AppMeasurement für JavaScript oder s_code. Implementieren oder migrieren Sie zur erforderlichen Version von appMeasurement.js.
 
-   Eine neue Implementierung finden Sie unter [Übersicht über die JavaScript-Implementierung](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=de) im *Analytics-Implementierungshandbuch*. Eine Migration finden Sie unter [Migrieren nach AppMeasurement für JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=de) im selben Handbuch.
+   Eine neue Implementierung finden Sie unter [Übersicht über die JavaScript-Implementierung](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=de). Weitere Informationen zur Migration finden Sie unter [Migration zu AppMeasurement for JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=de).
 
 1. Herunterladen und Aktualisieren von at.js. Implementieren oder migrieren Sie mithilfe des Produktionskontos zur erforderlichen Version von at.js. Der Code muss nicht geändert werden.
 
@@ -115,7 +115,7 @@ Mit den folgenden Schritten wird die Integration für eine Site bereitgestellt, 
    }
    ```
 
-   Die Payload kann dann über die [Dateneinfüge-API](https://helpx.adobe.com/de/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) an [!DNL Analytics] weitergeleitet werden. Bei Aktivitäten der automatischen Zuordnung und des automatischen Targetings muss die Sitzungs-ID ebenfalls weitergeleitet werden. Weitere Informationen finden Sie unter [Berichterstellung von Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=de){target=_blank} im Handbuch *Adobe Target SDKs*.
+   Die Payload kann dann über die [Dateneinfüge-API](https://helpx.adobe.com/de/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) an [!DNL Analytics] weitergeleitet werden. Bei Aktivitäten der automatischen Zuordnung und des automatischen Targetings muss die Sitzungs-ID ebenfalls weitergeleitet werden. Weitere Informationen finden Sie unter [Berichterstellung von Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=de){target=_blank}.
 
    +++
 

@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -198,7 +198,7 @@ In der folgenden Tabelle sind die Parameter aufgeführt, die in Ihrer Domain auf
 | `at_preview_evaluate_as_true_audience_ids` | Zeichenfolge | Empty | Durch Unterstrich getrennte („_„) Liste der Segment-IDs, die immer (auf Zielgruppen- und Berichterstellungsebene) im Gültigkeitsbereich der [!DNL Target]-Anfrage als „true“ ausgewertet werden sollen. |
 | `_AT_Debug` | Zeichenfolge | Fenster oder Konsole | Konsolenprotokollierung oder neues Fenster. |
 | `adobe_mc_ref` |  |  | Übergibt gibt die verweisende URL der Standardseite an die neue Seite. Bei der Nutzung mit `AppMeasurement.js`-Version 2.1 (oder höher) verwendet [!DNL Adobe Analytics] diesen Parameterwert als Verweis-URL auf der neuen Seite. |
-| `adobe_mc_sdid` |  |  | Übergibt die [!DNL Supplemental Data Id] (SDID) und [!DNL Experience Cloud Org Id] von der Standardseite an die neue Seite. Durch Übergeben dieser IDs kann [!UICONTROL Analytics for Target] (A4T) die [!DNL Target]-Anfrage auf der Standardseite mit der [!DNL Analytics]-Anfrage auf der neuen Seite „zusammenfügen“. |
+| `adobe_mc_sdid` |  |  | Übergibt die [!DNL Supplemental Data Id] (SDID) und [!DNL Experience Cloud Org Id] von der Standardseite an die neue Seite. Durch Übergeben dieser IDs kann **[!UICONTROL Analytics for Target]** (A4T) die [!DNL Target]-Anfrage auf der Standardseite mit der [!DNL Analytics]-Anfrage auf der neuen Seite „zusammenfügen“. |
 
 +++
 
@@ -214,12 +214,12 @@ In der folgenden Tabelle sind die verschiedenen Aktivitätstypen aufgeführt und
 
 | Aktivitätstyp | at.js 1.x | at.js 2.x | Platform Web SDK |
 | --- | --- | --- | --- |
-| [!UICONTROL A/B-Test] | Ja | Ja | Ja |
-| [!UICONTROL Automatische Zuordnung] | Ja | Ja | Ja |
-| [!UICONTROL Automatisches Targeting] | Ja | Ja | Ja |
-| [!UICONTROL Automated Personalization] (AP) | Ja | Ja | Ja |
-| [!UICONTROL Experience Targeting] (XT) | Ja | Ja | Ja |
-| [!UICONTROL Multivariate Tests] (MVT) | Ja | Ja | Ja |
-| [!UICONTROL Recommendations] | Ja | Ja | Ja |
+| **[!UICONTROL A/B-Test]** | Ja | Ja | Ja |
+| **[!UICONTROL Automatische Zuordnung]** | Ja | Ja | Ja |
+| **[!UICONTROL Automatisches Targeting]** | Ja | Ja | Ja |
+| **[!UICONTROL Automated Personalization]** (AP) | Ja | Ja | Ja |
+| **[!UICONTROL Experience Targeting]** (XT) | Ja | Ja | Ja |
+| **[!UICONTROL Multivariate Tests]** (MVT) | Ja | Ja | Ja |
+| **[!UICONTROL Recommendations]** | Ja | Ja | Ja |
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

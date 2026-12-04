@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1278'
 ht-degree: 6%
@@ -51,7 +51,7 @@ Beispiele für Remote-Angebote:
 
 >[!NOTE]
 >
->Remote-Angebote können auf der Seite **[!UICONTROL Angebote]** > **[!UICONTROL Code-Angebote]** oder im [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) erstellt werden. Sie können nicht in [!UICONTROL Visual Experience Composer] (VEC) erstellt oder angewendet werden, da Inhalte an den [!DNL Target] Anfragespeicherorten eingefügt werden, die für eine globale [!DNL Target]-Anfrage höchstwahrscheinlich nicht geeignet sind.
+>Remote-Angebote können auf der Seite **[!UICONTROL Angebote]** > **[!UICONTROL Code-Angebote]** oder im [formularbasierten Experience Composer](/help/main/c-experiences/form-experience-composer.md) erstellt werden. Sie können nicht in **[!UICONTROL Visual Experience Composer]** (VEC) erstellt oder angewendet werden, da Inhalte an den [!DNL Target] Anfragespeicherorten eingefügt werden, die für eine globale [!DNL Target]-Anfrage höchstwahrscheinlich nicht geeignet sind.
 
 ## Best Practices für die Verwendung von Remote-Angeboten {#section_7718512D08E14121B6F6B8C38134F4BC}
 
@@ -71,7 +71,7 @@ Die folgenden Best Practices gelten für Remote-Angebote in -Aktivitäten.
 * Wenn sich das Angebot in derselben Domain wie die [!DNL Target] Anfragen befindet, lässt die Option **[!UICONTROL Onsite zwischengespeichert]** relative URLs für den Angebotsspeicherort zu. Wenn die Aktivität von den Staging-Servern zur Produktion wechselt, bleibt der Inhalt ohne manuelle Änderung der URL zugänglich.
 
 * Für einen Test, bei dem vom Server dynamisch generierte Daten einbezogen werden, ist die Option **[!UICONTROL Dynamisch vor Ort]** möglicherweise die richtige Wahl.
-* Um nur das Erscheinungsbild vorhandener Remote-Angebotsinhalte zu testen, verwenden Sie den [!UICONTROL Visual Experience Composer], um das Erscheinungsbild der vom Content-Management-System zurückgegebenen Inhalte zu ändern.
+* Um nur das Erscheinungsbild vorhandener Remote-Angebotsinhalte zu testen, verwenden Sie den **[!UICONTROL Visual Experience Composer]**, um das Erscheinungsbild der vom Content-Management-System zurückgegebenen Inhalte zu ändern.
 * Die [Remote-Angebotsauswahlmatrix](#reference_B23BEDD29DDD47709A7651AFD27E776B) hilft bei der Auswahl des für einen bestimmten Fall am besten geeigneten Angebotstyps. Bei Fragen wenden Sie sich an den Kundenbetreuer.
 
 ## [!UICONTROL Onsite zwischengespeichert] und [!UICONTROL Onsite Dynamic] URLs {#url-type}
@@ -126,7 +126,7 @@ Die Matrix zur Remote-Angebotsauswahl hilft bei der Entscheidung, welcher Typ de
 
 ## Remote-Angebot über die Seite [!UICONTROL Code-Angebote] erstellen {#create-from-code-offers}
 
-Ein auf der Seite [!UICONTROL Code-Angebote] erstelltes Remote-Angebot verweist auf Inhalte, die in einer CMS oder in einem anderen System gehostet werden, damit [!DNL Target] diese Inhalte in Aktivitäten bereitstellen kann.
+Ein auf der Seite **[!UICONTROL Code-Angebote]** erstelltes Remote-Angebot verweist auf Inhalte, die in einer CMS oder in einem anderen System gehostet werden, damit [!DNL Target] diese Inhalte in Aktivitäten bereitstellen kann.
 
 1. Klicken Sie auf **[!UICONTROL Angebote]** und wählen Sie anschließend die Registerkarte **[!UICONTROL Code-Angebote]** aus.
 1. Klicken Sie auf **[!UICONTROL Angebot erstellen]** > **[!UICONTROL Remote-Angebot]**.
@@ -135,9 +135,9 @@ Ein auf der Seite [!UICONTROL Code-Angebote] erstelltes Remote-Angebot verweist 
 
 1. Geben Sie im Dialogfeld **[!UICONTROL Remote-Angebot erstellen]** einen beschreibenden Namen für das Angebot ein.
 
-   Ein beschreibender Name hilft Benutzern, das Angebot schnell in der Bibliothek [!UICONTROL Angebote] zu finden.
+   Ein beschreibender Name hilft Benutzern, das Angebot schnell in der Bibliothek **[!UICONTROL Angebote]** zu finden.
 
-1. (Bedingt) Wählen Sie für ein [[!DNL Target Premium] Konto](/help/main/c-intro/intro.md#premium) den [Arbeitsbereich](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC) aus.
+1. (Bedingt) Wählen Sie für ein [[!DNL Target Premium] Konto](/help/main/c-intro/intro.md#premium) den [Arbeitsbereich](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace) aus.
 
 1. Wählen Sie den URL-Typ aus: **[!UICONTROL Onsite zwischengespeichert]** oder **[!UICONTROL Onsite Dynamic]**. Siehe [Zwischengespeicherte und dynamische Onsite-URLs](#url-type).
 
@@ -163,9 +163,9 @@ Ein Remote-Angebot kann auch erstellt werden, während eine Aktivität im [formu
 
 1. Geben Sie einen beschreibenden Namen für das Angebot ein.
 
-   Ein beschreibender Name hilft Benutzenden, das Angebot schnell in der Bibliothek [!UICONTROL Assets] zu finden.
+   Ein beschreibender Name hilft Benutzenden, das Angebot schnell in der Bibliothek **[!UICONTROL Assets]** zu finden.
 
-1. (Bedingt) Wählen Sie für ein [[!DNL Target Premium] Konto](/help/main/c-intro/intro.md#premium) den [Arbeitsbereich](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC) aus.
+1. (Bedingt) Wählen Sie für ein [[!DNL Target Premium] Konto](/help/main/c-intro/intro.md#premium) den [Arbeitsbereich](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace) aus.
 
 1. Wählen Sie den URL-Typ aus: **[!UICONTROL Onsite zwischengespeichert]** oder **[!UICONTROL Onsite Dynamic]**. Siehe [Zwischengespeicherte und dynamische Onsite-URLs](#url-type).
 
@@ -177,9 +177,9 @@ Ein Remote-Angebot kann auch erstellt werden, während eine Aktivität im [formu
 
 ## Remote-Angebote in Aktivitäten verwenden {#use-remote-offers}
 
-Remote-Angebote werden mit dem [[!UICONTROL formularbasierten Experience Composer]](/help/main/c-experiences/form-experience-composer.md) angewendet, einer nicht visuellen Benutzeroberfläche zum Erstellen von Erlebnissen und Angeboten. Der Composer ist nützlich bei [!UICONTROL A/B-Tests], [!UICONTROL Erlebnis-Targeting] (XT), [!UICONTROL Automated Personalization] (AP) und [!UICONTROL Recommendations], wenn der [!UICONTROL Visual Experience Composer] nicht verfügbar oder praktisch ist, z. B. um Erlebnisse zu erstellen, die Remote-Angebote verwenden. Remote-Angebote können derzeit nicht in [!UICONTROL Visual Experience Composer] (VEC) angewendet werden.
+Remote-Angebote werden mit dem [[!UICONTROL formularbasierten Experience Composer]](/help/main/c-experiences/form-experience-composer.md) angewendet, einer nicht visuellen Benutzeroberfläche zum Erstellen von Erlebnissen und Angeboten. Der Composer ist nützlich bei **[!UICONTROL A/B-Tests]**, **[!UICONTROL Erlebnis-Targeting]** (XT), **[!UICONTROL Automated Personalization]** (AP) und **[!UICONTROL Recommendations]**, wenn der **[!UICONTROL Visual Experience Composer]** nicht verfügbar oder praktisch ist, z. B. um Erlebnisse zu erstellen, die Remote-Angebote verwenden. Remote-Angebote können derzeit nicht in **[!UICONTROL Visual Experience Composer]** (VEC) angewendet werden.
 
-1. Erstellen oder bearbeiten Sie eine Aktivität im [!UICONTROL formularbasierten Experience Composer].
+1. Erstellen oder bearbeiten Sie eine Aktivität im **[!UICONTROL formularbasierten Experience Composer]**.
 
    Eine detaillierte schrittweise Anleitung finden Sie unter [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md).
 

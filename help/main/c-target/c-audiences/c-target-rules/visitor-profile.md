@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '251'
 ht-degree: 36%
@@ -35,13 +35,13 @@ Erstellen Sie Zielgruppen in [!DNL Adobe Target], um Besuchende anzusprechen, di
 
    Die Parameter des Besucherprofils werden über die Mbox (Profil) übergeben. Sie können neue oder zurückkehrende Besucher als Ziel auswählen oder alle Benutzer einschließen.
 
-   * [!UICONTROL Neuer Besucher]
-   * [!UICONTROL Wiederkehrender Besucher]
-   * [!UICONTROL In anderen Tests]
-   * [!UICONTROL Nicht in anderen Tests]
-   * [!UICONTROL Erste Seite der Sitzung]
-   * [!UICONTROL Nicht die erste Seite der Sitzung]
-   * [!UICONTROL Kategorieaffinität]
+   * **[!UICONTROL Neuer Besucher]**
+   * **[!UICONTROL Wiederkehrender Besucher]**
+   * **[!UICONTROL In anderen Tests]**
+   * **[!UICONTROL Nicht in anderen Tests]**
+   * **[!UICONTROL Erste Seite der Sitzung]**
+   * **[!UICONTROL Nicht die erste Seite der Sitzung]**
+   * **[!UICONTROL Kategorieaffinität]**
 
    Für jeden Mbox-Aufruf mit neuem `mboxPC`-Wert wird ein Besucherprofil im lokalen Edge-Speicher erstellt. Nach 30 Minuten Inaktivität wird das Profil in der Datenbank [!DNL Target] gespeichert und kann von anderen Edges aus aufgerufen werden.
 

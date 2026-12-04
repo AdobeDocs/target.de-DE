@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%
@@ -167,7 +167,7 @@ Aktualisieren Sie die Aktivität am besten mithilfe derselben Methode (Benutzero
 Nachdem Sie in [!DNL Target] als Benutzer hinzugefügt wurden, benötigen Sie die Rolle **[!UICONTROL Genehmiger]**, um Aktivitäten zu erstellen.
 
 * Bitten Sie den Administrator Ihres Kontos, Sie zu einer genehmigenden Person zu machen.
-* Falls Sie selbst der Administrator sind, erteilen Sie sich die Rolle **[!UICONTROL Genehmiger]** unter **[!UICONTROL Administration]** > **[!UICONTROL Benutzer]** in [!DNL Target]. Siehe [Zuweisen der Rolle „Genehmigende Person“](/help/main/administrating-target/start-target.md#task_15CAA437A71444E2932B333D5E66A3C7).
+* Falls Sie selbst der Administrator sind, erteilen Sie sich die Rolle **[!UICONTROL Genehmiger]** unter **[!UICONTROL Administration]** > **[!UICONTROL Benutzer]** in [!DNL Target]. Siehe [Zuweisen der Rolle „Genehmigende Person“](/help/main/administrating-target/start-target.md#assign-approver).
 
 +++
 

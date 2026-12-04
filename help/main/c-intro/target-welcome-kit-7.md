@@ -1,7 +1,7 @@
 ---
 keywords: Welcome Kit; Target Welcome Kit; Intro; Einführung; Erste Schritte
-description: Beginnen wir nun mit Ihrer ersten Aktivität in Adobe [!DNL Target], damit Sie schon bald einen ROI aus Ihrer Investition erzielen können.
-title: Ich möchte meine erste Aktivität in Target erstellen. Wo beginne ich?
+description: Beginnen Sie mit einer ersten Aktivität in Adobe [!DNL Target], um einen ROI aus der Investition zu erzielen.
+title: 'Kapitel 7: Erstellen und Ausführen Ihrer ersten [!DNL Target]-Aktivität'
 feature: Overview
 role: User
 level: Beginner
@@ -27,107 +27,112 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '1754'
-ht-degree: 69%
+source-wordcount: '1596'
+ht-degree: 13%
 ---
-# Kapitel 7: Erstellen und Ausführen Ihrer ersten [!DNL Target]-Aktivität
 
-Sie möchten nun mit Ihrer ersten Aktivität in [!DNL Target] beginnen? Exzellent. Am besten nehmen wir uns eine Aktivität für Ihre Website, Ihre mobile Site oder Ihre mobile App vor, die nicht übermäßig komplex ist, Ihnen aber einen schnellen ROI bietet und Sie das Potenzial des Testens und Personalisierens mit [!DNL Target] ahnen lässt. Je nach Organisation und geschäftlichem Schwerpunkt könnten Sie mit Ihrer ersten Aktivität drei verschiedene Routen einschlagen.
+# Kapitel 7: Erstellen und Ausführen Ihrer ersten [!DNL Target]-Aktivität {#welcome-kit-7}
 
-Entscheidend für Ihre erste Aktivität ist jedoch die Festlegung einer Baseline für die Geschäftsmetrik, die Sie verbessern möchten - Umsatz, Clickthroughs, Formularübermittlungen, abgeschlossene Registrierungen usw. Bei einem A/B-Test können Sie das aktuelle Erlebnis oder Angebot häufig als „Kontrolle“ verwenden und die Wirkung einer Varianz dieses Erlebnisses oder Angebots daran messen. Bei den meisten Personalisierungsaktivitäten werden Sie jedoch im Idealfall die Leistung des aktuellen Erlebnisses bestimmen, bevor Sie eine personalisierte Version davon starten. Nur so können Sie die Wirksamkeit der Personalisierung messen.
+>[!BEGINSHADEBOX]
 
-## Route 1: A/B-Test zur Messung des gesamten Besucher-Traffics
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Route auswählen, eine Idee generieren und eine erste [!DNL Target]-Aktivität mit dem Aktivitätsplaner planen, bevor Sie sie erstellen und starten.
 
-Sie können eine grundlegende [A/B-Testaktivität](/help/main/c-activities/t-test-ab/test-ab.md) einrichten, mit der Sie eine Varianz eines Angebots oder Erlebnisses mit einer oder mehreren anderen Varianzen vergleichen, um festzustellen, welche dieser Varianzen Ihre Besucher bevorzugen. Wenn Sie nur nach der erfolgreichsten Variante suchen, können Sie im zweiten Schritt des A/B-Testsetups auf [Automatische Zuordnung](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) klicken, um schnellere Ergebnisse zu erzielen.
+>[!ENDSHADEBOX]
 
-Beispiel: Ein Medienunternehmen testet Varianzen seiner aktuellen Version eines Geschenk-Abo-Angebots auf der Homepage seiner Website bzw. mobilen Site, um festzustellen, welche Varianz mehr Besucher veranlasst, das Geschenk-Abo zu erwerben. Bei Auswahl der Option „Automatische Zuordnung“ verlagert die Aktivität während der Testausführung mehr Traffic auf die erfolgreichste Varianz. Andernfalls müssen Sie die erfolgreichste Varianz nach Abschluss des Tests manuell live schalten.
+Eine erste [!DNL Target]-Aktivität für eine Website, eine mobile Site oder eine mobile App muss nicht übermäßig komplex sein, kann aber einen schnellen ROI bieten und das Potenzial des Testens und Personalisierens mit [!DNL Target] aufzeigen. Je nach Organisation und Fokus gibt es drei Routen für die erste Aktivität.
 
-## Route 2: Personalisierung für eine bestimmte Zielgruppe
+Entscheidend für eine erste Aktivität ist die Festlegung einer Baseline für die Geschäftsmetrik zur Verbesserung von Aktivitäten wie Umsatz, Clickthroughs, Formularübermittlungen oder abgeschlossenen Registrierungen. Bei einem A/B-Test kann das aktuelle Erlebnis oder Angebot häufig als „Kontrolle“ verwendet werden, an der die Wirkung einer Variante dieses Erlebnisses oder Angebots gemessen wird. Bei den meisten Personalisierungsaktivitäten wird die Leistung des aktuellen Erlebnisses idealerweise vor dem Start einer personalisierten Version bestimmt. Auf diese Weise lässt sich die Wirkung der Personalisierung messen.
 
-Sie können eine [Erlebnis-Targeting](/help/main/c-activities/t-experience-target/experience-target.md) (XT)-Aktivität einrichten, die auf eine bestimmte Zielgruppe ausgerichtet ist, von der Sie wissen, dass sie für Sie wertvoll ist. Diese Aktivität beinhaltet ein Angebot oder Erlebnis, von dem Sie meinen, dass es Anklang bei dieser Zielgruppe findet.
+## Route für die erste Aktivität wählen
+
+### Route 1: A/B-Test zur Messung des gesamten Besucher-Traffics
+
+Eine grundlegende [A/B-Testaktivität](/help/main/c-activities/t-test-ab/test-ab.md) testet eine Varianz eines Angebots oder Erlebnisses mit einer oder mehreren anderen Varianzen, um festzustellen, welche dieser Varianzen Besucher bevorzugen. Wenn nur die erfolgreichste Variante benötigt wird, kann KI durch die Auswahl von [Automatische Zuordnung](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) im zweiten Schritt des A/B-Testsetups schnellere Ergebnisse erzielen.
+
+Beispiel: Ein Medienunternehmen testet Varianzen seiner aktuellen Version eines Geschenk-Abo-Angebots auf der Homepage seiner Website bzw. mobilen Site, um festzustellen, welche Varianz mehr Besucher veranlasst, das Geschenk-Abo zu erwerben. Bei der automatischen Zuordnung verlagert die Aktivität während der Testausführung mehr Traffic auf die erfolgreichste Variante. Andernfalls wird das erfolgreichste Erlebnis nach Abschluss des Tests manuell live geschaltet.
+
+### Route 2: Personalisierung für eine bestimmte Zielgruppe
+
+Eine [Erlebnis-Targeting](/help/main/c-activities/t-experience-target/experience-target.md) (XT)-Aktivität richtet sich an eine bestimmte Zielgruppe, von der bekannt ist, dass sie für ein Angebot oder Erlebnis wertvoll ist, von dem bekannt ist, dass sie bei ihr Anklang findet.
 
 Beispiel: Eine Fluggesellschaft möchte ihre Platin-Mitglieder mit einem speziellen Angebot belohnen und sie stärker an sich binden und bietet ihnen beim nächsten Kauf eines Flugtickets die doppelte Punktzahl.
 
-## Route 3: Maßstabsgerechte Personalisierung für einzelne Besucher durch KI und Automatisierung
+### Route 3: Anwendung von KI und Automatisierung zur skalierten Personalisierung auf einzelne Besucher
 
-Mit einer KI-gesteuerten Aktivität können Sie jedem Besucher das beste Erlebnis aus mehreren Varianzen bereitstellen. Dazu wählen Sie im zweiten Schritt des A/B-Testsetup-Workflows die Option [Automatisches Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md) aus. Die Verwendung von automatischem Targeting kann bei Ihrer ersten Aktivität äußerst nützlich sein, wenn Sie nicht wissen, welches Erlebnis bei verschiedenen Besuchern Anklang findet. Bei automatischem Targeting überlassen Sie Machine-Learning-Algorithmen die Bewertung prädiktiver Attribute in Echtzeit. Machine Learning stellt also fest, welche Attribute Ihrer Besucher für die Ermittlung des bereitzustellenden Erlebnisses am wichtigsten sind.
+Eine KI-gesteuerte Aktivität kann jedem Besucher das beste Erlebnis aus mehreren Varianten bieten, indem im zweiten Schritt des A/B-Testsetups die Option [Automatisches Targeting](/help/main/c-activities/auto-target/auto-target-to-optimize.md) ausgewählt wird. Die Verwendung von automatischem Targeting ist für eine erste Aktivität nützlich, wenn nicht bekannt ist, welches Erlebnis bei verschiedenen Besuchern Anklang findet. Mit automatischem Targeting bewertet und bewertet maschinelles Lernen prädiktive Attribute in Echtzeit und bestimmt, welche Attribute der Besucher für die Entscheidung über das bereitzustellende Erlebnis am wichtigsten sind.
 
 Beispiel: Ein Telekommunikationsunternehmen, das verschiedene Telefonmarken und -modelle vertreibt, aktiviert automatisches Targeting, um mithilfe von Automatisierung und Machine Learning zu ermitteln, welches von vier Erlebnissen oder Angeboten auf seiner Homepage bzw. auf dem Startbildschirm seiner mobilen App am meisten Anklang bei seinen vielfältigen Besuchern findet.
 
 ## Entwickeln einer Aktivitätsidee
 
-Nun gut: Sie könnten nun einfach testen, welche Wirkung die Änderung Ihrer Schaltflächenfarbe hat. Was halten Sie aber davon, etwas zu testen und zu personalisieren, das wirkliches Potenzial hat zu zeigen, welche Macht [!DNL Target] hat, die Nadeln der Geschäftsmetriken, die für Ihr Unternehmen wirklich bedeutend sind, nach oben zu treiben? Etwas, das die Augenbrauen Ihrer Führungskräfte und Geschäftsleiter in der Vorstandsetage tatsächlich nach oben zieht.
+Ein einfacher Test zur Änderung der Schaltflächenfarbe oder Kopie ist möglich, aber ein Test, der zeigt, wie [!DNL Target] die wichtigen Geschäftsmetriken verschieben kann, ist wertvoller. Idealerweise lenkt die Aktivität auch die Aufmerksamkeit der Führungskräfte in der C-Suite und der Führungskräfte in den Geschäftsbereichen auf sich.
 
-In dieser Liste geben wir Ihnen einige Tipps für die Entwicklung einer Aktivitätsidee, die einfach umzusetzen ist, aber eine große Wirkung auf die Geschäftsmetriken haben kann:
+Im Folgenden finden Sie einige Möglichkeiten, um Aktivitätsideen zu entwickeln, die einfach zu implementieren sind, aber eine große geschäftliche Auswirkung haben können:
 
-* **Nutzen Sie, was Sie kennen.** Vielleicht kennen Sie Ihre Kunden gut und haben bereits eine Vorstellung davon, was bei ihnen auf Anklang stößt. Nutzen Sie Ihr Wissen für die Entwicklung personalisierter Erlebnisse.
-* **Analyselösung verwenden.** Suchen Sie nach den Stellen auf Ihrer Site, an denen Kunden einen Kaufvorgang abgebrochen oder eine Seite verlassen haben. Überprüfen Sie diese Seiten und stellen Sie eine Hypothese dazu auf, weshalb Ihre Kunden diese Seiten vor der Durchführung der gewünschten Aktion verlassen haben.
-* **Nutzen Sie Ihre eigene Urteilskraft.** Sehen Sie sich die wichtigsten Seiten Ihrer Website an und hören Sie in puncto notwendiger Verbesserungen auf Ihr Bauchgefühl. Vielleicht ist eine Produktdetailseite zu überfüllt und wortreich, vereinfachen Sie sie. Vielleicht ist die Kauf-Schaltfläche nur schwer zu finden. Verschieben Sie sie an eine augenfälligere Stelle.
-* **Sehen Sie sich die Mitbewerber an.** Ein schneller Blick auf die Websites Ihrer Konkurrenten zeigt Ihnen womöglich bereits Designs, Angebote, Kopien und andere Elemente, die Sie als hoch wirksam in puncto Geschäftsergebnisse überzeugen. Überlegen Sie, wie Sie diese Ansätze auf Ihrer Website umsetzen könnten.
-* **Greifen Sie das Feedback Ihrer Kunden auf.** Vielleicht wissen Sie aus Kundenumfragen oder Auswertungen von Kundendienstanrufen bereits, wo Ihre Kunden Spielraum für eine Verbesserung ihres Erlebnisses sehen. Identifizieren Sie einen wirklichen, vielfach erwähnten Schmerzpunkt und entwickeln Sie ein Erlebnis, das diesen beseitigt.
+* **Verwenden Sie, was bereits bekannt ist.** Die Kunden sind vielleicht schon sehr gut bekannt und haben ein Gespür dafür, was bei ihnen auf Anklang stößt. Nutzen Sie Ihr Wissen für die Entwicklung personalisierter Erlebnisse.
+* **Analyselösung verwenden.** Suchen Sie nach den Stellen auf der Site, an denen Kunden einen Kaufvorgang abgebrochen oder eine Seite verlassen haben. Überprüfen Sie die Seiten und stellen Sie eine Hypothese dazu auf, was dazu führen könnte, dass sie beendet werden, bevor Sie die gewünschte Aktion ausführen.
+* **Beobachtung verwenden.** Sehen Sie sich die wichtigsten Seiten der Website an und hören Sie in puncto notwendiger Verbesserungen auf Bauchgefühl. Eine Produktdetailseite ist möglicherweise zu überfüllt und wortreich, vereinfachen Sie sie also. Eine Kaufschaltfläche ist möglicherweise schwer zu finden. Verschieben Sie sie daher an eine auffälligere Position.
+* **Sehen Sie sich die Mitbewerber an.** Ein schneller Blick auf die Websites von Mitbewerbern zeigt Ihnen womöglich Designs, Angebote, Kopien und andere Elemente, die für Geschäftsergebnisse äußerst effektiv sind. Überlegen Sie, wie Sie diese Ansätze auf der Website ausprobieren können.
+* **Kunden-Feedback verwenden.** Kunden haben möglicherweise im Rahmen einer Online-Umfrage oder bei Kundendienstanrufen Verbesserungen an ihrem Erlebnis vorgeschlagen. Identifizieren Sie einen wirklichen, vielfach erwähnten Schmerzpunkt und entwickeln Sie ein Erlebnis, das diesen beseitigt.
 
-Vergessen Sie nicht, dass Sie bei der Vorstellung Ihrer Testidee in der Lage sein sollten zu erklären – idealerweise unterstützt durch Daten –, weshalb die von Ihnen vorgeschlagene Testidee Ihrer Meinung nach das Kundenerlebnis und die für Ihr Unternehmen wichtigen Metriken verbessern kann.
+Eine vorgeschlagene Testidee sollte erklärbar sein, idealerweise mit Daten, und zwar im Hinblick darauf, warum sie das Kundenerlebnis und die für das Unternehmen wichtigen Metriken verbessern kann.
 
-## Planen Ihrer Aktivität mit dem Aktivitätsplaner
+## Planen der Aktivität mit dem Aktivitätsplaner
 
-Wir haben den [Adobe Target-Aktivitätsplaner](/help/main/assets/activity-planner.pdf) als eigenständige PDF einbezogen, die Sie speichern und immer wieder verwenden können. Klicken Sie auf den Link, um die PDF-Datei anzuzeigen. Klicken Sie mit der rechten Maustaste, um die Datei herunterzuladen.
-
-Für die Planung einer effektiven Aktivität sollten Sie alle Bereiche des Planers ausfüllen. Nutzen Sie dieses Tool, während Sie gemeinsam mit Ihren Kollegen über Ihre Test- und Personalisierungsaktivitäten diskutieren.
+Der [Adobe Target-Aktivitätsplaner](/help/main/assets/activity-planner.pdf) ist als eigenständige PDF enthalten, die gespeichert und immer wieder verwendet werden kann. Klicken Sie auf den Link, um die PDF-Datei anzuzeigen, und klicken Sie mit der rechten Maustaste, um sie herunterzuladen. Jeder Bereich des Planers muss ausgefüllt werden, um eine effektive Aktivität auszuführen. Verwenden Sie den Planer, wenn Sie Ideen für Test- und Personalisierungsaktivitäten mit anderen austauschen.
 
 ![Adobe Target-Aktivitätsplaner](/help/main/c-intro/assets/activity-planner.png)
 
-Die folgenden Gedanken sollten in jeden Bereich des Planers einfließen:
+Die folgende Liste beschreibt die Denkart, die in jeden Bereich des Planers geht:
 
-### Was kann verbessert werden?
+* **Was kann verbessert werden?**
 
-Legen Sie fest, welchen Kanal oder Touchpoint Sie verbessern möchten. Tragen Sie die URL des Elements im Planer ein oder beschreiben Sie das Element. In diesem Fall fügen Sie die URL der Web-Seite hinzu, für die Sie eine Testvariante oder ein personalisiertes Erlebnis erstellen möchten.
+  Select : Der Kanal oder Touchpoint zur Verbesserung. Tragen Sie die URL des Elements im Planer ein oder beschreiben Sie das Element. Fügen Sie in diesem Fall die URL der Web-Seite hinzu, für die eine Testvarianz oder ein personalisiertes Erlebnis geplant ist.
 
-### Wie lautet Ihre Hypothese?
+* **Wie lautet Ihre Hypothese?**
 
-Beschreiben Sie das Problem des aktuellen Website-Erlebnisses genau – mit Angabe der Daten oder Quellen, durch die Sie auf dieses Problem aufmerksam wurden. Beschreiben Sie, was Sie ändern möchten und weshalb Sie meinen, dass sich das Kundenerlebnis dadurch verbessert. Beschreiben Sie abschließend das erwartete Ergebnis. Formulieren Sie dabei auch den Geschäftswert (in Erfolgsmetriken), den Sie meinen, mit diesem neuen Erlebnis erzielen zu können.
+  Erklären Sie das Problem mit dem aktuellen Web-Seiten-Erlebnis klar und deutlich, einschließlich der Daten oder Quellen, die zur Identifizierung des Problems verwendet werden. Erläutern Sie, was geändert werden soll und warum die Änderung das Kundenerlebnis verbessern soll. Beschreiben Sie abschließend das erwartete Ergebnis und den Geschäftswert (in Form von Erfolgsmetriken), den das neue Erlebnis bieten soll.
 
-### Welche Art von Aktivität benötigen wir?
+* **Welche Art von Aktivität ist erforderlich?**
 
-Wählen Sie den beabsichtigten Aktivitätstyp aus. Informationen zu den verfügbaren Aktivitätstypen finden Sie im Thema [Target-Aktivitätstypen](/help/main/c-activities/target-activities-guide.md) sowie im Kapitel [Adobe Target auf einen Blick](/help/main/c-intro/target-welcome-kit-2.md).
+  Select aktiviert das Kontrollkästchen des auszuführenden Aktivitätstyps. [Target-Aktivitätstypen](/help/main/c-activities/target-activities-guide.md) und [Kapitel 2: Target auf einen Blick](/help/main/c-intro/target-welcome-kit-2.md) beschreiben die verschiedenen verfügbaren Aktivitätstypen.
 
-### An welche Zielgruppe richtet sich die Aktivität?
+* **Wer ist die Zielgruppe?**
 
-In einen A/B-Test mit einem Kontrollerlebnis und einer Varianz könnten Sie beispielsweise die gesamte Besucher-Population einbeziehen. Standardmäßig leitet [!DNL Target] 50 Prozent des Traffics dem Kontrollerlebnis und 50 Prozent der Varianz zu. Bei einer Personalisierung können Sie jedoch die Zielgruppe(n) beschreiben, an die sich die Personalisierung richtet. Wenn Sie KI nutzen möchten, können Sie einfach anmerken, dass Sie KI für die Personalisierung für einzelne Besucher verwenden werden. In Ihrer Hypothese sollten Sie unbedingt auch angeben, weshalb Sie für eine Aktivität eine bestimmte Zielgruppe auswählen (sofern Sie eine auswählen).
+  In einen A/B-Test mit einem Kontrollerlebnis und einer Variante kann beispielsweise die gesamte Besucherpopulation einbezogen werden. Standardmäßig leitet [!DNL Target] 50 Prozent des Traffics dem Kontrollerlebnis und 50 Prozent der Varianz zu. Beschreiben Sie bei der Personalisierung die Zielgruppe(n), für die die Personalisierung durchgeführt werden soll(en). Beachten Sie bei der Verwendung von KI, dass KI für den einzelnen Benutzer personalisiert wird. Die Hypothese sollte angeben, warum eine bestimmte Zielgruppe für eine Aktivität ausgewählt wird, sofern eine ausgewählt wird.
 
-### Anhand welcher primären Metrik soll die Wirkung der Aktivität gemessen werden?
+* **Was sind die primären und sekundären Metriken zur Messung der Wirkung der Aktivität?**
 
-Beschreiben Sie die Geschäftsmetrik(en), die Sie als Indikator für den Erfolg Ihrer Aktivität verwenden möchten. Beispielsweise die Steigerung des Umsatzes pro Besucher (RPV), die Steigerung der Konversionsrate oder die Steigerung des durchschnittlichen Bestellwerts (AOV). Je besser sich die Wirkung auf das Geschäftsergebnis abstimmen lässt, desto besser. Wenn Sie also die Wirkung auf den Umsatz abstimmen können, ist das ideal.
+  Beschreiben Sie die Geschäftsmetriken, die den Erfolg der Aktivität anzeigen, z. B. gestiegener Umsatz pro Besucher (RPV), Konversionsrate oder durchschnittlicher Bestellwert (AOV). Je stärker die Auswirkungen mit dem Geschäftsergebnis verknüpft sind, desto besser. Daher ist es ideal, die Auswirkungen mit dem Umsatz zu verknüpfen.
 
-### Und wie lautet die sekundäre Metrik?
+  Die sekundären Metriken verfolgen denselben Ansatz. Select : Eine Metrik, mit der die Auswirkungen der Aktivität auf das Unternehmen gemessen werden können.
 
-Hier gilt das Gleiche wie für die primäre Metrik. Wählen Sie eine Metrik aus, mit der Sie die Auswirkung der Aktivität auf das Unternehmen messen möchten.
+* **Welche Ressourcen und Teams müssen einbezogen werden?**
 
-### Welche Ressourcen oder Teams müssen einbezogen werden?
+  Wenn für die Aktivität die Unterstützung eines Designers, eines Web-Entwicklers oder eines Datenanalytikers erforderlich ist, dokumentieren Sie dies hier. Beschreiben Sie dabei, was im Rahmen der Aktivität getan werden muss.
 
-Wenn Sie für Ihre Aktivität die Unterstützung eines Designers, eines Web-Entwicklers oder eines Datenanalytikers benötigen, dokumentieren Sie dies hier. Beschreiben Sie auch deren Aufgaben im Rahmen der Aktivität.
+* **Wie lange muss dieser Test ausgeführt werden, um einen signifikanten Wert zu erreichen, wenn ein Test ausgeführt wird?**
 
-### Wenn ein Test ausgeführt wird: Wie lange sollte dieser ausgeführt werden, um zu einem signifikanten Ergebnis zu führen?
+  Um aus dem Test einen statistisch signifikanten Schluss ziehen zu können, ist eine gewisse Besucherzahl in der Testpopulation erforderlich. Mit nur zwei Teilnehmern wäre beispielsweise das Vertrauen in die Ergebnisse gering.
 
-Um aus dem Test einen statistisch signifikanten Schluss ziehen zu können, muss in die Testpopulation eine gewisse Anzahl an Besuchern einfließen. Überlegen Sie: Können Sie dem Ergebnis trauen, wenn nur zwei Personen an dem Test teilnehmen?
+  [!DNL Target] stützt sich bei der Bestimmung, ob die Ergebnisse eines Tests statistisch gültig sind, auf statistische Prinzipien. Der [!DNL Adobe Target] [Rechner für den Stichprobenumfang](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) hilft dabei, die Dauer eines Tests auf Grundlage der in den Ergebnissen erforderlichen Konfidenz zu bestimmen. Klicken Sie auf den Link **[!UICONTROL Weitere Informationen]** in diesem Feld des Planers, um den Rechner zu öffnen.
 
-[!DNL Target] stützt sich bei der Bestimmung, ob ein Test statistisch relevant ist, auf statistische Prinzipien. Der [!DNL Adobe Target] [Rechner für den Stichprobenumfang](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) hilft Ihnen, die Dauer einer Testausführung auf Grundlage der benötigten Konfidenz in die Ergebnisse zu bestimmen. Klicken Sie auf den Link [!UICONTROL Weitere Informationen] in diesem Feld, um den Rechner zu öffnen.
+* **Wie wichtig ist diese Aktivität?**
 
-### Wie wichtig ist diese Aktivität?
+  Keine Organisation verfügt über unbegrenzte Ressourcen, um alle nur denkbaren Test- und Personalisierungsaktivitäten tatsächlich zu verwirklichen. Verwenden Sie diesen Bereich, um eine Zahl zuzuweisen, z. B. zwischen 1 und 5, oder eine Bezeichnung wie „niedrig“, „mittel“ oder „hoch“, die die relative Bedeutung der Aktivität für das Unternehmen widerspiegelt. In vielen Fällen wird eine Aktivität priorisiert, indem der Aufwand, der Zeitaufwand und die Kosten für die Einrichtung der Aktivität im Vergleich zu dem Nutzen, den sie möglicherweise bringt, berücksichtigt werden.
 
-Keine Organisation verfügt über unbegrenzte Ressourcen, um alle nur denkbaren Test- und Personalisierungsaktivitäten tatsächlich zu verwirklichen. Vergeben Sie in diesem Bereich eine Zahl, z. B. zwischen 1 und 5, oder eine andere Art von Bewertung für die relative Bedeutung dieser Aktivität für das Unternehmen, z. B. „niedrig“, „mittel“ oder „hoch“. Bei der Priorisierung einer Aktivität empfiehlt es sich, den Aufwand, die Zeit und die Kosten für die Einrichtung der Aktivität dem Nutzen der Aktivität für das Unternehmen gegenüberzustellen.
+* **Wie sehen die Ergebnisse aus?**
 
-### Was sind die Ergebnisse?
+  Dokumentieren Sie nach Abschluss der Aktivität die Ergebnisse, indem Sie sie an die ursprüngliche Hypothese, alle wichtigen Zielgruppen der Aktivität und die oben genannten primären und sekundären Erfolgsmetriken binden. [Kapitel 8: Kommunikation Ihrer Aktivitätsergebnisse](/help/main/c-intro/target-welcome-kit-8.md) beschreibt, wie diese Ergebnisse kommuniziert werden.
 
-Nach Abschluss der Aktivität müssen Sie die Ergebnisse dokumentieren. Stellen Sie sicher, dass Sie eine Verbindung zwischen den Ergebnissen und der ursprünglichen Hypothese, allen wichtigen Zielgruppen der Aktivität und der oben genannten primären und sekundären Erfolgsmetrik herstellen, die Sie für die Bewertung des Aktivitätsergebnisses verwenden wollten. Im nächsten Kapitel sprechen wir über die Kommunikation dieser Ergebnisse im Unternehmen.
+* **Was muss in der Aktivität verfeinert werden? Was sind die nächsten Schritte?**
 
-### Wie kann die Aktivität verbessert werden? Was sind die nächsten Schritte?
+  Aktivitätsergebnisse liefern oft Einblicke in die nächsten Aktionen. Wenn eine Erlebnisvariante sehr erfolgreich war, könnte es sich lohnen, sie in die Website zu codieren. Es könnte Möglichkeiten geben, diesen Erfolg auf andere ähnliche Seiten anzuwenden. Die Ergebnisse können auch auf weitere Arbeiten hinweisen, die zur Verbesserung des Kundenerlebnisses auf der Seite erforderlich sind. Verwenden Sie diesen Bereich, um die wichtigsten Erkenntnisse aus der Aktivität und die darauf basierenden Maßnahmen zu dokumentieren.
 
-Die Ergebnisse einer Aktivität liefern oft Einblicke in Aktionen, die als Nächstes notwendig sind. Wenn eine Erlebnisvarianz sehr erfolgreich war, sollten Sie diese auf Ihrer Website hart codieren. Möglicherweise sehen Sie auch Möglichkeiten, diesen Erfolg auf ähnliche Seiten zu übertragen. Vielleicht deuten die Ergebnisse aber auch darauf hin, dass am Kundenerlebnis dieser Seite noch sehr viel mehr optimiert werden muss. Verwenden Sie diesen Bereich, um wichtige Erkenntnisse aus der Aktivität zu dokumentieren und zu dokumentieren, was Sie auf der Grundlage dieser Erkenntnisse tun werden.
+## Target öffnen und die Aktivität erstellen und starten
 
-## Öffnen von [!DNL Target] und Erstellen und Starten Ihrer Aktivität
-
-Sie haben den Aktivitätsplaner ausgefüllt. Jetzt ist es an der Zeit, mit der Lösung zu beginnen und Ihre Aktivität zu erstellen. Mit [!DNL Target] können Sie Ihre Web-Seite im [!UICONTROL Visual Experience Composer] ganz einfach ändern.
+Erstellen Sie nach Abschluss des Aktivitätsplaners die Aktivität in [!DNL Target]. In [!DNL Target] kann eine Web-Seite im [Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md#vec-overview) geändert werden. Eine schrittweise Anleitung finden Sie unter [Erstellen einer A/B-Test-Aktivität](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md#create-ab-activity).
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-7.md}}

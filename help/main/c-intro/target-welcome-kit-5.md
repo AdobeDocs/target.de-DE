@@ -1,7 +1,7 @@
 ---
 keywords: Welcome Kit; Target Welcome Kit; Intro; Einführung; Erste Schritte
 description: Wo finde ich Ideen und Anregungen für meine Test- und Personalisierungsaktivitäten mit Adobe Target?
-title: Wo finde ich Ideen für meine Test- und Personalisierungsinitiativen?
+title: 'Kapitel 5: Ideen für Test- und Personalisierungsaktivitäten'
 feature: Overview
 role: User
 level: Beginner
@@ -27,76 +27,95 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '1077'
-ht-degree: 91%
+source-wordcount: '1140'
+ht-degree: 21%
 ---
-# Kapitel 5: Ideen für Test- und Personalisierungsaktivitäten
 
-Diese Test- und Personalisierungsideen, inspiriert durch echte Aktivitäten unserer Kunden, die bereits bewiesen haben, dass sie Konversionsraten und Umsätze steigern, möchten wir Ihnen als Inspiration für eigene [!DNL Target]-Aktivitäten unbedingt ans Herz legen. Auch wenn die Idee mit ein wenig Kreativität und Brainstorming nicht ganz zu Ihrem Unternehmen passt, sollten Sie erwägen, eine Aktivität zu entwickeln, die auf dem Geist der Test- oder Personalisierungsidee basiert.
+# Kapitel 5: Ideen für Test- und Personalisierungsaktivitäten {#welcome-kit-5}
 
-## Idee 1: Testen Sie die Personalisierung der Customer Journey.
+>[!BEGINSHADEBOX]
 
-Steigern Sie Ihre Konversionsrate und Umsätze durch ein maßgeschneidertes kreatives Journey- und Markenerlebnis, das bei Ihren Website-Besuchern Anklang findet und Ihre Geschäftsziele unterstützt. Testen Sie diese personalisierte Journey dann durch einen Vergleich mit statischen oder zufällig bereitgestellten Erlebnissen. Optimieren Sie die Personalisierung durch die Ermittlung und Erstellung von Zielgruppen, für die Sie die Personalisierung in [!DNL Adobe Audience Manager] mittels der Daten von Zweit- und Drittanbietern noch verfeinern können.
+**Auf dieser Seite:** Erhalten Sie neun Test- und Personalisierungsideen, die von echten Kundenaktivitäten inspiriert wurden, und Best Practices für die Testdauer.
 
-Führen Sie nach der Festlegung Ihrer Zielgruppen weitere Benutzererlebnistests und Marktforschungen durch, um herauszufinden, was Ihre Zielgruppen zu einer Reaktion veranlasst, und entwickeln Sie entsprechend die Erlebnisse, mit denen Sie sie innerhalb ihrer Journey ansprechen wollen.
+>[!ENDSHADEBOX]
 
-Ein Telekommunikationsunternehmen beispielsweise könnte für einen Besucher, der in die Zielgruppe „ernsthafter Gamer“ fällt, ein Erlebnis auf seiner Unternehmenswebsite mit Kopien und Bildern bereitstellen, die bei Spielern Resonanz finden und sein Angebot für einen Hochgeschwindigkeits-Internetzugang unterstützen.
+Diese Test- und Personalisierungsideen sind von echten Aktivitäten von Kunden inspiriert, die Konversionsraten und Umsätze steigern. Sie sind es wert, sie als Inspiration für [!DNL Target] Aktivitäten auszuprobieren oder zu verwenden. Selbst wenn eine Idee für ein Unternehmen nicht genau geeignet ist, kann Brainstorming zu einer Aktivität führen, die auf dem Geist der Test- oder Personalisierungsidee basiert.
 
-## Idee 2: Gehen Sie für Erst- und Bestandskunden nach unterschiedlichen Targeting-Strategien vor.
+## Personalisierung
 
-Digitale Marketer erkennen intuitiv, dass Bestandskunden wertvoller sind als Neukunden, aber meist entwerfen sie keine Strategie, die Marketing-Programme für die Bindung bestehender Kunden priorisiert. Diesen häufigen Unterlassungsfehler vermeiden Sie, indem Sie Ihre Metriken zu Bestandskunden analysieren, um festzustellen, wie sich die Ihrem Unternehmen treuen Kunden auf Ihrer Site verhalten. Erstellen Sie anhand der daraus gewonnenen Erkenntnisse zielgerichtete Kampagnen für Besucher mit einem oder zwei Käufen – mit Kaufanreizen, die sie zu weiteren Site-Besuchen anregen.
+Die folgenden Ideen konzentrieren sich auf die Bereitstellung verschiedener Erlebnisse für verschiedene Besucher.
 
-## Idee 3: Testen Sie Ihr Website-Design.
+### Testen der Personalisierung von Kunden-Journey
 
-Testen Sie Ihr Website-Design mehrmals, um Benutzerkonversion und Kundeninteraktion zu steigern. Untersuchen Sie zunächst die wichtigsten Aktionen Ihrer Besucher und testen Sie beispielsweise unterschiedliche Platzierungen von Aktionsaufrufen (CTAs) und verschiedene Farben für CTA-Schaltflächen, die Ihren Besuchern die Durchführung dieser Aktionen erleichtern.
+Steigern Sie Ihre Konversionsrate und Umsätze durch ein maßgeschneidertes kreatives Journey- und Markenerlebnis, das bei Ihren Website-Besuchern Anklang findet und Ihre Geschäftsziele unterstützt. Testen Sie diese personalisierte Journey dann durch einen Vergleich mit statischen oder zufällig bereitgestellten Erlebnissen. Optimieren Sie die Personalisierung durch die Ermittlung und Erstellung von Zielgruppen, für die in [!DNL Adobe Audience Manager] eine Personalisierung mithilfe von Zweit- und Drittanbieterdaten möglich ist.
 
-Eventuell ist auch eine Verschlankung Ihres Designs sinnvoll, indem Sie bestimmte Elemente Ihrer Website einfach weglassen. Testen Sie beispielsweise, ob Sie mehr Resonanz erzielen, wenn Sie die herkömmliche Liste der Produktkategorien am linken oder rechten Rand Ihrer Homepage (und auch auf anderen Seiten) entfernen und es Ihren Kunden überlassen, das gewünschte Produkt über die Suchleiste zu finden. Selbst wenn diese Änderung keine messbare Auswirkung auf die Konversion haben sollte, entfernen Sie die Navigation am Seitenrand und machen Sie so Platz frei für Designelemente, die zu einer höheren Interaktion und Konversion führen.
+Führen Sie nach der Identifizierung dieser Zielgruppen Benutzererlebnistests und Marktforschung durch, um zu erfahren, was sie zu einer Reaktion veranlasst, und entwickeln Sie die Erlebnisse, die auf sie in ihrem Journey zugeschnitten sind, entsprechend.
 
-## Idee 4: Verbessern Sie Ihre Konversionsrate durch zielgerichtete Inhaltsangebote in Kundensuchen.
+Wenn beispielsweise ein Besucher, der in die Zielgruppe „ernsthafter Gamer“ für ein Telekommunikationsunternehmen fällt, die Website des Unternehmens besucht, stellen Sie ein Erlebnis bereit, das Kopien und Bilder enthält, die bei Spielern Resonanz finden, sowie ein Angebot für Hochgeschwindigkeits-Internet.
 
-Potenzielle Neukunden, die sich insoweit mit Ihrer Website beschäftigen, als sie darin suchen, stellen für Sie einen äußerst qualifizierten Site-Traffic dar. Je zielgerichteter und relevanter die Inhalte der Suchergebnisse sind, desto wahrscheinlicher wird die Suche dieses potenziellen Kunden zu einer Konversion führen.
+### Gehen Sie für Erst- und Bestandskunden unterschiedlich vor
 
-Ziehen Sie auch in Erwägung, weiteren Kontext über Miniaturbilder direkt in den Suchergebnissen bereitzustellen. Mit zielgerichteten und augenfälligen Stickern, die auf Rabatte, Verfügbarkeiten, Größen oder Farben hinweisen, helfen Sie Ihren Verbrauchenden, schnell die Informationen zu finden, die sie für ihre Kaufentscheidung und eine Bestellung benötigen.
+Digitale Marketer erkennen intuitiv, dass Bestandskunden wertvoller sind als Neukunden, aber allzu oft versäumen sie es, Marketing-Programme zu priorisieren, die darauf ausgelegt sind, Kunden bei der Rückkehr zu unterstützen. Um diesen häufigen Fehler zu vermeiden, analysieren Sie Metriken zu Bestandskunden, um zu bestimmen, wie sich loyale Kunden auf der Website verhalten. Erstellen Sie anhand der daraus gewonnenen Erkenntnisse zielgerichtete Kampagnen für Besucher mit einem oder zwei Käufen – mit Kaufanreizen, die sie zu weiteren Site-Besuchen anregen.
 
-## Idee 5: Verringern Sie die Anzahl der zu einer Konversion führenden Klicks oder Touches.
+### Führen Sie Besucher nicht in eine Sackgasse
 
-Machen Sie sich mit den Geschäftszielen und KPIs vertraut, die Sie mit Ihrer Initiative für Mobilgeräte erreichen möchten. Gestalten Sie das mobile Erlebnis zum Erreichen dieser Ziele dann so, dass Ihre Kunden den Weg des geringsten Widerstands gehen müssen. Eine Konversion sollte durch drei Klicks oder Touches erreichbar sein – möglichst sogar durch noch weniger.
+Wenn Besucherinnen und Besucher, die von Google weitergeleitet werden, an Inhalte gesendet werden, die abgelaufen oder nicht vorrätig sind, sollten Sie sie erneut ansprechen, indem Sie mithilfe von Empfehlungen eine weitere Kaufgelegenheit anbieten.
 
-## Idee 6: Führen Sie Ihre Besucher nicht in eine Sackgasse.
+Fügen Sie beispielsweise auf einer Produktdetailseite Recommendations ein, die Besuchern, die ein nicht vorrätiges Produkt gesehen haben, auf der Grundlage ihres Sitzungsverhaltens und ihrer Kategorieaffinität ähnliche, personalisierte Empfehlungen oder kürzlich angesehene Artikel anzeigen. Besucher können diese mit einem einzigen Klick anzeigen, was ihnen eine weitere Möglichkeit gibt, sie auf der Website zu interagieren oder einen Kauf zu tätigen.
 
-Sollten Besucher von Google an Sie weitergeleitet werden, das Angebot oder der Artikel aber nicht mehr verfügbar sein, lassen Sie den Faden nicht abreißen, sondern machen Sie ihnen über Recommendations ein vergleichbares Angebot.
+![Webseite mit Werbebannern über einem Abschnitt „Ihre kürzlich angezeigten Produkte“, in dem fünf Produkte aufgeführt sind: drei Smartphones, eine SIM-Karte und ein viertes Smartphone](/help/main/c-intro/assets/recs-illustration.png)
 
-Fügen Sie beispielsweise auf einer Produktdetailseite Recommendations ein, die einem Besucher bei einem nicht mehr vorrätigen Artikel auf der Grundlage seines Sitzungsverhaltens und seiner Kategorieaffinität ähnliche, personalisierte Empfehlungen oder erst kürzlich besehene Artikel anzeigen. Die Besucher sollten diese Angebote mit einem einzigen Klick anzeigen können – für Sie eine weitere Gelegenheit, den Kunden auf Ihrer Website zu halten, und für den Kunden eine weitere Gelegenheit, einen Kauf zu tätigen.
+## Website-Design und -Konvertierung
 
-![Abbildung zu Recommendations](/help/main/c-intro/assets/recs-illustration.png)
+Die folgenden Ideen konzentrieren sich auf das Testen des Designs und Inhalts von Seiten, um die Konvertierung zu steigern.
 
-## Idee 7: Integrieren Sie in Ihre Tests verhaltensökonomische Taktiken.
+### Website-Design testen
+
+Führen Sie mehrere Tests des Website-Designs durch, um die Benutzerkonversion und die Interaktion zu steigern. Sehen Sie sich zunächst die wichtigsten Aktionen an, die Besucherinnen und Besucher durchführen möchten, und testen Sie Dinge wie unterschiedliche Platzierungen von Aktionsaufrufen (CTAs) und verschiedene Farben für CTA-Schaltflächen, die die Durchführung dieser Aktionen erleichtern könnten.
+
+Wir empfehlen, das Design zu vereinfachen, indem bestimmte Elemente vollständig von der Website entfernt werden. Testen Sie beispielsweise, ob Sie die herkömmliche Produktkategorieliste auf der linken oder rechten Seite auf der Homepage (und auf anderen Seiten) entfernen und es Kunden überlassen, nach Produkten zu suchen. Selbst wenn diese Änderung keine messbare Auswirkung auf die Konversion haben sollte, entfernen Sie die Navigation am Seitenrand und machen Sie so Platz frei für Designelemente, die zu einer höheren Interaktion und Konversion führen.
+
+### Verbessern der Konversionsrate durch zielgerichtete Inhaltssuche
+
+Interessenten, die sich mit der Suche nach der Website beschäftigen, verfügen über den qualifiziertesten Website-Traffic. Je zielgerichteter und relevanter der Inhalt auf der Suchergebnisseite ist, desto wahrscheinlicher ist es, dass potenzielle Kunden konvertieren.
+
+Ziehen Sie auch in Erwägung, weiteren Kontext über Miniaturbilder direkt in den Suchergebnissen bereitzustellen. Gezielte Aufkleber-Bursts wie Rabatte, Lagerverfügbarkeit, Größen oder Farben helfen Verbrauchern dabei, schnell die Informationen zu finden, die sie für Kaufentscheidungen und Maßnahmen benötigen.
+
+### Verhaltensökonomische Taktiken in Tests integrieren
 
 Denken Sie bei der Durchführung von A/B-Tests an das Paradox der Wahl und führen Sie mehrere Erlebnisse mit einer unterschiedlichen Zahl an Wahlmöglichkeiten aus. Verringern Sie beispielsweise die Anzahl der Abonnementoptionen und prüfen Sie, ob sich dadurch die Gesamtzahl der abgeschlossenen Abonnements erhöht.
 
-Oder ändern Sie einfach die Reihenfolge der Optionen, die Kunden bei einer Entscheidung angeboten werden. Wenn Sie beispielsweise Ihre verschiedenen Preismodelle bislang nebeneinander aufgeführt haben, testen Sie die Wirkung einer Sortierung vom niedrigsten zum höchsten Produktpreis (oder umgekehrt).
+Eine weitere Option besteht darin, die Reihenfolge der Optionen zu ändern, aus denen Kunden auswählen können, wenn sie Maßnahmen ergreifen möchten. Wenn beispielsweise verschiedene Preismodelle nebeneinander aufgeführt werden, listen Sie Produktpreisoptionen von niedrigeren zu höherwertigen Sätzen auf und messen Sie die Wirkung jeder Option.
 
-![Abbildung zu Verhaltenstaktiken](/help/main/c-intro/assets/behavioral.png)
+![Produktseite mit einem Warenkorb neben zwei Seiten-Layouts, in denen dieselben drei Preisoptionen aufgeführt sind (40 $, 50 $ und 60 $), in entgegengesetzten Bestellungen](/help/main/c-intro/assets/behavioral.png)
 
-## Idee 8: Werben Sie auf Ihrer Website für Ihre mobile App.
+## Mobil
 
-Wenn Ihr Unternehmen Ressourcen in die Entwicklung einer mobilen App für iOS, Android oder andere Geräte investiert, lehnen Sie sich nicht einfach zurück und hoffen, dass Benutzer im App Store über Ihre App stolpern. Entwickeln Sie stattdessen eine solide Strategie zu deren Verbreitung. Testen Sie verschiedene Ansätze zur Förderung der Downloads und Nutzung Ihrer App. Wenn Ihre Website für Desktops einen Link zum Herunterladen der App enthält, testen Sie auch die Effektivität einer zwischengeschalteten Landingpage, auf der Ihre App bei Benutzern, die zu Ihrer Startseite gelangen, explizit beworben wird. Richten Sie einen Umleitungstest ein, der die Hälfte Ihres mobilen Traffics auf die aktuelle Startseite Ihrer Website und die andere Hälfte auf die zwischengeschaltete Landingpage leitet.
+Die folgenden Ideen konzentrieren sich auf mobile Erlebnisse und mobile Apps.
 
-## Idee 9: Modernisieren Sie Ihre mobile App durch die neuesten Innovationen.
+### Verringern der Anzahl der für die Konvertierung erforderlichen Kontakte
 
-Untersuchen Sie auch Aspekte der Smartphone-Technologie über den geografischen Standort hinaus, beispielsweise den Beschleunigungssensor oder den Kompass. Testen Sie beispielsweise ein Erlebnis, bei dem das angezeigte Element mittels des Beschleunigungssensors durch Schütteln des Telefons dem Warenkorb hinzugefügt wird. Vergleichen Sie dabei in Ihren Tests auch verschiedene Gerätemarken, beispielsweise iOS und Android, um festzustellen, ob sich die Reaktion der Benutzer abhängig vom Gerätetyp unterscheidet. Mit solchen Tests erkennen Sie neues Benutzerverhalten, das Sie in weiteren Tests berücksichtigen können.
+Machen Sie sich mit den Geschäftszielen und KPIs vertraut, auf die die Mobile-Aktivitäten abzielen. Gestalten Sie das mobile Erlebnis zum Erreichen dieser Ziele dann so, dass Ihre Kunden den Weg des geringsten Widerstands gehen müssen. Die Konversion sollte innerhalb von drei Berührungen erfolgen, mit dem Ziel, diese nach Möglichkeit auf zwei Berührungen zu reduzieren.
+
+### Bewerben der Mobile App auf der Website
+
+Wenn ein Unternehmen Ressourcen für die Entwicklung einer mobilen App für iOS, Android oder andere Geräte ausgibt, sollte es sich nicht zurücklehnen und hoffen, dass die Nutzer die App im App Store finden. Eine solide Strategie zur Förderung der App ist erforderlich. Testen Sie verschiedene Ansätze zur Förderung der Downloads und Nutzung Ihrer App. Wenn die Website eines anderen Benutzers über einen Link zum Herunterladen der App verfügt, testen Sie die Effektivität einer zwischengeschalteten Landingpage, auf der die App explizit beworben wird, wenn Besucher auf die Startseite gelangen. Richten Sie einen Umleitungstest ein, der die Hälfte des mobilen Traffics auf die aktuelle Website-Seite und die andere Hälfte auf die zwischengeschaltete Landingpage leitet.
+
+### Verwenden von Mobile-App-Innovationen
+
+Untersuchen Sie auch Aspekte der Smartphone-Technologie über den geografischen Standort hinaus, beispielsweise den Beschleunigungssensor oder den Kompass. Testen Sie beispielsweise ein Erlebnis, bei dem das angezeigte Element mittels des Beschleunigungssensors durch Schütteln des Telefons dem Warenkorb hinzugefügt wird. Der Test kann sogar Benutzende verschiedener Gerätemarken, wie iOS oder Android, ansprechen, um festzustellen, ob ihre Reaktion unterschiedlich ist. Solche Tests decken das neue Besucherverhalten auf, das in zukünftigen Tests berücksichtigt werden sollte.
 
 ## Bitte beachten Sie
 
-Berücksichtigen Sie die folgenden Erfahrungswerte, bevor Sie zum nächsten Kapitel „Vermeidbare Fehler“ übergehen.
+Bevor Sie mit [Kapitel 6: Vermeidbare Fehler](/help/main/c-intro/target-welcome-kit-6.md) fortfahren, sollten die folgenden Best Practices berücksichtigt werden.
 
 ### Best Practices für die Testdauer
 
-* Mindestdauer der Aktivität: Führen Sie eine Testaktivität mindestens 14 Tage lang aus.
-* Mindestkonfidenzniveau des Ergebnisses: Führen Sie eine Testaktivität so lange aus, bis das Ergebnis eine Konfidenz von mindestens 90 % erreicht.
-* Mindestanzahl der Konversionen pro Erlebnis: Führen Sie eine Testaktivität so lange aus, bis mindestens 500 Konversionen pro Erlebnis erreicht sind.
-* Konsistenz der Ergebnisse: Überprüfen Sie in der Diagrammansicht von [!DNL Target], ob die Ergebnisse stabil und konsistent sind.
+* **Mindestdauer der Aktivität:** Führen Sie eine Testaktivität mindestens 14 Tage lang aus.
+* **Mindestkonfidenzniveau der Ergebnisse:** Führen Sie eine Testaktivität so lange aus, bis die Ergebnisse eine Konfidenz von mindestens 90 % erreichen.
+* **Mindestanzahl an Konversionen pro Erlebnis:** Führen Sie eine Testaktivität so lange aus, bis mindestens 500 Konversionen pro Erlebnis erreicht sind.
+* **Konsistenz der Ergebnisse:** Überprüfen Sie in der Diagrammansicht von [!DNL Target], ob die Ergebnisse konsistent und stabil sind.
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-5.md}}

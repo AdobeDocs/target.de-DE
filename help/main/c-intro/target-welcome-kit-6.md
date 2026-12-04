@@ -1,7 +1,7 @@
 ---
 keywords: Welcome Kit; Target Welcome Kit; Intro; Einführung; Erste Schritte
 description: Lernen Sie aus Fehlern anderer, um sie in Ihrer Test- und Personalisierungsstrategie mit Adobe [!DNL Target] nicht zu wiederholen.
-title: Was wird in [!DNL Target] häufig falsch gemacht und wie vermeide ich diese Fehler?
+title: 'Kapitel 6: Vermeidbare Fehler'
 feature: Overview
 role: User
 level: Beginner
@@ -25,32 +25,37 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '404'
-ht-degree: 80%
+source-wordcount: '390'
+ht-degree: 43%
 ---
-# Kapitel 6: Vermeidbare Fehler
 
-Wenn Sie heute mit Ihrem Optimierungs- und Personalisierungsprogramm beginnen, haben Sie den großen Vorteil, dass vor Ihnen schon viele Menschen über so manchen Fallstrick gestolpert sind, der ohne Erfahrung nicht so leicht zu erkennen ist. Wenn Sie diese Fehler aber kennen, können Sie sie problemlos vermeiden oder beheben.
+# Kapitel 6: Vermeidbare Fehler {#welcome-kit-6}
 
->[!NOTE]
->
->Weitere Informationen finden Sie im Artikel [Neun häufige Fehler bei A/B-Tests und wie diese vermieden werden](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md). Zusätzlich zu den in diesem Artikel präsentierten Ideen, sollten Sie die folgende kurze Liste stets zur Hand haben, um häufige Test- und Personalisierungsfehler zu vermeiden oder zu beheben.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie mehr über häufige Test- und Personalisierungsfehler und wie Sie diese vermeiden oder beheben können.
+
+>[!ENDSHADEBOX]
+
+Ein Optimierungs- und Personalisierungsprogramm zu starten, hat jetzt einen Vorteil: Wer es schon eine Weile macht, hat schon viele der Fehler aufgedeckt, die leicht zu machen sind. Das Wissen um diese Fallstricke ermöglicht es, sie zu vermeiden oder zu beheben.
+
+Die folgende kurze Liste ergänzt die Ideen in [Zehn häufigen A/B-Test-Fallstricken und wie diese vermieden werden](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md), die detaillierte Informationen enthalten.
 
 | Fehler | Lösung |
-| --- | --- |
+|---|---|
 | Zu wenig Traffic für statistisch signifikante Ergebnisse | Verwenden Sie den [!DNL Adobe Target] [Stichprobengrößenrechner](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) im Voraus, um zu bestimmen, wie lange der Test ausgeführt werden muss, und führen Sie den Test dann bis zum Abschluss durch. |
-| Eine Änderung, die zu klein oder unauffällig ist | Nehmen Sie Änderungen vor, die so viel Wirkung zeigen, dass Sie sie auch erkennen können, wenn Sie einige Meter vom Bildschirm entfernt stehen. |
-| Nichtübereinstimmung der Aktivitäten mit den Geschäftszielen | Konzentrieren Sie sich stärker auf die Priorisierungsmethodik und vermitteln Sie diese den internen Stakeholdern. |
+| Eine Änderung, die zu klein oder unauffällig ist | Nehmen Sie die Änderung so vor, dass sie sichtbar ist, wenn Sie einige Meter vom Bildschirm entfernt stehen. |
+| Nichtübereinstimmung der Aktivitäten mit den Geschäftszielen | Stärkere Konzentration auf die Priorisierungsmethodik und Vermittlung dieser Methodik an interne Stakeholder. |
 | Wenig oder gar kein Testrückstand | Arbeiten Sie eng mit internen Stakeholdern zusammen und geben Sie ihnen die Möglichkeit, eigene Tests einzureichen, die mit wichtigen Geschäftszielen im Einklang stehen. |
-| Zulassen neuer Aktivitäten noch nach den festgelegten Fristen | Verbessern Sie die Dokumentation zu geplanten Aktivitäten und spezifizieren Sie das Testsetup präzise. |
-| Auswahl von Erfolgsmetrikdaten, die bei der Entscheidungsfindung nicht hilfreich sind | Dokumentieren Sie alle primären Testmetriken und fügen Sie weitere Metriken hinzu, um mehr Einblick zu erhalten. |
+| Verlängern von Aktivitätsstarts nach den festgelegten Fristen. | Verbessern Sie die Dokumentation zu geplanten Aktivitäten und spezifizieren Sie das Testsetup präzise. |
+| Auswahl von Erfolgsmetrikdaten, die bei der Entscheidungsfindung nicht hilfreich sind | Dokumentieren Sie alle primären Testmetriken und fügen Sie zusätzliche Metriken hinzu, um weitere Einblicke zu erhalten. |
 | Änderungen während des Tests, die sich auf die Ergebnisse auswirken | Legen Sie bevorstehende Promotions und Site-Änderungen verbindlich in einem Kalender fest. Kommunizieren Sie den Start von [!DNL Target]-Aktivitäten klar und deutlich, um Konflikte zu vermeiden. |
 | Änderung der Testerlebnisse oder -kriterien kurz vor Beginn einer Aktivität | Fordern Sie die Unterzeichnung durch die wichtigsten Stakeholder schon frühzeitig im Testaktivitätsprozess. |
-| Abschluss einer Aktivität noch vor einer statistischen Signifikanz der Ergebnisse | Die Testdauer mit dem [Rechner für den Stichprobenumfang](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) von [!DNL Adobe Target] überprüfen. |
+| Abschluss einer Aktivität noch vor einer statistischen Signifikanz der Ergebnisse | Überprüfen Sie die Testdauer mit dem [!DNL Adobe Target] [Rechner für den Stichprobenumfang](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6). |
 | Erhalt negativer oder aussageloser Ergebnisse aus einer [!DNL Target]-Aktivität | Fragen Sie sich, ob eine Aktivität einen Test wert ist. |
-| Versäumnis, das erfolgreichste Erlebnis hart zu codieren | Weisen Sie den Wert eines Setups mit Aktivitätsdaten nach, um Zustimmung für die Hartkodierung zu gewinnen. |
+| Versäumnis, das erfolgreichste Erlebnis hart zu codieren | Verwenden Sie Aktivitätsdaten, um einen Wert anzuzeigen und Zustimmung für die Hartkodierung zu erhalten. |
 | Kommunikation der Ergebnisse nicht über das Testteam hinaus | Erweitern Sie die Kommunikation auf „Lunch and Learns“, entwickeln Sie ein Programmdashboard und planen Sie Stakeholder-Meetings. |
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-6.md}}

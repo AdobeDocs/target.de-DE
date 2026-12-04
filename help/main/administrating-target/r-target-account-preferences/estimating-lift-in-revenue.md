@@ -1,7 +1,7 @@
 ---
 keywords: Umsatzsteigerung;Umsatz;Schätzung der Umsatzsteigerung;Steigerung berechnen;geschätzter Wert
-description: Schätzen Sie die Steigerung, die Sie erreichen können, wenn jeder Besucher das erfolgreichste Erlebnis sieht und die Trends so weitergehen wie während des Tests.
-title: Was schätze ich die Umsatzsteigerung?
+description: Schätzen Sie den Anstieg, der erzielt werden könnte, wenn jeder Besucher das erfolgreichste Erlebnis sieht und die Trends so weitergehen wie während des Tests.
+title: Geschätzte Umsatzsteigerung
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -23,45 +23,54 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '536'
-ht-degree: 84%
+source-wordcount: '510'
+ht-degree: 11%
 ---
-# Geschätzte Umsatzsteigerung
+# Geschätzte Umsatzsteigerung {#estimating-lift}
 
-Schätzen Sie mit [!DNL Adobe Target] die Umsatzsteigerung, die Sie erzielen würden, wenn alle Benutzer das erfolgreichste Erlebnis sehen.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie [!DNL Target] die Umsatzsteigerung schätzt, wenn alle Besucher das erfolgreichste Erlebnis sehen, und wann die Schätzung nicht angezeigt wird.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
->Die geschätzte Steigerung ist derzeit nicht für [!UICONTROL Erlebnis-Targeting]&#x200B;(XT)-Aktivitäten verfügbar.
+>Die geschätzte Steigerung ist derzeit nicht für **[!UICONTROL Erlebnis-Targeting]**(XT)-Aktivitäten verfügbar.
 
-Die Funktion zur Schätzung der Steigerung ist standardmäßig deaktiviert. Sie kann über die Kontovoreinstellungen aktiviert werden. Experience Cloud-Administratoren können diese Funktion aktivieren bzw. deaktivieren. Wenn die Schätzung der Steigerung deaktiviert ist, werden die entsprechenden Felder nicht auf der Benutzeroberfläche angezeigt. Durch die Deaktivierung der Funktion gehen keine Daten verloren, auch nicht die Daten, die für Ihre Schätzungen verwendet werden. Die Schätzungen basieren auf den erfassten Daten, unabhängig davon, ob die Funktion aktiviert ist oder nicht.
+[!DNL Adobe Target] kann schätzen, welche Umsatzsteigerung erzielt würde, wenn alle Besucher das erfolgreichste Erlebnis sehen und die Trends so weiterlaufen wie beim Test. Die Schätzung basiert auf der Steigerung, die durch das erfolgreichste Erlebnis erzielt wird, sowie auf der Gesamtzahl der Besucher während der gesamten Lebensdauer der Aktivität.
 
 >[!IMPORTANT]
 >
->Die geschätzte Steigerung stellt nur eine Schätzung dar. Die Genauigkeit hängt von verschiedenen Faktoren ab, einschließlich prognostizierter Zahlen, wenn sich aktuelle Trends fortsetzen. Bei diesen Werten handelt es sich um Schätzungen, die auf Leistungsdaten aus der Vergangenheit beruhen, weshalb sie nicht als finanzielle Richtlinien angesehen werden sollten. Zukünftige Ergebnisse können abweichend ausfallen.
+>Die geschätzte Steigerung stellt nur eine Schätzung dar. Die Genauigkeit hängt von verschiedenen Faktoren ab, einschließlich prognostizierter Zahlen, wenn sich aktuelle Trends fortsetzen. Die Werte basieren auf der bisherigen Leistung und sollten nicht als finanzielle Orientierungshilfe verwendet werden. Zukünftige Ergebnisse können abweichend ausfallen.
 
-Für diese Schätzung werden das Ausmaß der Steigerung durch das erfolgreichste Erlebnis und die Gesamtanzahl Ihrer Besucher über den Testzeitraum der Aktivität berücksichtigt. Sie zeigt die Steigerung an, die möglicherweise erzielt werden könnte, wenn alle Besucher das erfolgreichste Erlebnis zu Gesicht bekämen, sofern sich die Trends fortsetzen, die während des Tests herrschten.
+Die Funktion zur Schätzung der Steigerung ist standardmäßig deaktiviert. Nur [!DNL Experience Cloud] Admin-Benutzer können sie in den Kontovoreinstellungen aktivieren oder deaktivieren. Weitere Informationen finden Sie unter [Konfigurieren von Berichten](/help/main/administrating-target/reporting.md). Wenn die Funktion deaktiviert ist, werden die entsprechenden Felder nicht in der Benutzeroberfläche angezeigt. Die Deaktivierung führt nicht zu einem Datenverlust, auch nicht bei den für die Schätzungen verwendeten Daten, da diese Daten unabhängig davon erfasst werden, ob die Funktion aktiviert ist oder nicht.
 
-Die geschätzte Umsatzsteigerung wird auf Basis von „Umsatz pro Besuch (RPV)“ berechnet, was wiederum von der Metrik für das primäre Ziel abgerufen wird.
+## Berechnen der Schätzung
 
-Die geschätzte Steigerung wird anhand der folgenden Formel berechnet: (&lt;erfolgreichste Erlebnis-RPV> - &lt;Kontrollerlebnis-RPV&lt;)&#42;&lt;Gesamtanzahl der Besucher in der Aktivität>
+Die geschätzte Steigerung des Umsatzes basiert auf dem Umsatz pro Besuch (RPV) der **[!UICONTROL Primären Zielmetrik]**. Dabei wird die folgende Formel verwendet:
 
-Das Ergebnis wird auf maximal eine Dezimalstelle gerundet, wenn die gekürzte Form vor der Dezimalstelle nur eine Ziffer enthält. Beispiele: 1,6 Mio. $, 60 K $, 900 $, 8,5 K $, 205 K $
+`(<winning experience RPV> - <control experience RPV>) * <total number of visitors in the activity>`
 
-Wenn Ihr erfolgreichstes Erlebnis beispielsweise eine Steigerung von 0,59 $ und die Kontrollerfahrung eine Steigerung von 0,15 $ aufweist, wird eine Steigerung von 0,44 $ pro Besucher berechnet. Wenn Sie 75.000 Besucher hatten, beträgt die die Umsatzsteigerung 33.000 $, wenn alle Besucher das erfolgreichste Erlebnis sehen und sich die aktuellen Trends fortsetzen.
+Das Ergebnis wird verkürzt und auf maximal eine Dezimalstelle gerundet, wenn die verkürzte Form nur eine Ziffer vor der Dezimalstelle hat. Beispiel: $1.6M, $60K, $900, $8.5K, $205K.
 
-Ebenso verhält es sich, wenn Ihr erfolgreichstes Erlebnis eine Steigerung von 0,17 $ gegenüber der Kontrollerfahrung zeigt und Sie während des Testzeitraums 192.000 Besucher hatten. Wenn sich die aktuellen Trends fortsetzen, können Sie mit einer Umsatzsteigerung von 32.640 $ rechnen.
+Sehen Sie sich folgende Beispiele an:
 
-Das Feld für die geschätzte Umsatzsteigerung wird unter folgenden Bedingungen als „---“ angezeigt:
+* Das erfolgreichste Erlebnis weist eine Steigerung von 0,59 USD auf und das Kontrollerlebnis eine Steigerung von 0,15 USD auf, was einer Differenz von 0,44 USD pro Besucher entspricht. Bei 75.000 Besuchern beträgt der Umsatzanstieg 33.000 US-Dollar, wenn alle Besucher das erfolgreichste Erlebnis sehen und die aktuellen Trends anhalten.
+* Das erfolgreichste Erlebnis zeigt eine Steigerung von 0,17 USD im Vergleich zum Kontrollerlebnis, und der Test hatte 192.000 Besucher. Die erwartete Umsatzsteigerung liegt bei 32.640 US-Dollar, wenn der aktuelle Trend anhält.
 
-* Wenn es nicht genügend Besucher gab, um eine vernünftige Schätzung abzugeben
-* Wenn der geschätzte Wert der Metrik nicht auf der Setup-Seite der Metriken bereitgestellt wurde
-* Wenn das leistungsstärkste Erlebnis die Kontrolle ist
+Der geschätzte Umsatz, wenn 100 % der Besucher das erfolgreichste Erlebnis sehen, wird oben in den [!DNL Target] Berichten angezeigt.
 
-Beim Festlegen eines Ziels für die Aktivität zeigt das Feld „Geschätzter Wert“ einen Wert für Ihr Ziel. Mit diesem Wert kann Target die geschätzte Umsatzsteigerung berechnen. Dieses Feld ist optional, ohne Eintrag kann jedoch kein Umsatzwachstum für eine nicht umsatzbezogene Metrik berechnet werden. Der Datentyp ist eine Währung. Dieses Feld wird progressiv angezeigt, nachdem der Benutzer die Maßnahme, die zur Erfüllung des Ziels ergriffen wurde, angibt.
+## Geschätzter Wert eines Ziels
 
-Der Umsatz, der geschätzt wird, wenn 100 % der Besucher das erfolgreichste Erlebnis anzeigen, wird oben in Ihren Target-Berichten angezeigt.
+Beim Einrichten der Ziele einer Aktivität liefert das Feld **[!UICONTROL Geschätzter Wert]** einen monetären Wert für das Ziel. Dieser Wert ermöglicht es [!DNL Target], die geschätzte Steigerung des Umsatzes zu berechnen. Das Feld ist optional, aber der inkrementelle Umsatz einer anderen Metrik kann ohne dieses Feld nicht berechnet werden. Der Datentyp ist „Währung“, und das Feld wird progressiv angezeigt, nachdem der Benutzer die Aktion angegeben hat, die zum Erreichen des Ziels durchgeführt wurde.
+
+Die geschätzte Steigerung im Feld „Umsatz“ zeigt &quot;—&quot; unter folgenden Umständen:
+
+* Es gab nicht genug Besucher, um eine vernünftige Schätzung zu berechnen.
+* Für die Metrik wurde auf der Seite zur Einrichtung der Metrik kein geschätzter Wert angegeben.
+* Das beste Erlebnis ist die Kontrolle.
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-r-target-account-preferences-estimating-lift-in-revenue.md}}

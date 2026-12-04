@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: ed58f4a1-16eb-4c8c-b505-be9da766a9ec
     internal-label: Recommendations
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 62%
@@ -39,7 +39,7 @@ Wenn Sie mehrere Kriterien auswählen, wird der Traffic gleichmäßig zwischen d
 
 1. Beim [Erstellen einer neuen Empfehlung](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity) suchen und wählen Sie im Dialogfeld **[!UICONTROL Kriterien auswählen]** ein oder mehrere Kriterien aus.
 
-   Sie können den Filter [!UICONTROL Industrietyp], den Filter [!UICONTROL Seitentyp] und das Kontrollkästchen [!UICONTROL Kompatibel] verwenden, um die Kriterienliste zu filtern. Diese Optionen helfen Ihnen bei der Suche nach den gewünschten Kriterien.
+   Sie können den Filter **[!UICONTROL Industrietyp]**, den Filter **[!UICONTROL Seitentyp]** und das Kontrollkästchen **[!UICONTROL Kompatibel]** verwenden, um die Kriterienliste zu filtern. Diese Optionen helfen Ihnen bei der Suche nach den gewünschten Kriterien.
 
    * **Branchentyp:** Der Branchentyp wird verwendet, um bei der Kategorisierung Ihrer Kriterien in [!DNL Recommendations] zu helfen. Um die Standardeinstellung für die vertikale Branche zu ändern, klicken Sie auf **[!UICONTROL Recommendations]** > **[!UICONTROL Einstellungen]** und wählen Sie Ihre gewünschte Standardeinstellung für die vertikale Branche **[!UICONTROL aus]**.
    * **Seitentyp:** Der Seitentyp hilft ihnen, Ihre Empfehlungen zu kategorisieren. Es gibt auch integrierte Kriterien, die für jeden Seitentyp gewählt werden können.

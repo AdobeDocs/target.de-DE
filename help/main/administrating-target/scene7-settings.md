@@ -3,7 +3,7 @@ keywords: scene7;Dynamic Media Classic;Digital Asset Management;Assets;DAM;Inhal
 description: Verbinden Sie Adobe Target mit Adobe Dynamic Media Classic (Scene7), damit Autoren Bildangebote verwenden und Bilder aus Experience Cloud-Assets in -Aktivitäten austauschen können.
 landing-page-description: Konfigurieren Sie die Scene7-Konfiguration in Administration, um Bildangebote, DAM-Workflows für die Inhaltsbibliothek und Bildaustauschaktionen im VEC und dem formularbasierten Experience Composer zu aktivieren.
 short-description: Konfigurieren Sie die Scene7-Konfiguration in Administration, um Bildangebote, DAM-Workflows für die Inhaltsbibliothek und Bildaustauschaktionen im VEC und dem formularbasierten Experience Composer zu aktivieren.
-title: Wie konfiguriere ich die Integration von Dynamic Media Classic (Scene7)?
+title: Konfigurieren von Dynamic Media Classic (Scene7)
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -29,61 +29,58 @@ topic_v2:
     internal-label: Digital asset management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '541'
-ht-degree: 5%
+source-wordcount: '530'
+ht-degree: 3%
 ---
-# Konfigurieren von Dynamic Media Classic (Scene7)
+# Konfigurieren von Dynamic Media Classic (Scene7) {#scene7-settings}
 
-Verwenden Sie die Registerkarte **[!UICONTROL Scene7-Konfiguration]** unter **[!UICONTROL Administration]**, um [!DNL Adobe Target] mit [!DNL Adobe Dynamic Media Classic] (ehemals [!DNL Scene7]) zu verbinden. Die Integration bringt Digital Asset Management (DAM) in die [!UICONTROL Inhaltsbibliothek] und ermöglicht Workflows zum Austauschen von Bildern in Aktivitäten.
+>[!BEGINSHADEBOX]
 
-Wie diese Registerkarte zu anderen Verwaltungsaufgaben passt, erfahren Sie unter [Wie verwalte ich Target?](/help/main/administrating-target/administrating-target.md). Um **[!UICONTROL Administration]** in der Benutzeroberfläche zu finden, lesen Sie [Grundlegendes zur  [!DNL Target] Benutzeroberfläche](/help/main/c-intro/understand-the-target-ui.md).
+**Auf dieser Seite:** Erfahren Sie, was die Dynamic Media Classic (Scene7)-Integration ermöglicht, welche Konten und Assets sie unterstützt und wie Sie sie mit [!DNL Target] verbinden.
 
-**Übersicht**
+>[!ENDSHADEBOX]
 
-1. [Wofür die Integration sorgt](#what-it-enables): Bildangebote, Austausch von Bildern und geeignete Assets.
-1. [Konto und Anmeldedaten](#account-and-credentials): Vorhandene [!DNL Dynamic Media] Konten und unterstützte Kontotypen.
-1. [Nutzungsrichtlinien](#usage-guidelines): URLs, Bereitstellung und nicht unterstützte Elemente.
-1. [Konfigurieren von Scene7 in Target](#configure-scene7): Einstellungen für Anmeldung und Region.
+Verwenden Sie die Registerkarte **[!UICONTROL Scene7-Konfiguration]** unter **[!UICONTROL Administration]**, um [!DNL Adobe Target] mit [!DNL Adobe Dynamic Media Classic] (ehemals [!DNL Scene7]) zu verbinden. Die Integration bringt Digital Asset Management (DAM) in die **[!UICONTROL Inhaltsbibliothek]** und ermöglicht Workflows zum Austauschen von Bildern in Aktivitäten.
+
+Informationen dazu, wie diese Registerkarte zu den anderen Verwaltungsaufgaben passt, finden Sie unter [Erste Schritte bei der Verwaltung von Target](/help/main/administrating-target/administrating-target.md). Um **[!UICONTROL Administration]** in der Benutzeroberfläche zu finden, lesen Sie [Grundlegendes zur  [!DNL Target] Benutzeroberfläche](/help/main/c-intro/understand-the-target-ui.md).
 
 {{permissions-update}}
 
 ## Was die Integration ermöglicht {#what-it-enables}
 
-Wenn die **[!UICONTROL Scene7-Konfiguration]** eingerichtet ist, können Autoren in [!DNL Target] Aktivitäten Bilder verwenden, die in den Asset-Ordner [!DNL Adobe Experience Cloud] hochgeladen wurden. Die Option **[!UICONTROL Bild austauschen]** wird im Aktivitäts-Workflow angezeigt, einschließlich im [Visual Experience Composer und formularbasierten Experience Composer](/help/main/c-experiences/experiences.md#experiences-overview). Informationen zum Swap-Verhalten in VEC finden Sie unter [Visual Experience Composer-Optionen](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md).
+Wenn die **[!UICONTROL Scene7-Konfiguration]** eingerichtet ist, können Autoren die Bilder, die in den Asset-Ordner [!DNL Adobe Experience Cloud] hochgeladen wurden, in [!DNL Target] Aktivitäten verwenden. Die Option **[!UICONTROL Bild austauschen]** wird im Aktivitäts-Workflow angezeigt, einschließlich im [Visual Experience Composer und formularbasierten Experience Composer](/help/main/c-experiences/experiences.md#experiences-overview). Informationen zum Swap-Verhalten in VEC finden Sie unter [Visual Experience Composer-Optionen](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). Wenn diese Einstellung nicht konfiguriert ist, ist das Angebot **[!UICONTROL Bild austauschen]** bei der Erstellung einer Aktivität nicht verfügbar.
 
-Wenn diese Einstellung nicht konfiguriert ist, ist das Angebot **[!UICONTROL Bild austauschen]** bei der Erstellung einer Aktivität nicht verfügbar.
+Die Integration stellt die Assets, die Teil von Aktivitäten sind, über den Experience Cloud Assets-Ordner bereit. **Nicht** legt alle Assets in [!DNL Dynamic Media Classic] zur Verwendung in [!DNL Target] Aktivitäten offen.
 
-Die Integration stellt Assets bereit, die Teil von -Aktivitäten sind, und zwar über den Experience Cloud Assets-Ordner. **Nicht** legt alle Assets in [!DNL Dynamic Media Classic] zur Verwendung in [!DNL Target] Aktivitäten offen.
-
-Verwalten Sie nach der Konfiguration Bildangebote in der Bibliothek [!UICONTROL Angebote]. Siehe [Inhalt verwalten](/help/main/c-experiences/c-manage-content/manage-content.md).
+Verwalten Sie nach der Konfiguration Bildangebote in der Bibliothek **[!UICONTROL Angebote]**. Weitere Informationen finden Sie unter [Inhalt verwalten](/help/main/c-experiences/c-manage-content/manage-content.md).
 
 ## Konto und Anmeldedaten {#account-and-credentials}
 
-Wenn Sie bereits über ein [!DNL Dynamic Media]-Konto verfügen, geben Sie diese Anmeldeinformationen auf der Seite **[!UICONTROL Scene7-Konfiguration]** ein.
+Auf der Seite **[!UICONTROL Scene7-Konfiguration]** wird ein vorhandenes [!DNL Dynamic Media]-Konto mit seinen Anmeldeinformationen eingegeben.
 
-Adobe bietet keine [!DNL Dynamic Media Classic] Konten mehr mit eingeschränkter Nutzung, kostenlos, für neue [!DNL Target] Kunden oder neue Benutzer. Wenn Ihr Unternehmen bereits über Anmeldedaten für diese Integration verfügt, funktionieren diese weiterhin. Bei Fragen zum Konto wenden Sie sich an Ihren [!DNL Adobe]-Support-Mitarbeiter.
+Adobe bietet keine [!DNL Dynamic Media Classic] Konten mehr mit eingeschränkter Nutzung, kostenlos, für neue [!DNL Target] Kunden oder neue Benutzer. Vorhandene Anmeldedaten für diese Integration funktionieren weiterhin. Bei Fragen zum Konto wenden Sie sich an einen [!DNL Adobe]-Support-Mitarbeiter.
 
 ## Nutzungsrichtlinien {#usage-guidelines}
 
 Beachten Sie bei der Verwendung von Bildern mit dieser Integration die folgenden Einschränkungen:
 
-* **Bildangebote, keine Speicher-URLs.** [!DNL Dynamic Media] Speicher-URLs und veröffentlichte Versand-URLs sind unterschiedlich. Erstellen Sie keine Angebote über Speicher-Links, da der Versand fehlschlägt. Verwenden Sie stattdessen [Bildangebote](/help/main/c-experiences/c-manage-content/manage-content.md) und Workflows zum Austauschen von Bildern.
-* **Öffentliche URLs in benutzerdefiniertem Code.** Um auf eine öffentliche Bild-URL direkt in einem Angebot oder in benutzerdefiniertem Code zu verweisen, hosten Sie das Bild auf Ihren eigenen Webservern und verwenden Sie diese URL. Es kann keine veröffentlichte URL für ein von Experience Cloud hochgeladenes Bild zur Verwendung außerhalb der Zielgruppen-Workflows [!DNL Target] abgerufen werden. Diese Verwendung ist gemäß Vertrag nicht zulässig.
-* **Mögliche Assets.** Nur Assets, die in den Experience Cloud Assets-Ordner hochgeladen wurden (und Workflows, die von dieser Integration unterstützt werden), sind im Umfang enthalten - nicht im vollständigen [!DNL Dynamic Media Classic]-Katalog.
+* **Bildangebote, nicht Speicher-URLs:** [!DNL Dynamic Media] Speicher-URLs und veröffentlichte Versand-URLs sind unterschiedlich. Erstellen Sie keine Angebote über Speicher-Links, da der Versand fehlschlägt. Verwenden Sie stattdessen [Bildangebote](/help/main/c-experiences/c-manage-content/manage-content.md) und Workflows zum Austauschen von Bildern.
+* **Öffentliche URLs in benutzerdefiniertem Code:** Um direkt in einem Angebot oder in einem benutzerdefinierten Code auf eine URL für ein öffentliches Bild zu verweisen, hosten Sie das Bild auf den eigenen Webservern des Unternehmens und verwenden Sie diese URL. Für ein Bild, das in Experience Cloud zur Verwendung außerhalb der Zielgruppen-Workflows [!DNL Target] hochgeladen wurde, kann keine veröffentlichte URL abgerufen werden, da diese Verwendung gemäß Vertrag nicht zulässig ist.
+* **Geeignete Assets:** Nur die in den Experience Cloud Assets-Ordner hochgeladenen Assets (und die von dieser Integration unterstützten Workflows) sind im Umfang enthalten, nicht im vollständigen [!DNL Dynamic Media Classic]-Katalog.
 
 ## Konfigurieren von Scene7 in Target {#configure-scene7}
 
 Führen Sie die folgenden Schritte aus, um [!DNL Dynamic Media Classic] ([!DNL Scene7]) zu verbinden:
 
 1. Klicken Sie auf **[!UICONTROL Administration]** > **[!UICONTROL Scene7-Konfiguration]**.
-1. Geben Sie Ihre [!DNL Dynamic Media Classic]-Kontoinformationen ein:
+1. Geben Sie die [!DNL Dynamic Media Classic] Kontoinformationen ein:
 
    | Feld | Beschreibung |
-   | --- | --- |
-   | **Region** | Region für Ihr [!DNL Dynamic Media]-Konto: Nordamerika, Europa oder Asien. |
-   | **Ad-hoc-Ordner** | Speicherort für Inhalte außerhalb des Zielordners, die Sie manuell in [!DNL Dynamic Media] hochladen. |
+   |---|---|
+   | **Region** | Region des [!DNL Dynamic Media]-Kontos: Nordamerika, Europa oder Asien. |
+   | **Ad-hoc-Ordner** | Speicherort für den Inhalt außerhalb des Zielordners, der manuell in [!DNL Dynamic Media] hochgeladen wird. |
    | **E-Mail-Adresse** | Für die Anmeldung bei [!DNL Dynamic Media Classic] ([!DNL Scene7]) verwendete E-Mail-Adresse. |
    | **Kennwort** | Passwort für die Anmeldung bei [!DNL Dynamic Media Classic] ([!DNL Scene7]). |
 

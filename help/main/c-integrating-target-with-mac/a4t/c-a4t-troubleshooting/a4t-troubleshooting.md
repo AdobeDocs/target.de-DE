@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1016'
-ht-degree: 24%
+source-wordcount: '1011'
+ht-degree: 23%
 ---
 # Fehlerbehebung bei der Analytics- und [!DNL Target]-Integration (A4T) {#troubleshoot-a4t}
 
@@ -67,13 +67,13 @@ Wenn die Zeile „Unspecified“ durch die Dimension **[!UICONTROL Analytics for
 
 **Dies wird bei Metriken erwartet, die nicht [!DNL Target]-spezifisch sind.**
 
-Eine Ereigniszeile &quot;[!UICONTROL Nicht angegeben]&quot; kann je nach der zur Anzeige der Daten verwendeten Metrik in einem Bericht angezeigt werden.
+Je nach der Metrik, die zur Anzeige der Daten verwendet wird, kann eine **[!UICONTROL Ereigniszeile,]** nicht angegeben, in einem Bericht angezeigt werden.
 
-In der Regel wird diese Zeile angezeigt, wenn eine allgemeine Metrik, die nicht [!DNL Target]-spezifisch ist, im Bericht ausgewählt wird (z. B. **[!UICONTROL Seitenansichten]**, **[!UICONTROL Besuche]** oder **[!UICONTROL Unique Visitors]**). In diesem Fall enthält die Zeile &quot;[!UICONTROL Nicht angegeben]&quot; alle Seitenansichten, Besuche und Unique Visitors, die nicht mit [!DNL Target] Aktivitäten verknüpft sind.
+In der Regel wird diese Zeile angezeigt, wenn eine allgemeine Metrik, die nicht [!DNL Target]-spezifisch ist, im Bericht ausgewählt wird (z. B. **[!UICONTROL Seitenansichten]**, **[!UICONTROL Besuche]** oder **[!UICONTROL Unique Visitors]**). In diesem Fall enthält die Zeile **[!UICONTROL Nicht angegeben]** alle Seitenansichten, Besuche und Unique Visitors, die nicht mit [!DNL Target] Aktivitäten verknüpft sind.
 
-Diese Zeile enthält keine [!DNL Target]-zugehörigen Informationen (z. B. keine Besucher, Besuche oder Impressionen). Weitere Informationen finden Sie unter [„Unspezifiziert“, „Keine“, „Andere“ und „Nicht bekannt“ in Berichten](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=de) in den *Technotes zu Analytics*.
+Diese Zeile enthält keine [!DNL Target]-zugehörigen Informationen (z. B. keine Besucher, Besuche oder Impressionen). Weitere Informationen finden Sie unter [„Unspezifiziert“, „Keine“, „Andere“ und „Unbekannt“ in Berichten](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=de).
 
-Wenn eine [!DNL Target]-spezifische Metrik im Bericht ausgewählt wird, wird die Zeile &quot;[!UICONTROL Nicht angegeben]&quot; nicht angezeigt. Die einzige Möglichkeit, die Zeile im Bericht ganz zu vermeiden, besteht darin, für jede von dieser Seite gesendete Anfrage einen [!DNL Target]-Aufruf festzulegen, was weder üblich noch erforderlich ist.
+Wenn eine [!DNL Target]-spezifische Metrik im Bericht ausgewählt wird, wird die Zeile **[!UICONTROL Nicht angegeben]** nicht angezeigt. Die einzige Möglichkeit, die Zeile im Bericht ganz zu vermeiden, besteht darin, für jede von dieser Seite gesendete Anfrage einen [!DNL Target]-Aufruf festzulegen, was weder üblich noch erforderlich ist.
 
 +++
 

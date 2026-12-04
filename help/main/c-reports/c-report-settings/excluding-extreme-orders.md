@@ -16,33 +16,47 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '336'
-ht-degree: 53%
+source-wordcount: '376'
+ht-degree: 3%
 ---
-# Ausschließen von Extremwerten
+# Ausschließen von Extremwerten {#exclude-extreme-values}
 
-Sie können in [!DNL Adobe Target] Extremwerte von den Berichten ausschließen, sodass einige ungewöhnliche Bestellungen sich nicht auf Ihre Aktivitätsergebnisse auswirken. Ein Beispiel für eine ungewöhnliche Bestellung ist, wenn ein Trainer Ausrüstungen für eine ganze Mannschaft kauft, anstatt dass einzelne Sportler individuell bestellen.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie extreme Bestellwerte in [!DNL Adobe Target] Berichten gekennzeichnet sind und wie Sie sie aus Ihren Berichtsdaten ausschließen.
+
+>[!ENDSHADEBOX]
+
+Der Ausschluss extremer Werte verhindert, dass einige ungewöhnliche Bestellungen die Ergebnisse einer Aktivität in [!DNL Adobe Target] Berichten beeinflussen. Ein Beispiel für eine ungewöhnliche Bestellung ist ein Coach, der Uniformen für ein ganzes Team kauft, im Gegensatz zu einzelnen Käufern, die einzelne Uniformen kaufen.
 
 >[!NOTE]
 >
->Das Flag [!UICONTROL Extreme Werte ausschließen] gilt nur für Aktivitäten mit den Metriktypen [!UICONTROL Umsatz] und [!UICONTROL Interaktion].
+>Die Markierung **[!UICONTROL Extreme Werte ausschließen]** ist nur für Aktivitäten mit den Metriktypen **[!UICONTROL Umsatz]** und **[!UICONTROL Interaktion]** verfügbar.
 
-Extremwerte werden automatisch entsprechend den unten beschriebenen Regeln markiert. Sie können einstellen, ob extreme Werte in Ihren Bericht aufgenommen werden sollen oder nicht. Bei einer Aktivität, die seit einer Stunde läuft oder bei der 15 Bestellungen eingegangen sind (je nachdem, was zuerst eintritt), werden die extremen Werte automatisch ausgeschlossen.
+## Kennzeichnen von Extremwerten
 
-Ein Wert wird als extrem betrachtet, wenn in den Daten des letzten Monats mehr als +/- 3 Standardabweichungen vom durchschnittlichen Bestellwert vorliegen (bis zu dem Zeitpunkt, zu dem die Berechnung vorgenommen wurde).
+[!DNL Target] kennzeichnet extreme Werte automatisch gemäß den folgenden Regeln. Sie können zwischen dem Anzeigen und Ausschließen der gekennzeichneten Werte in Ihren Berichten wechseln.
 
-Bei der Verwendung von RPV ist der Filter für extreme Werte häufig nützlich. RPV kombiniert Konversionsraten und den durchschnittlichen Bestellwert und zeigt häufig die Unbeständigkeit dieser Metriken auf. Wenn Sie RPV verwenden und feststellen, dass Bestellungen scheinbar nicht normal verteilt sind, sehen Sie möglicherweise normalere Ergebnisse, wenn Sie den Filter für extreme Bestellungen anwenden.
+* Die Extremwerte einer Aktivität werden ausgeschlossen, sobald die Aktivität eine Stunde lang ausgeführt wurde oder 15 Bestellungen erhalten hat, je nachdem, was früher eintritt.
+* Ein Wert ist extrem, wenn er mehr als 3 Standardabweichungen über oder unter dem durchschnittlichen Bestellwert liegt. Bei der Berechnung wird der letzte Monat der Daten bis zu dem Zeitpunkt verwendet, an dem sie durchgeführt werden.
+* Der Bestellwert einer gekennzeichneten Bestellung wird durch den durchschnittlichen Bestellwert des Erlebnisses für den letzten Monat ersetzt, ohne die Extreme. Die Bestellung wird auch im Bericht **[!UICONTROL Bestelldetails]** und im CSV-Download als extrem gekennzeichnet, um tägliche Ergebnisse zu erhalten.
 
-Wenn ein Wert als extrem markiert wurde, wird der Bestellwert durch den durchschnittlichen Bestellwert des Erlebnisses des letzten Monats ersetzt, wobei die Extreme ausgespart werden. Die Bestellung wird auch im Bericht [!UICONTROL Bestelldetails] und im CSV-Download als extrem gekennzeichnet, um tägliche Ergebnisse zu erhalten.
+## Verwendung des Filters
 
-**So schließen Sie extreme Werte aus Ihren Berichten aus:**
+Der Filter ist besonders bei RPV nützlich. RPV kombiniert Konversionsrate und durchschnittlichen Bestellwert, was häufig die Volatilität beider Metriken anzeigt. Wenn Sie RPV verwenden und die Bestellungen nicht normal verteilt zu sein scheinen, kann die Anwendung des Filters für extreme Bestellungen normalere Ergebnisse erzielen.
 
-1. Öffnen Sie eine Aktivität, die die Metriktypen [!UICONTROL Umsatz] oder [!UICONTROL Interaktion] enthält, und klicken Sie dann auf die Registerkarte **[!UICONTROL Berichte]**.
-1. Klicken Sie auf das Symbol Berichteinstellungen ( ![Berichteinstellungen-Symbol](/help/main/assets/icons/Setting.svg) ), um das Dialogfeld **[!UICONTROL Einstellungen]** anzuzeigen.
+## Ausschließen von Extremwerten aus Ihren Berichten
 
-1. Schieben Sie den Umschalter **[!UICONTROL Extreme Werte ausschließen]** nach Bedarf in die Position „ein“ oder „aus“.
+Aktivieren Sie den Umschalter **[!UICONTROL Extreme Werte ausschließen]** in den Berichtseinstellungen der Aktivität.
+
+1. Öffnen Sie eine Aktivität mit dem Metriktyp **[!UICONTROL Umsatz]** oder **[!UICONTROL Interaktion]** und klicken Sie auf die Registerkarte **[!UICONTROL Berichte]**.
+1. Klicken Sie auf das Symbol **[!UICONTROL Berichteinstellungen]** ( Symbol ![Berichteinstellungen](/help/main/assets/icons/Setting.svg) ), um das Dialogfeld **[!UICONTROL Einstellungen]** zu öffnen.
+
+   ![Dialogfeld „Einstellungen“ mit dem Umschalter „Extreme Werte ausschließen“](/help/main/c-reports/c-report-settings/assets/exclude_extreme_values.png)
+
+1. Stellen Sie den Umschalter **[!UICONTROL Extreme Werte ausschließen]** nach Bedarf auf Ein oder Aus.
 1. Klicken Sie auf **[!UICONTROL „Speichern“]**.
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-excluding-extreme-orders.md}}

@@ -37,7 +37,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3cce74b6ae449bda324bab63fe06889b44df3417
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 11%
@@ -69,7 +69,7 @@ Die folgenden Anforderungen müssen erfüllt sein, bevor [!DNL Customer Journey 
 | Anforderung | Details |
 |---|---|
 | Zugriff | Sowohl der Benutzer als auch das Unternehmen müssen Zugriff auf [!DNL Customer Journey Analytics] und [!DNL Target] haben. Um Zugriff auf eine der Lösungen zu erhalten, wenden Sie sich an den Administrator des Unternehmens oder den Kontobeauftragten. |
-| Rolle [!DNL Target] | Die Rolle **[!UICONTROL Genehmiger]** oder **[!UICONTROL Bearbeiter]** in [!DNL Target] ist erforderlich, um [!DNL Target] Aktivitäten mit [!DNL Customer Journey Analytics] Berichten zu erstellen. Für ein [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905)-Konto siehe [Rollen und Berechtigungen angeben](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions). Ein [Target Premium](/help/main/c-intro/intro.md#premium)-Konto finden Sie unter [Rollen und Berechtigungen](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#roles-permissions). |
+| Rolle [!DNL Target] | Die Rolle **[!UICONTROL Genehmiger]** oder **[!UICONTROL Bearbeiter]** in [!DNL Target] ist erforderlich, um [!DNL Target] Aktivitäten mit [!DNL Customer Journey Analytics] Berichten zu erstellen. Für ein [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905)-Konto siehe [Rollen und Berechtigungen angeben](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions). Ein [Target Premium](/help/main/c-intro/intro.md#premium)-Konto finden Sie unter [Rollen und Berechtigungen](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms). |
 | Rolle [!DNL Adobe Experience Platform] | Der Benutzer muss Teil einer Rolle in [!DNL Adobe Experience Platform] sein, um eine [!DNL Target]-Aktivität mit [!DNL Customer Journey Analytics] als Berichtsquelle einzurichten. Weitere Informationen finden Sie unter [Rolle hinzufügen in [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/de/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/configure-permissions#add-a-role-in-adobe-experience-platform-requires-a-system-administrator-or-product-admin){target=_blank} |
 | Implementierung | Die bevorzugte Implementierungsmethode ist die Implementierung von [[!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/de/docs/experience-platform){target=_blank} und [!DNL Target] über [[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/de/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}. |
 

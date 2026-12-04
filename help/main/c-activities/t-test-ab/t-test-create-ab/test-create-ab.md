@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1114'
 ht-degree: 10%
 ---
 # Erstellen einer A/B-Test -Aktivität {#create-ab-activity}
@@ -46,7 +46,7 @@ Nutzen Sie den **[!UICONTROL Visual Experience Composer]** (VEC) in [!DNL Adobe 
 >
 >Zusätzlich zur **[!UICONTROL manuellen]** (Standard) **[!UICONTROL A/B-Test]**-Aktivität (siehe diesen Artikel) bietet [!DNL Target] zwei zusätzliche Typen von **[!UICONTROL A/B-Test]**-Aktivitäten: **[!UICONTROL Automatische Zuordnung]** und **[!UICONTROL Automatisches Targeting]**.
 >
->Siehe [Typen von A/B-Testaktivitäten](/help/main/c-activities/t-test-ab/test-ab.md#types) in *Übersicht über A/B-Tests*.
+>Siehe [Typen von A/B-Test-Aktivitäten](/help/main/c-activities/t-test-ab/test-ab.md#types).
 
 Die Aktivität folgt dem in VEC angeleiteten dreistufigen Workflow:
 

@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -148,7 +148,7 @@ Sie können [ein bestimmtes Erlebnis zur Verwendung als Kontrolle auswählen](/h
 
 Erwägen Sie **[!UICONTROL Automatisches Targeting]** anstelle von **[!UICONTROL Automated Personalization]**, wenn Sie das gesamte Erlebnis definieren, den vollständigen Satz von **[!UICONTROL Funktionen von Visual Experience Composer]** (VEC) verwenden oder strukturelle Änderungen an Ihrer Seite vornehmen möchten.
 
-| | [!UICONTROL Automatisches Targeting] | [!UICONTROL Automatisierte Personalisierung] |
+| | **[!UICONTROL Automatisches Targeting]** | **[!UICONTROL Automatisierte Personalisierung]** |
 |---|---|---|
 | **Erlebnisdefinition** | Sie definieren das gesamte Erlebnis, das mehrere Änderungen enthalten kann. | Einzelne Angebote werden automatisch zu einem Erlebnis kombiniert. |
 | **[!UICONTROL Funktionen von Visual Experience Composer]** | Das **[!UICONTROL automatische Targeting]** ist in den A/B-Aktivitäts-Workflow eingebettet und profitiert daher von dem ausgereifteren und vollwertigeren VEC. Sie können auch [QA-Links](/help/main/c-activities/c-activity-qa/activity-qa.md) verwenden. | Der Editor für benutzerspezifischen Code, mehrere Erlebniszielgruppen und andere Funktionen werden nicht unterstützt. |

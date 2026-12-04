@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -39,7 +39,7 @@ ht-degree: 10%
 
 +++ Werden [!DNL Recommendations] Objekte, die über die API erstellt wurden, in der [!DNL Target]-Benutzeroberfläche angezeigt?
 
-Ja. [!UICONTROL Recommendations]-Objekte (**[!UICONTROL Kriterien]**, **[!UICONTROL Designs]**, **[!UICONTROL Sammlungen]** und **[!UICONTROL Ausschlüsse]**), die über die API erstellt wurden, sind in der Benutzeroberfläche verfügbar und können über die API oder die [!DNL Target]-Benutzeroberfläche bearbeitet werden.
+Ja. **[!UICONTROL Recommendations]**-Objekte (**[!UICONTROL Kriterien]**, **[!UICONTROL Designs]**, **[!UICONTROL Sammlungen]** und **[!UICONTROL Ausschlüsse]**), die über die API erstellt wurden, sind in der Benutzeroberfläche verfügbar und können über die API oder die [!DNL Target]-Benutzeroberfläche bearbeitet werden.
 
 +++
 
@@ -163,7 +163,7 @@ Die verfügbaren Kriterien hängen von der aktuellen Kategorie ab. Wenn Recommen
 ![Seite mit Empfehlungen und hervorgehobener Option „Inkompatible Kriterien filtern“](assets/recs_settings_filter.png)
 
 * Wenn die Einstellung **[!UICONTROL Inkompatible Kriterien filtern]** nicht aktiviert ist, filtert [!DNL Target] die Algorithmen in der Algorithmusauswahl nicht und es werden alle Algorithmen angezeigt.
-* Wenn die Einstellung aktiviert ist, liest [!DNL Target] in [!UICONTROL Aktivitäten von Visual Experience Composer] (VEC) die entityId und die Kategorie-ID aus dem ausgewählten Speicherort. Anschließend werden Algorithmen basierend auf `currentItem|currentCategory` angezeigt, wenn die entsprechenden Werte für diesen Speicherort vorhanden sind. Daher werden standardmäßig nur die Algorithmen in der Algorithmusauswahl angezeigt, die mit dem ausgewählten Speicherort kompatibel sind. Die nicht kompatiblen Algorithmen können weiterhin angezeigt werden, indem Sie das Kontrollkästchen **[!UICONTROL Kompatibel]** deaktivieren, während Sie die Kriterien auswählen.
+* Wenn die Einstellung aktiviert ist, liest [!DNL Target] in **[!UICONTROL Aktivitäten von Visual Experience Composer]** (VEC) die entityId und die Kategorie-ID aus dem ausgewählten Speicherort. Anschließend werden Algorithmen basierend auf `currentItem|currentCategory` angezeigt, wenn die entsprechenden Werte für diesen Speicherort vorhanden sind. Daher werden standardmäßig nur die Algorithmen in der Algorithmusauswahl angezeigt, die mit dem ausgewählten Speicherort kompatibel sind. Die nicht kompatiblen Algorithmen können weiterhin angezeigt werden, indem Sie das Kontrollkästchen **[!UICONTROL Kompatibel]** deaktivieren, während Sie die Kriterien auswählen.
 
   ![Bildschirm „Kriterien auswählen“ mit hervorgehobenem Kontrollkästchen „Kompatibel“](assets/compatible_checkbox.png)
 
@@ -176,7 +176,7 @@ In [!DNL Target] wird das Kontrollkästchen **[!UICONTROL Kompatibel]** in folge
 
 >[!NOTE]
 >
->Die Einstellung **[!UICONTROL Inkompatible Kriterien filtern]** gilt nur für Aktivitäten, die in [!UICONTROL Visual Experience Composer] (VEC) erstellt wurden. Diese Einstellung gilt nicht für Aktivitäten, die im **[!UICONTROL formularbasierten Experience Composer]** erstellt wurden, da [!DNL Target] keinen Standortkontext hat.
+>Die Einstellung **[!UICONTROL Inkompatible Kriterien filtern]** gilt nur für Aktivitäten, die in **[!UICONTROL Visual Experience Composer]** (VEC) erstellt wurden. Diese Einstellung gilt nicht für Aktivitäten, die im **[!UICONTROL formularbasierten Experience Composer]** erstellt wurden, da [!DNL Target] keinen Standortkontext hat.
 
 +++
 
@@ -351,7 +351,7 @@ Dieser Fehler tritt normalerweise auf, wenn die Aktivität eine sehr große Erge
 
 ## Bekannte Probleme {#known-issues}
 
-Die folgenden Probleme bei [!UICONTROL Recommendations]-Aktivitäten sind bekannt:
+Die folgenden Probleme bei **[!UICONTROL Recommendations]**-Aktivitäten sind bekannt:
 
 * Wenn [!DNL Target] ein JSON-Angebot mit `getOffer()` zurückgibt, wird ein JSON-Typ zurückgegeben. Ein JSON-[!DNL Recommendations]-Design gibt jedoch einen HTML-Typ zurück.
 * Abgelaufene Entitäten sind nach 60 Tagen, nachdem sie keine Aktualisierungen über einen Feed oder die API erhalten haben, korrekt abgelaufen. Die abgelaufenen Entitäten werden jedoch nach ihrem Ablauf nicht aus dem **[!UICONTROL Katalogsuche]**-Index entfernt. Entitäten, die über einen Feed oder die API gelöscht wurden, werden derzeit auch nicht aus dem **[!UICONTROL Katalogsuche]**-Index entfernt. (IRI-857)

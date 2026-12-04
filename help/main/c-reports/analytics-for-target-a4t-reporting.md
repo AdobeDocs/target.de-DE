@@ -16,13 +16,21 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '86'
-ht-degree: 65%
+source-wordcount: '102'
+ht-degree: 14%
 ---
-# Reporting von Analytics for Adobe Target (A4T)
+# Reporting von Analytics for Adobe Target (A4T) {#analytics-for-target-reporting}
 
-Durch die Verwendung von Analytics als Berichtsquelle für Target (A4T) erhalten Sie Zugriff auf Analytics-Berichte für Ihre Target-Aktivitäten.
+>[!BEGINSHADEBOX]
 
-Weitere Informationen zu A4T-Berichten finden Sie unter [A4T-Berichterstellung](/help/main/c-integrating-target-with-mac/a4t/reporting.md#a4t-reporting) im Abschnitt [Adobe Analytics als Berichtsquelle für Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t).
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit Analytics-Berichten auf die Daten Ihrer [!DNL Target] Aktivitäten zugreifen können, wenn Analytics die Berichtsquelle ist.
+
+>[!ENDSHADEBOX]
+
+Wenn [!DNL Adobe Analytics] die Berichtsquelle für [!DNL Target] (A4T) ist, haben Sie Zugriff auf [!DNL Analytics] Berichte für Ihre [!DNL Target] Aktivitäten.
+
+➡️ Weitere Informationen zu den [A4T-Berichten](/help/main/c-integrating-target-with-mac/a4t/reporting.md#a4t-reporting)
+
+➡️ Weitere Informationen zur Verwendung von [Adobe Analytics als Berichtsquelle für Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)

@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1004'
-ht-degree: 50%
+source-wordcount: '999'
+ht-degree: 49%
 ---
 # Klick-Tracking {#click-tracking}
 
@@ -98,7 +98,7 @@ Wenn Sie den DOM-Pfad zum Selektor bereits kennen, können Sie ihn manuell hinzu
 
   ![DOM-Pfadauswahl](../assets/click-tracking-5.png)
 
-  Weitere Informationen finden Sie unter [Navigate elements using the DOM path (In Elementen über den DOM-Pfad navigieren)](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path) in *Visual Experience Composer–Optionen*.
+  Weitere Informationen finden Sie unter [Navigieren durch Elemente unter Verwendung des DOM-Pfads](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path).
 
 * Sie können eine andere Seite aufrufen, um Klicks auf einer Seite zu verfolgen, auf der Sie möglicherweise keine Inhalte ändern. Diese andere Seite muss mithilfe der [Mehrseiten-Funktion](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md) in die Aktivität aufgenommen werden und [!DNL at.js] muss dafür implementiert werden.
 * Achten Sie darauf, die Ebene des Elements auszuwählen, die Sie verfolgen möchten. Wenn Sie zum Beispiel eine Schaltfläche angeben möchten, achten Sie darauf, den Link und nicht den Schaltflächentext auszuwählen.

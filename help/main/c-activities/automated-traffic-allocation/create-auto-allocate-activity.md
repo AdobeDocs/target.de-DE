@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1172'
+source-wordcount: '1167'
 ht-degree: 10%
 ---
 # Erstellen einer [!UICONTROL automatischen Zuordnungs]-Aktivität {#create-auto-allocate-activity}
@@ -44,7 +44,7 @@ Verwenden Sie den **[!UICONTROL Visual Experience Composer]** (VEC) in [!DNL Ado
 
 >[!NOTE]
 >
->Zusätzlich zur Aktivität **[!UICONTROL Automatische Zuordnung]** **[!UICONTROL A/B-Test]** (siehe diesen Artikel) bietet [!DNL Target] zwei zusätzliche Typen von **[!UICONTROL A/B-Test]**-Aktivitäten: **[!UICONTROL Manuell (Standard)]** und **[!UICONTROL Automatisches Targeting]**. Siehe [Typen von A/B-Testaktivitäten](/help/main/c-activities/t-test-ab/test-ab.md#types) in *Übersicht über A/B-Tests*.
+>Zusätzlich zur Aktivität **[!UICONTROL Automatische Zuordnung]** **[!UICONTROL A/B-Test]** (siehe diesen Artikel) bietet [!DNL Target] zwei zusätzliche Typen von **[!UICONTROL A/B-Test]**-Aktivitäten: **[!UICONTROL Manuell (Standard)]** und **[!UICONTROL Automatisches Targeting]**. Siehe [Typen von A/B-Test-Aktivitäten](/help/main/c-activities/t-test-ab/test-ab.md#types).
 
 Die Aktivität folgt dem in VEC angeleiteten dreistufigen Workflow:
 

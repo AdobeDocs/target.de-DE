@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '571'
 ht-degree: 12%
@@ -29,11 +29,11 @@ ht-degree: 12%
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, wie Sie in den Aktivitäten [!UICONTROL A/B-Test] und [!UICONTROL Erlebnis-Targeting] (XT) eine Empfehlung als Angebot hinzufügen, bearbeiten und löschen.
+**Auf dieser Seite:** Erfahren Sie, wie Sie in den Aktivitäten **[!UICONTROL A/B-Test]** und **[!UICONTROL Erlebnis-Targeting]** (XT) eine Empfehlung als Angebot hinzufügen, bearbeiten und löschen.
 
 >[!ENDSHADEBOX]
 
-Zusätzlich zu [!UICONTROL Recommendations]-Aktivitäten können Recommendations in [!UICONTROL A/B-Tests] (einschließlich [!UICONTROL Automatisierter Zuordnung] und [!UICONTROL Automatischem Targeting]) und [!UICONTROL Erlebnis-Targeting] (XT) einbezogen werden. Dies ermöglicht Folgendes:
+Zusätzlich zu **[!UICONTROL Recommendations]**-Aktivitäten können Recommendations in **[!UICONTROL A/B-Tests]** (einschließlich **[!UICONTROL Automatisierter Zuordnung]** und **[!UICONTROL Automatischem Targeting]**) und **[!UICONTROL Erlebnis-Targeting]** (XT) einbezogen werden. Dies ermöglicht Folgendes:
 
 * Testen und Targeting von Empfehlungen und Inhalt ohne Recommendations innerhalb derselben Aktivität.
 * Experimentieren Sie mit der Platzierung von Recommendations auf der Seite, einschließlich der Reihenfolge mehrerer Recommendations.
@@ -42,7 +42,7 @@ Zusätzlich zu [!UICONTROL Recommendations]-Aktivitäten können Recommendations
 
 ## Hinzufügen einer Empfehlung als Angebot {#add-recs-offer}
 
-Eine Empfehlung wird als Angebot hinzugefügt, während ein Erlebnis mit dem [!UICONTROL Visual Experience Composer] (VEC) in einer [!UICONTROL A/B-Test]- oder XT-Aktivität erstellt wird.
+Eine Empfehlung wird als Angebot hinzugefügt, während ein Erlebnis mit dem **[!UICONTROL Visual Experience Composer]** (VEC) in einer **[!UICONTROL A/B-Test]**- oder XT-Aktivität erstellt wird.
 
 1. Starten Sie den in drei Schritten durchgeführten Workflow des VEC zum Erstellen einer [A/B-Test](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)- oder [Erlebnis-Targeting](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md) (XT)-Aktivität.
 
@@ -71,7 +71,7 @@ Eine Empfehlung wird als Angebot hinzugefügt, während ein Erlebnis mit dem [!U
 
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
 
-1. Konfigurieren Sie die Aktivität [!UICONTROL A/B-Test] oder XT mit dem angeleiteten dreistufigen Workflow ab.
+1. Konfigurieren Sie die Aktivität **[!UICONTROL A/B-Test]** oder XT mit dem angeleiteten dreistufigen Workflow ab.
 
 ## Bearbeiten eines Recommendations-Angebots {#edit-recs-offer}
 
@@ -81,7 +81,7 @@ Die Kriterien, das Design, die Sammlung und die Promotions eines Recommendations
 
    ![Empfehlungsbereich mit den Kriterien, dem Design und den Sammlungsnamen sowie der Schaltfläche „Promotion hinzufügen“ des ausgewählten Angebots](assets/create_reco_7.png)
 
-1. Wählen Sie eine der folgenden Optionen aus:
+1. Select bietet eine der folgenden Optionen:
 
    * [Kriterien ändern](/help/main/c-recommendations/c-algorithms/algorithms.md)
    * [Design ändern](/help/main/c-recommendations/c-design-overview/design-overview.md)
@@ -100,7 +100,7 @@ Klicken Sie auf das zu entfernende Angebot und dann auf das Bin-Symbol ( ![Bin-S
 
 ## Anzeigen des Status eines Recommendations-Angebots {#status}
 
-Der Status des Recommendations-Angebots (Algorithmus) wird unten auf der Seite **[!UICONTROL Übersicht]** für [!UICONTROL A/B-Test]- und XT-Aktivitäten angezeigt, die Recommendations-Angebote enthalten. Der Status ist einer der folgenden:
+Der Status des Recommendations-Angebots (Algorithmus) wird unten auf der Seite **[!UICONTROL Übersicht]** für **[!UICONTROL A/B-Test]**- und XT-Aktivitäten angezeigt, die Recommendations-Angebote enthalten. Der Status ist einer der folgenden:
 
 * **[!UICONTROL Ergebnisse bereit]**
 * **[!UICONTROL Ergebnisse nicht bereit]**

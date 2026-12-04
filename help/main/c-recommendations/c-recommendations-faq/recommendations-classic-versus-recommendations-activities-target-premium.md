@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '629'
 ht-degree: 19%
@@ -57,7 +57,7 @@ Die Aktivität [!DNL Recommendations] in [!DNL Target] verbessert sich gegenübe
 
 ## Empfehlungen als Angebot {#recs-as-offer}
 
-Recommendations können in [!UICONTROL A/B-Tests] (einschließlich [!UICONTROL der automatischen Zuordnungs-] und [!UICONTROL der automatischen Targeting]) und [!UICONTROL Erlebnis-Targeting] (XT) eingeschlossen werden. Dies ermöglicht unter anderem das Testen und Targeting von Recommendations und Nicht-Recommendations-Inhalten innerhalb derselben Aktivität. Weitere Informationen finden Sie unter [Empfehlungen als Angebot](/help/main/c-recommendations/recommendations-as-an-offer.md).
+Recommendations können in **[!UICONTROL A/B-Tests]** (einschließlich **[!UICONTROL der automatischen Zuordnungs-]** und **[!UICONTROL der automatischen Targeting]**) und **[!UICONTROL Erlebnis-Targeting]** (XT) eingeschlossen werden. Dies ermöglicht unter anderem das Testen und Targeting von Recommendations und Nicht-Recommendations-Inhalten innerhalb derselben Aktivität. Weitere Informationen finden Sie unter [Empfehlungen als Angebot](/help/main/c-recommendations/recommendations-as-an-offer.md).
 
 ## Kriterien {#criteria-comparison}
 

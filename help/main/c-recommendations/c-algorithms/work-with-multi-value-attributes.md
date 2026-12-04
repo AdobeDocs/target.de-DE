@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '502'
+source-wordcount: '498'
 ht-degree: 2%
 ---
 # Arbeiten mit Attributen mit mehreren Werten {#multi-value-attributes}
@@ -44,7 +44,7 @@ Um Empfehlungen in diesen Szenarien zu verarbeiten, können Daten mit mehreren W
 
 Damit [!DNL Recommendations] Daten mit mehreren Werten identifizieren kann, sollten sie als JSON-Array gesendet werden.
 
-Einen Parameter mit mehreren Werten in JavaScript (`targetPageParams`) finden Sie unter [Implementieren von Attributen mit mehreren Werten](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14) in *Benutzerdefinierte Entitätsattribute*.
+Einen Parameter mit mehreren Werten in JavaScript (`targetPageParams`) finden Sie unter [Implementieren von Attributen mit mehreren Werten](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14).
 
 In einer CSV-Datei wird ein Entitätsattribut mit mehreren Werten als JSON-Array in der Zelle des Attributs gesendet, wie im folgenden Beispiel dargestellt.
 

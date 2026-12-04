@@ -1,6 +1,6 @@
 ---
 keywords: Kontakt;legal;technischer Support;technischer Support;Support;Service;Fähigkeiten;Rechnungsstellung;Feedback
-description: Erfahren Sie mehr über zusätzliche Ressourcen, in denen Sie die Funktionen von Adobe [!DNL Target] kennenlernen und erfahren, wie Sie bei Adobe Unterstützung für [!DNL Target] anfordern können.
+description: Erfahren Sie mehr über zusätzliche Ressourcen, in denen Sie die Funktionen von Adobe [!DNL Target] näher kennenlernen und erfahren, wie Sie bei Adobe Unterstützung für [!DNL Target] anfordern können.
 title: Wo finde ich Ressourcen und Kontaktinformationen zu Target?
 feature: Release Notes,Overview
 exl-id: 0433133c-933a-4d30-bab6-589395f0c9d6
@@ -31,9 +31,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1334'
+source-wordcount: '1335'
 ht-degree: 76%
 ---
 # Ressourcen und Kontaktinformationen
@@ -42,13 +42,13 @@ Informationen zu zusätzlichen Ressourcen, mit denen Sie mehr über die Target-F
 
 ## [!UICONTROL Target-Community-Forum] {#concept_9C203A8AED054DFFA9A504811DB6BA42}
 
-Entdecken Sie die [!UICONTROL Adobe Target Community]: Ihr Hub für Einblicke und Zusammenarbeit.
+Entdecken Sie die **[!UICONTROL Adobe Target-Community]**: Ihr Hub für Einblicke und Zusammenarbeit.
 
-Das [!UICONTROL Adobe Target-Community]Forum ist Ihr Ziel für alles, was nicht [!DNL Adobe Targe]. Unabhängig davon, ob Sie gerade erst anfangen oder bereits ein erfahrener Anwender sind, bietet die Community wertvolle Möglichkeiten für Folgendes:
+Das **[!UICONTROL Adobe Target-Community-Forum{**}ist Ihr Ziel für alles [!DNL Adobe Targe]t. &#x200B;]Unabhängig davon, ob Sie gerade erst anfangen oder bereits ein erfahrener Anwender sind, bietet die Community wertvolle Möglichkeiten für Folgendes:
 
-* **Erkunden Sie [!DNL Target] Funktionen**: Lernen Sie Best Practices kennen und entdecken Sie neue Möglichkeiten der Verwendung von [!DNL Target].
-* **Vernetzung und Zusammenarbeit**: Treten Sie mit Gleich gesinnten und [!DNL Adobe]-Experten in Kontakt, um Einblicke zu teilen und Herausforderungen gemeinsam zu lösen.
-* **Die Zukunft gestalten**: Ideen einreichen oder über Funktionsanfragen abstimmen, um bevorstehende [!DNL Target] zu beeinflussen.
+* **Funktionen von [!DNL Target] erkunden**: Erfahren Sie mehr über Best Practices und neue Verwendungsmöglichkeiten von [!DNL Target].
+* **Vernetzung und Zusammenarbeit**: Treten Sie mit Gleich gesinnten und [!DNL Adobe] Experten in Kontakt, um Erkenntnisse auszutauschen und Herausforderungen gemeinsam zu lösen.
+* **Die Zukunft gestalten**: Ideen einreichen oder über Funktionsanfragen abstimmen, um die kommenden [!DNL Target] Versionen zu beeinflussen.
 
 Beteiligen Sie sich an der Diskussion, bringen Sie Ihr Fachwissen ein und erhalten Sie die Antworten, die Sie benötigen - alles an einem Ort.
 
@@ -57,7 +57,7 @@ Besuchen Sie das [Target-Community-Forum](https://experienceleaguecommunities.ad
 ## Webinar-Reihe zu Target-Grundlagen {#concept_11902FAC95C64479AABE020557A7EEE4}
 
 +++Details anzeigen
-Erkunden Sie die [[Webinar-Reihe zu Target-Grundlagen]](https://landing.adobe.com/acs/2018/na/adobe-target/registration.html){target=_blank}, eine Customer-Success-Initiative der [!UICONTROL Adobe Target-Community]. Greifen Sie auf Registrierungsdetails für bevorstehende Sitzungen zu und durchsuchen Sie Aufzeichnungen früherer Webinare, um Ihr Verständnis [!DNL Target] Funktionen, Best Practices und Anwendungsfälle in der Praxis zu vertiefen.
+Erkunden Sie die [[Webinar-Reihe zu Target-Grundlagen]](https://landing.adobe.com/acs/2018/na/adobe-target/registration.html){target=_blank}, eine Customer-Success-Initiative der **[!UICONTROL Adobe Target-Community]**. Greifen Sie auf Registrierungsdetails für bevorstehende Sitzungen zu und durchsuchen Sie die Aufzeichnungen früherer Webinare, um Ihr Verständnis der [!DNL Target] Funktionen, Best Practices und realen Anwendungsfälle zu vertiefen.
 
 +++
 
@@ -71,9 +71,9 @@ Aktuelle aufgezeichnete Target-Sitzungen:
 
 | Thema/Dauer/Aufzeichnungsdatum | Behandelte Themen |
 |--- |--- |
-| [at.js - Tipps und Überblick](https://helpx.adobe.com/de/customer-care-office-hours/target/at-js-1x-Tips-and-Overview.html)<br>59:12<br>26. Juni 2019 | Lerninhalte:<ul><li>Vorteile der Verwendung von at.js</li><li>at.js-Einstellungen</li><li>Einstellungen bei Flackern</li><li>Debuggen von „at.js“</li><li>Bekannte Probleme</li><li>FAQs</li></ul>Weitere Informationen finden Sie unter [Funktionsweise von „at.js“](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=de){target=_blank}. |
+| [Tipps und Überblick zu at.js](https://helpx.adobe.com/de/customer-care-office-hours/target/at-js-1x-Tips-and-Overview.html)<br>59:12<br>26. Juni 2019 | Lerninhalte:<ul><li>Vorteile der Verwendung von at.js</li><li>at.js-Einstellungen</li><li>Einstellungen bei Flackern</li><li>Debuggen von „at.js“</li><li>Bekannte Probleme</li><li>FAQs</li></ul>Weitere Informationen finden Sie unter [Funktionsweise von „at.js“](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=de){target=_blank}. |
 | [Target Premium-Arbeitsbereiche](https://helpx.adobe.com/de/customer-care-office-hours/target/premium-workspaces.html)<br>27:49<br>4. September 2018 | Lerninhalte:<ul><li>Erstellen von Arbeitsbereichen (Produktprofilen)</li><li>Erstellen von Eigenschaften</li><li>Hinzufügen von Benutzern</li><li>Aktualisieren der Implementierung</li></ul>Weitere Informationen finden Sie unter [Enterprise-Benutzerberechtigungen](/help/main/administrating-target/c-user-management/property-channel/property-channel.md). |
-| [Visual Experience Composer (VEC)](https://helpx.adobe.com/de/customer-care-office-hours/target/visual-experience-composer.html)<br>50:23<br>Dezember 2017 | Lerninhalte:<ul><li>So funktioniert der VEC</li><li>So vermeiden Sie häufige Probleme mit dem VEC</li><li>Workarounds für den VEC</li></ul>Weitere Informationen in diesem Handbuch finden Sie unter [Erlebnisse](/help/main/c-experiences/experiences.md). |
+| [Visual Experience Composer (VEC)](https://helpx.adobe.com/de/customer-care-office-hours/target/visual-experience-composer.html)<br>50:23<br>Dezember 2017 | Lerninhalte:<ul><li>So funktioniert der VEC</li><li>So vermeiden Sie häufige Probleme mit dem VEC</li><li>Workarounds für den VEC</li></ul>Weitere Informationen finden Sie in diesem Handbuch unter [Erlebnisse](/help/main/c-experiences/experiences.md). |
 | [Adobe Target: Analytics/Target-Integration (A4T)](https://helpx.adobe.com/de/customer-care-office-hours/target/analytics-target-A4T-integration.html)<br> 40:33<br>Januar 2018 | Lerninhalte:<ul><li>So richten Sie die Integration ein und überprüfen, ob sie funktioniert </li><li>So funktioniert die Integration</li><li>Erfahren Sie, welche Berichte Sie in Analytics am besten verwenden</li><li>Antworten auf häufige Fragen zu A4T</li></ul>Weitere Informationen in diesem Handbuch finden Sie unter [Adobe Analytics as the Reporting Source for Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md). |
 | [at.js: Vorteile und Best Practices für die Implementierung](https://helpx.adobe.com/de/customer-care-office-hours/target/at-js-advantages-implementation-best-practices.html)<br>26:43<br>April 2018 | Lerninhalte: <ul><li>So funktioniert die at.js-Bibliothek</li><li>Vorteile von at.js gegenüber dem nicht mehr unterstützten mbox.js</li><li>Verwaltung von Flackern mit „at.js“</li><li>Fehlerbehandlung in at.js</li><li>Debugging-Methoden</li><li>Bekannte Probleme und Roadmap</li></ul> |
 
@@ -95,14 +95,14 @@ Bei Fragen wenden Sie sich an die Adobe Target-Experten in der [Adobe Target-Com
 
 Bei technischen Problemen oder um einen Fehler einzugeben, können Sie den Kundendienst kontaktieren. Sie erreichen den Kundendienst telefonisch unter 1-800-497-0335. Gebührenfreie Nummern außerhalb der USA finden Sie auf der Seite [Adobe Digitales Marketing Kundenunterstützung Regionale Telefonnummern](https://helpx.adobe.com/de/contact/dma-external/DMACustomeCareRegionalPhoneNumbers.html). Wenn Sie aufgefordert werden, eine Option für Ihr Produkt auszuwählen, drücken Sie die 3, um das Target-Team zu kontaktieren.
 
-Wenden [&#x200B; sich an die Adobe-Kundenunterstützung](https://helpx.adobe.com/de/contact.html){target=_blank}.
+[Adobe-Kundenunterstützung kontaktieren](https://helpx.adobe.com/de/contact.html){target=_blank}.
 
 Damit Ihr Problem schnellstmöglich bearbeitet werden kann, halten Sie bei der Kontaktaufnahme bitte folgende Informationen bereit:
 
 | Informationen | Details |
 | --- | --- |
 | Zusammenfassung | Kurze Zusammenfassung des allgemeinen Problems |
-| Kontoinformationen | Firmenname/<br>/<br>/Kampagnenname<br>Typ der Kampagne/<br>/Report Suite-ID (falls bezüglich einer Integration von Target in SiteCatalyst) |
+| Kontoinformationen | Firmenname<br>Admin-Nummer<br>Kampagnenname<br>Kampagnentyp<br>Report Suite-/Report Suite-ID (falls eine Target-zu-SiteCatalyst-Integration betrifft) |
 | Zu reproduzierende Schritte | Machen Sie möglichst detaillierte Angaben, auch über die benötigten zu duplizierenden URLs sowie das erwartete Ergebnis.<br>Machen Sie so detaillierte Angaben, dass auch Personen, die nicht mit Target vertraut sind, den Anweisungen folgen und das Problem reproduzieren können. |
 | Priorität | P1 (am wichtigsten) bis P4 (am wenigsten wichtig). |
 | Geschäftsauswirkungen | Welche Auswirkungen hat dies auf Ihr Geschäft? Führt dieses Problem zu Umsatzverlusten oder wird das Produkt dadurch unbrauchbar und gibt es eine nachhaltige Möglichkeit zur Umgehung des Problems? |
@@ -142,7 +142,7 @@ Je nach Konfiguration Ihrer Lösung stehen Ihnen eventuell einige der in diesem 
 
 ### Feedback {#section_8154D6D712054220A90D85FA8E92933E}
 
-Wir freuen uns immer über Rückmeldungen und Verbesserungsvorschläge zu unserer Lösung. Ihre Verbesserungsvorschläge und Ideen können Sie jederzeit in der [Adobe Target Experience League Community](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?lang=de) posten. Klicken Sie auf die [!UICONTROL Ideen].
+Wir freuen uns immer über Rückmeldungen und Verbesserungsvorschläge zu unserer Lösung. Ihre Verbesserungsvorschläge und Ideen können Sie jederzeit in der [Adobe Target Experience League Community](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?lang=de) posten. Klicken Sie auf die Registerkarte **[!UICONTROL Ideen]**.
 
 ### Rechtliche Informationen {#section_A6E1844D4AC2485CADBF6D05116E3D59}
 

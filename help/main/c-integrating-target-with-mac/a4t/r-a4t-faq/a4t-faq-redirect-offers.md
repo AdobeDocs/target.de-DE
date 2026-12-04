@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1316'
 ht-degree: 14%
@@ -146,7 +146,7 @@ Es werden einige Datendiskrepanzen erwartet. Weitere Informationen finden Sie un
 
 +++ Minimieren von Diskrepanzen bei der Traffic-Verteilung mit Umleitungsangeboten in A4T-Aktivitäten
 
-Eine begrenzte Anzahl von Kunden hat einen höheren Grad an Varianzen in der Traffic-Verteilung gemeldet, wenn Umleitungsangebote in Aktivitäten verwendet werden, die mit [!UICONTROL Analytics for Target] (A4T) konfiguriert sind.
+Eine begrenzte Anzahl von Kunden hat einen höheren Grad an Varianzen in der Traffic-Verteilung gemeldet, wenn Umleitungsangebote in Aktivitäten verwendet werden, die mit **[!UICONTROL Analytics for Target]** (A4T) konfiguriert sind.
 
 Beachten Sie Folgendes:
 

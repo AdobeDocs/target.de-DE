@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%
@@ -44,7 +44,7 @@ Auf der Seite **[!UICONTROL Ziele und Einstellungen]** in [!DNL Adobe Target] ge
 
 Die verfügbaren Einstellungen hängen davon ab, ob Sie Target oder [Analytics als Berichtsquelle](/help/main/c-integrating-target-with-mac/a4t/a4t.md) verwenden.
 
-Die gleichen Einstellungen gelten für [!UICONTROL Erlebnis-Targeting] (XT)- und [!UICONTROL Multivarianz-Test] (MVT)-Aktivitäten, mit Ausnahme der [Statistikmethodik](#section_statistical-methodology), die nur für A/B-Aktivitäten verfügbar ist.
+Die gleichen Einstellungen gelten für **[!UICONTROL Erlebnis-Targeting]** (XT)- und **[!UICONTROL Multivarianz-Test]** (MVT)-Aktivitäten, mit Ausnahme der [Statistikmethodik](#section_statistical-methodology), die nur für A/B-Aktivitäten verfügbar ist.
 
 * [Aktivitätseinstellungen](#section_DCBDC354261F420EBD4B43EA34947BAC): Ziel, Priorität und Dauer
 * [Reporting-Einstellungen](#section_13119392051044FBA6387D9B3B1C43CF): Berichtsquelle, Zielmetrik, zusätzliche Metriken und Zielgruppen
