@@ -308,7 +308,7 @@ Dieses Video enthält Informationen zur Verwendung und Erstellung von Profilskri
 * Verwenden des Menüs „Verfügbare Token“ für den Zugriff auf verfügbare Optionen
 * Aktivieren und Deaktivieren von Profilskripten
 
->[!VIDEO](https://video.tv.adobe.com/v/17394)
+>[!VIDEO](https://video.tv.adobe.com/v/3507914?captions=ger)
 
 +++
 

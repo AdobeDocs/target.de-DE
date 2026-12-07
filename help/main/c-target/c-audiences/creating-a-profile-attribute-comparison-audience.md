@@ -89,7 +89,7 @@ Erstellen Sie die Zielgruppe, um zwei Attribute des Besucherprofils dynamisch zu
 
 Sehen Sie sich das folgende Video an, um weitere Informationen und ein Szenario zu erhalten, in dem diese Funktion verwendet werden kann:
 
->[!VIDEO](https://video.tv.adobe.com/v/23218/)
+>[!VIDEO](https://video.tv.adobe.com/v/328066?captions=ger)
 
 +++
 
