@@ -62,7 +62,7 @@ Beachten Sie beim Arbeiten mit Kundenattributen und [!DNL Target] die folgenden 
 * Einige Voraussetzungen müssen erfüllt sein, bevor der **[!UICONTROL Service Kundenattribute]** verwendet werden kann. Weitere Informationen finden Sie unter [Kundenattribute](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html#section_BD38693AFBF34926BA28E964963B4EA0).
 * Beachten Sie die Einschränkungen beim Hochladen von Dateien, die in [Datendateien und Quellen für Kundenattribute](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=de) dokumentiert sind. Als Best Practice gilt:
 
-  * Laden Sie einzelne große Dateien hoch (innerhalb der [Grenzen ](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=de)). Einzelne große Dateien werden gegenüber mehreren kleineren Dateien bevorzugt.
+  * Laden Sie einzelne große Dateien hoch (innerhalb der [Grenzen &#x200B;](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=de)). Einzelne große Dateien werden gegenüber mehreren kleineren Dateien bevorzugt.
   * Wenn der Upload in mehrere Dateien aufgeteilt werden muss, stellen Sie sicher, dass jede Datei in einem Batch vollständig verarbeitet ist, bevor Sie die nächste Datei im Batch übermitteln.
 
 ### Datenverfügbarkeit {#data-availability}

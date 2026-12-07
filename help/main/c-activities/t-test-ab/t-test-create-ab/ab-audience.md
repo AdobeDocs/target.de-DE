@@ -66,7 +66,7 @@ Die Zielgruppe steuert, wer Ihre Aktivität sieht. Nur Besucher, die mit der Zie
 
    Sie können auch auf **[!UICONTROL Vollständige Details anzeigen]** klicken, um zusätzliche Details zur Audience anzuzeigen.
 
-1. (Bedingt) Klicken Sie auf **[!UICONTROL Kombinieren von Zielgruppen]**, um eine Zielgruppe zu erstellen, die mehrere Zielgruppen kombiniert](/help/main/c-target/combining-multiple-audiences.md).[
+1. (Bedingt) Klicken Sie auf **[!UICONTROL Kombinieren von Zielgruppen]**, um eine Zielgruppe zu erstellen, die mehrere Zielgruppen kombiniert[&#128279;](/help/main/c-target/combining-multiple-audiences.md).
 
    +++ Schritte zum Erstellen einer neuen Zielgruppe
 

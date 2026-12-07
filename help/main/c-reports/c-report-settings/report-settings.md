@@ -139,7 +139,7 @@ Die verfügbaren Optionen variieren je nach ausgewähltem Aktivitätstyp. So kon
 
    Beachten Sie die folgenden Einschränkungen:
 
-   * Für [**[!UICONTROL Aktivitäten mit automatischem Targeting ]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) gibt es keine Option,**[!UICONTROL  Besucher ]**als Zählmethodik auszuwählen. Der einzige Aktivitätstyp, den Sie nicht nach Besuchern grafisch darstellen können, ist**[!UICONTROL  Automatisches Targeting ]**.
+   * Für [**[!UICONTROL Aktivitäten mit automatischem Targeting &#x200B;]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) gibt es keine Option,**[!UICONTROL &#x200B; Besucher &#x200B;]**&#x200B;als Zählmethodik auszuwählen. Der einzige Aktivitätstyp, den Sie nicht nach Besuchern grafisch darstellen können, ist&#x200B;**[!UICONTROL &#x200B; Automatisches Targeting &#x200B;]**.
    * Für Aktivitäten, die [Analytics als Berichtsquelle (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) verwenden, können keine Besuchende, Besuche oder Impressions kumulativ dargestellt werden.
 
    +++

@@ -67,7 +67,7 @@ Erstellen Sie die Zielgruppe, um Besuchende auf der Grundlage des Werts eines mb
 
 ## Karte zur Zielgruppendefinition {#definition-card}
 
-Auf der Popup-Karte ](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780) mit Details zur [Definition der Zielgruppe wird der Parametername im Abschnitt **[!UICONTROL Regeln]** angezeigt. Auf die Mbox, die zum Filtern verwendet wird, wird nicht verwiesen.
+Auf der Popup-Karte [&#128279;](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780) mit Details zur Definition der Zielgruppe wird der Parametername im Abschnitt **[!UICONTROL Regeln]** angezeigt. Auf die Mbox, die zum Filtern verwendet wird, wird nicht verwiesen.
 
 >[!NOTE]
 >

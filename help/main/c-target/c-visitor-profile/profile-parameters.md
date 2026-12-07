@@ -198,7 +198,7 @@ Folgende Methoden können Sie zum Debugging von Profilskripten verwenden:
 
 ## Erfassen von Daten aus einer Datenschicht {#data-layer}
 
-Profilskripte können eine Seite nicht direkt lesen, auch nicht eine Seite, die sich in einer Datenschicht befindet, da sie Server-seitig ausgeführt werden. Die Daten müssen über eine Mbox-Anfrage oder andere [ Methoden übergeben werden, um Daten in Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank} zu importieren. Sobald die Daten in [!DNL Target] verfügbar sind, können sie von Profilskripten als Mbox- oder Profil-Parameter ausgelesen werden.
+Profilskripte können eine Seite nicht direkt lesen, auch nicht eine Seite, die sich in einer Datenschicht befindet, da sie Server-seitig ausgeführt werden. Die Daten müssen über eine Mbox-Anfrage oder andere [&#x200B; Methoden übergeben werden, um Daten in Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank} zu importieren. Sobald die Daten in [!DNL Target] verfügbar sind, können sie von Profilskripten als Mbox- oder Profil-Parameter ausgelesen werden.
 
 ## JavaScript-Referenz für Skript-Profilparameter {#javascript-reference}
 
