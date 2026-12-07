@@ -43,7 +43,7 @@ Analytics für [!DNL Target] (A4T) aktiviert das Reporting von [!DNL Adobe Analy
 
 Oft wird eine Ansicht eines Tests für verschiedene Benutzergruppen erstellt, um ihnen die Anzeige der Testergebnisse zu erleichtern. In [!DNL Analytics] kann ein Lesezeichen erstellt werden, um die aktuelle Ansicht eines Berichts zu speichern, einschließlich Metriken, Datumsbereichen, Segmenten und anderer Daten.
 
-Weitere Informationen finden Sie unter [Lesezeichen-Manager](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html).
+Weitere Informationen finden Sie unter [Lesezeichen-Manager](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=de).
 
 +++
 
@@ -51,7 +51,7 @@ Weitere Informationen finden Sie unter [Lesezeichen-Manager](https://experiencel
 
 Wenn spezielle Metriken und Segmente mit einem Test verwendet werden, sollten Sie eine Benutzergruppe für das Optimierungs-Team erstellen. Geben Sie diese Metriken und Segmente für die Gruppe und nicht für einzelne Mitglieder frei, um sicherzustellen, dass alle Mitglieder Zugriff auf die Segmente und Metriken haben. Nur Administratoren verfügen über die Freigabe für Gruppen.
 
-Weitere Informationen finden Sie unter [Freigeben von Segmenten](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html) und [Freigeben berechneter Metriken](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html).
+Weitere Informationen finden Sie unter [Freigeben von Segmenten](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=de) und [Freigeben berechneter Metriken](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=de).
 
 +++
 

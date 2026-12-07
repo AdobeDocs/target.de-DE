@@ -35,7 +35,7 @@ Kombinieren Sie mehrere Zielgruppen (einschließlich [!DNL Adobe Experience Clou
 
 >[!NOTE]
 >
->Die Quelle [!DNL Adobe Experience Platform] steht allen [!DNL Target] Kunden zur Verfügung, die die [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=en){target=_blank} verwenden. Zielgruppen, die in [!DNL Adobe Experience Platform] verfügbar sind, können unverändert verwendet oder mit vorhandenen Zielgruppen kombiniert werden, wie auf dieser Seite erläutert.
+>Die Quelle [!DNL Adobe Experience Platform] steht allen [!DNL Target] Kunden zur Verfügung, die die [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=de){target=_blank} verwenden. Zielgruppen, die in [!DNL Adobe Experience Platform] verfügbar sind, können unverändert verwendet oder mit vorhandenen Zielgruppen kombiniert werden, wie auf dieser Seite erläutert.
 >
 >Weitere Informationen finden Sie unter [Verwenden von Zielgruppen aus Adobe Experience Platform](/help/main/c-target/c-audiences/audiences.md#aep).
 

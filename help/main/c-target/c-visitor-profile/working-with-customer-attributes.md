@@ -47,7 +47,7 @@ Unternehmenskundendaten, die über mehrere Quellen erfasst und in CRM-Datenbanke
 
 ## So funktionieren Kundenattribute {#overview}
 
-Der Service [Kundenattribute](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html) ist Teil von [!DNL Adobe Experience Cloud] und bietet Unternehmen ein Tool zum Übertragen ihrer Kundendaten auf die [!DNL Experience Cloud]-Plattform.
+Der Service [Kundenattribute](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html?lang=de) ist Teil von [!DNL Adobe Experience Cloud] und bietet Unternehmen ein Tool zum Übertragen ihrer Kundendaten auf die [!DNL Experience Cloud]-Plattform.
 
 In [!DNL Experience Cloud] integrierte Daten sind für alle [!DNL Experience Cloud]-Workflows verfügbar. [!DNL Target] verwendet diese Daten für die Zielgruppenbestimmung wiederkehrender Kunden anhand von Attributen. [!DNL Adobe Analytics] nutzt diese Attribute und kann für Analysen und Segmentierungen verwendet werden.
 
@@ -59,7 +59,7 @@ Beachten Sie beim Arbeiten mit Kundenattributen und [!DNL Target] die folgenden 
 
 ### Voraussetzungen und Uploads {#prerequisites-uploads}
 
-* Einige Voraussetzungen müssen erfüllt sein, bevor der **[!UICONTROL Service Kundenattribute]** verwendet werden kann. Weitere Informationen finden Sie unter [Kundenattribute](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html#section_BD38693AFBF34926BA28E964963B4EA0).
+* Einige Voraussetzungen müssen erfüllt sein, bevor der **[!UICONTROL Service Kundenattribute]** verwendet werden kann. Weitere Informationen finden Sie unter [Kundenattribute](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=de#section_BD38693AFBF34926BA28E964963B4EA0).
 * Beachten Sie die Einschränkungen beim Hochladen von Dateien, die in [Datendateien und Quellen für Kundenattribute](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=de) dokumentiert sind. Als Best Practice gilt:
 
   * Laden Sie einzelne große Dateien hoch (innerhalb der [Grenzen &#x200B;](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=de)). Einzelne große Dateien werden gegenüber mehreren kleineren Dateien bevorzugt.
@@ -86,7 +86,7 @@ Führen Sie die folgenden Schritte aus, um CRM-Daten in [!DNL Target] zu verwend
 
 ![CRM-Workflow](/help/main/c-target/c-visitor-profile/assets/crm_workflow.png)
 
-Detaillierte Anweisungen zum Ausführen der folgenden Aufgaben finden Sie unter [Erstellen einer Kundenattributquelle und Hochladen der Datendatei](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html).
+Detaillierte Anweisungen zum Ausführen der folgenden Aufgaben finden Sie unter [Erstellen einer Kundenattributquelle und Hochladen der Datendatei](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=de).
 
 1. Klicken Sie in [!DNL Experience Cloud] auf das Menüsymbol ( ![Menüsymbol](/help/main/c-target/c-visitor-profile/assets/menu-icon.png) ) und dann auf **[!UICONTROL Kundenattribute]**.
 
@@ -115,7 +115,7 @@ Detaillierte Anweisungen zum Ausführen der folgenden Aufgaben finden Sie unter 
    Die Datendatei muss den Anforderungen für den Datei-Upload entsprechen und darf 100 MB nicht überschreiten. Wenn die Datei zu groß ist oder Daten wiederholt hochgeladen werden müssen, können die Dateien stattdessen über FTP hochgeladen werden.
 
    * **HTTPS:** Ziehen Sie die CSV-Datendatei per Drag-and-Drop oder klicken Sie auf **[!UICONTROL Durchsuchen]**, um sie aus dem Dateisystem hochzuladen.
-   * **FTP:** Klicken Sie auf den FTP-Link, um [die Datei über FTP hochzuladen](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-upload-attributes-ftp.html). Geben Sie zunächst ein Passwort für den von Adobe bereitgestellten FTP-Server an. Geben Sie das Kennwort an und klicken Sie dann auf **[!UICONTROL Fertig]**.
+   * **FTP:** Klicken Sie auf den FTP-Link, um [die Datei über FTP hochzuladen](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-upload-attributes-ftp.html?lang=de). Geben Sie zunächst ein Passwort für den von Adobe bereitgestellten FTP-Server an. Geben Sie das Kennwort an und klicken Sie dann auf **[!UICONTROL Fertig]**.
 
    Übertragen Sie dann die CSV-, ZIP- oder GZIP-Datei auf den FTP-Server. Nachdem diese Dateiübertragung erfolgreich abgeschlossen wurde, erstellen Sie eine Datei mit demselben Namen und der Erweiterung `.fin`. Übertragen Sie diese leere Datei auf den Server. Dies gibt das Ende der Übertragung an, und [!DNL Experience Cloud] beginnt mit der Verarbeitung der Datendatei.
 
@@ -129,7 +129,7 @@ Detaillierte Anweisungen zum Ausführen der folgenden Aufgaben finden Sie unter 
 
 1. Konfigurieren Sie Abonnements und aktivieren Sie die Attributquelle.
 
-   Klicken Sie auf **[!UICONTROL Abonnement hinzufügen]** und wählen Sie dann die Lösung zum Abonnieren dieser Attribute aus. [Abonnements konfigurieren](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/subscription.html) richtet den Datenfluss zwischen den [!DNL Experience Cloud] und den Lösungen ein. Durch die Aktivierung der Attributquelle können die Daten an die abonnierten Lösungen übertragen werden. Die hochgeladenen Kundendatensätze werden mit eingehenden ID-Signalen von der Website oder Anwendung abgeglichen. Die für diesen Schritt geltenden Beschränkungen finden Sie unter [Beschränkungen](#limits).
+   Klicken Sie auf **[!UICONTROL Abonnement hinzufügen]** und wählen Sie dann die Lösung zum Abonnieren dieser Attribute aus. [Abonnements konfigurieren](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/subscription.html?lang=de) richtet den Datenfluss zwischen den [!DNL Experience Cloud] und den Lösungen ein. Durch die Aktivierung der Attributquelle können die Daten an die abonnierten Lösungen übertragen werden. Die hochgeladenen Kundendatensätze werden mit eingehenden ID-Signalen von der Website oder Anwendung abgeglichen. Die für diesen Schritt geltenden Beschränkungen finden Sie unter [Beschränkungen](#limits).
 
 ### Beschränkungen {#limits}
 
@@ -171,9 +171,9 @@ Für eine erfolgreiche Implementierung übergeben Sie `mbox3rdPartyId` als Param
 
 ### Verwenden des Experience Cloud ID-Service {#experience-cloud-id}
 
-Wenn der Experience Cloud ID-Service verwendet wird, müssen eine Kunden-ID und ein Authentifizierungsstatus festgelegt werden, um Kundenattribute beim Targeting zu verwenden. Weitere Informationen finden Sie unter [Kunden-IDs und Authentifizierungsstatus](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html).
+Wenn der Experience Cloud ID-Service verwendet wird, müssen eine Kunden-ID und ein Authentifizierungsstatus festgelegt werden, um Kundenattribute beim Targeting zu verwenden. Weitere Informationen finden Sie unter [Kunden-IDs und Authentifizierungsstatus](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=de).
 
-Weitere Informationen zur Verwendung von Kundenattributen in [!DNL Target] finden Sie unter [Erstellen und Hochladen von Kundenattributdaten](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html).
+Weitere Informationen zur Verwendung von Kundenattributen in [!DNL Target] finden Sie unter [Erstellen und Hochladen von Kundenattributdaten](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=de).
 
 ## Häufig auftretende Probleme {#issues}
 

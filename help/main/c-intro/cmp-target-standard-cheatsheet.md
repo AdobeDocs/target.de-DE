@@ -96,7 +96,7 @@ Das [Target-Community-Forum](https://experienceleaguecommunities.adobe.com/t5/ad
 
 +++ Welche Browser werden von [!DNL Target] unterstützt?
 
-Die Matrix der [unterstützten Browser](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} enthält weitere Details. Die Unterstützung umfasst zwei Aspekte: die [!DNL Target Standard]- und [!DNL Target Premium]-Schnittstelle und die Endbenutzer-Browser-Unterstützung auf Desktop-Geräten und Geräten.
+Die Matrix der [unterstützten Browser](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=de){target=_blank} enthält weitere Details. Die Unterstützung umfasst zwei Aspekte: die [!DNL Target Standard]- und [!DNL Target Premium]-Schnittstelle und die Endbenutzer-Browser-Unterstützung auf Desktop-Geräten und Geräten.
 
 [!DNL Safari] wird für die Schnittstelle [!DNL Target] unterstützt. Formularbasierte Aktivitäten können in [!DNL Safari] mit allen Funktionen erstellt werden, mit Ausnahme des **[!UICONTROL Visual Experience Composer]** (VEC) und des **[!UICONTROL Enhanced Experience Composer]** (EEC), die in [!DNL Safari] nicht unterstützt werden. Um Erlebnisse in VEC oder EEC zu bearbeiten, verwenden Sie [!DNL Google Chrome].
 
@@ -348,7 +348,7 @@ Die Site kann dynamische IDs, doppelte IDs oder dynamische Klassen für Elemente
 Die folgenden Aspekte der Integration bieten wichtige Funktionen:
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
+* [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=de)
 * [Zielgruppen](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
