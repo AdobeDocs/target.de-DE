@@ -1,7 +1,7 @@
 ---
 keywords: Übersicht und Referenz
-description: Erfahren Sie mehr über Besucherprofile, die Informationen darüber enthalten, wie Ihre Besucher Ihre Seiten und andere optimierte Inhaltsspeicherorte verwenden.
-title: Was sind Besucherprofile?
+description: Erfahren Sie, was Besucherprofile in Adobe Target enthalten und wo Sie weitere Informationen darüber finden.
+title: Erste Schritte mit Besucherprofilen
 feature: Audiences
 role: User
 level: Beginner
@@ -22,24 +22,34 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0c265c27dbce4051d3973fd5cfc9125523a523e5
 workflow-type: tm+mt
-source-wordcount: '121'
-ht-degree: 33%
+source-wordcount: '238'
+ht-degree: 9%
 ---
-# Erste Schritte mit Besucherprofilen
+# Erste Schritte mit Besucherprofilen {#get-started-visitor-profiles}
 
-Besucherprofile in [!DNL Adobe Target] enthalten Informationen darüber, wie Ihre Besucher Ihre Seiten und andere optimierte Inhaltsspeicherorte verwenden.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, was Besucherprofile enthalten, wo [!DNL Target] sie speichert und wo Sie weitere Informationen finden können.
+
+>[!ENDSHADEBOX]
+
+Besucherprofile in [!DNL Adobe Target] enthalten Informationen darüber, wie Besucher die Seiten und andere optimierte Inhaltsspeicherorte einer Marke verwenden.
 
 Wenn [!DNL Target] mit anderen [!DNL Adobe Experience Cloud]-Lösungen wie [!DNL Adobe Analytics] verwendet wird, gibt [!DNL Experience Cloud Audiences] Besucherinformationen lösungsübergreifend weiter.
 
-Standardmäßig werden [!DNL Target] Profilinformationen in einem einzigen Erstanbieter-Cookie gespeichert. Die Konfiguration kann einfach angepasst werden, um auch Drittanbieter-Cookies zu beliefern.
+Standardmäßig werden [!DNL Target] Profilinformationen in einem einzelnen Erstanbieter-Cookie gespeichert. Die Konfiguration kann einfach angepasst werden, um auch Drittanbieter-Cookies zu beliefern.
 
-Weitere Informationen dazu finden Sie in den folgenden Abschnitten:
+Die folgenden Seiten enthalten weitere Informationen:
 
-- [Lebensdauer des Besucherprofils](visitor-profile-lifetime.md)
-- [Profilattribute](profile-parameters.md)
-- [Kategorieaffinität](category-affinity.md)
-- [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=de)
-- [Echtzeit-Profilsynchronisation für mbox3rdPartyID](3rd-party-id.md)
-- [Nützliche Variablen, Profile, Parameter und Methoden](variables-profiles-parameters-methods.md)
+| Seite | Beschreibung |
+|---|---|
+| Lebensdauer des Besucherprofils [1](visitor-profile-lifetime.md) | Wann ein Besucherprofil abläuft und wie die Profillebensdauer verlängert wird. |
+| [Profilattribute](profile-parameters.md) | Parameter, die für einen Besucher spezifisch sind, im Besucherprofil gespeichert werden und in Aktivitäten zur Personalisierung von Inhalten verwendet werden. |
+| [Kategorieaffinität](category-affinity.md) | Wie [!DNL Target] die Kategorien erfasst, die eine Besucherin oder ein Besucher ansieht, und die Affinität der Besucherin oder des Besuchers für jede Kategorie berechnet, damit sie bzw. er zielgerichtet und segmentiert werden kann. |
+| [Kundenattribute](working-with-customer-attributes.md) | Verwendung von Enterprise-Kundendaten aus einer CRM-Datenbank (Customer Relationship Management) für das Content-Targeting. |
+| [Echtzeit-Profilsynchronisierung für mbox3rdPartyID](3rd-party-id.md) | Verwendung von `mbox3rdPartyId`, der Besucher-ID einer Organisation, wie z. B. der Mitgliedschafts-ID eines Treueprogramms. |
+| [Glossar für Profile und Variablen](variables-profiles-parameters-methods.md) | Eine Liste von Profilen, Variablen und Parametern, die in Profilskripten nützlich sind. |
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-visitor-profile.md}}

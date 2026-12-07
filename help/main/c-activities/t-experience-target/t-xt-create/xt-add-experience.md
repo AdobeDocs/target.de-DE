@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '900'
 ht-degree: 16%
@@ -60,7 +60,7 @@ Beim [Erstellen einer **[!UICONTROL Experience Targeting]**-Aktivität](/help/ma
 
    +++ Weitere Informationen zu Zielgruppen
 
-   Die Zielgruppenbibliothek enthält Zielgruppen, die bereits definiert wurden, einschließlich einiger häufiger Zielgruppen, die als Teil von [!DNL Target] vorgefertigt sind. Sie können eine Zielgruppe aus der Bibliothek auswählen oder [eine neue Zielgruppe erstellen](/help/main/c-target/c-audiences/audiences.md).
+   Die Zielgruppenbibliothek enthält Zielgruppen, die bereits definiert wurden, einschließlich einiger häufiger Zielgruppen, die als Teil von [!DNL Target] vorgefertigt sind. Sie können eine Zielgruppe aus der Bibliothek auswählen oder [eine neue Zielgruppe erstellen](/help/main/c-target/c-audiences/create-audience.md).
 
    Zusätzlich zur Auswahl einer bestehenden Zielgruppe können Sie auch mehrere Zielgruppen kombinieren, um nach Bedarf kombinierte Zielgruppen zu erstellen, anstatt eine neue Zielgruppe zu erstellen. Weitere Informationen finden Sie unter [Mehrere Zielgruppen kombinieren](/help/main/c-target/combining-multiple-audiences.md).
 
@@ -70,11 +70,11 @@ Beim [Erstellen einer **[!UICONTROL Experience Targeting]**-Aktivität](/help/ma
 
    +++
 
-1. Wählen Sie mindestens eine Zielgruppe aus, die Sie in das Erlebnis aufnehmen möchten, und klicken Sie dann auf **[!UICONTROL Zielgruppe zuweisen]**.
+1. Select: Eine oder mehrere Zielgruppen, die mit dem Erlebnis angesprochen werden sollen, und anschließend auf **[!UICONTROL Zielgruppe zuweisen]**.
 
    **[!UICONTROL Erlebnis B]** wird jetzt in der vorherigen Abbildung angezeigt und dieses Erlebnis ist auf die entsprechende Zielgruppe ausgerichtet.
 
-1. Wählen Sie die Elemente aus, die Sie für dieses Erlebnis ändern möchten, und nehmen Sie die gewünschten Änderungen vor, wie in Schritt 1 beschrieben.
+1. Select zeigt die Elemente an, die Sie für dieses Erlebnis ändern möchten, und nimmt die gewünschten Änderungen vor, wie in Schritt 1 beschrieben.
 
 1. Wiederholen Sie die obigen Schritte, um nach Bedarf zusätzliche Target-Erlebnisse zu erstellen.
 

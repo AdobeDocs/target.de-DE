@@ -1,7 +1,7 @@
 ---
 keywords: Zielgruppenbestimmung;Zielgruppen
-description: Erfahren Sie, wie Sie Zielgruppen in [!DNL Adobe Target] verwenden können, um verschiedene Inhalte und Erlebnisse für bestimmte Zielgruppen anzusprechen und so Ihre Web-Marketing-Maßnahmen zu optimieren.
-title: Wie kann ich [!UICONTROL Zielgruppen] verwenden, um verschiedene Inhalte auf bestimmte Segmente auszurichten?
+description: Erfahren Sie, wie Sie Zielgruppen in Adobe Target verwenden, um bestimmten Besuchergruppen unterschiedliche Inhalte und Erlebnisse anzuzeigen.
+title: Erste Schritte mit Zielgruppen
 feature: Audiences
 role: User
 level: Beginner
@@ -18,36 +18,43 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '321'
-ht-degree: 38%
+source-wordcount: '302'
+ht-degree: 5%
 ---
-# Erste Schritte mit Zielgruppen
+# Erste Schritte mit Zielgruppen {#get-started-audiences}
 
-Verwenden Sie Zielgruppen in [!DNL Adobe Target], um verschiedene Inhalte und Erlebnisse für bestimmte Zielgruppen anzusprechen und so Ihr Web-Marketing zu optimieren, indem Sie den richtigen Personen zur richtigen Zeit die richtigen Botschaften anzeigen.
+>[!BEGINSHADEBOX]
 
-Eine Zielgruppe ist eine Gruppe ähnlicher Aktivitätsteilnehmer, denen eine zielgerichtete Aktivität angezeigt wird. Eine Zielgruppe ist eine Gruppe von Personen mit denselben Merkmalen, wie z. B. neue Besucher, wiederkehrende Besucher oder wiederkehrende Besucher aus Kalifornien. Wird ein Besucher als Teil einer Zielgruppe identifiziert, bestimmt [!DNL Target] basierend auf den Kriterien, die bei der Erstellung der Aktivität festgelegt wurden, welches Erlebnis ihm angezeigt wird.
+**Auf dieser Seite:** Erfahren Sie, was Audiences sind und wie [!DNL Target] sie verwendet, um den richtigen Personen den richtigen Inhalt anzuzeigen.
 
-Standardmäßig wird Traffic gleichmäßig zwischen Erlebnissen aufgeteilt. Sie können jedoch für jedes Erlebnis Prozentziele angeben.
+>[!ENDSHADEBOX]
 
-Zielgruppen können auch regelbasiert sein. Eine regelbasierte Zielgruppe basiert auf Informationen, die über den Besucher gesammelt wurden, z. B. Standort des Besuchers, Browser, Betriebssystem, Mobilgerät oder andere Daten.
+Die Zielgruppen in [!DNL Adobe Target] zielen auf unterschiedliche Inhalte und Erlebnisse für bestimmte Besuchergruppen ab. Dadurch wird das Web-Marketing optimiert, indem den richtigen Personen zur richtigen Zeit die richtigen Nachrichten angezeigt werden.
+
+Eine Zielgruppe ist eine Gruppe ähnlicher Aktivitätsteilnehmer, denen eine zielgerichtete Aktivität angezeigt wird. Die Mitglieder einer Zielgruppe weisen dieselben Merkmale auf, z. B. neue Besucher, wiederkehrende Besucher oder wiederkehrende Besucher aus Kalifornien. Zielgruppen können auch regelbasiert sein. Eine regelbasierte Zielgruppe basiert auf Informationen, die über den Besucher gesammelt wurden, z. B. Standort des Besuchers, Browser, Betriebssystem, Mobilgerät oder andere Daten.
+
+Wenn ein Besucher auf einer Seite landet, auf der eine Aktivität eingerichtet ist, bestimmt [!DNL Target], ob der Besucher als Mitglied einer Zielgruppe gilt, die für die Aktivität identifiziert wurde:
+
+* Wird der Besucher als Teil einer Zielgruppe identifiziert, bestimmt [!DNL Target] basierend auf den Kriterien, die bei der Erstellung der Aktivität festgelegt wurden, welches Erlebnis ihm angezeigt wird. Standardmäßig wird der Traffic gleichmäßig auf die Erlebnisse aufgeteilt, aber es kann für jedes Erlebnis ein prozentuales Ziel angegeben werden.
+* Wenn der Besucher nicht als Mitglied einer Zielgruppe identifiziert werden kann, wird dem Besucher Standardinhalt angezeigt und er wird nicht in die Berichte für diese Aktivität aufgenommen.
 
 Um allen dieselben Inhalte anzuzeigen, aber die Berichtsdaten nach Gruppe aufzuschlüsseln, verwenden Sie Segmentfilter anstelle von Audiences.
 
-Gelangt ein Besucher auf eine Seite, auf der Sie eine Aktivität eingerichtet haben, bestimmt [!DNL Target], ob sich der Besucher als Mitglied einer Zielgruppe qualifiziert, die für den Test identifiziert wurde. Wenn der Besucher nicht als Mitglied einer Zielgruppe identifiziert werden kann, wird diesem Besucher Standardinhalt angezeigt und er wird nicht in die Berichte für diese Aktivität aufgenommen.
+## Schulungsvideo {#training-video}
 
-Wird der Besucher als Teil der Zielgruppe identifiziert, bestimmt [!DNL Target] basierend auf den Kriterien, die bei der Erstellung der Aktivität festgelegt wurden, welches Erlebnis angezeigt wird.
++++ Activity Targeting (2:13)
 
-## Schulungsvideo: Aktivitäts-Targeting (2:13) ![Tutorial-Badge](/help/main/assets/tutorial.png)
+Dieses Video enthält Informationen zum Einrichten der Zielgruppenbestimmung und Zielgruppen:
 
-Dieses Video enthält Informationen zur Einrichtung und zum Targeting von Zielgruppen.
-
-* Zuweisen einer Zielgruppe zur Aktivität
+* Zuweisen einer Zielgruppe zu einer Aktivität
 * Regulieren von Traffic nach oben oder unten
-* Auswählen der Zuordnungsmethode für den Traffic
+* Select - die Traffic-Zuordnungsmethode
 * Zuweisen von Traffic zu verschiedenen Erlebnissen
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507596?captions=ger)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-target.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: Übersicht und Referenz
-description: Weitere Informationen dazu, wann ein Besucherprofil in [!DNL Adobe Target] abläuft.
-title: Was ist die Lebensdauer des Besucherprofils und kann ich sie verlängern?
+description: Erfahren Sie, wann ein Besucherprofil in Adobe Target abläuft und wie Sie die Profillebensdauer verlängern.
+title: Lebensdauer des Besucherprofils
 feature: Audiences
 role: Admin
 level: Beginner
@@ -16,17 +16,25 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '147'
-ht-degree: 62%
+source-wordcount: '150'
+ht-degree: 35%
 ---
-# Lebensdauer des Besucherprofils
+# Lebensdauer des Besucherprofils {#visitor-profile-lifetime}
 
-Standardmäßig läuft ein Besucherprofil in [!DNL Adobe Target] nach 14 Tagen Inaktivität für diesen Besucher ab. Diese Profillebensdauer kann verlängert werden.
+>[!BEGINSHADEBOX]
 
-[Wenden Sie sich an ClientCare oder Ihren Adobe-Berater](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C), um die Profillebensdauer ohne Zusatzkosten zu verlängern. Die Lebensdauer kann auf bis zu 90 Tage festgelegt werden.
+**Auf dieser Seite:** Erfahren Sie, wann ein Besucherprofil in [!DNL Adobe Target] abläuft und wie Sie die Profillebensdauer verlängern können.
 
-Sie müssen keine neue [!DNL Platform Web SDK]- oder at.js-Datei herunterladen, wenn Ihr Profil über das Standardprofil hinaus erweitert wird.
+>[!ENDSHADEBOX]
 
-Das Ablaufdatum wird für vorhandene Profile nicht zurückgesetzt. Wenn ein früherer Besucher nicht innerhalb von 15 Tagen zurückkehrt, läuft das Profil ab. Wenn ein früherer Besucher vor Ablauf des ursprünglichen zweiwöchigen Profils zurückkehrt, wird das Profil auf die verlängerte Lebensdauer zurückgesetzt. Für alle neuen Besucherprofile wird die verlängerte Profillebensdauer festgelegt.
+Standardmäßig läuft ein Besucherprofil in [!DNL Adobe Target] nach 14 Tagen Inaktivität für diesen Besucher ab. Diese Profillebensdauer kann ohne zusätzliche Kosten auf bis zu 90 Tage verlängert werden. Um sie zu erweitern, [wenden Sie sich an die Kundenunterstützung oder den Adobe-Berater](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+
+Für eine Verlängerung der Profillebensdauer ist kein Herunterladen einer neuen [!DNL Platform Web SDK]- oder at.js-Datei erforderlich.
+
+Das Ablaufdatum wird für vorhandene Profile nicht zurückgesetzt:
+
+* Wenn ein früherer Besucher nicht innerhalb von 15 Tagen zurückkehrt, läuft das Profil ab.
+* Wenn ein früherer Besucher vor Ablauf des ursprünglichen zweiwöchigen Profils zurückkehrt, wird das Profil auf die verlängerte Lebensdauer zurückgesetzt.
+* Für alle neuen Besucherprofile wird die verlängerte Profillebensdauer festgelegt.

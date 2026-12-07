@@ -23,43 +23,34 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '829'
-ht-degree: 31%
+source-wordcount: '873'
+ht-degree: 23%
 ---
-# Mobile
+# Mobile {#mobile}
 
-Erstellen Sie Zielgruppen in [!DNL Adobe Target], um Mobilgeräte auf der Grundlage von Parametern wie Mobilgerät, Gerätetyp, Geräteanbieterfirma, Bildschirmabmessungen und mehr auszuwählen.
+>[!BEGINSHADEBOX]
 
-Beispielsweise können Sie Benutzern, die Ihre Seite mit einem Smartphone besuchen, andere Inhalte anzeigen als Benutzern, die mit einem Computer kommen. In diesem Fall können Sie die Zielgruppe **[!UICONTROL Mobiltelefon]** und dann die Option **[!UICONTROL Ist Mobiltelefon]** auswählen. Sie können dann alle spezifischen Details hinzufügen, die für Sie wichtig sind, z. B. den Typ des Telefons, die Größe des Bildschirms (in Pixeln) usw.
+**Auf dieser Seite:** Erfahren Sie, wie Sie mobile Geräte in einer Zielgruppe auswählen, wie die mobile Zielgruppenbestimmung funktioniert und was Sie bei der Zielgruppenbestimmung für bestimmte Geräte beachten müssen.
 
-Das mobile Targeting wird von [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester), einem Service von DotMobi bereitgestellt. DeviceAtlas ist eine umfassende Datenbank mobiler Geräte, die auf Daten beruht, die aus zahlreichen Quellen zusammengefasst wurden, einschließlich von Herstellern und Netzwerkbetreibern. Diese Daten wurden dann geprüft, referenziert und validiert, um eine große, genaue Datenbank der verfügbaren mobilen Geräte zu erstellen.
+>[!ENDSHADEBOX]
 
-Für die Geräteerkennung werden die User-Agent-Zeichenfolgen analysiert. Einige Gerätehersteller, z. B. Apple, deaktivieren diese Funktion, indem sie in den User-Agent-Zeichenfolgen keine ausreichenden Informationen bereitstellen.
+Die Kategorie [!UICONTROL Mobil] des Audience Builders richtet sich nach mobilen Geräten, basierend auf Parametern wie Mobilgerät, Gerätetyp, Geräteanbieterfirma, Bildschirmabmessungen und mehr.
 
-Beispielsweise geben Apple-Geräte in der Benutzeroberfläche keine gerätemodellspezifischen Token frei. Infolgedessen ist es nicht möglich, iPhone-Modelle (wie iPhone 12 Pro, iPhone 12, iPhone 11 Pro Max usw.) mit einer einfachen schlüsselwortbasierten Methode zu erkennen.
+Um beispielsweise Benutzern, die eine Seite mit einem Telefon besuchen, andere Inhalte anzuzeigen als Benutzern, die mit einem Computer kommen, wählen Sie die Zielgruppe **[!UICONTROL Mobiltelefon]** und dann die Option **[!UICONTROL Ist Mobiltelefon]** aus. Anschließend können bestimmte Details hinzugefügt werden, die für die Aktivität wichtig sind, z. B. der Typ des Telefons und die Größe des Bildschirms (in Pixel).
 
-Um dieses Problem zu beheben, erfasst [!DNL Target] zusätzliche Daten, um iPhones und andere Apple-Geräte mithilfe der folgenden Parameter genau zu erkennen:
+## Erstellen einer Zielgruppe für Mobilgeräte {#create}
 
-| Parameter | Typ | Beschreibung |
-|--- |--- |--- |
-| devicePixelRatio | Zeichenfolge | Ein Verhältnis zwischen physischen Pixeln und geräteunabhängigen Pixeln (Dips) im Browser, Beispiel: „1.5“ oder „2“ |
-| screenOrientation | Zeichenfolge | Das Gerät und die JavaScript-Engine des Browsers unterstützen die Bildschirmdrehung. Mögliche Werte: Querformat oder Hochformat. |
-| webGLRenderer | Zeichenfolge | Browser-Renderer des Grafiktreibers. |
-
->[!NOTE]
->
->Kundinnen und Kunden, die die Mobile SDK verwenden, müssen nichts tun, um diese Funktion anzuwenden. Kunden, die at.js verwenden, müssen auf at.js Version 1.5.0[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=de){target=_blank} (oder höher)  aufrüsten.
-
-Sie können mehr als eine Geräteeigenschaft auswählen. Mehrere Auswahlen werden mit einem OR-Operator verbunden.
-
-Kunden, die eine benutzerspezifische Integration (also weder at.js noch das Mobile SDK) verwenden, können diese Parameter selbst erfassen und als Mbox-Parameter übergeben.
+Erstellen Sie die Zielgruppe, um Besuchenden je nach verwendetem Gerät unterschiedliche Inhalte anzuzeigen.
 
 1. Klicken Sie in der [!DNL Target]-Benutzeroberfläche auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
+
 1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
+
 1. Ziehen Sie **[!UICONTROL Mobile]** per Drag-and-Drop in den Audience Builder-Bereich.
-1. Klicken Sie auf **[!UICONTROL Auswählen]** und wählen Sie anschließend eine der folgenden Optionen aus:
+
+1. Klicken Sie auf **[!UICONTROL Select]** und wählen Sie dann eine der folgenden Optionen aus. Es kann mehr als eine Mobilgeräteeigenschaft ausgewählt werden, und mehrere Auswahlen werden mit einem OR-Operator verbunden.
 
    * Gerätemarketingbezeichnung
    * Gerätemodell
@@ -73,18 +64,41 @@ Kunden, die eine benutzerspezifische Integration (also weder at.js noch das Mobi
 
    >[!NOTE]
    >
-   >Sie können das Targeting nach Mobilnetzbetreiber mithilfe der [Geo-Einstellungen](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670) vornehmen.
+   >Die Zielgruppenbestimmung durch den Mobilgeräteträger ist in den [Geo-Einstellungen](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo) verfügbar.
 
 1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
+
 1. Klicken Sie auf **[!UICONTROL Fertig]**.
 
 Die folgende Abbildung zeigt eine Zielgruppe, die Besuchende anspricht, die von Google hergestellte Geräte verwenden, bei denen es sich um Mobilgeräte handelt.
 
 ![Zielgruppe mit Mobilgeräten](assets/target_mobile.png)
 
-## Zu beachten
+## Funktionsweise von Mobile Targeting {#how-it-works}
 
-Beachten Sie beim Targeting von Mobilgeräten die folgenden Informationen:
+Das mobile Targeting wird von [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester), einem Service von DotMobi bereitgestellt. DeviceAtlas ist eine umfassende Datenbank mobiler Geräte, die auf Daten beruht, die aus zahlreichen Quellen zusammengefasst wurden, einschließlich von Herstellern und Netzwerkbetreibern. Diese Daten werden dann überprüft, abgeglichen und validiert, um eine große und genaue Mobilgerätedatenbank zu erstellen.
+
+Für die Geräteerkennung werden die User-Agent-Zeichenfolgen analysiert. Einige Gerätehersteller, z. B. Apple, deaktivieren diese Funktion, indem sie in den User-Agent-Zeichenfolgen keine ausreichenden Informationen bereitstellen. Beispielsweise geben Apple-Geräte in der Benutzeroberfläche keine gerätemodellspezifischen Token frei. Daher ist es nicht möglich, iPhone-Modelle (wie iPhone 12 Pro, iPhone 12 und iPhone 11 Pro Max) mit einer einfachen schlüsselwortbasierten Methode zu erkennen.
+
+### Für Apple-Geräte erfasste Parameter {#apple-parameters}
+
+Um iPhones und andere Apple-Geräte genau zu erkennen, erfasst [!DNL Target] zusätzliche Daten anhand der folgenden Parameter:
+
+| Parameter | Typ | Beschreibung |
+|--- |--- |--- |
+| devicePixelRatio | Zeichenfolge | Ein Verhältnis zwischen physischen Pixeln und geräteunabhängigen Pixeln (Dips) im Browser, Beispiel: „1.5“ oder „2“ |
+| screenOrientation | Zeichenfolge | Das Gerät und die JavaScript-Engine des Browsers unterstützen die Bildschirmdrehung. Mögliche Werte: Querformat oder Hochformat. |
+| webGLRenderer | Zeichenfolge | Browser-Renderer des Grafiktreibers. |
+
+>[!NOTE]
+>
+>Kundinnen und Kunden, die die Mobile SDK verwenden, müssen nichts tun, um diese Funktion anzuwenden. Kunden, die at.js verwenden, müssen auf at.js Version 1.5.0[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=de){target=_blank} (oder höher)  aufrüsten.
+
+Kunden, die eine benutzerspezifische Integration (also weder at.js noch das Mobile SDK) verwenden, können diese Parameter selbst erfassen und als Mbox-Parameter übergeben.
+
+## Zu beachten {#considerations}
+
+Beachten Sie beim Targeting von Mobilgeräten die folgenden Informationen.
 
 ### Targeting von Geräten mit iOS 12.2 oder höher
 
@@ -98,19 +112,23 @@ Bei Verwendung mobiler Regeln zum Targeting von Geräten, auf denen Safari-Versi
 
 ### Benutzerdefinierte Skripte, die den Benutzeragenten überschreiben {#custom-scripts-overwrite-user-agent}
 
-Da das Targeting für Mobilgeräte auf der Benutzeragenten-Zeichenfolge basiert, kann jedes benutzerdefinierte Skript auf Ihrer Seite, das `navigator.userAgent` ändert, bevor [!DNL Target] es liest, dazu führen, dass das Geräte-Targeting fehlschlägt.
+Das Targeting für Mobilgeräte basiert auf der Benutzeragenten-Zeichenfolge, sodass jedes benutzerdefinierte Skript auf der Seite, das `navigator.userAgent` ändert, bevor [!DNL Target] es liest, dazu führen kann, dass das Geräte-Targeting fehlschlägt.
 
-Wenn Ihre Website über ein benutzerdefiniertes Skript verfügt, das auf alle Ereignisse anstatt auf das erforderliche spezifische Ereignis wartet, könnte sie unbeabsichtigt ein [!DNL Web SDK]-Ereignis abfangen und `navigator.userAgent` überschreiben. Daher erhält [!DNL Target] falsche Geräteinformationen anstelle des tatsächlichen Geräts des Besuchers, und das erwartete Erlebnis wird nicht bereitgestellt.
+Wenn eine Website über ein benutzerdefiniertes Skript verfügt, das auf alle Ereignisse anstatt auf das erforderliche spezifische Ereignis wartet, könnte das Skript unbeabsichtigt ein [!DNL Web SDK]-Ereignis abfangen und `navigator.userAgent` überschreiben. Daher erhält [!DNL Target] falsche Geräteinformationen anstelle des tatsächlichen Geräts des Besuchers, und das erwartete Erlebnis wird nicht bereitgestellt.
 
-Wenn sich das Targeting für Mobilgeräte nicht wie erwartet verhält, überprüfen Sie, ob benutzerdefinierte Skripte oder Ereignis-Listener auf der Seite `navigator.userAgent` ändern, und grenzen Sie diese Listener so eng wie möglich ein, damit sie nicht unbeabsichtigt [!DNL Target]- oder Web-SDK-Ereignisse abfangen.
+Wenn sich das Targeting für Mobilgeräte nicht wie erwartet verhält, überprüfen Sie, ob benutzerdefinierte Skripte oder Ereignis-Listener auf der Seite `navigator.userAgent` ändern, und beschränken Sie diese Listener so eng wie möglich, damit sie nicht unbeabsichtigt [!DNL Target]- oder Web-SDK-Ereignisse abfangen.
 
-## Schulungsvideo: Erstellen von Zielgruppen
+## Schulungsvideo {#training-video}
 
-Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
++++ Erstellen von Zielgruppen
+
+Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien:
 
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-mobile.md}}

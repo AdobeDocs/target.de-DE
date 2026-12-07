@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '1169'
 ht-degree: 3%
@@ -47,7 +47,7 @@ Die Aktivitäts-URL und der Speicherort definieren die Seite und den Bereich der
 
    ![Seite „Alle Aktivitäten“ mit hervorgehobener Option „Aktivität erstellen“ im Menü „Aktivität erstellen“ öffnen](../assets/create_reco_1.png)
 
-1. Wählen Sie bei Bedarf **[!UICONTROL Visual]** aus.
+1. Select **[!UICONTROL Visual]**, falls erforderlich.
 
    Um stattdessen den **[!UICONTROL formularbasierten Experience Composer]** zu verwenden, wählen Sie **[!UICONTROL Formular]** aus. Weitere Informationen finden Sie unter [Form-Based Experience Composer](/help/main/c-experiences/form-experience-composer.md). Einen Vergleich der Komponisten, einschließlich des VEC für **[!UICONTROL Einzelseiten-Apps]**, finden Sie unter [Erlebnisse und Angebote](/help/main/c-experiences/experiences.md). Informationen zu VEC-Problemen finden Sie unter [Fehlerbehebung beim Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md).
 
@@ -89,15 +89,15 @@ Die Aktivitäts-URL und der Speicherort definieren die Seite und den Bereich der
 
 1. Rufen Sie das Menü **[!UICONTROL Eigenschaften anzeigen]** auf und klicken Sie auf **[!UICONTROL Empfehlung auswählen]**.
 
-   ![Bedienfeld „Empfehlung“ von Visual Experience Composer mit der Schaltfläche „Empfehlung auswählen“](../assets/create_reco_3.png)
+   ![Bedienfeld „Empfehlung“ von Visual Experience Composer mit der Schaltfläche „Empfehlung“ für Select a](../assets/create_reco_3.png)
 
-## Kriterien auswählen {#select-criteria}
+## Select - die Kriterien {#select-criteria}
 
 Kriterien bestimmen, welche Elemente für jeden Besucher empfohlen werden und wie sie ausgewählt werden.
 
-1. Aktivieren Sie das Kontrollkästchen für ein oder mehrere [Kriterien](/help/main/c-recommendations/c-algorithms/algorithms.md).
+1. Select: Das Kontrollkästchen für ein oder mehrere [Kriterien](/help/main/c-recommendations/c-algorithms/algorithms.md).
 
-   ![Dialogfeld „Kriterien auswählen“ mit Suchfeld, Filtersymbol, Schaltfläche „Kriterien erstellen“ und Kriterienliste mit einem ausgewählten Kriterium](../assets/create_reco_4.png)
+   ![Dialogfeld &quot;Select-Kriterien“ mit Suchfeld, Filtersymbol, Schaltfläche „Kriterien erstellen“ und Kriterienliste mit einem ausgewählten Kriterium](../assets/create_reco_4.png)
 
    Wenn mehrere Kriterien ausgewählt sind, wird der Traffic gleichmäßig zwischen ihnen aufgeteilt und die Prozentsätze können nicht für jedes Kriterium geändert werden. Wenn beispielsweise zwei Kriterien ausgewählt sind und die Aktivität Standardinhalte für 20 % der Teilnehmer anzeigt, sehen 40 % der Teilnehmer die Empfehlungen der einzelnen Kriterien.
 
@@ -113,13 +113,13 @@ Kriterien bestimmen, welche Elemente für jeden Besucher empfohlen werden und wi
 
 1. Klicken Sie auf **[!UICONTROL Weiter]**.
 
-## Design und Promotions auswählen {#select-design}
+## Select - Design und Promotions {#select-design}
 
 Ein Design ist eine Vorlage, die das Erscheinungsbild der Recommendations am ausgewählten Speicherort bestimmt, und eine Sammlung bestimmt, welche Elemente angezeigt werden können. Promotions können optional zu den Recommendations hinzugefügt werden.
 
 1. [Entwurf auswählen](/help/main/c-recommendations/c-design-overview/design-overview.md).
 
-   ![Wählen Sie das Dialogfeld „Design“ mit der Schaltfläche „Design erstellen“ und der Liste der Designs, wobei das 2 x 4-fache Design ausgewählt ist](../assets/create_reco_5.png)
+   ![Dialogfeld &quot;Select-Design“ mit der Schaltfläche „Design erstellen“ und der Liste der Designs, wobei das 2 x 4-fache Design ausgewählt ist](../assets/create_reco_5.png)
 
    * Um vorhandene Designs zu verwenden, aktivieren Sie das Kontrollkästchen eines oder mehrerer Designs und klicken Sie dann auf **[!UICONTROL Weiter]**. Bei der Auswahl mehrerer Kriterien kann nur ein Design ausgewählt werden.
    * Um einen benutzerdefinierten Entwurf zu erstellen, klicken Sie auf **[!UICONTROL Entwurf erstellen]** und geben Sie den Namen und den Code des neuen Entwurfs ein. Klicken Sie auf **[!UICONTROL Weiter]**, wählen Sie ein Bild aus oder laden Sie es hoch und klicken Sie dann auf **[!UICONTROL Fertig]** > **[!UICONTROL Fertig]**.
@@ -152,7 +152,7 @@ Die Überprüfung der Empfehlungen und des Aktivitätsflusses vor dem Speichern 
 
    Das Flussdiagramm zeigt die Zielgruppe für die Aktivität, die Erlebnisse und die Erfolgsmetriken. Aus dem Diagramm können die folgenden Änderungen vorgenommen werden:
 
-   * **Zielgruppe**: Alle Besucher sehen standardmäßig die Empfehlungen, es kann jedoch stattdessen eine vorhandene Zielgruppe ausgewählt werden. Als Alternative zur Erstellung einer neuen Zielgruppe kann eine [reine Aktivitäts-Zielgruppe](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) erstellt werden, oder es können [mehrere Zielgruppen kombiniert werden](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77), um eine Ad-hoc-Zielgruppe zu erstellen.
+   * **Zielgruppe**: Alle Besucher sehen standardmäßig die Empfehlungen, es kann jedoch stattdessen eine vorhandene Zielgruppe ausgewählt werden. Als Alternative zur Erstellung einer neuen Zielgruppe kann eine [reine Aktivitäts-Zielgruppe](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience) erstellt werden, oder es können [mehrere Zielgruppen kombiniert werden](/help/main/c-target/combining-multiple-audiences.md#combine), um eine Ad-hoc-Zielgruppe zu erstellen.
    * **Kriterien**: Zeigen Sie die Kriterien an oder ändern Sie die Sammlung (neben der Beschriftung **[!UICONTROL Kriterien]**).
    * **Kontrollgruppe**: Ändern Sie den Prozentsatz der Eintritte, die das Kontrollerlebnis sehen. In einer [!DNL Recommendations]-Aktivität sieht die Kontrollgruppe die Seite ohne Empfehlungen.
    * **Design**: Zeigen Sie den Design-Code an oder ändern oder entfernen Sie den Design-Code.

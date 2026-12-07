@@ -16,24 +16,31 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '539'
-ht-degree: 50%
+source-wordcount: '544'
+ht-degree: 18%
 ---
-# Erstellen von Zielgruppen in [!DNL Target]
+# Erstellen von Zielgruppen in [!DNL Target] {#create-audience}
 
-Erstellen Sie benutzerdefinierte Zielgruppen und speichern Sie sie in der [!DNL Adobe Target] **[!UICONTROL Zielgruppen]**-Bibliothek, um sie in Ihren Aktivitäten zu verwenden. Sie können auch eine vorhandene Zielgruppe kopieren, die Sie dann bearbeiten können, um eine ähnliche Zielgruppe zu erstellen und mehrere Zielgruppen zu kombinieren.
+>[!BEGINSHADEBOX]
 
-## Zielgruppenüberblick
+**Auf dieser Seite:** Erfahren Sie, wie Zielgruppenregeln funktionieren und wie Sie eine Zielgruppe erstellen, oder kopieren Sie eine vorhandene und speichern Sie sie in der Bibliothek **[!UICONTROL Zielgruppen]**.
 
-Zielgruppen werden durch Regeln definiert, die bestimmen, wer in eine [!DNL Target]-Aktivität eingeschlossen und wer davon ausgeschlossen wird. Eine Zielgruppendefinition kann mehrere Regeln enthalten, wobei die einzelnen Regeln wiederum mehrere Parameter aufweisen können. Komplexe Zielgruppendefinitionen greifen auf die booleschen Operatoren „AND“ und „OR“ zurück, um Regeln und Parameter zu kombinieren und Ihnen so weitreichende Kontrolle darüber zu geben, welche Websitebesucher als Aktivitätsteilnehmer gezählt werden.
+>[!ENDSHADEBOX]
 
-Wenn Sie Regeln oder Parameter mit UND kombinieren, muss jedes potenzielle Mitglied der Zielgruppe *alle* definierten Bedingungen erfüllen, damit es als Teilnehmer aufgenommen werden kann. Wenn Sie zum Beispiel eine Betriebssystemregel und eine Browserregel definieren, werden nur die Besucher, die sowohl das definierte Betriebssystem *als auch* den definierten Browser verwenden, in die Aktivität aufgenommen.
+Benutzerdefinierte Zielgruppen, die in der Bibliothek [!DNL Adobe Target] **[!UICONTROL Zielgruppen]** gespeichert sind, können in jeder Aktivität wiederverwendet werden. Eine vorhandene Zielgruppe kann auch kopiert und bearbeitet werden, um eine ähnliche Zielgruppe zu erstellen. Mehrere Zielgruppen können [kombiniert werden](/help/main/c-target/combining-multiple-audiences.md).
 
-Wenn Sie Regeln oder Parameter mit „OR“ kombinieren, müssen die Mitglieder der Zielgruppe nur eine der definierten Bedingungen erfüllen, damit sie als Teilnehmer gezählt werden. Wenn Sie zum Beispiel mehrere Regeln für Mobilgeräte definieren, die mit „OR“ verbunden sind, werden Besucher, die *ein beliebiges* Kriterium erfüllen, in die Aktivität eingeschlossen.
+## Funktionsweise von Zielgruppenregeln {#audience-rules}
 
-Sie können die beiden booleschen Operatoren auch mischen und so komplexe Regeln schaffen, allerdings müssen Operatoren auf derselben Regelebene übereinstimmen. Die Benutzeroberfläche wendet automatisch den richtigen Operator an.
+Zielgruppen werden durch Regeln definiert, die bestimmen, wer in eine [!DNL Target]-Aktivität eingeschlossen und wer davon ausgeschlossen wird. Eine Zielgruppendefinition kann mehrere Regeln enthalten, wobei die einzelnen Regeln wiederum mehrere Parameter aufweisen können. Komplexe Zielgruppendefinitionen verwenden die booleschen Operatoren AND und OR zum Kombinieren von Regeln und Parametern, wodurch eine detaillierte Steuerung darüber erfolgt, welche Site-Besucher als Aktivitätseintritte gezählt werden.
+
+| Operator | Ein potenzielles Zielgruppenmitglied wird als Teilnehmer einbezogen, wenn | Beispiel |
+| --- | --- | --- |
+| UND | Der Besucher erfüllt *alle* definierten Bedingungen. | Mit einer Betriebssystemregel UND einer Browser-Regel werden nur Besucher in die Aktivität aufgenommen, die sowohl das definierte Betriebssystem *als auch* den definierten Browser verwenden. |
+| ODER- | Der Besucher erfüllt *eine beliebige* einzelne definierte Bedingung. | Da mehrere mobile Regeln über ODER verbunden sind, werden Besucher, die *eines* der definierten Kriterien erfüllen, in die Aktivität aufgenommen. |
+
+Beide booleschen Operatoren können gemischt werden, um komplexe Regeln zu erstellen. Operatoren auf derselben Regelebene müssen jedoch übereinstimmen. Die Benutzeroberfläche wendet automatisch den richtigen Operator an.
 
 Die folgende Regel zielt beispielsweise auf Besucher ab, die [!DNL Chrome] *oder* [!DNL Firefox] auf einem [!DNL Windows]-Computer verwenden:
 
@@ -43,33 +50,31 @@ Die folgende Regel zielt beispielsweise auf Besucher ab, die [!DNL Chrome] *oder
 >
 >Achten Sie darauf, dass Ihre Regeln nicht alle Mitglieder der Zielgruppe ausschließen. Beispielsweise ist es nicht möglich, dass jemand eine Seite besucht, indem er [!DNL Chrome] *und* [!DNL Firefox] gleichzeitig verwendet.
 
-## Erstellen von Zielgruppen
+## Erstellen von Zielgruppen {#create}
+
+Erstellen Sie eine Zielgruppe, um einmal zu definieren, wer ein Erlebnis sehen soll, und um diese Definition in anderen Aktivitäten aus der **[!UICONTROL Zielgruppen]**-Bibliothek wiederzuverwenden.
 
 1. Klicken Sie in der oberen Menüleiste auf **[!UICONTROL Zielgruppen]**.
 
    ![Audiences_List-Bild](assets/audiences_list.png)
 
-1. Klicken Sie in der Liste **[!UICONTROL Zielgruppen]** auf **[!UICONTROL Zielgruppe erstellen]**.
+1. Wählen Sie aus der Liste **[!UICONTROL Zielgruppen]** eine der folgenden Optionen aus:
 
-   Oder
+   * **Neue Zielgruppe erstellen:** Klicken Sie auf **[!UICONTROL Zielgruppe erstellen]**.
+   * **Vorhandene Zielgruppe kopieren:** Klicken Sie auf das Symbol **[!UICONTROL Mehr Aktionen]** ( Symbol ![Mehr Aktionen](/help/main/assets/icons/MoreSmallListVert.svg) ), damit die Zielgruppe kopiert werden kann, und klicken Sie dann auf **[!UICONTROL Duplizieren]**. Die Kopie kann dann bearbeitet werden, um eine ähnliche Zielgruppe zu erstellen.
 
-   Um eine vorhandene Zielgruppe zu kopieren, klicken Sie in der Liste **[!UICONTROL Zielgruppen]** auf das Symbol **[!UICONTROL Mehr Aktionen]** ( Symbol ![Mehr Aktionen](/help/main/assets/icons/MoreSmallListVert.svg) ) für die Zielgruppe, die Sie kopieren möchten, und klicken Sie dann auf **[!UICONTROL Duplizieren]**. Sie können die Zielgruppe anschließend bearbeiten, um eine ähnliche Zielgruppe zu erstellen.
+1. Geben Sie einen eindeutigen, beschreibenden Zielgruppennamen und eine optionale Beschreibung ein. Zielgruppennamen müssen die folgenden Regeln befolgen:
 
-1. Geben Sie einen eindeutigen, beschreibenden Zielgruppennamen und eine optionale Beschreibung ein.
-
-   Zielgruppennamen können nicht mit den folgenden Zeichen beginnen:
-
-   `=  +  -  !  @`
-
-   Zielgruppennamen dürfen keine der folgenden Zeichensequenzen enthalten:
-
-   `;=  ;+  ;-  ;@  ,=  ,+  ,-  ,@  ["  "]  ['  ]'`
+   | Regel | Zeichen |
+   | --- | --- |
+   | Namen dürfen nicht mit beginnen. | `=  +  -  !  @` |
+   | Namen dürfen keine der folgenden Zeichenfolgen enthalten | `;=  ;+  ;-  ;@  ,=  ,+  ,-  ,@  ["  "]  ['  ]'` |
 
 1. Ziehen Sie die gewünschten Attribute per Drag-and-Drop aus der Liste **[!UICONTROL Attribute]** auf der linken Seite in den Bereich Audience Builder .
 
    ![Attribute per Drag-and-Drop verschieben](assets/drag-attribute.png)
 
-   Jeder Regeltyp hat eigene Parameter. Weitere Informationen zum Konfigurieren der einzelnen Typen von Zielgruppenregeln finden Sie unter [Kategorien für Zielgruppen](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#concept_E3A77E42F1644503A829B5107B20880D).
+   Jeder Regeltyp hat eigene Parameter. Weitere Informationen finden Sie unter [Kategorien für Zielgruppen](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#get-started-categories).
 
 1. Definieren Sie die Regelparameter.
 
@@ -77,21 +82,25 @@ Die folgende Regel zielt beispielsweise auf Besucher ab, die [!DNL Chrome] *oder
 
    ![Utah-/Macintosh-Zielgruppe](assets/adience-builder.png)
 
-1. (Bedingt) Fahren Sie mit dem Hinzufügen und Definieren der gewünschten Attribute fort.
+1. (Optional) Fahren Sie mit dem Hinzufügen und Definieren der gewünschten Attribute fort.
 
-   Um einen weiteren Container zu erstellen, klicken Sie auf **[!UICONTROL Container hinzufügen]** oder ziehen Sie einfach ein anderes Attribut in den Audience Builder-Bereich. Sie können dann den Operator (UND oder ODER) mithilfe der Dropdown-Liste anpassen.
+   Um einen weiteren Container zu erstellen, klicken Sie auf **[!UICONTROL Container hinzufügen]** oder ziehen Sie ein anderes Attribut in den Audience Builder-Bereich. Stellen Sie dann den Operator (UND oder ODER) in der Dropdown-Liste ein.
 
 1. Klicken Sie auf **[!UICONTROL Fertig]**.
 
-   Neu erstellte Zielgruppen werden erst nach einigen Sekunden Verarbeitungszeit in der Liste angezeigt. Falls die Zielgruppe nicht sofort in der Liste angezeigt wird, können Sie danach suchen oder die Liste aktualisieren.
+   Neu erstellte Zielgruppen werden erst nach einigen Sekunden Verarbeitungszeit in der Liste angezeigt. Wenn die Zielgruppe nicht sofort angezeigt wird, suchen Sie danach oder aktualisieren Sie die Liste.
 
-## Schulungsvideo: Erstellen von Zielgruppen ![Übersichts-Badge](/help/main/assets/overview.png)
+## Schulungsvideo {#training-video}
 
-Dieses Video enthält Informationen zur Erstellung von Zielgruppen.
++++ Erstellen von Zielgruppen
+
+Dieses Video enthält Informationen zum Erstellen von Zielgruppen:
 
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

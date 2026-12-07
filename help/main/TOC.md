@@ -3,9 +3,9 @@ user-guide-title: Handbuch für Business-Anwender*innen von Adobe Target
 breadcrumb-title: Target-Anleitung
 user-guide-description: Erfahren Sie, wie Sie Kundenerlebnisse über Websites, Apps und soziale Kanäle hinweg personalisieren können, um den Umsatz zu steigern.
 feature-set: Target
-source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '1324'
+source-wordcount: '1321'
 ht-degree: 70%
 ---
 
@@ -189,7 +189,7 @@ ht-degree: 70%
 + Zielgruppen {#audiences}
   + [Erste Schritte mit Zielgruppen](c-target/target.md)
   + Erstellen von Zielgruppen {#create-audiences}
-    + [Erste Schritte mit dem Erstellen von Zielgruppen](c-target/c-audiences/audiences.md)
+    + [Erste Schritte mit der Liste Zielgruppen](c-target/c-audiences/audiences.md)
     + [Erstellen von Zielgruppen in Target](c-target/c-audiences/create-audience.md)
     + Kategorien für Zielgruppen {#categories-audiences}
       + [Erste Schritte mit Kategorien für Zielgruppen](c-target/c-audiences/c-target-rules/target-rules.md)
@@ -218,8 +218,7 @@ ht-degree: 70%
     + [Kundenattribute](c-target/c-visitor-profile/working-with-customer-attributes.md)
     + [Echtzeit-Profilsynchronisierung für mbox3rdPartyId](c-target/c-visitor-profile/3rd-party-id.md)
     + [Nützliche Variablen, Profile, Parameter und Methoden](c-target/c-visitor-profile/variables-profiles-parameters-methods.md)
-  + Häufig gestellte Fragen zu Zielen und Zielgruppen {#faq-audiences}
-    + [Häufig gestellte Fragen zu Zielen und Zielgruppen](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
+  + [Häufig gestellte Fragen zu Zielen und Zielgruppen](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
 + Erlebnisse und Angebote {#experiences}
   + [Erste Schritte mit Erfahrungen und Angeboten](c-experiences/experiences.md)
   + Visual Experience Composer (VEC) {#vec}

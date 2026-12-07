@@ -1,7 +1,7 @@
 ---
 keywords: Targeting; Traffic-Quellen; Target-Traffic-Quellen; Target-Suchmaschine; Suchmaschine; Landingpage; Target-Zielseite; verweisende Zielseite
-description: Erfahren Sie, wie Sie in Adobe [!DNL Target] Zielgruppen erstellen, um Besuchende basierend auf der Suchmaschine oder Landingpage anzusprechen, die sie auf Ihre Website verweist.
-title: Kann ich Besuchende basierend auf der Suchmaschine oder der verweisenden Site ansprechen?
+description: Erfahren Sie, wie Sie in Adobe Target Zielgruppen erstellen, die Besuchende basierend auf der Suchmaschine oder Landingpage ansprechen, die sie auf die Website verweist.
+title: Traffic-Quellen
 feature: Audiences
 role: User
 level: Beginner, Intermediate
@@ -16,27 +16,30 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '268'
-ht-degree: 51%
+source-wordcount: '261'
+ht-degree: 12%
 ---
-# Traffic-Quelle
+# Traffic-Quellen {#traffic-sources}
 
-Erstellen Sie Zielgruppen in [!DNL Adobe Target], um Besucher basierend auf der Suchmaschine oder Landingpage anzusprechen, die sie auf Ihre Website verweist.
+>[!BEGINSHADEBOX]
 
-Sie können z. B. das Ziel nach dem Browser des Benutzers, der Suchmaschine oder der verweisenden Landingpage bestimmen. Die verweisende Landingpage ist die Seite, von der der Besucher in dieser Sitzung zur aktuellen Site gelangte. (Wenn der Besucher z. B. auf eine Anzeige in Google geklickt hat und diese Sie ihn zur Homepage `adobe.com` führte, ist die verweisende Landingpage `google.com`.)
+**Auf dieser Seite:** Erfahren Sie, wie Sie Zielgruppen erstellen, die Besuchende basierend auf der Suchmaschine oder Landingpage ansprechen, die sie auf die Website verweist.
 
-Sie können mehrere Traffic-Quellen kombinieren, um eine komplexe Targeting-Regel zu erstellen.
+>[!ENDSHADEBOX]
+
+Die Kategorie [!UICONTROL Traffic-Quellen] des Audience Builders in [!DNL Adobe Target] richtet sich an Besucher, basierend auf der Suchmaschine oder der verweisenden Landingpage, die sie zur Website bringt. Die verweisende Landingpage ist die Seite, auf die der Besucher geklickt hat, um in dieser Sitzung zur aktuellen Website zu gelangen. Wenn der Besucher beispielsweise auf eine Anzeige in Google geklickt hat und sie zur Startseite von `adobe.com` führt, lautet die verweisende Landingpage `google.com`.
+
+Mehrere Traffic-Quellen können kombiniert werden, um eine komplexe Zielgruppenbestimmungsregel zu erstellen.
 
 1. Klicken Sie in der [!DNL Target]-Benutzeroberfläche auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
-1. &#x200B;
-   1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
+1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
 1. Ziehen Sie **[!UICONTROL Traffic-Quellen]** per Drag-and-Drop in den Audience Builder-Bereich.
 
-   ![target_traffic_source Bild](assets/target_traffic_source.png)
+   ![Traffic-Quellen-Kategorie im Audience Builder](assets/target_traffic_source.png)
 
-1. Klicken Sie auf **[!UICONTROL Auswählen]** und wählen Sie anschließend eine der folgenden Optionen aus:
+1. Klicken Sie auf **[!UICONTROL Select]** und wählen Sie dann eine der folgenden Optionen aus:
 
    * **[!UICONTROL Von Baidu]**
    * **[!UICONTROL Von Bing]**
@@ -46,20 +49,24 @@ Sie können mehrere Traffic-Quellen kombinieren, um eine komplexe Targeting-Rege
    * **[!UICONTROL Verweisende Landingpage: Domain]**
    * **[!UICONTROL Verweisende Landingpage: Abfrage]**
 
-   Je nach Auswahl müssen Sie möglicherweise zusätzliche Informationen (Auswerter und/oder Werte) angeben.
+   Je nach Auswahl können zusätzliche Informationen (Auswerter und Werte) erforderlich sein.
+
+   ![Traffic-Quellen-Kategorie im Audience Builder](assets/target_traffic_source_2.png)
 
 1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
 1. Klicken Sie auf **[!UICONTROL Fertig]**.
 
-Sie können Benutzer, die durch eine bestimmte Suchmaschine oder eine bestimmte Landingpage auf Ihre Site verwiesen werden, als Ziel auswählen.
+## Schulungsvideo {#training-video}
 
-## Schulungsvideo: Erstellen von Zielgruppen ![Übersichts-Badge](/help/main/assets/overview.png)
++++ Erstellen von Zielgruppen
 
-Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
+Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien:
 
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-traffic-sources.md}}
