@@ -1,7 +1,7 @@
 ---
 keywords: Targeting; Zielkategorien; Targeting-Bedingungen; Zielgruppenmanager; benutzerdefinierte Profilparameter; Besucherprofil; benutzerdefinierte Benutzerparameter; Zielregeln
 description: Erfahren Sie, wie Sie Kategorien (wie Browser, Geografie, Netzwerk, Betriebssystem, Besucherprofil) verwenden können, um Inhalte anzusprechen.
-title: Welche Kategorien gibt es für Zielgruppen?
+title: Erste Schritte mit Kategorien für Zielgruppen
 feature: Audiences
 role: User
 level: Beginner
@@ -16,38 +16,53 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '388'
-ht-degree: 49%
+source-wordcount: '431'
+ht-degree: 11%
 ---
-# Erste Schritte mit Kategorien für Zielgruppen
+# Erste Schritte mit Kategorien für Zielgruppen {#get-started-categories}
 
-Mit [!DNL Adobe Target] können Sie für jedes von mehreren Kategorieattributen ein Ziel auswählen. Um Targeting-Regeln (oder -Gruppen) für jedes Attribut zu erstellen, ziehen Sie die gewünschten Attribute per Drag-and-Drop in den Audience Builder-Bereich.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Besucher mit den Kategorien von Audience Builder ansprechen, wie Regeln kombiniert werden und wie Sie die Liste der Zielgruppen durchsuchen und sortieren können.
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target] kann auf eines von mehreren Kategorieattributen abzielen. Um Targeting-Regeln (oder -Gruppen) für jedes Attribut zu erstellen, ziehen Sie die gewünschten Attribute per Drag-and-Drop in den Audience Builder-Bereich.
 
 ![Attribute für Zielgruppen](/help/main/c-target/c-audiences/assets/attributes.png)
 
-Wenn eine bestimmte Kategorie ausgewählt ist, können Sie eine oder mehrere Targeting-Bedingungen anwenden. In der Kategorie „Geo“ können Sie beispielsweise eine Regel wie „City=San Francisco“ definieren. Wenn Sie mehrere Werte eingeben, wird eine OR-Bedingung erstellt. Für den Besucher muss nur einer dieser Werte zutreffen, um die Targeting-Bedingung zu erfüllen. Für UND-Bedingungen desselben Parameters erstellen Sie ein benutzerspezifisches Ausdrucksziel.
+Bei Auswahl einer bestimmten Kategorie können eine oder mehrere Zielgruppenbestimmungsbedingungen angewendet werden. Definieren Sie beispielsweise in der Kategorie **[!UICONTROL Geo]** eine Regel wie City=San Francisco. Nachdem eine Regel erstellt wurde, klicken Sie auf **[!UICONTROL Fertig]**. Neben dem Zielgruppenbestimmungs-Link wird für die jeweilige Ebene eine Zusammenfassung der Regel angezeigt.
 
-Nachdem Sie eine Regel erstellt haben, klicken Sie auf **[!UICONTROL Fertig]**. Neben dem Targeting-Link für die Ebene, auf die sich das Targeting bezieht, wird eine Zusammenfassung der Regel angezeigt.
+## Kombinieren von Bedingungen und Regeln {#combine-rules}
 
-Sie können eine Regel verfeinern, indem Sie ihr zusätzliche Bedingungen hinzufügen oder zusätzliche Regeln in anderen Kategorien erstellen. Sie können beispielsweise nur Firefox-Benutzer aus San Francisco ansprechen, die über Google auf Ihre Site zugreifen. Legen Sie die Kategorie **[!UICONTROL Geo]** fest, um Benutzende aus San Francisco anzusprechen, die Kategorie **[!UICONTROL Browser]**, um Benutzende mit Firefox anzusprechen, und die Kategorie **[!UICONTROL Traffic-Quellen]**, um Benutzende aus **[!UICONTROL Google]** anzusprechen. Die kategorieübergreifend erstellten Regeln werden mit dem AND-Operator kombiniert.
+Eine Regel kann verfeinert werden, indem weitere Bedingungen hinzugefügt oder zusätzliche Regeln in anderen Kategorien erstellt werden:
 
-Um komplexe Zielgruppenbestimmungsregeln zu erstellen, die OR-Vorgänge kategorieübergreifend enthalten, erstellen Sie ein Ausdrucksziel.
+* **Mehrere Werte in einer Kategorie:** Durch das Hinzufügen mehrerer Werte wird eine OR-Bedingung erstellt. Für den Besucher muss nur einer dieser Werte zutreffen, um die Targeting-Bedingung zu erfüllen. Für UND-Bedingungen desselben Parameters erstellen Sie ein benutzerspezifisches Ausdrucksziel.
+* **Regeln kategorieübergreifend:** Die kategorieübergreifend erstellten Regeln werden mit dem AND-Operator kombiniert. Um beispielsweise nur Firefox-Benutzer aus San Francisco anzusprechen, die über Google auf die Website zugreifen, legen Sie die Kategorie **[!UICONTROL Geo]** auf die Zielgruppe für Benutzer aus San Francisco, die Kategorie **[!UICONTROL Browser]** auf die Zielgruppe für Benutzer fest, die Firefox verwenden, und die Kategorie **[!UICONTROL Traffic-Quellen]** auf die Zielgruppe für Benutzer, die aus **[!UICONTROL Von Google]** kommen. Um komplexe Zielgruppenbestimmungsregeln zu erstellen, die OR-Vorgänge kategorieübergreifend enthalten, erstellen Sie ein Ausdrucksziel.
 
-Sie können auch benutzerdefinierte Profilparameter und `user.`-Parameter als Ziel auswählen. Wenn Sie eine Zielgruppe hinzufügen, ziehen Sie **[!UICONTROL Besucherprofil]** per Drag-and-Drop und wählen Sie dann den Parameter aus, den Sie zum Targeting Ihrer Aktivität verwenden möchten. Wenn der gewünschte Parameter nicht angezeigt wird, wurde der Parameter nicht von einer Mbox ausgelöst.
+## Zielgruppenprofilparameter {#profile-parameters}
 
-Durchsuchen Sie die **[!UICONTROL Zielgruppenliste]** über das Suchfeld. Sie können nach einem beliebigen Teil des Zielgruppennamens suchen oder eine bestimmte Zeichenfolge in Anführungszeichen setzen.
+Benutzerdefinierte Profilparameter und `user.` Parameter können ebenfalls als Ziel ausgewählt werden. Wenn Sie eine Zielgruppe hinzufügen, ziehen Sie **[!UICONTROL Besucherprofil]** per Drag-and-Drop und wählen Sie dann den Parameter aus, der für die Zielgruppenaktivität verwendet werden soll. Wenn der gewünschte Parameter nicht angezeigt wird, wurde der Parameter nicht von einer Mbox ausgelöst.
 
-Sie können die Liste **[!UICONTROL Zielgruppe]** nach Zielgruppenname oder nach dem Datum ihrer letzten Änderung sortieren. Wenn Sie eine Sortierung nach Name oder Datum vornehmen möchten, klicken Sie auf die Spaltenüberschrift und wählen Sie dann die Anzeige der Zielgruppen in aufsteigender oder absteigender Reihenfolge aus.
+## Liste der Zielgruppen durchsuchen und sortieren {#search-sort}
 
-## Schulungsvideo: Erstellen von Zielgruppen ![Tutorial-Badge](/help/main/assets/tutorial.png)
+Verwenden Sie das Suchfeld, um die Liste **[!UICONTROL Zielgruppen]** zu durchsuchen. Eine Suche kann einen beliebigen Teil eines Zielgruppennamen oder eine bestimmte Zeichenfolge in Anführungszeichen verwenden.
 
-Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
+Die Liste **[!UICONTROL Zielgruppe]** kann nach Zielgruppenname oder nach dem Datum ihrer letzten Änderung sortiert werden. Um nach Name oder Datum zu sortieren, klicken Sie auf die Spaltenüberschrift und wählen Sie dann aus, um die Zielgruppen in auf- oder absteigender Reihenfolge anzuzeigen.
+
+## Schulungsvideo {#training-video}
+
++++ Erstellen von Zielgruppen
+
+Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien:
 
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-rules.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: Zielgruppe;Zielgruppe auswählen;Zielgruppe wählen;Auswahl
 description: Definieren, welche Site-Besucher basierend auf Zielgruppenkriterien an Ihrer Adobe [!DNL Target]-Aktivität teilnehmen.
-title: Wie wähle ich eine Zielgruppe in einer [!DNL Target] A/B-Aktivität aus?
+title: Wie kann ich eine Zielgruppe in einer [!DNL Target] A/B-Aktivität Select?
 feature: A/B Tests
 role: User
 level: Intermediate
@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 2%
@@ -42,7 +42,7 @@ Der Schritt **[!UICONTROL Zielgruppenbestimmung]** des dreiteiligen geleiteten W
 
 Weitere Informationen zu allen Optionen im Flussdiagramm finden Sie unter [Erstellen einer A/B-Test-Aktivität](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md).
 
-## Auswählen einer Audience für die Aktivität
+## Select - Eine Zielgruppe für die Aktivität
 
 Die Zielgruppe steuert, wer Ihre Aktivität sieht. Nur Besucher, die mit der Zielgruppe übereinstimmen, können sie eingeben und Sie entscheiden, welcher Anteil an diesen Besuchern teilnimmt. Standardmäßig ist die Aktivität für alle Besuchenden vorgesehen.
 
@@ -66,13 +66,13 @@ Die Zielgruppe steuert, wer Ihre Aktivität sieht. Nur Besucher, die mit der Zie
 
    Sie können auch auf **[!UICONTROL Vollständige Details anzeigen]** klicken, um zusätzliche Details zur Audience anzuzeigen.
 
-1. (Bedingt) Klicken Sie auf **[!UICONTROL Kombinieren von Zielgruppen]**, um eine Zielgruppe zu erstellen, die mehrere Zielgruppen kombiniert[&#128279;](/help/main/c-target/combining-multiple-audiences.md).
+1. (Bedingt) Klicken Sie auf **[!UICONTROL Kombinieren von Zielgruppen]**, um eine Zielgruppe zu erstellen, die mehrere Zielgruppen kombiniert](/help/main/c-target/combining-multiple-audiences.md).[
 
    +++ Schritte zum Erstellen einer neuen Zielgruppe
 
    Um eine neue Zielgruppe zu erstellen, die sich noch nicht in der **[!UICONTROL Zielgruppenbibliothek]** befindet, klicken Sie auf **[!UICONTROL Zielgruppe erstellen]**, definieren Sie die Zielgruppe und klicken Sie dann auf **[!UICONTROL Fertig]**.
 
-   Während des Workflows [Zielgruppe erstellen](/help/main/c-target/c-audiences/audiences.md) können Sie aus den folgenden Optionen auswählen:
+   Während des Workflows [Zielgruppe erstellen](/help/main/c-target/c-audiences/create-audience.md) können Sie aus den folgenden Optionen auswählen:
 
    * **[!UICONTROL Zielgruppenbibliothek]**: Erstellen Sie eine On-Demand-Zielgruppe, die in der **[!UICONTROL Zielgruppenbibliothek]** gespeichert wird und bei anderen Aktivitäten wiederverwendet werden kann.
    * **[!UICONTROL Nur diese Aktivität]**: Erstellen Sie eine [aktivitätsspezifische Zielgruppe](/help/main/c-target/creating-activity-only-audience.md), die nicht in der **[!UICONTROL Zielgruppenbibliothek]** gespeichert ist und nur in der aktuellen Aktivität verwendet werden kann.

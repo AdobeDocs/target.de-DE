@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -78,9 +78,9 @@ Jede Aktivität benötigt einen Namen, mindestens einen Speicherort und die Ziel
 
    ![](assets/form_2.png)
 
-1. Klicken Sie auf **[!UICONTROL Zielgruppenverfeinerungen hinzufügen]**, wählen Sie eine oder mehrere [Zielgruppen](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522) aus und klicken Sie dann auf **[!UICONTROL Fertig]**.
+1. Klicken Sie auf **[!UICONTROL Zielgruppenverfeinerungen hinzufügen]**, wählen Sie eine oder mehrere [Zielgruppen](/help/main/c-target/target.md#get-started-audiences) aus und klicken Sie dann auf **[!UICONTROL Fertig]**.
 
-   Im **[!UICONTROL formularbasierten Experience Composer]** wurden Verfeinerungen durch die vollständige Funktionalität der Zielgruppe ersetzt. Verfeinerungen vorhandener Aktivitäten wurden auf [Audiences, die nur Aktivitäten betreffen](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483), migriert.
+   Im **[!UICONTROL formularbasierten Experience Composer]** wurden Verfeinerungen durch die vollständige Funktionalität der Zielgruppe ersetzt. Verfeinerungen vorhandener Aktivitäten wurden auf [Audiences, die nur Aktivitäten betreffen](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience), migriert.
 
 ## Hinzufügen von Inhalten zu einem Speicherort {#add-content}
 
@@ -151,6 +151,6 @@ In diesem Video werden die folgenden Themen gezeigt:
 * Erfahren Sie, wann der **[!UICONTROL formularbasierte Experience Composer]** anstelle des **[!UICONTROL Visual Experience Composer]** verwendet werden sollte.
 * Verwenden Sie Verfeinerungen, um einen Standort auszuwählen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507887?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: Targeting; Targetbetriebssystem; Betriebssystem; Target OS; OS; Target Linux; Linux; Target Windows; Windows; Target Macintosh; Macintosh; Mac; Target Mac; Win; Target Win
-description: Erfahren Sie, wie Sie Besucherinnen und Besucher ansprechen können, die ein bestimmtes Betriebssystem (Linux, Macintosh oder Windows) verwenden.
-title: Kann ich Besuchende basierend auf dem Betriebssystem ansprechen?
+description: Erfahren Sie, wie Sie Besucherinnen und Besucher, die ein bestimmtes Betriebssystem (Linux, Macintosh oder Windows) in Adobe Target verwenden, ansprechen können.
+title: Betriebssystem
 feature: Audiences
 role: User
 level: Beginner
@@ -16,36 +16,51 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '138'
-ht-degree: 41%
+source-wordcount: '164'
+ht-degree: 24%
 ---
-# Betriebssystem
+# Betriebssystem {#operating-system}
 
-Sie können Besucherinnen und Besucher mit [!DNL Adobe Target] ansprechen, die ein bestimmtes Betriebssystem verwenden.
+>[!BEGINSHADEBOX]
 
-1. Klicken Sie in der [!DNL Target] auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
+**Auf dieser Seite:** Erfahren Sie, wie Sie Besuchende, die ein bestimmtes Betriebssystem (Linux, Macintosh oder Windows) verwenden, in einer Audience ansprechen können.
+
+>[!ENDSHADEBOX]
+
+Die Kategorie [!UICONTROL Betriebssystem] des Audience Builders richtet sich an Besucher von [!DNL Adobe Target], die ein bestimmtes Betriebssystem verwenden.
+
+1. Klicken Sie in der [!DNL Target]-Benutzeroberfläche auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
+
+   ![Zielgruppe für das Macintosh-Betriebssystem](../assets/create_audience.png)
+
 1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
-1. Ziehen Sie &quot;**[!UICONTROL &quot; per Drag-and]** Drop in den Audience Builder-Bereich.
-1. Klicken Sie auf **[!UICONTROL Auswählen]** und wählen Sie anschließend eine der folgenden Optionen aus:
+
+1. Ziehen Sie **[!UICONTROL Betriebssystem]** per Drag-and-Drop in den Bereich für den Audience Builder.
+
+1. Klicken Sie auf **[!UICONTROL Select]** und wählen Sie dann eine der folgenden Optionen aus:
 
    * Linux
    * Macintosh
    * Windows
 
+   ![Zielgruppe für das Macintosh-Betriebssystem](../assets/create_audience_2.png)
+
 1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
+
 1. Klicken Sie auf **[!UICONTROL Fertig]**.
 
-Die folgende Abbildung zeigt eine Audience, die mit einem Macintosh-Betriebssystem Besuchende anspricht.
 
-![target_os image](assets/target_os.png)
+## Schulungsvideo {#training-video}
 
-## Schulungsvideo: Erstellen von Zielgruppen
++++ Erstellen von Zielgruppen
 
-Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
+Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien:
 
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++

@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '1932'
 ht-degree: 15%
@@ -103,7 +103,7 @@ In der Symbolleiste des Berichts können Sie auswählen, was der Bericht anzeigt
 | 1 | **[!UICONTROL Voreinstellungen]** | Select hat eine Vorgabe aus der Dropdown-Liste gespeichert. Siehe [Erstellen und Verwalten von Voreinstellungen](#create-and-manage-presets). |
 | 2 | **[!UICONTROL Weitere Optionen]** ( ![Symbol für weitere Optionen](/help/main/assets/icons/MoreSmallListVert.svg) ) | Greifen Sie auf die Optionen **[!UICONTROL Als neu speichern]** und **[!UICONTROL Löschen]** zu. |
 | 3 | **[!UICONTROL Berichtsmetrik]** | Select : Eine andere [Erfolgsmetrik](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) oder mehrere Metriken, die im Diagramm angezeigt werden sollen. Standardmäßig ist die primäre Metrik die Metrik, die im Setup für Erfolgsmetriken beim Erstellen der Aktivität festgelegt wird. Wenn Sie die Einrichtung ändern und die Aktivität erneut speichern, wird die primäre Metrik für das Reporting aktualisiert. Weitere Informationen zur Auswahl mehrerer Metriken finden Sie unter [Anzeigen mehrerer Metriken in einem Bericht](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#view-multiple-metrics). |
-| 4 | **[!UICONTROL Zielgruppe]** | Ändern Sie die im Bericht angezeigte Zielgruppe. Weitere Informationen finden Sie unter [Zielgruppen](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522). |
+| 4 | **[!UICONTROL Zielgruppe]** | Ändern Sie die im Bericht angezeigte Zielgruppe. Weitere Informationen finden Sie unter [Zielgruppen](/help/main/c-target/target.md#get-started-audiences). |
 | 5 | **[!UICONTROL Vorgegebener Datumsbereich]** | Einen voreingestellten Datumsbereich auswählen. Siehe [Datumsbereich](#date-range). |
 | 6 | **[!UICONTROL Startdatum]** | Zeigt das Startdatum des aktuellen Datumsbereichs des Berichts an. |
 | 7 | Enddatum **[!UICONTROL 1]** | Zeigt das Enddatum des aktuellen Datumsbereichs des Berichts an. Klicken Sie auf das Symbol **[!UICONTROL Kalender]** ( ![Kalendersymbol](/help/main/assets/icons/Calendar.svg) ), um neue Datumsangaben für **[!UICONTROL Beginn]** und **[!UICONTROL Ende]** auszuwählen. |
@@ -139,7 +139,7 @@ Die verfügbaren Optionen variieren je nach ausgewähltem Aktivitätstyp. So kon
 
    Beachten Sie die folgenden Einschränkungen:
 
-   * Für [**[!UICONTROL Aktivitäten mit automatischem Targeting &#x200B;]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) gibt es keine Option,**[!UICONTROL &#x200B; Besucher &#x200B;]**&#x200B;als Zählmethodik auszuwählen. Der einzige Aktivitätstyp, den Sie nicht nach Besuchern grafisch darstellen können, ist&#x200B;**[!UICONTROL &#x200B; Automatisches Targeting &#x200B;]**.
+   * Für [**[!UICONTROL Aktivitäten mit automatischem Targeting ]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) gibt es keine Option,**[!UICONTROL  Besucher ]**als Zählmethodik auszuwählen. Der einzige Aktivitätstyp, den Sie nicht nach Besuchern grafisch darstellen können, ist**[!UICONTROL  Automatisches Targeting ]**.
    * Für Aktivitäten, die [Analytics als Berichtsquelle (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) verwenden, können keine Besuchende, Besuche oder Impressions kumulativ dargestellt werden.
 
    +++
@@ -154,7 +154,7 @@ Die verfügbaren Optionen variieren je nach ausgewähltem Aktivitätstyp. So kon
 
    Die für den Bericht zu verwendende Select-Umgebung (Hostgruppe). Weitere Informationen finden Sie unter [Hosts](/help/main/administrating-target/hosts.md#hosts).
 
-   Wenn Ihr Unternehmen [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=de){target=_blank} (AEP) verwendet, um Metrikdaten an [!DNL Target] zu senden, muss die Umgebung im AEP-Datenstrom mit der Umgebung in Ihren [!DNL Target] Berichteinstellungen übereinstimmen.
+   Wenn Ihr Unternehmen [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP) verwendet, um Metrikdaten an [!DNL Target] zu senden, muss die Umgebung im AEP-Datenstrom mit der Umgebung in Ihren [!DNL Target] Berichteinstellungen übereinstimmen.
 
    +++
 

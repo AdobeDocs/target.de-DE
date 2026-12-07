@@ -16,62 +16,80 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '456'
-ht-degree: 26%
+source-wordcount: '520'
+ht-degree: 9%
 ---
-# [!UICONTROL Zeitrahmen]
+# [!UICONTROL Zeitrahmen] {#time-frame}
 
-Sie können Start- und Enddatum sowie -zeiten in [!DNL Adobe Target] hinzufügen, um Benutzerinnen und Benutzer anzusprechen, die Ihre Site während eines bestimmten Zeitraums besuchen. Sie können außerdem Optionen für die Wochen- und Tagesaufteilung festlegen, um wiederkehrende Muster für das Zielgruppen-Targeting zu erstellen.
+>[!BEGINSHADEBOX]
 
-Beispielsweise können Sie mit der [kombinierten Funktion für Ad-hoc-Zielgruppen](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) Personen mit geringen Ausgaben mit bestimmten Inhalten in den drei Tagen vor dem Black Friday und anderen Inhalten nach dem Black Friday ansprechen.
+**Auf dieser Seite:** Erfahren Sie, wie Sie Besucherinnen und Besucher ansprechen können, die in einem bestimmten Zeitraum auf eine Website zugreifen, und wie Sie wiederkehrende Muster mit der Wochen- und Tagesaufteilung festlegen.
+
+>[!ENDSHADEBOX]
+
+Die Kategorie [!UICONTROL Zeitrahmen] des Audience Builders fügt Start- und Enddaten und -zeiten in [!DNL Adobe Target] hinzu, um Benutzende anzusprechen, die eine Site während eines bestimmten Zeitrahmens besuchen. Die Optionen für die Wochen- und Tagesaufteilung erstellen wiederkehrende Muster für die Zielgruppenbestimmung.
+
+## Erstellen einer Zielgruppe für einen Zeitrahmen {#create}
+
+Erstellen Sie die Zielgruppe, um Inhalte nur während eines bestimmten Zeitraums oder an bestimmten Wochentagen und Tageszeiten anzuzeigen.
 
 1. Klicken Sie in der [!DNL Target]-Benutzeroberfläche auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
+
 1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
+
 1. Ziehen Sie **[!UICONTROL Zeitrahmen]** per Drag-and-Drop in den Fensterbereich des Audience Builders.
 
    ![target_timeframe_dialog-Bild](assets/target_timeframe_dialog.png)
 
 1. Geben Sie die Datums- und Uhrzeitangaben für **[!UICONTROL Start]** und **[!UICONTROL Ende]** für die Zielgruppe an.
 
-   Lassen Sie das Startdatum frei, um das Targeting in Einklang mit dem Zeitplan der Aktivität zu beginnen. Lassen Sie das Enddatum frei, um so lange weiter Targeting zu betreiben, bis Enddatum und -zeit der Aktivität erreicht sind.
+   Lassen Sie das Startdatum leer, um die Zielgruppenbestimmung gemäß dem Zeitplan der Aktivität zu starten. Lassen Sie das Enddatum leer, um die Zielgruppenbestimmung bis zum Enddatum und zur Endzeit der Aktivität fortzusetzen.
 
-   Sie können das Start- oder Enddatum auch leer lassen. Mit dieser Funktion können Sie dieselbe Zielgruppe in mehreren Aktivitäten verwenden (ohne eine Kopie der Zielgruppe zu erstellen), während Sie das Start- und Enddatum auf der Aktivitätsebene steuern.
+   Anfangs- und Enddatum können auch leer gelassen werden. Diese Funktion ermöglicht es, dieselbe Zielgruppe in mehreren Aktivitäten zu verwenden (ohne eine Kopie der Zielgruppe zu erstellen), während das Start- und Enddatum auf der Aktivitätsebene gesteuert werden.
 
    >[!NOTE]
    >
    >Beachten Sie Folgendes:
    >
-   >* Die Zeitzone für Start-/Enddaten wird als GMT +/- NN:NN angezeigt, wobei NN:NN der Offset vom GMT ist und die Zeitzone auf Kontoebene anstelle der Zeitzone des Besuchers widerspiegelt. Die Zeitzone von Kalifornien wird z. B. als GMT -08:00 angezeigt.
+   >* Die Zeitzone für das Start- und Enddatum wird als GMT +/- NN:NN angezeigt, wobei NN:NN der Offset vom GMT ist und die Zeitzone auf Kontoebene anstelle der Zeitzone des Besuchers widerspiegelt. Beispielsweise wird die Zeitzone Kaliforniens als GMT -08:00 angezeigt.
    >
    >* [!DNL Target] Zeitzielgruppen berücksichtigen keine Änderungen der Sommerzeit. Zielgruppen müssen manuell neu gespeichert werden, um DST-Änderungen zu berücksichtigen.
 
-1. (Bedingt) Klicken Sie auf **[!UICONTROL Häufigkeit festlegen]**, um wiederkehrende Muster festzulegen, einschließlich der Wochentage und Zeiten.
+1. (Bedingt) Klicken Sie auf **[!UICONTROL Häufigkeit festlegen]**, um wiederkehrende Muster festzulegen, einschließlich Wochentagen und Zeiten.
 
    ![Wochen- und Tagesaufteilung](assets/week_and_day_parting.png)
 
-   Sie können beispielsweise die **[!UICONTROL Häufigkeit]**-Optionen verwenden, um Besuchern eine Option „Jetzt chatten“ nur während der Tage und Stunden anzuzeigen, an denen Ihr Callcenter besetzt ist.
+   Die **[!UICONTROL Häufigkeit]**-Optionen können beispielsweise verwendet werden, um Besuchern eine Option „Jetzt chatten“ nur während der Tage und Stunden anzuzeigen, an denen ein Callcenter besetzt ist.
 
-   Wählen Sie einen oder mehrere Wochentage aus und legen Sie dann die Start- und Endzeiten fest. Klicken Sie auf **[!UICONTROL Häufigkeit hinzufügen]**, um nach Bedarf weitere Muster anzugeben.
+   Wählen Sie einen oder mehrere Wochentage aus und legen Sie dann die Start- und Endzeiten fest. Klicken Sie auf **[!UICONTROL Häufigkeit hinzufügen]**, um zusätzliche Muster anzugeben.
 
    >[!NOTE]
    >
-   >Die Zeitzone für den **[!UICONTROL Wochentag- und -unterschied]** wird als GMT +/- NN:NN angezeigt, wobei NN:NN der Versatz zum GMT ist und die Zeitzone auf Kontoebene und nicht die Zeitzone des Besuchers widerspiegelt. Beispielsweise würde die Zeitzone Kaliforniens für Pacific Daylight Time als GMT -07:00 angezeigt.
+   >Die Zeitzone für den **[!UICONTROL Wochentag- und -unterschied]** wird als GMT +/- NN:NN angezeigt, wobei NN:NN der Versatz zum GMT ist und die Zeitzone auf Kontoebene und nicht die Zeitzone des Besuchers widerspiegelt. Beispielsweise wird die Zeitzone Kaliforniens für Pacific Daylight Time als GMT -07:00 angezeigt.
 
 1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
 
-   Sie können Schritt 5 für jede Regel wiederholen, falls gewünscht.
+   Schritt 5 kann für jede Regel wiederholt werden.
 
 1. Klicken Sie auf **[!UICONTROL Fertig]**.
 
-## Schulungsvideo: Erstellen von Zielgruppen ![Übersichts-Badge](/help/main/assets/overview.png)
+## Beispiel {#example}
 
-Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
+Mithilfe der [kombinierten Ad-hoc-Zielgruppen-Funktion](/help/main/c-target/combining-multiple-audiences.md#combine-audiences) können Personen mit geringen Ausgaben in den drei Tagen bis zum Black Friday mit bestimmten Inhalten und nach dem Black Friday mit anderen Inhalten angesprochen werden.
+
+## Schulungsvideo {#training-video}
+
++++ Erstellen von Zielgruppen
+
+Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien:
 
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

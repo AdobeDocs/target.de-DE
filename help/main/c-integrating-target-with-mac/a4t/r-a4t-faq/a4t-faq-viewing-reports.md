@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '2627'
 ht-degree: 14%
@@ -78,7 +78,7 @@ Aktivitätsimpressionen werden in [!DNL Analysis Workspace] genau gezählt, wenn
 
 1. Klicken Sie in der Benutzeroberfläche von [!DNL Target] auf **[!UICONTROL In Analytics anzeigen]**.
 
-1. Fügen Sie die Spalte **[!UICONTROL Aktivitätsimpressionen]** zum Bericht [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=de){target=_blank} hinzu.
+1. Fügen Sie die Spalte **[!UICONTROL Aktivitätsimpressionen]** zum Bericht [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html){target=_blank} hinzu.
 
 1. Klicken Sie in der Spalte **[!UICONTROL Aktivitätsimpressionen]** auf das Symbol **[!UICONTROL Zahnrad]**.
 
@@ -113,7 +113,7 @@ Weitere Informationen finden Sie unter [Einrichten von A4T-Berichten in Analysis
 
 [!DNL Reports & Analytics] wendet auf „Aktivitätsimpressionen“ und „Aktivitätskonversionen“ ein Attributionsmodell für denselben Kontakt an, während [!DNL Analysis Workspace] die Rohmetriken anzeigt, die aufgrund der Persistenz der Dimension [!DNL Target] überhöht erscheinen können.
 
-Um genaue **[!UICONTROL Aktivitätsimpressionen]** und **[!UICONTROL Aktivitätskonversionen]** in [!DNL Analysis Workspace] auszuwerten, stellen Sie sicher, dass auf beide Metriken das Attributionsmodell **[!UICONTROL Gleicher Kontakt]** angewendet wurde. Modelle können angewendet werden, indem Sie auf das Zahnrad für die Spalteneinstellungen klicken, **[!UICONTROL Nicht standardmäßige Attributionsmodelle]** aktivieren und dann **[!UICONTROL Gleiche Berührung]** auswählen. Weitere Informationen zur Attribution finden Sie unter [Übersicht über Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=de).
+Um genaue **[!UICONTROL Aktivitätsimpressionen]** und **[!UICONTROL Aktivitätskonversionen]** in [!DNL Analysis Workspace] auszuwerten, stellen Sie sicher, dass auf beide Metriken das Attributionsmodell **[!UICONTROL Gleicher Kontakt]** angewendet wurde. Modelle können angewendet werden, indem Sie auf das Zahnrad für die Spalteneinstellungen klicken, **[!UICONTROL Nicht standardmäßige Attributionsmodelle]** aktivieren und dann **[!UICONTROL Gleiche Berührung]** auswählen. Weitere Informationen zur Attribution finden Sie unter [Übersicht über Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html).
 
 +++
 
@@ -125,7 +125,7 @@ Um genaue **[!UICONTROL Aktivitätsimpressionen]** und **[!UICONTROL Aktivitäts
 
 +++ Verschiedene Unique Visitors -Zahlen in Analytics und A4T
 
-Wenn ein A/B-Test ausgeführt wird, bei dem mithilfe des t-Tests[&#128279;](https://en.wikipedia.org/wiki/Welch%27s_t-test){target=_blank} von Welch (die Konfidenzmetrik) ein Gewinner des Tests ausgewählt wird, wird davon ausgegangen, dass es einen festen Zeitrahmen gibt. Der Test ist nur dann statistisch gültig, wenn dieser feste Stichprobenumfang beobachtet wird.
+Wenn ein A/B-Test ausgeführt wird, bei dem mithilfe des t-Tests](https://en.wikipedia.org/wiki/Welch%27s_t-test){target=_blank} von [Welch (die Konfidenzmetrik) ein Gewinner des Tests ausgewählt wird, wird davon ausgegangen, dass es einen festen Zeitrahmen gibt. Der Test ist nur dann statistisch gültig, wenn dieser feste Stichprobenumfang beobachtet wird.
 
 Die Metrik **[!UICONTROL Unique Visitors]** unterscheidet sich in [!DNL Analytics] und [!DNL Target] nur dann, wenn ein Zeitraum angezeigt wird, der kürzer ist als der tatsächliche Test. Wenn die Stichprobengröße nicht erreicht wurde, ist der Test nicht so zuverlässig. Weitere Informationen finden Sie unter [Wie führe ich keinen A/B-Test durch](https://www.evanmiller.org/how-not-to-run-an-ab-test.html) auf der [Website von Evan Miller](https://www.evanmiller.org/index.html).
 
@@ -140,7 +140,7 @@ Die Dauer, die die Variable [!DNL Target] beibehalten wird, kann auf eine Sitzun
 Ein und derselbe Besucher kann in [!DNL Analytics] aus folgenden Gründen in mehreren Erlebnissen gezählt werden:
 
 * Das Profil [!DNL Target] ist abgelaufen, aber das Cookie [!DNL Analytics] ist noch vorhanden. In diesem Fall bewertet [!DNL Target] den Benutzer neu, aber [!DNL Analytics] betrachtet den Besucher als dieselbe Person.
-* Wenn der Besucher `mbox3rdPartyId` verwendet und der anonyme Besucher mit dem ID-Profil des Drittanbieters zusammengeführt wird, kann [!DNL Target] den Besucher in ein anderes Erlebnis versetzen, das der Drittanbieter-ID entspricht. Weitere Informationen finden Sie unter [Echtzeit-Profilsynchronisierung für mbox3rdPartyID](/help/main/c-target/c-visitor-profile/3rd-party-id.md#concept_BF4113593F614987B1D3E359AE1C5732).
+* Wenn der Besucher `mbox3rdPartyId` verwendet und der anonyme Besucher mit dem ID-Profil des Drittanbieters zusammengeführt wird, kann [!DNL Target] den Besucher in ein anderes Erlebnis versetzen, das der Drittanbieter-ID entspricht. Weitere Informationen finden Sie unter [Echtzeit-Profilsynchronisierung für mbox3rdPartyID](/help/main/c-target/c-visitor-profile/3rd-party-id.md#real-time-profile-syncing).
 * [!DNL Analytics] kann verschiedene Geräte verfolgen, da derselbe Besucher diese Geräte auf andere Weise verfolgt als [!DNL Target]: Die Einrichtung der Drittanbieter-ID in [!DNL Target] unterscheidet sich von der in [!DNL Analytics].
 
 +++
@@ -200,7 +200,7 @@ Der Benutzer kehrt am 1. April zurück, betrachtet fünf weitere Seiten und t�
 
 Beide Erlebnisse wurden vor der Konversion gesehen, sodass sie beide für die Bestellung „angerechnet“ werden. Allerdings fand nur eine Bestellung im System statt, und die Summe spiegelt dies wider. Bei der Berichterstellung für [!DNL Target] wird eine [!DNL Target]-Aktivität nicht mit einer anderen Aktivität abgeglichen, um festzustellen, welche Aktivität erfolgreicher ist. Daher ist es nicht wichtig, dass alle Aktivitäten, die der Benutzer gesehen hat, gutgeschrieben wurden. Die Ergebnisse von zwei Elementen innerhalb der einzelnen Aktivität werden verglichen. Es ist für einen Benutzer nicht möglich, unterschiedliche Erlebnisse in derselben Aktivität zu sehen, daher ist eine Kreuzkontamination des Bestellguthabens kein Problem.
 
-Weitere Informationen finden Sie unter [Konversionsvariablen (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=de).
+Weitere Informationen finden Sie unter [Konversionsvariablen (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html).
 
 +++
 

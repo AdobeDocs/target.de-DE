@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
+source-git-commit: 696be0b630b9d9519623ea6198ca15b98ccfba0f
 workflow-type: tm+mt
 source-wordcount: '230'
 ht-degree: 10%
@@ -53,3 +53,5 @@ Bei der Kommunikation der Ergebnisse ist es hilfreich, sich der Aufgabe zu nähe
 Das Welcome Kit enthält eine Vorlage [Executive Summary Results](/help/main/assets/executive-summary.zip) in Microsoft PowerPoint. Versehen Sie die Vorlage mit dem Farbschema und Logo der Organisation und präsentieren Sie mit ihr die Ergebnisse einer ersten Test- oder Personalisierungsaktivität. Wie beim Aktivitätsplaner ist die Vorlage als eigenständige Datei im Welcome Kit enthalten. Die folgende Abbildung zeigt die Vorlage mit einem Beispiel für den Typ der Informationen, die in den einzelnen Bereichen enthalten sein sollen.
 
 ![Executive Summary-Bericht](/help/main/c-intro/assets/executive-summary-report.png)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-8.md}}

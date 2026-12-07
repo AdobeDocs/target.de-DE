@@ -22,37 +22,43 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 465cefb71c06567cdb9d1ec005f14704a5ecac20
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '1031'
-ht-degree: 22%
+source-wordcount: '1022'
+ht-degree: 10%
 ---
-# Erste Schritte mit dem Erstellen von Zielgruppen
+# Erste Schritte mit der Liste Zielgruppen {#get-started-audiences-list}
 
-Zielgruppen in [!DNL Adobe Target] bestimmen, wer Inhalte und Erlebnisse in einer zielgerichteten Aktivität sieht.
+>[!BEGINSHADEBOX]
 
-Zielgruppen werden überall dort eingesetzt, wo Targeting zur Verfügung steht. Beim Targeting einer Aktivität stehen die folgenden Optionen zur Verfügung:
+**Auf dieser Seite:** Erfahren Sie, wie Zielgruppen in [!DNL Adobe Target] funktionieren, wie Sie die Liste **[!UICONTROL Zielgruppen]** verwenden und wie Sie Zielgruppendefinitionen und -nutzung anzeigen können.
 
-* Wählen Sie in der Liste **[!UICONTROL Zielgruppen]** eine wiederverwendbare Zielgruppe aus
-* [Erstellen Sie eine aktivitätsspezifische Zielgruppe](/help/main/c-target/creating-activity-only-audience.md) und sprechen Sie sie an
-* [Mehrere Zielgruppen kombinieren](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5), um eine Ad-hoc-Zielgruppe zu erstellen
+>[!ENDSHADEBOX]
 
-Sie können auch die von [!DNL Adobe Analytics] erfassten Zielgruppendaten für das Targeting und die Personalisierung in Echtzeit in [!DNL Target] und anderen [!DNL Adobe Experience Cloud]-Programmen verwenden. Siehe [Experience Cloud-Zielgruppen](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=de).
+Zielgruppen in [!DNL Adobe Target] bestimmen, wer Inhalte und Erlebnisse in einer zielgerichteten Aktivität sieht. Zielgruppen werden überall dort eingesetzt, wo Targeting zur Verfügung steht. Beim Targeting einer Aktivität stehen die folgenden Optionen zur Verfügung:
+
+* Select : Eine wiederverwendbare Zielgruppe aus der Liste **[!UICONTROL Zielgruppen]**.
+* [Erstellen Sie eine aktivitätsspezifische Zielgruppe](/help/main/c-target/creating-activity-only-audience.md) und sprechen Sie sie an.
+* [Kombinieren Sie mehrere Zielgruppen](/help/main/c-target/combining-multiple-audiences.md#combine-audiences), um eine Ad-hoc-Zielgruppe zu erstellen.
+
+Die von [!DNL Adobe Analytics] erfassten Zielgruppendaten können auch für das Targeting und die Personalisierung in Echtzeit in [!DNL Target] und anderen [!DNL Adobe Experience Cloud]-Programmen verwendet werden. Weitere Informationen finden Sie unter [Experience Cloud-Zielgruppen](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=de).
 
 Es gibt zwei Arten von Zielgruppen in [!DNL Target]:
 
-* **Zielgruppen-Targeting:** Wird verwendet, um verschiedene Inhalte für verschiedene Besuchertypen bereitzustellen.
-* **Berichterstellungs-Zielgruppen:** Wird verwendet, um zu bestimmen, wie verschiedene Besuchertypen auf denselben Inhalt reagieren, damit Sie Ihre Testergebnisse analysieren können.
+* **Zielgruppen-Targeting**: Stellen Sie verschiedenen Besuchertypen unterschiedliche Inhalte zur Verfügung.
+* **Berichterstellungs-Zielgruppen**: Legen Sie fest, wie verschiedene Besuchertypen auf denselben Inhalt reagieren, damit Testergebnisse analysiert werden können.
 
-  In [!DNL Target] können Sie Berichtszielgruppen nur dann konfigurieren, wenn Sie [!DNL Target] als Berichtsquelle verwenden. Wenn Sie [Adobe Analytics als Berichtsquelle](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) verwenden, müssen Sie Ihre Berichterstellungs-Zielgruppen in [!DNL Analytics] konfigurieren.
+In [!DNL Target] können Reporting-Zielgruppen nur konfiguriert werden, wenn [!DNL Target] die Berichtsquelle ist. Wenn [Adobe Analytics die Berichtsquelle](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) ist, müssen die Berichtszielgruppen in [!DNL Analytics] konfiguriert werden.
 
-## [!UICONTROL Audiences]-Liste verwenden {#use-list}
+Benutzerdefinierte Profilparameter und `user.` Parameter können ebenfalls als Ziel ausgewählt werden. Ziehen Sie beim Erstellen einer Zielgruppe die Attribute, die für die Zielgruppenbestimmung der Aktivität verwendet werden sollen, in das Fenster des Zielgruppen-Builders. Wenn das gewünschte Attribut nicht angezeigt wird, wurde das Attribut nicht von einer Mbox ausgelöst. In der Dropdownliste **[!UICONTROL Benutzerdefinierte Parameter]** sind weitere benutzerdefinierte Mbox-Parameter verfügbar.
 
-Wenn Sie auf die Liste **[!UICONTROL Zielgruppen]** zugreifen möchten, klicken Sie in der oberen Menüzeile auf **[!UICONTROL Zielgruppen]**:
+## Audience-Liste verwenden {#use-list}
+
+Um auf die Liste **[!UICONTROL Zielgruppen]** zuzugreifen, klicken Sie in der oberen Menüleiste auf **[!UICONTROL Zielgruppen]**.
 
 ![[!UICONTROL Audiences]-Liste](assets/audiences_list.png)
 
-Die Liste **[!UICONTROL Zielgruppen]** enthält die Zielgruppen, die Sie in Ihren Aktivitäten verwenden können. Mit der Liste **[!UICONTROL Zielgruppen]** können Sie Zielgruppen erstellen, bearbeiten, duplizieren, kopieren oder kombinieren. Jede Zielgruppe kann bearbeitet werden, einschließlich über die API [!DNL Adobe Target] oder den [[!DNL Adobe Target] MCP-Server](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md) erstellter Zielgruppen. In der Liste wird auch die Quelle angezeigt, in der die Zielgruppe erstellt wurde:
+Die Liste **[!UICONTROL Zielgruppen]** enthält die Zielgruppen, die in Aktivitäten verwendet werden können. Damit können Sie Audiences erstellen, bearbeiten, duplizieren, kopieren oder kombinieren. Es können alle Zielgruppen bearbeitet werden, einschließlich der mit der API [!DNL Adobe Target] oder dem [[!DNL Adobe Target] MCP-Server](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md) erstellten Zielgruppen. In der Liste wird auch die Quelle angezeigt, in der die Zielgruppe erstellt wurde:
 
 * [!DNL Adobe Target]
 * [!DNL Adobe Target]-API
@@ -63,7 +69,7 @@ Die Liste **[!UICONTROL Zielgruppen]** enthält die Zielgruppen, die Sie in Ihre
 
   >[!NOTE]
   >
-  >Die Quelle [!DNL Adobe Experience Platform] steht allen [!DNL Target] Kunden zur Verfügung, die die [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=de){target=_blank} verwenden. Zielgruppen, die in [!DNL Adobe Experience Platform] verfügbar sind, können unverändert oder [&#x200B; in Kombination mit vorhandenen Zielgruppen verwendet werden](/help/main/c-target/combining-multiple-audiences.md).
+  >Die Quelle [!DNL Adobe Experience Platform] steht allen [!DNL Target] Kunden zur Verfügung, die die [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=de){target=_blank} verwenden. Zielgruppen, die in [!DNL Adobe Experience Platform] verfügbar sind, können unverändert oder [ in Kombination mit bestehenden Zielgruppen verwendet werden](/help/main/c-target/combining-multiple-audiences.md).
   >
   >Benutzende müssen in [!DNL Target] über den Status **[!UICONTROL Genehmigende Person]** oder höher verfügen, um [!DNL Target] **[!UICONTROL Ziele]**-Karten in AEP/RTCDP ([!DNL Real-time Customer Data Platform]) zu konfigurieren.
   >
@@ -71,57 +77,55 @@ Die Liste **[!UICONTROL Zielgruppen]** enthält die Zielgruppen, die Sie in Ihre
 
 Vordefinierte Zielgruppen, z. B. **[!UICONTROL neue Besucher]** und **[!UICONTROL wiederkehrende Besucher]**, können nicht umbenannt werden.
 
-Beim Arbeiten mit Zielgruppen, die ursprünglich in [!DNL Experience Cloud] oder [!DNL Adobe Experience Platform] erstellt wurden, werden Sie von [!DNL Target] benachrichtigt, wenn Sie in [!DNL Target] Aktivitäten auf eine Zielgruppe verweisen, die später in [!DNL Experience Cloud] oder [!DNL Adobe Experience Platform] gelöscht wurden.
+Beim Arbeiten mit Zielgruppen, die ursprünglich in [!DNL Experience Cloud] oder [!DNL Adobe Experience Platform] erstellt wurden, zeigt [!DNL Target] einen Warnhinweis an, wenn eine Aktivität auf eine Zielgruppe verweist, die seitdem in [!DNL Experience Cloud] oder [!DNL Adobe Experience Platform] gelöscht wurde:
 
-* Wenn eine Zielgruppe in [!DNL Experience Cloud] oder [!DNL Adobe Experience Platform] gelöscht wurde, wird ein Warnsymbol sowohl in der Liste **[!UICONTROL Zielgruppe]** als auch in der Zielgruppenauswahl angezeigt. Eine QuickInfo in der [!DNL Target]-Benutzeroberfläche zeigt auch an, dass die Zielgruppe in [!DNL Experience Cloud] oder [!DNL Adobe Experience Platform] gelöscht wurde.
-* Wenn Sie versuchen, mehrere Zielgruppen mit einer gelöschten Zielgruppe zu kombinieren oder eine Aktivität zu speichern, die auf eine gelöschte Zielgruppe verweist, wird eine Warnmeldung angezeigt.
+* Ein Warnsymbol wird sowohl in der Liste **[!UICONTROL Zielgruppe]** als auch in der Zielgruppenauswahl angezeigt. Eine QuickInfo in der [!DNL Target]-Benutzeroberfläche zeigt auch an, dass die Zielgruppe in [!DNL Experience Cloud] oder [!DNL Adobe Experience Platform] gelöscht wurde.
+* Beim Versuch, mehrere Zielgruppen mit einer gelöschten Zielgruppe zu kombinieren oder eine Aktivität zu speichern, die auf eine gelöschte Zielgruppe verweist, wird eine Warnmeldung angezeigt.
 
-Sie können auch benutzerdefinierte Profilparameter und `user.`-Parameter als Ziel auswählen. Ziehen Sie beim Erstellen einer Zielgruppe die Attribute, die Sie für Ihre Aktivität verwenden möchten, in das Fenster des Zielgruppen-Builders. Wenn das gewünschte Attribut nicht angezeigt wird, wurde das Attribut nicht von einer Mbox ausgelöst. In der Dropdownliste **[!UICONTROL Benutzerdefinierte Parameter]** sind weitere benutzerdefinierte Mbox-Parameter verfügbar.
+## Suchen von Zielgruppen in der Liste {#find}
 
-Verwenden Sie die Schaltfläche **[!UICONTROL Filter]**, um die Liste **[!UICONTROL Zielgruppen]** nach Quelle zu filtern: [!DNL Adobe Target], [!DNL Adobe Target Classic], [!DNL Experience Cloud] und [!DNL Adobe Experience Platform].
+Verwenden Sie die folgenden Optionen, um eine Zielgruppe in der Liste **[!UICONTROL Zielgruppen]** zu finden:
 
-![Filteroption in der Liste [!UICONTROL Zielgruppen]](assets/filters.png)
+* **Filter:** Verwenden Sie die Schaltfläche **[!UICONTROL Filter]**, um die Liste nach Quelle zu filtern: [!DNL Adobe Target], [!DNL Adobe Target Classic], [!DNL Experience Cloud] und [!DNL Adobe Experience Platform].
 
-Verwenden Sie das Feld **[!UICONTROL Zielgruppen suchen]**, um Ihre Liste **[!UICONTROL Zielgruppen]** zu durchsuchen. Sie können nach einem beliebigen Teil des Zielgruppennamens suchen oder eine bestimmte Zeichenfolge in Anführungszeichen setzen.
+  ![Filteroption in der Liste [!UICONTROL Zielgruppen]](assets/filters.png)
 
-Sie können die **[!UICONTROL Zielgruppenliste]** nach Zielgruppennamen oder dem Datum der letzten Änderung sortieren. Wenn Sie eine Sortierung nach Name oder Datum vornehmen möchten, klicken Sie auf die Spaltenüberschrift und wählen Sie dann die Anzeige der Zielgruppen in aufsteigender oder absteigender Reihenfolge aus.
+* **Suche:** Verwenden Sie das Feld **[!UICONTROL Zielgruppen suchen]**, um die Liste zu durchsuchen. Suchen Sie nach einem beliebigen Teil eines Zielgruppennamen oder setzen Sie eine bestimmte Zeichenfolge in Anführungszeichen.
+* **Sortieren:** Klicken Sie auf die Spaltenüberschrift, um die Liste nach Zielgruppenname oder nach dem Datum der letzten Änderung zu sortieren, und wählen Sie dann aufsteigende oder absteigende Reihenfolge aus.
 
 ## Verwenden von Kollegen aus der Liste „Zielgruppen“ {#coworker}
 
-Wenn Sie mit Ihrer Organisation Zugriff auf [!DNL Coworker] haben, enthält die Liste [!UICONTROL Zielgruppen] neben jeder in [!DNL Target] erstellten Zielgruppe ein Menü **[!UICONTROL Mitarbeiter fragen]**. Das Menü ist nicht für importierte Zielgruppen, reine Aktivitätszielgruppen oder die Zielgruppenauswahl einer Aktivität verfügbar.
+Wenn Ihre Organisation Zugriff auf [!DNL Coworker] hat, enthält die Liste **[!UICONTROL Zielgruppen]** neben jeder in [!DNL Target] erstellten Zielgruppe ein Menü **[!UICONTROL Mitarbeiter fragen]**. Das Menü ist nicht für importierte Zielgruppen, reine Aktivitätszielgruppen oder die Zielgruppenauswahl einer Aktivität verfügbar.
 
 ![Menü „Mitarbeiter“ für die Liste der Zielgruppen](assets/audience_coworker.png){zoomable="yes"}
 
 Wählen Sie eines der folgenden Elemente aus, um [!DNL Coworker] mit einer Frage zu dieser Zielgruppe zu öffnen:
 
 * **[!UICONTROL Die Regeln dieser Zielgruppe erläutern]**: [!DNL Coworker] die Regeln der Zielgruppe in einfacher Sprache erläutern lassen.
-* **[!UICONTROL Eine verbesserte Kopie erstellen]**: [!DNL Coworker] soll auf der Grundlage der ausgewählten eine neue Audience mit Verbesserungsvorschlägen erstellen. Dieses Element ist nur verfügbar, wenn Sie Zielgruppen bearbeiten und duplizieren können.
+* **[!UICONTROL Eine verbesserte Kopie erstellen]**: [!DNL Coworker] soll auf der Grundlage der ausgewählten eine neue Audience mit Verbesserungsvorschlägen erstellen. Dieses Element ist nur verfügbar, wenn Zielgruppen bearbeitet und dupliziert werden können.
 * **[!UICONTROL Doppelte oder sich überschneidende Zielgruppen finden]**: Bitten Sie [!DNL Coworker], die Regeln der Zielgruppe mit den anderen Zielgruppen in der Bibliothek zu vergleichen und zu empfehlen, sie zusammenzuführen, beizubehalten oder zu löschen.
 * **[!UICONTROL Verwendungsort dieser Zielgruppe überprüfen]**: [!DNL Coworker] die Aktivitäten auflisten lassen, die diese Zielgruppe verwenden, und die Live-Aktivitäten kennzeichnen, die von einer Änderung an der Zielgruppe betroffen wären.
 * **[!UICONTROL Kollegen nach dieser Zielgruppe fragen]**: [!DNL Coworker] mit der Zielgruppe als Kontext öffnen und dann Ihre eigene Frage stellen.
 
-
-Weitere Informationen zu den verfügbaren Kenntnissen finden Sie unter [Mitarbeiterqualifikationen für Adobe Target](/help/main/c-intro/coworker-skills.md).
+Weitere Informationen finden Sie unter [Mitarbeiterqualifikationen für Adobe Target](/help/main/c-intro/coworker-skills.md).
 
 ## Anzeigen von Zielgruppendefinitionen {#section_11B9C4A777E14D36BA1E925021945780}
 
-Sie können Details zur Zielgruppendefinition auf einer Popup-Karte an verschiedenen Stellen in der [!DNL Target]-Benutzeroberfläche anzeigen, ohne die Zielgruppe zu öffnen. Diese Funktion gilt für Zielgruppen, die in [!DNL Target Standard/Premium] erstellt wurden, und Zielgruppen, die aus [!DNL Target Classic] importiert oder über die API erstellt wurden.
+Details zur Zielgruppendefinition können auf einer Popup-Karte an verschiedenen Stellen in der [!DNL Target]-Benutzeroberfläche angezeigt werden, ohne die Zielgruppe zu öffnen. Diese Funktion gilt für Zielgruppen, die in [!DNL Target Standard/Premium] erstellt wurden, und Zielgruppen, die aus [!DNL Target Classic] importiert oder mit der API erstellt wurden.
 
 Beispielsweise kann die folgende Karte für die Zielgruppendefinition aufgerufen werden, indem Sie auf das Symbol **[!UICONTROL Details anzeigen]** für die gewünschte Zielgruppe klicken:
 
 ![Aktivitäten > Zielgruppendefinition](assets/audience_definition_list.png)
 
-Sie können auf die folgende Karte zur Zielgruppendefinition zugreifen, indem Sie auf das Symbol **[!UICONTROL Details anzeigen]** auf der Seite **[!UICONTROL Übersicht]** einer Aktivität klicken:
+Sie können auf die folgende Karte zur Zielgruppendefinition zugreifen, indem Sie auf der Seite **[!UICONTROL Übersicht]** einer Aktivität auf das Symbol **[!UICONTROL Details anzeigen]** klicken:
 
 ![Aktivitäten > Zielgruppendefinition](assets/view-details-activity-overview.png)
 
-Die Karte zur Zielgruppendefinition zeigt den Typ, die Quelle und die Attribute der Zielgruppe an. Klicken Sie auf **[!UICONTROL Vollständige Details anzeigen]**, um ggf. andere Aktivitäten anzuzeigen, die auf diese Zielgruppe verweisen. Wenn Sie eine Karte zur Zielgruppendefinition auf der Seite **[!UICONTROL Übersicht]** einer Aktivität anzeigen, klicken Sie auf **[!UICONTROL Zielgruppennutzung]**.
+Die Karte zur Zielgruppendefinition zeigt den Typ, die Quelle und die Attribute der Zielgruppe an. Klicken Sie auf **[!UICONTROL Vollständige Details anzeigen]**, um ggf. andere Aktivitäten anzuzeigen, die auf diese Zielgruppe verweisen. Klicken Sie auf der Seite **[!UICONTROL Übersicht]** einer Aktivität stattdessen auf **[!UICONTROL Zielgruppennutzung]**.
 
-Mithilfe der Informationen zur Zielgruppennutzung können Sie beim Bearbeiten von Zielgruppen versehentliche Auswirkungen auf andere Aktivitäten vermeiden. Die Informationen umfassen **[!UICONTROL Live-Aktivitäten]**, **[!UICONTROL Inaktive Aktivitäten]**, **[!UICONTROL Archivierte Aktivitäten]** und **[!UICONTROL Synchronisierungsaktivitäten]**. Diese Funktion ist für alle Zielgruppen verfügbar (Bibliotheks-Zielgruppen und [Zielgruppen, die nur Aktivitäten umfassen](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)).
+Mithilfe der Informationen zur Zielgruppennutzung können Sie versehentliche Auswirkungen auf andere Aktivitäten beim Bearbeiten von Zielgruppen vermeiden. Zu diesen Informationen gehören **[!UICONTROL Live-Aktivitäten]**, **[!UICONTROL Inaktive Aktivitäten]**, **[!UICONTROL Archivierte Aktivitäten]** und **[!UICONTROL Synchronisierungsaktivitäten]**. Diese Funktion ist für alle Zielgruppen verfügbar (Bibliotheks-Zielgruppen und [Zielgruppen, die nur Aktivitäten umfassen](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)).
 
-Wenn eine Zielgruppe [&#x200B; mit einer anderen Zielgruppe kombiniert](/help/main/c-target/combining-multiple-audiences.md) wird und die kombinierte Zielgruppe zum Erstellen einer Aktivität verwendet wird, werden in den Nutzungsinformationen für beide Zielgruppen diese neu erstellte Aktivität aufgeführt.
-
-![audience_definition_list_usage Bild](assets/audience_definition_list_usage.png)
+Wenn eine Zielgruppe [ mit einer anderen Zielgruppe kombiniert](/help/main/c-target/combining-multiple-audiences.md) wird und die kombinierte Zielgruppe zum Erstellen einer Aktivität verwendet wird, werden in den Nutzungsinformationen für beide Zielgruppen diese neu erstellte Aktivität aufgeführt.
 
 <!--
 The following audience definition card is for an audience imported from the Adobe Experience Cloud. In this instance, the audience was imported from Adobe Audience Manager (AAM).
@@ -144,13 +148,13 @@ Keep the following points in mind as you work with imported audiences:
 
 ## Verwenden von Zielgruppen aus [!DNL Adobe Experience Platform] {#aep}
 
-Die Verwendung der in [!DNL Adobe Experience Platform] erstellten Zielgruppen liefert umfassendere Kundendaten, die zu einer wirkungsvolleren Personalisierung führen.
+In [!DNL Adobe Experience Platform] erstellte Zielgruppen bieten umfassendere Kundendaten, die zu einer wirkungsvolleren Personalisierung führen. Weitere Informationen finden Sie unter [Verwenden von Zielgruppen aus [!DNL Adobe Experience Platform]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#aep).
 
-Weitere Informationen finden Sie unter [Verwenden von Zielgruppen aus [!DNL Adobe Experience Platform]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#aep).
+## Schulungsvideo {#training-video}
 
-## Schulungsvideo: Verwenden von Zielgruppen ![Tutorial-Badge](/help/main/assets/tutorial.png)
++++ Verwenden von Zielgruppen
 
-Dieses Video enthält Informationen zur Verwendung von Zielgruppen.
+Dieses Video enthält Informationen zur Verwendung von -Zielgruppen:
 
 * Erläuterung des Begriffs „Zielgruppe“
 * Erläuterung der beiden Arten, auf die Zielgruppen zur Optimierung eingesetzt werden
@@ -158,6 +162,8 @@ Dieses Video enthält Informationen zur Verwendung von Zielgruppen.
 * Zuordnung einer Aktivität zu einer Zielgruppe
 * Verwenden von Zielgruppen für die passive Berichterstattung zu einer Aktivität
 
->[!VIDEO](https://video.tv.adobe.com/v/29395?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17398)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-audiences.md}}

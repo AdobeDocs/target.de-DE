@@ -24,57 +24,59 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '2513'
-ht-degree: 87%
+source-wordcount: '2439'
+ht-degree: 53%
 ---
-# Profilattribute
+# Profilattribute {#profile-attributes}
 
-Profilattribute in [!DNL Adobe Target] sind Parameter, die speziell für einen Besucher gelten. Diese Attribute werden im Besucherprofil gespeichert. Sie enthalten Informationen über den Besucher, die Sie in Ihren Aktivitäten verwenden können.
+>[!BEGINSHADEBOX]
 
-Ein Benutzerprofil enthält demografische und Verhaltensinformationen zu einem Website-Besucher. Diese Informationen können Alter, Geschlecht, gekaufte Produkte, den letzten Besuch usw. umfassen. [!DNL Target] verwendet diese Informationen, um den Inhalt zu personalisieren, der diesem Besucher bzw. dieser Besucherin bereitgestellt wird.
+**Auf dieser Seite:** Erfahren Sie mehr über die besucherspezifischen Profilattribute in [!DNL Adobe Target], das Erstellen und Debuggen von Profilskripten und die Best Practices und die JavaScript-Referenz für Skripte.
 
-Wenn ein Besucher auf Ihrer Website surft oder erneut Ihre Website aufruft, können die gespeicherten Profilattribute im Profil genutzt werden, Inhalte für ihn auszuwählen oder Informationen zur Segmentfilterung zu erfassen.
+>[!ENDSHADEBOX]
 
-So richten Sie Profilattribute ein:
+Profilattribute in [!DNL Adobe Target] sind Parameter, die speziell für einen Besucher gelten. Diese Attribute werden im Besucherprofil gespeichert. Sie enthalten Informationen über den Besucher, die in -Aktivitäten verwendet werden können.
 
-1. Klicken Sie auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Profilskripte.]**
+Ein Benutzerprofil enthält demografische und Verhaltensinformationen zu einem Website-Besucher. Diese Informationen können Alter, Geschlecht, gekaufte Produkte, den letzten Besuch usw. umfassen. [!DNL Target] verwendet diese Informationen, um den Inhalt zu personalisieren, der diesem Besucher bereitgestellt wird. Wenn ein Besucher auf der Website surft oder zu einer anderen Sitzung zurückkehrt, können die gespeicherten Profilattribute verwendet werden, um Inhalte auszuwählen oder Informationen zur Segmentfilterung zu protokollieren.
 
-   ![Registerkarte „Profilskripte“](/help/main/c-target/c-visitor-profile/assets/create-script.png)
+## Profilattributtypen {#attribute-types}
 
-1. Klicken Sie auf **[!UICONTROL Skript erstellen]**.
+Die folgenden Typen von Profilattributen sind verfügbar:
 
-   ![Dialogfeld „Profilskript erstellen“](/help/main/c-target/c-visitor-profile/assets/profile-script.png)
+| Parametertyp | Beschreibung |
+|--- |--- |
+| mbox | Direkt über den Seiten-Code beim Erstellen der Mbox weitergegeben Siehe [Parameter an eine globale Mbox übergeben](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=de){target=_blank}.<P>**Hinweis**: [!DNL Target] erlaubt pro Mbox-Aufruf maximal 50 eindeutige Profilattribute. Wenn mehr als 50 Profilattribute an [!DNL Target] übergeben werden müssen, übergeben Sie sie mithilfe der **[!UICONTROL API zur Aktualisierung von Profilen]**. Weitere Informationen finden Sie unter [Profile aktualisieren](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=de){target=_blank}. |
+| Profil | Direkt mit einem JavaScript-Code-Snippet definiert. Mit diesen Snippets können laufende Gesamtsummen wie das insgesamt von Verbrauchenden ausgegebene Geld gespeichert werden. Die Skripte werden bei jeder mBox-Anfrage ausgeführt. Siehe [Profilskripte](#profile-scripts). |
 
-   Die folgenden Typen von Profilattributen sind verfügbar:
+## Profilskripte {#profile-scripts}
 
-   | Parametertyp | Beschreibung |
-   |--- |--- |
-   | mbox | Direkt über den Seiten-Code beim Erstellen der Mbox weitergegeben Siehe [Parameter an eine globale Mbox übergeben](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=de){target=_blank}.<P>**Hinweis**: [!DNL Target] erlaubt pro Mbox-Aufruf maximal 50 eindeutige Profilattribute. Wenn Sie mehr als 50 Profilattribute an [!DNL Target] übergeben müssen, verwenden Sie dazu die Methode **[!UICONTROL API zur Aktualisierung von Profilen]**. Weitere Informationen finden Sie unter [Profile aktualisieren](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=de){target=_blank}. |
-   | Profil | Direkt mit einem JavaScript-Code-Snippet definiert. Mit diesen Snippets können laufende Gesamtsummen wie das insgesamt von Verbrauchenden ausgegebene Geld gespeichert werden. Die Skripte werden bei jeder mBox-Anfrage ausgeführt. Siehe *Profilskriptattribute* unten. |
-
-## Profilskriptattribute {#concept_8C07AEAB0A144FECA8B4FEB091AED4D2}
-
-Definieren Sie ein Profilskriptattribut mit dem zu diesem gehörigen JavaScript-Code-Snippet.
-
-Mithilfe von Profilskripten können Sie Besucherattribute über mehrere Besuche hinweg erfassen. Profilskripte sind Code-Snippets, die in [!DNL Target] definiert werden und eine Art von Server-seitigem JavaScript verwenden. Beispielsweise könnten Sie ein Profilskript verwenden, um zu erfassen, wie oft ein Besucher auf Ihre Site kommt und wann der letzte Besuch dieses Besuchers stattfand.
+Definieren Sie ein Profilskriptattribut mit dem zu diesem gehörigen JavaScript-Code-Snippet. Profilskripte erfassen Besucherattribute für mehrere Besuche. Es handelt sich um Code-Snippets, die in [!DNL Target] definiert werden und eine Form von Server-seitigem JavaScript verwenden. Beispielsweise kann ein Profilskript erfassen, wie oft ein Besucher die Website besucht und wann dieser Besucher zuletzt besucht hat.
 
 Profilskripte sind nicht das Gleiche wie Profilparameter. Profilparameter zeichnen mithilfe der Implementierung des Mbox-Codes von [!DNL Target] Benutzerdaten auf.
 
-## Profilskripte erstellen {#section_CB02F8B97CAF407DA84F7591A7504810}
+### Profilskript erstellen {#create}
 
-Profilskripte sind auf der Registerkarte **[!UICONTROL Zielgruppen]** in der Benutzeroberfläche von [!DNL Target] verfügbar.
+Erstellen Sie ein Profilskript, um ein Besucherattribut mit einem JavaScript-Codeausschnitt zu erfassen. Profilskripte sind auf der Registerkarte **[!UICONTROL Zielgruppen]** in der Benutzeroberfläche von [!DNL Target] verfügbar.
 
-Um ein Profilskript hinzuzufügen, klicken Sie auf die Registerkarte **[!UICONTROL Profilskripte]** und **[!UICONTROL Skript erstellen]**. Schreiben Sie dann Ihr Skript.
+1. Klicken Sie auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Profilskripte]**.
 
-Oder
+   ![Registerkarte „Profilskripte“](/help/main/c-target/c-visitor-profile/assets/create-script.png)
 
-Um ein vorhandenes Profilskript zu kopieren, klicken Sie in der Liste **[!UICONTROL Profilskripte]** auf das Auslassungssymbol für das gewünschte Skript und dann auf **[!UICONTROL Duplizieren]**.
+1. Wählen Sie eine der folgenden Optionen:
 
-Sie können die Zielgruppe anschließend bearbeiten, um eine ähnliche Zielgruppe zu erstellen.
+   * **Neues Profilskript erstellen:** Klicken Sie auf **[!UICONTROL Skript erstellen]** und schreiben Sie dann das Skript.
 
-Profilskripte führen bei jeder Ortsanfrage Profilattribut-„Fänger“ aus. Wenn eine Ortsanfrage eingeht, bestimmt [!DNL Target], welche Aktivität ausgeführt werden soll, und zeigt Inhalte an, die für diese Aktivität und das jeweilige Erlebnis geeignet sind. [!DNL Target] verfolgt auch den Erfolg der Aktivität und führt dafür relevante Profilskripte aus. Auf diese Weise können Sie Informationen über den Besuch erfassen, z. B. Ort des Besuchers, Tageszeit und Anzahl der Besuche auf der Site, ob zuvor ein Kauf getätigt wurde usw. Diese Informationen werden dann zum Benutzerprofil hinzugefügt, sodass Sie die Besucheraktivitäten auf Ihrer Site besser verfolgen können.
+     ![Dialogfeld „Profilskript erstellen“](/help/main/c-target/c-visitor-profile/assets/profile-script.png)
+
+   * **Vorhandenes Profilskript kopieren:** Klicken Sie in der Liste **[!UICONTROL Profilskripte]** auf das erweiterte Menü für das gewünschte Skript und dann auf **[!UICONTROL Duplizieren]**. Die Kopie kann dann bearbeitet werden, um ein ähnliches Profilskript zu erstellen.
+
+     ![Dialogfeld „Profilskript erstellen“](/help/main/c-target/c-visitor-profile/assets/profile-script-2.png)
+
+### Ausführen von Profilskripten {#how-scripts-run}
+
+Profilskripte führen bei jeder Ortsanfrage Profilattribut-„Fänger“ aus. Wenn eine Ortsanfrage eingeht, bestimmt [!DNL Target], welche Aktivität ausgeführt werden soll, und zeigt Inhalte an, die für diese Aktivität und das jeweilige Erlebnis geeignet sind. [!DNL Target] verfolgt auch den Erfolg der Aktivität und führt dafür relevante Profilskripte aus. Dieser Prozess ermöglicht es, Informationen über den Besuch nachzuverfolgen, z. B. Ort des Besuchers, Tageszeit, Anzahl der Besuche auf der Website, ob der Besucher zuvor einen Kauf getätigt hat usw. Diese Informationen werden dann zum Besucherprofil hinzugefügt, um die Aktivität dieses Besuchers auf der Website besser verfolgen zu können.
 
 Profilskriptattribute haben das `user.`-Tag vor dem Attributnamen eingefügt. Beispiel:
 
@@ -89,27 +91,25 @@ if (mbox.name == 'Track_Interest') {
 Berücksichtigen Sie Folgendes:
 
 * Verweisen Sie auf Profilskriptattribute (einschließlich es selbst) im Code mit `user.get('parameterName')`.
-* Speichern Sie Variablen, die beim nächsten Ausführen des Skripts (bei der nächsten Mbox-Anfrage) aufgerufen werden können, mit `user.setLocal('variable_name', 'value')`. Verweisen Sie auf die Variable mit `user.getLocal('variable_name')`. Dies ist hilfreich in Situationen, in denen Sie einen Verweis für Datum und Uhrzeit der letzten Anfrage setzen möchten.
+* Speichern Sie Variablen, die beim nächsten Ausführen des Skripts (bei der nächsten Mbox-Anfrage) aufgerufen werden können, mit `user.setLocal('variable_name', 'value')`. Verweisen Sie auf die Variable mit `user.getLocal('variable_name')`. Dieser Prozess ist für Situationen nützlich, in denen Datum und Uhrzeit der letzten Anfrage erforderlich sind.
 
-  Diese Werte bleiben wie ein Profilskript erhalten, Sie haben jedoch nur Zugriff auf sie innerhalb des Skripts, in dem sie festgelegt wurden.
+  Diese Werte bleiben wie ein Profilskript erhalten, aber auf sie kann nur innerhalb des Skripts zugegriffen werden, in dem sie festgelegt wurden.
 
-* Bei Parametern und Werten wird zwischen Groß- und Kleinschreibung unterschieden. Achten Sie auf die Groß- und Kleinschreibung der Parameter und Werte, die Sie während der Aktivität oder des Tests empfangen.
-* Weitere JavaScript-Syntax finden Sie im Abschnitt „JavaScript-Referenz für Skript-Profilparameter“.
-* Der Parameter verbleibt auch nach der Deaktivierung des Skripts im Profil. Benutzer, deren Profil bereits einen Parameter enthält, der in der Zielgruppe einer Aktivität verwendet wird, sind in dieser Aktivität qualifiziert.
+* Bei Parametern und Werten wird zwischen Groß- und Kleinschreibung unterschieden. Achten Sie auf die Groß- und Kleinschreibung der Parameter und Werte, die während der Aktivität oder des Tests empfangen wurden.
+* Weitere Informationen zur JavaScript-Syntax finden Sie in der [JavaScript-Referenz für Skriptprofilparameter](#javascript-reference).
+* Der Parameter verbleibt auch nach der Deaktivierung des Skripts im Profil. Benutzer, deren Profile bereits einen Parameter enthalten, der in der Zielgruppe einer Aktivität verwendet wird, sind in dieser Aktivität qualifiziert.
 * Profilskripte können nicht gelöscht werden, während sie in einer Aktivität verwendet werden.
 * Eine Erstellung abhängiger Profilskripte, die das Ergebnis eines Profilskripts in einem anderen Profilskript verwenden, wird nicht empfohlen. Die Reihenfolge der Ausführung von Profilskripten ist nicht garantiert.
 
-## Anzeigen der Karten mit Profilskriptinformationen {#section_18EA3B919A8E49BBB09AA9215E1E3F17}
+### Informationskarten zu Profilskripten {#info-cards}
 
-Sie können Popupkarten mit Profilskriptinformationen (ähnlich den Karten mit Angebotsinformationen) anzeigen. Auf diesen Karten mit Profilskriptinformationen können Sie die Liste der Aktivitäten, die auf das ausgewählte Profilskript verweisen, sowie weitere nützliche Metadaten anzeigen.
+Auf Pop-up-Karten mit Profilskriptinformationen werden, ähnlich wie auf Angebotsinformationskarten, die Aktivitäten angezeigt, die auf das ausgewählte Profilskript verweisen, zusammen mit anderen Metadaten. Klicken Sie zum Öffnen einer Karte auf das Symbol **[!UICONTROL Info]** für das gewünschte Profilskript in der Liste (**[!UICONTROL Zielgruppen]** > **[!UICONTROL Profilskripte]**).
 
-Beispielsweise kann die folgende Profilskript-Informationskarte durch Klicken auf das Symbol **[!UICONTROL Info]** für das gewünschte Profilskript in der Liste aufgerufen werden (**[!UICONTROL Zielgruppen]** > **[!UICONTROL Profilskripte]**).
-
-Die Registerkarte **[!UICONTROL Skript-Info]** enthält die folgenden Informationen: Name, Beschreibung und Skript-Code.
+Die Registerkarte **[!UICONTROL Skript-Info]** enthält den Namen, die Beschreibung und den Skript-Code des Profilskripts.
 
 ![Informationskarte „Profilskript“](assets/profile_script_info_card.png)
 
-Klicken Sie auf **[!UICONTROL Vollständige Details anzeigen]**, um die Zielgruppen und Aktivitäten anzuzeigen, die auf das ausgewählte Profilskript verweisen.
+Die Registerkarte **[!UICONTROL Skriptnutzung]** zeigt die Zielgruppen und Aktivitäten an, die auf das ausgewählte Profilskript verweisen. Klicken Sie auf **[!UICONTROL Vollständige Details anzeigen]**, um sie zu öffnen.
 
 ![Informationskarte „Profilskript“ > Registerkarte „Skriptnutzung“](assets/profile_script_info_card_usage_tab.png)
 
@@ -120,13 +120,11 @@ Klicken Sie auf **[!UICONTROL Vollständige Details anzeigen]**, um die Zielgrup
 > * Die Aktivität befindet sich im Status **[!UICONTROL Entwurf]**.
 > * Die in der Aktivität verwendeten Inhalte oder Angebote verwenden Skriptvariablen (entweder ein Inline-Angebot innerhalb der Aktivität oder ein Angebot in der Angebotsbibliothek).
 
-## Target deaktiviert in bestimmten Situationen Profilskripte {#section_C0FCB702E60D4576AD1174D39FBBE1A7}
+### Profilskripte durch Target deaktiviert {#disabled}
 
 [!DNL Target] deaktiviert in bestimmten Situationen automatisch Profilskripte, beispielsweise wenn diese für die Ausführung zu lang sind oder über zu viele Anweisungen verfügen.
 
-Wird ein Profilskript deaktiviert, erscheint in der Target-Benutzeroberfläche neben dem betroffenen Skript ein gelbes Warnsymbol, wie unten dargestellt:
-
-![profile_script_invalid Bild](assets/profile_script_invalid.png)
+Wenn ein Profilskript deaktiviert ist, wird in der Target-Benutzeroberfläche neben dem Profilskript ein gelbes Warnsymbol ![profile_script_invalid Bild](assets/profile_script_invalid.png) angezeigt, wie unten dargestellt:
 
 Halten Sie den Mauszeiger darüber, werden Fehlerdetails angezeigt, wie unten dargestellt:
 
@@ -134,74 +132,79 @@ Halten Sie den Mauszeiger darüber, werden Fehlerdetails angezeigt, wie unten da
 
 Typische Gründe für die Deaktivierung von Profilskripten durch das System sind unter anderem folgende:
 
-* Es wird eine nicht definierte Variable referenziert.
+* Eine nicht definierte Variable wird referenziert.
 * Ein ungültiger Wert wird referenziert. Dieser Fehler tritt häufig aufgrund des Bezugs auf URL-Werte und anderer vom Benutzer eingegebener Daten auf, die nicht ordnungsgemäß validiert wurden.
-* Zu viele JavaScript-Anweisungen wurden verwendet. [!DNL Target] erlaubt einen Maximalwert von 2.000 JavaScript-Anweisungen pro Skript. Dieser Maximalwert kann jedoch nicht einfach durch manuelles Lesen von JavaScript festgestellt werden. Rhino beispielsweise behandelt alle Funktionsaufrufe und „neuen“ Aufrufe als 100 Anweisungen. Jeder Aufruf einer Funktion verbraucht 100 Anweisungen. Außerdem kann sich die Größe der eingegebenen Daten (beispielsweise der URL-Werte) auf die Anzahl der Anweisungen auswirken.
-* Nichtbefolgen der unten beschriebenen [Best Practices](/help/main/c-target/c-visitor-profile/profile-parameters.md#section_64AFE5D2B0C8408A912FC2A832B3AAE0).
+* Zu viele JavaScript-Anweisungen wurden verwendet. [!DNL Target] erlaubt einen Maximalwert von 2.000 JavaScript-Anweisungen pro Skript. Dieser Maximalwert kann jedoch nicht durch manuelles Lesen der JavaScript berechnet werden. Rhino beispielsweise behandelt alle Funktionsaufrufe und „neuen“ Aufrufe als 100 Anweisungen. Jeder Aufruf einer Funktion verbraucht 100 Anweisungen. Außerdem kann sich die Größe der eingegebenen Daten (beispielsweise der URL-Werte) auf die Anzahl der Anweisungen auswirken.
+* Die im Abschnitt [Best Practices](#best) hervorgehobenen Elemente werden nicht befolgt.
 
 ## Best Practices {#best}
 
-Die folgenden Richtlinien helfen Ihnen dabei, vereinfachte Profilskripte zu verfassen, die möglichst fehlerfrei sind. Sie können Code schreiben, der so fehlschlägt, dass die Skripts ohne erzwungenes Beenden des Skripts durch das System verarbeitet werden. Diese Leitlinien sind das Ergebnis der Best Practices, die für eine effiziente Funktionsweise nachgewiesen wurden. Diese Richtlinien gelten neben den Grundsätzen und Empfehlungen der Rhino-Entwicklungsgemeinde.
+Die folgenden Richtlinien helfen beim Schreiben vereinfachter Profilskripte, die problemlos fehlschlagen, sodass die Skripte verarbeitet werden, ohne dass ein System-Script-Stopp erzwungen wird. Diese Leitlinien sind das Ergebnis bewährter Verfahren, die sich als effizient erwiesen haben und zusammen mit den Grundsätzen und Empfehlungen der Entwicklungsgemeinschaft für Nashörner angewendet werden müssen.
 
-* Setzen Sie den aktuellen Skriptwert auf eine lokale Variable im Benutzerskript, und legen Sie einen Failover im leeren String fest.
+### Schreiben einfacher Skripte {#write-simple}
+
+* Legen Sie den aktuellen Skriptwert auf eine lokale Variable im Benutzerskript und einen Failover auf eine leere Zeichenfolge fest.
 * Validieren Sie die lokale Variable, indem Sie sicherstellen, dass sie kein leerer String ist.
-* Verwenden Sie die String-basierten Manipulationsfunktionen oder regulären Ausdrücke.
-* Verwenden Sie limited for- bzw. open ended for-Schleifen oder while-Schleifen.
-* Halten Sie die Vorgabe von maximal 1.300 Zeichen bzw. 50 Schleifeniterationen ein.
-* Überschreiten Sie nicht die Maximalzahl von 2.000 JavaScript-Anweisungen. [!DNL Target] erlaubt einen Maximalwert von 2.000 JavaScript-Anweisungen pro Skript. Dieser Maximalwert kann jedoch nicht einfach durch manuelles Lesen von JavaScript festgestellt werden. Rhino beispielsweise behandelt alle Funktionsaufrufe und „neuen“ Aufrufe als 100 Anweisungen. Außerdem kann sich die Größe der eingegebenen Daten (beispielsweise der URL-Werte) auf die Anzahl der Anweisungen auswirken.
-* Berücksichtigen Sie nicht nur die individuelle Skriptperformance, sondern auch die Performance aller Skripte. Als Best Practice empfiehlt [!DNL Adobe] insgesamt weniger als 5.000 Anweisungen. Die Anzahl der Anweisungen kann nicht einfach gezählt werden. Beachten Sie aber, dass Skripte mit einer Größe von über 2,000 Anweisungen automatisch deaktiviert werden. Die Anzahl der aktiven Profilskripte sollte 300 nicht überschreiten. Jedes Skript wird mit jedem einzelnen Mbox-Aufruf ausgeführt. Führen Sie also nur so viele Skripte aus wie nötig.
+* Verwenden Sie anstelle von regulären Ausdrücken Zeichenfolgen-basierte Manipulationsfunktionen.
+* Verwenden Sie limited for-Schleifen anstelle von open-end for- oder while-Schleifen.
+* Halten Sie Profilskripte klein und so einfach wie möglich.
+* Vermeiden Sie reguläre Ausdrücke oder verwenden Sie nur einfache reguläre Ausdrücke. Sogar einfache Ausdrücke können viele Anweisungen benötigen, die evaluiert werden müssen.
 * Bei einem Regex ist fast nie Punkt-Stern am Beginn erforderlich (z. B.: `/.*match/`, `/a|.*b/`). Die Regex-Suche beginnt auf allen Positionen in einer Zeichenfolge (außer wenn durch `^` begrenzt), sodass Punkt-Stern bereits vorausgesetzt wird. Die Skriptausführung kann unterbrochen werden, wenn ein solcher Regex mit langen Eingabedaten abgeglichen wird (kann auch mehrere hundert Zeichen lang sein).
-* Schlägt alles fehl, verpacken Sie das Skript in einer try/catch-Anweisung.
-* Die folgenden Empfehlungen sollen Ihnen helfen, die Verwendung von Profilskripten zu vereinfachen. Profilskripte können nur eine begrenzte Anzahl von Anweisungen ausführen.
+* Vermeiden Sie Rekursionen.
+* Wenn Profilskripte zu komplex werden, sollten Sie stattdessen [Antwort-Token](/help/main/administrating-target/response-tokens.md) verwenden.
 
-  Als Best Practice gilt:
+### Innerhalb der Grenzen bleiben {#limits}
 
-  * Halten Sie Profilskripte klein und so einfach wie möglich.
-  * Vermeiden Sie reguläre Ausdrücke oder verwenden Sie nur einfache reguläre Ausdrücke. Sogar einfache Ausdrücke können viele Anweisungen benötigen, die evaluiert werden müssen.
-  * Vermeiden Sie Rekursionen.
-  * Profilskripte sollten vor dem Hinzufügen zu [!DNL Target] getestet werden. Alle Profilskripte werden bei jeder Mbox-Anfrage ausgeführt. Wenn Profilskripte nicht ordnungsgemäß ausgeführt werden, dauert die Ausführung von Mbox-Anfragen länger, was sich auf den Traffic und die Konversion auswirken kann.
-  * Wenn Profilskripte zu komplex werden, sollten Sie stattdessen [Antwort-Token](/help/main/administrating-target/response-tokens.md) verwenden.
+Profilskripte können nur eine begrenzte Anzahl von Anweisungen ausführen. Die Anzahl der Anweisungen zu zählen, ist nicht offensichtlich, aber Skripte, die 2.000 Anweisungen überschreiten, werden automatisch deaktiviert.
 
-* Weitere Informationen finden Sie in der JS Rhino Engine-Dokumentation.
+| Grenze | Wert |
+| --- | --- |
+| Zeichen in einem Script | 1.300 nicht überschreiten |
+| Wiederholungen in einem Skript wiederholen | Höchstens 50 |
+| JavaScript-Anweisungen pro Skript | Nicht mehr als 2.000. Unter [Von Target deaktivierte Profilskripte](#disabled) finden Sie Informationen zur Zählung von Anweisungen. |
+| JavaScript-Anweisungen insgesamt | [!DNL Adobe] empfiehlt weniger als 5.000 |
+| Aktive Profilskripts | Sollte 300 nicht überschreiten |
 
-## Profilskripte debuggen {#section_E9F933DE47EC4B4E9AF2463B181CE2DA}
+Achten Sie nicht nur auf die Leistung eines Skripts, sondern auch auf die kombinierte Leistung aller Skripte. Jedes Skript wird mit jedem einzelnen Mbox-Aufruf ausgeführt, führen Sie also nur so viele Skripte aus wie benötigt.
 
-Folgende Methoden können Sie zum Debugging von Profilskripten verwenden:
+### Fehler testen und beheben {#test-failures}
+
+* Leistungstest-Profilskripte, bevor sie zu [!DNL Target] hinzugefügt werden. Alle Profilskripte werden bei jeder Mbox-Anfrage ausgeführt. Wenn Profilskripte nicht ordnungsgemäß ausgeführt werden, dauert die Ausführung von Mbox-Anfragen länger, was sich auf den Traffic und die Konversion auswirken kann.
+* Wenn alle fehlschlagen, schließen Sie das Skript in einen try/catch-Schritt ein.
+
+Weitere Informationen finden Sie in der JS Rhino Engine-Dokumentation.
+
+## Profilskripte debuggen {#debug}
 
 >[!NOTE]
 >
 >Die Verwendung von [!DNL console.log] in einem Profilskript gibt nicht den Profilwert aus, da Profilskripte Server-seitig ausgeführt werden.
 
-* **Fügen Sie Profilskripte als Antwort-Token hinzu, um die Profilskripte zu debuggen:**
+Folgende Methoden können Sie zum Debugging von Profilskripten verwenden:
 
-  Klicken Sie in [!DNL Target] auf **[!UICONTROL Administration]**, klicken Sie auf **[!UICONTROL Antwort-Token]** und aktivieren Sie dann das Profilskript, das Sie debuggen möchten.
+* **Profilskripte als Antwort-Token hinzufügen:** Klicken Sie in [!DNL Target] auf **[!UICONTROL Administration]**, klicken Sie auf **[!UICONTROL Antwort-Token]** und aktivieren Sie dann das Profilskript, um das Debugging durchzuführen.
 
-  Jedes Mal, wenn Sie eine Seite Ihrer Site laden, in der [!DNL Target] enthalten ist, beinhaltet die Antwort von [!DNL Target], wie unten gezeigt, Ihren Wert für das entsprechende Profilskript:
+  Jedes Mal, wenn eine Seite der Site geladen wird, die [!DNL Target] enthält, enthält ein Teil der Antwort von [!DNL Target] den Wert für das angegebene Profilskript, wie unten dargestellt:
 
   ![debug_profile_script_1 Bild](assets/debug_profile_script_1.png)
 
-* **Verwenden Sie das mboxTrace-Debugging-Tool, um Profilskripte zu debuggen:**
+* **Verwenden des mboxTrace-Debugging-Tools:** Für diese Methode ist ein Autorisierungs-Token erforderlich, das durch Klicken auf **[!UICONTROL Target]** > **[!UICONTROL Administration]** > **[!UICONTROL Implementierung]** > **[!UICONTROL Autorisierungs-Token generieren]** im Abschnitt **[!UICONTROL Debugger-Tools]** generiert werden kann.
 
-  Diese Methode erfordert ein Autorisierungs-Token, das Sie generieren können, indem Sie auf **[!UICONTROL Target]** > **[!UICONTROL Administration]** > **[!UICONTROL Implementierung]** > **[!UICONTROL Autorisierungs-Token erstellen]** im Abschnitt **[!UICONTROL Debugger-Tools]** klicken.
+  Fügen Sie dann diese beiden Parameter der Seiten-URL nach dem &quot;?“ hinzu: `mboxTrace=window&authorization=YOURTOKEN`.
 
-  Fügen Sie anschließend diese beiden Parameter Ihrer Seiten-URL nach dem „?“ hinzu: `mboxTrace=window&authorization=YOURTOKEN`.
-
-  Durch Hinzufügen dieser Parameter erhalten Sie etwas mehr Informationen als durch das Antwort-Token, da Sie hiermit einen Snapshot Ihres Profils vor und nach der Ausführung erhalten. Darüber hinaus zeigt es alle Ihre verfügbaren Profile an.
+  Das Hinzufügen dieser Parameter ist etwas aussagekräftiger als das Antwort-Token, da es einen Snapshot des Profils vor und nach der Ausführung anzeigt. Außerdem werden alle verfügbaren Profile angezeigt.
 
   ![debug_profile_script_2 Bild](assets/debug_profile_script_2.png)
 
-## Häufig gestellte Fragen zu Profilskripten {#section_1389497BB6D84FC38958AE43AAA6E712}
+## Erfassen von Daten aus einer Datenschicht {#data-layer}
 
-**Kann ich mit Profilskripten Informationen von einer Seite erfassen, die sich im Daten-Layer befindet?**
+Profilskripte können eine Seite nicht direkt lesen, auch nicht eine Seite, die sich in einer Datenschicht befindet, da sie Server-seitig ausgeführt werden. Die Daten müssen über eine Mbox-Anfrage oder andere [ Methoden übergeben werden, um Daten in Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank} zu importieren. Sobald die Daten in [!DNL Target] verfügbar sind, können sie von Profilskripten als Mbox- oder Profil-Parameter ausgelesen werden.
 
-Profilskripte können die Seite nicht direkt lesen, da sie serverseitig ausgeführt werden. Die Daten müssen über eine Mbox-Anfrage oder andere [&#x200B; Methoden übergeben werden, um Daten in Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=de){target=_blank} zu importieren. Sobald die Daten in [!DNL Target] verfügbar sind, können sie von Profilskripten als Mbox- oder Profil-Parameter ausgelesen werden.
+## JavaScript-Referenz für Skript-Profilparameter {#javascript-reference}
 
-## JavaScript-Referenz für Skript-Profilparameter
+Grundlegende JavaScript-Kenntnisse sind erforderlich, um Skriptprofilparameter effektiv zu verwenden. Dieser Abschnitt dient als Kurzübersicht für diese Funktion.
 
-Um das Skriptprofil effektiv nutzen zu können, sind einfache JavaScript-Kenntnisse erforderlich
-Parameter. Dieser Abschnitt dient als kurze Referenz, um Sie in wenigen Minuten mit dieser Funktionalität vertraut zu machen.
-
-Skript-Profilparameter befinden sich auf der Registerkarte „mboxes/profile“. Sie können Javascript-Programme schreiben, die einen beliebigen Javascript-Typ (Zeichenfolge, Ganzzahl, Array usw.) zurückgeben.
+Skript-Profilparameter befinden sich auf der Registerkarte „mboxes/profile“. JavaScript-Programme können geschrieben werden, die einen beliebigen JavaScript-Typ zurückgeben (Zeichenfolge, Ganzzahl, Array usw.).
 
 ### Beispiele für Skript-Profilparameter {#examples}
 
@@ -265,8 +268,8 @@ Die folgenden Objekte und Methoden können durch Skript-Profilparameter referenz
 | `page.protocol` | Das für die Seite verwendete Protokoll (http oder https). |
 | `page.domain` | Die aktuelle URL-Domäne (alles vor dem ersten Schrägstrich). Zum Beispiel `www.acme.com` in `http://www.acme.com/categories/men_jeans?color=blue&size=small`. |
 | `page.query` | Die Abfragezeichenfolge für die aktuelle Seite. Alles nach dem „?“. Zum Beispiel `blue&size=small` in `http://www.acme.com/categories/mens_jeans?color=blue&size=small` |
-| `page.param('<par_name>')` | Der durch `<par_name>` angegebene Wert des Parameters. Wenn Ihre aktuelle URL die Google-Suchseite ist und Sie `page.param('hl')` eingegeben hatten, erhalten Sie „en“ für die URL `http://www.google.com/search?hl=en& q=what+is+asdf&btnG=Google+Search`. |
-| `page.referrer` | Dieselben Schritte wie oben gelten für Referrer und Landingpage (d. h. referrer.url ist die URL-Adresse des Referrers). |
+| `page.param('<par_name>')` | Der durch `<par_name>` angegebene Wert des Parameters. Für die URL `http://www.google.com/search?hl=en& q=what+is+asdf&btnG=Google+Search` gibt `page.param('hl')` beispielsweise „en“ zurück. |
+| `page.referrer` | Dieselben Schritte wie oben gelten für Referrer und Landing Manager (z. B. ist referrer.url die URL-Adresse des Referrers). |
 | `landing.url`, `landing.protocol`, `landing.query`, und `landing.param` | Ähnlich wie die Seite, aber für die Landingpage.<P>Damit die Landingpage-URL erwartungsgemäß funktioniert, legen Sie `context` > `browser` > `host` fest. |
 | `mbox.name` | Der Name der aktiven Mbox. |
 | `mbox.param('<par_name>')` | Ein mbox-Parameter nach dem angegebenen Namen in der aktiven Mbox. |
@@ -275,9 +278,9 @@ Die folgenden Objekte und Methoden können durch Skript-Profilparameter referenz
 | `user.categoryAffinity` | Gibt den Namen der besten Kategorie zurück. |
 | `user.categoryAffinities` | Gibt ein Array mit den besten Kategorien zurück. |
 | `user.isFirstSession` | Gibt „true“ zurück, wenn es sich um die erste Sitzung des Besuchers handelt. |
-| `user.browser` | Gibt den Benutzeragenten im HTTP-Header zurück. Beispielsweise können Sie ein Ausdrucksziel erstellen, um nur Safari-Benutzer als Ziel auszuwählen: `if (user.browser != null && user.browser.indexOf('Safari') != -1) { return true; }` |
+| `user.browser` | Gibt den Benutzeragenten im HTTP-Header zurück. Beispielsweise kann ein Ausdrucksziel nur Safari-Benutzer ansprechen: `if (user.browser != null && user.browser.indexOf('Safari') != -1) { return true; }` |
 
-### Allgemeine Operatoren
+### Allgemeine Operatoren {#operators}
 
 Alle standardmäßigen JavaScript-Operatoren sind vorhanden und können verwendet werden. JavaScript-Operatoren können für Zeichenfolgen und Zahlen (sowie andere Datentypen) verwendet werden. Ein schnelles Briefing:
 
@@ -293,9 +296,11 @@ Alle standardmäßigen JavaScript-Operatoren sind vorhanden und können verwende
 | `\|\|` | Fügt die Ausdrücke links und rechts daneben logisch mit „OR“ zusammen – nur „true“, wenn beide Seiten „true“ sind (andernfalls „false“). |
 | `//` | Prüft, ob die Quelle alle Elemente aus dem booleschen Zielwert enthält (Array-Quelle, Array-Ziel).<br>`//` Extrahiert Teilzeichenfolge aus dem Ziel (entspricht regexp) und dekodiert sie `Array/*String*/ decode(String encoding, String regexp, String target)`.<br>Die Funktion unterstützt auch die Verwendung konstanter Zeichenfolgenwerte, Gruppierung (`condition1 \|\| condition2) && condition3`) und regulärer Ausdrücke (`/[^a-z]$/.test(landing.referring.url)`). |
 
-## Schulungsvideo: Profilskripte ![Tutorial-Badge](/help/main/assets/tutorial.png)
+## Schulungsvideo {#training-video}
 
-In diesem Video erfahren Sie, wie Profilskripte erstellt und verwendet werden.
++++ Profilskripte
+
+Dieses Video enthält Informationen zur Verwendung und Erstellung von Profilskripten:
 
 * Erläuterung von Profilskripten
 * Erläuterung der Unterschiede zwischen Profilskripten und Profilparametern
@@ -303,6 +308,8 @@ In diesem Video erfahren Sie, wie Profilskripte erstellt und verwendet werden.
 * Verwenden des Menüs „Verfügbare Token“ für den Zugriff auf verfügbare Optionen
 * Aktivieren und Deaktivieren von Profilskripten
 
->[!VIDEO](https://video.tv.adobe.com/v/3507914?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17394)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

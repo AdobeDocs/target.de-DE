@@ -1,7 +1,7 @@
 ---
 keywords: Zielgruppe; Zielgruppenregeln; Zielgruppe erstellen; Erstellen von Zielgruppen; nur Aktivität; nur Activity; adhoc
-description: Erfahren Sie, wie Sie in Adobe [!DNL Target] Zielgruppen erstellen, die nur für Aktivitäten bestimmt sind und nur einmal verwendet werden können.
-title: Kann ich eine Zielgruppe erstellen, die nur einmal verwendet werden soll?
+description: Erfahren Sie, wie Sie in Adobe Target Zielgruppen erstellen, die nur in einer Aktivität verwendet werden.
+title: Erstellen einer Zielgruppe „Nur Aktivität“
 feature: Audiences
 role: User
 level: Intermediate
@@ -18,52 +18,69 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '479'
-ht-degree: 32%
+source-wordcount: '499'
+ht-degree: 15%
 ---
-# Erstellen einer Zielgruppe „Nur Aktivität“
+# Erstellen einer Zielgruppe „Nur Aktivität“ {#activity-only-audience}
 
-Erstellen Sie beim Erstellen einer Aktivität Zielgruppen „Nur Aktivität“ aus dem angeleiteten dreistufigen Workflow von [!DNL Adobe Target]. Diese Ad-hoc-Zielgruppen können an anderen Stellen innerhalb derselben Aktivität verwendet werden, werden jedoch nicht in der **[!UICONTROL Zielgruppenbibliothek]** zur Verwendung in anderen Aktivitäten gespeichert.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Zielgruppe erstellen, die nur in einer Aktivität verwendet wird, und was Sie bei der Arbeit mit Audiences, die nur in einer Aktivität verwendet werden, beachten sollten.
+
+>[!ENDSHADEBOX]
+
+Zielgruppen auf Aktivitätsbasis werden beim Erstellen einer Aktivität im angeleiteten dreistufigen Workflow [!DNL Adobe Target] erstellt. Diese Ad-hoc-Zielgruppen können innerhalb derselben Aktivität wiederverwendet werden, sie werden jedoch nicht in der **[!UICONTROL Zielgruppenbibliothek]** gespeichert, sodass sie von anderen Aktivitäten nicht verwendet werden können.
 
 Zielgruppen „Nur Aktivität“ bieten die folgenden Vorteile:
 
-* Sie können Zielgruppen nur für Aktivitäten verwenden, um eine Zielgruppe zu erstellen, die Sie nur einmal verwenden möchten und nicht in der **[!UICONTROL Zielgruppenbibliothek]** speichern möchten. Zielgruppen auf Aktivitätsbasis verhindern, dass die **[!UICONTROL Zielgruppenbibliothek]** mit Zielgruppen überladen wird, die Sie nie wieder verwenden möchten.
-* Zielgruppen, die nur mit einer Aktivität erstellt werden können, sind in der **[!UICONTROL Zielgruppenbibliothek]** nicht sichtbar. Da diese Zielgruppen in der Bibliothek nicht sichtbar sind, werden sie von unerwünschten Änderungen durch andere Personen in Ihrer Organisation abgeschirmt.
+* Sie sind nützlich, wenn eine Zielgruppe nur einmal benötigt wird. Sie verhindern, dass die **[!UICONTROL Zielgruppenbibliothek]** mit Zielgruppen überladen wird, die nie wieder verwendet werden.
+* Sie sind nicht in der **[!UICONTROL Zielgruppenbibliothek]** sichtbar, sodass sie vor unerwünschten Änderungen durch andere Personen in der Organisation geschützt sind.
 
-1. Beim Erstellen einer [Aktivität](/help/main/c-activities/activities.md) klicken Sie auf der Seite **[!UICONTROL Zielgruppenbestimmung]** auf die drei vertikalen Ellipsen und dann auf **[!UICONTROL Zielgruppe ersetzen]**.
+## Erstellen einer Zielgruppe „Nur Aktivität“ {#create}
 
-   ![Schrittergebnis](assets/edit_audience.png)
+Erstellen Sie eine Zielgruppe „Nur Aktivität“, wenn die Zielgruppe nur in einer Aktivität benötigt wird, sodass sie nicht in der **[!UICONTROL Zielgruppenbibliothek]** gespeichert wird und nicht von anderen Personen in der Organisation geändert werden kann.
+
+1. Wählen Sie beim Erstellen einer [Aktivität](/help/main/c-activities/activities.md) auf der Seite **[!UICONTROL Zielgruppenbestimmung]** Ihre Zielgruppe aus und klicken Sie im Menü des rechten Fensterbereichs auf **[!UICONTROL Zielgruppe ersetzen]**.
+
+   ![Option „Zielgruppe ersetzen“](assets/edit_audience.png)
 
 1. Klicken Sie auf **[!UICONTROL Zielgruppe erstellen]**.
 
 1. Klicken Sie auf **[!UICONTROL Nur diese Aktivität]**.
 
-   Bild von ![activity-only-aud](assets/activity-only-aud.png)
+   ![Nur diese Aktivitätsoption](assets/activity-only-aud.png)
 
 1. Geben Sie einen beschreibenden Namen für die Zielgruppe ein.
+
 1. Ziehen Sie die gewünschten Attribute per Drag-and-Drop in den Audience Builder.
 
-   Regeln ermöglichen es, Ihre Zielgruppe auf eine Untergruppe Ihrer Site-Besucher zu beschränken. Jeder Regeltyp hat eigene Parameter. Weitere Informationen zum Konfigurieren der einzelnen Typen von Zielgruppenregeln finden Sie unter [Kategorien für Zielgruppen](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#concept_E3A77E42F1644503A829B5107B20880D).
+   Regeln ermöglichen es, die Zielgruppe auf eine Untergruppe der Site-Besucher zu beschränken. Jeder Regeltyp hat eigene Parameter. Weitere Informationen finden Sie unter [Kategorien für Zielgruppen](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#get-started-categories).
 
 1. Klicken Sie auf **[!UICONTROL Fertig]**.
 
-## Zu beachten
+## Zu beachten {#considerations}
 
-Berücksichtigen Sie beim Arbeiten mit Zielgruppen „Nur Aktivität“ folgende Informationen:
+Beachten Sie bei der Arbeit mit Audiences, die nur für Aktivitäten bestimmt sind, die folgenden Informationen.
 
-* Zielgruppen nur für Aktivitäten können im **[!UICONTROL Visual Experience Composer]** (VEC) oder im **[!UICONTROL formularbasierten Experience Composer]** erstellt werden. Diese Funktion ersetzt Verfeinerungsregeln in früheren Versionen von [!DNL Target].
-* Sie können eine Aktivität erstellen, die in der **[!UICONTROL Zielgruppenbibliothek]** gespeichert und dann für andere Aktivitäten wiederverwendet wird, oder eine Zielgruppe, die nur für Aktivitäten erstellt wird. Wenn Sie die Zielgruppe gespeichert haben, können Sie den Zielgruppentyp nicht mehr ändern.
+### Wo Audiences nur für Aktivitäten erstellt werden {#where-created}
+
+* Zielgruppen, die nur für Aktivitäten bestimmt sind, können im **[!UICONTROL Visual Experience Composer]** (VEC) oder im **[!UICONTROL formularbasierten Experience Composer]** erstellt werden. Diese Funktion ersetzt Verfeinerungsregeln in früheren Versionen von [!DNL Target].
 * Verfeinerungen für vorhandene Aktivitäten werden in Zielgruppen „Nur Aktivität“ migriert.
-* Zielgruppen, die nur eine Aktivität enthalten, haben den Status **[!UICONTROL Verwendet]** oder **[!UICONTROL Nicht verwendet]**. Nicht verwendete Zielgruppen „Nur Aktivität“ werden angezeigt, bis die Aktivität gespeichert wird. Wenn Sie sie nicht verwenden und versuchen, die Aktivität zu speichern, wird Ihnen ein Warnhinweis angezeigt, der Sie darauf hinweist, dass die nicht verwendete Zielgruppe „Nur Aktivität“ gelöscht wird.
-* Sie können die Details zur Zielgruppendefinition über Pop-up-Karten in der Zielgruppenauswahl anzeigen, ohne die Zielgruppe zu öffnen.
-* Sie können [mehrere Zielgruppen kombinieren](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5), um „Nur Aktivität“-Zielgruppen zu erstellen.
-* Ausschlussregeln werden von Zielgruppen, die nur auf Aktivitäten beschränkt sind, nicht unterstützt.
+* Der Typ einer Zielgruppe (nur Bibliothek oder Aktivität) kann nach dem Speichern der Zielgruppe nicht mehr geändert werden.
 
-  Sie können die folgenden Alternativen verwenden, um Ausschlussregeln zu verwenden:
+### Status und Sichtbarkeit {#status}
+
+* Zielgruppen, die nur eine Aktivität enthalten, haben den Status **[!UICONTROL Verwendet]** oder **[!UICONTROL Nicht verwendet]**. Nicht verwendete Zielgruppen „Nur Aktivität“ werden angezeigt, bis die Aktivität gespeichert wird. Wenn eine Zielgruppe beim Speichern der Aktivität nicht verwendet wird, wird in einer Warnmeldung angegeben, dass nicht verwendete Zielgruppen, die nur für Aktivitäten verwendet werden, gelöscht werden.
+* Die Details der Zielgruppendefinition können auf einer Popup-Karte angezeigt werden, auf die über die Zielgruppenauswahl zugegriffen werden kann, ohne die Zielgruppe zu öffnen.
+
+### Kombinieren von Audiences und Ausschlussregeln {#combine-exclude}
+
+* Mehrere Zielgruppen können [kombiniert](/help/main/c-target/combining-multiple-audiences.md#combine-audiences) werden, um Zielgruppen zu erstellen, die nur für Aktivitäten bestimmt sind.
+* Ausschlussregeln werden von Zielgruppen, die nur auf Aktivitäten beschränkt sind, nicht unterstützt. Die folgenden Alternativen ermöglichen die Verwendung von Ausschlussregeln:
 
   * [Erstellen und verwenden Sie eine Bibliotheks-Zielgruppe](/help/main/c-target/c-audiences/create-audience.md) anstelle einer Zielgruppe, die nur für Aktivitäten vorgesehen ist.
-  * [Mehrere](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) (bis zu 20) Bibliotheks-Zielgruppen zu einer Zielgruppe nur für Aktivitäten kombinieren. Beim Kombinieren von Zielgruppen können die Regeln zum Ein- und Ausschließen in einzelnen Bibliotheks-Zielgruppen auch dann verwendet werden, wenn die kombinierte Zielgruppe als reine Aktivitäts-Zielgruppe gespeichert wird.
+  * [Mehrere](/help/main/c-target/combining-multiple-audiences.md#combine-audiences) (bis zu 20) Bibliotheks-Zielgruppen zu einer Zielgruppe nur für Aktivitäten kombinieren. Beim Kombinieren von Zielgruppen können die Regeln zum Ein- und Ausschließen in einzelnen Bibliotheks-Zielgruppen auch dann verwendet werden, wenn die kombinierte Zielgruppe als reine Aktivitäts-Zielgruppe gespeichert wird.
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-creating-activity-only-audience.md}}

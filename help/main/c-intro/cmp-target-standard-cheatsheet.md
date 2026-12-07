@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '2434'
 ht-degree: 23%
@@ -96,7 +96,7 @@ Das [Target-Community-Forum](https://experienceleaguecommunities.adobe.com/t5/ad
 
 +++ Welche Browser werden von [!DNL Target] unterstützt?
 
-Die Matrix der [unterstützten Browser](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=de){target=_blank} enthält weitere Details. Die Unterstützung umfasst zwei Aspekte: die [!DNL Target Standard]- und [!DNL Target Premium]-Schnittstelle und die Endbenutzer-Browser-Unterstützung auf Desktop-Geräten und Geräten.
+Die Matrix der [unterstützten Browser](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} enthält weitere Details. Die Unterstützung umfasst zwei Aspekte: die [!DNL Target Standard]- und [!DNL Target Premium]-Schnittstelle und die Endbenutzer-Browser-Unterstützung auf Desktop-Geräten und Geräten.
 
 [!DNL Safari] wird für die Schnittstelle [!DNL Target] unterstützt. Formularbasierte Aktivitäten können in [!DNL Safari] mit allen Funktionen erstellt werden, mit Ausnahme des **[!UICONTROL Visual Experience Composer]** (VEC) und des **[!UICONTROL Enhanced Experience Composer]** (EEC), die in [!DNL Safari] nicht unterstützt werden. Um Erlebnisse in VEC oder EEC zu bearbeiten, verwenden Sie [!DNL Google Chrome].
 
@@ -217,25 +217,25 @@ Hierzu gibt es zwei Optionen:
 
 +++ Kann ich ein Zielgruppensegment in einer Aktivität erstellen, die für die Aktivität spezifisch ist? Eine solche Zielgruppe sollte nicht in der Zielgruppenbibliothek erstellt werden, da sie nicht wiederverwendet werden kann.
 
-Die Funktion „Nur Aktivität“[&#128279;](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) definiert Zielgruppen, die lokal in der Aktivität enthalten sind.
+Die Funktion „Nur Aktivität“](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience) definiert Zielgruppen, die lokal in der Aktivität enthalten sind.[
 
 +++
 
 +++ Wie kann ich Benutzer auf Basis ihrer Standorte ansprechen?
 
-[Geo-Zielgruppen](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670) richten sich an Benutzende anhand ihres Standorts. Auf der Seite werden auch die Genauigkeitsstufen dieser Funktion beschrieben.
+[Geo-Zielgruppen](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo) richten sich an Benutzende anhand ihres Standorts. Auf der Seite werden auch die Genauigkeitsstufen dieser Funktion beschrieben.
 
 +++
 
 +++ Kann ich Benutzer auf Basis einiger Attribute auf der Seite in der Sitzung ansprechen?
 
-Am besten verwenden Sie Mboxes und [benutzerdefinierte Zielgruppen](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B), um das richtige Erlebnis bereitzustellen.
+Am besten verwenden Sie Mboxes und [benutzerdefinierte Zielgruppen](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#custom-parameters), um das richtige Erlebnis bereitzustellen.
 
 +++
 
 +++ Kann ich Erlebnisse auf Grundlage der über mehrere Besuche gegebenen Besucherattribute bereitstellen? Kann ich den Traffic auf zufällige Weise in zwei Buckets aufteilen?
 
-Die Funktion [Profilskripte](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2) ist eine leistungsstarke Methode zur Personalisierung von Erlebnissen, erfordert jedoch das Schreiben von Code.
+Die Funktion [Profilskripte](/help/main/c-target/c-visitor-profile/profile-parameters.md#profile-scripts) ist eine leistungsstarke Methode zur Personalisierung von Erlebnissen, erfordert jedoch das Schreiben von Code.
 
 +++
 
@@ -269,9 +269,9 @@ Versuchen Sie, die Seite mit [Enhanced Experience Composer](/help/main/c-experie
 
 +++ Warum wird meine Site in Visual Experience Composer (VEC) nicht geladen?
 
-Informationen zur Fehlerbehebung in [&#128279;](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer) ausprobieren. Wenn keiner dieser Ansätze funktioniert, wenden Sie sich an den [Adobe-Support](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+Informationen zur Fehlerbehebung in [](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer) ausprobieren. Wenn keiner dieser Ansätze funktioniert, wenden Sie sich an den [Adobe-Support](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
 
-Der [formularbasierte Ansatz](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) kann die Blockierung der Arbeit auch aufheben. Der [Enhanced Experience Composer](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) kann ebenfalls nützlich sein, und die IT-Abteilung muss möglicherweise [Adobe-Proxy-Server &#x200B;](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices) auf die Zulassungsliste setzen.
+Der [formularbasierte Ansatz](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) kann die Blockierung der Arbeit auch aufheben. Der [Enhanced Experience Composer](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) kann ebenfalls nützlich sein, und die IT-Abteilung muss möglicherweise [Adobe-Proxy-Server ](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices) auf die Zulassungsliste setzen.
 
 +++
 
@@ -348,7 +348,7 @@ Die Site kann dynamische IDs, doppelte IDs oder dynamische Klassen für Elemente
 Die folgenden Aspekte der Integration bieten wichtige Funktionen:
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=de)
+* [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [Zielgruppen](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -403,7 +403,7 @@ Die Funktion [Antwort-Token](/help/main/administrating-target/response-tokens.md
 
 +++ Wie kann ich den Verfügbarkeitsstatus von [!DNL Target] ermitteln?
 
-Die Seite [Adobe-Systemstatus](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD) zeigt den Status von [!DNL Adobe] Produkten und [!DNL Experience Cloud] Lösungen an, einschließlich [!DNL Target]. Auf dieser Seite können Sie feststellen, ob ein Problem durch Systemaktualisierungen oder Routinewartungsarbeiten verursacht wird.
+Die Seite [Adobe-Systemstatus](/help/main/r-release-notes/system-status-updates.md) zeigt den Status von [!DNL Adobe] Produkten und [!DNL Experience Cloud] Lösungen an, einschließlich [!DNL Target]. Auf dieser Seite können Sie feststellen, ob ein Problem durch Systemaktualisierungen oder Routinewartungsarbeiten verursacht wird.
 
 +++
 

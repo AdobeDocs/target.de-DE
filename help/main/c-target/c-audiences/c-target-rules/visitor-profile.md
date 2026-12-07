@@ -1,7 +1,7 @@
 ---
 keywords: Besucherprofil; Target-Besucherprofil
 description: Erfahren Sie, wie Sie in [!DNL Adobe Target] Zielgruppen erstellen, um Besuchende anzusprechen, die bestimmte Profilparameter erfüllen, z. B. neue oder wiederkehrende Besuchende, Kategorieaffinität und mehr.
-title: Kann ich Besuchende ansprechen, die bestimmte Profilparameter erfüllen?
+title: Besucherprofil
 feature: Audiences
 role: User
 level: Beginner, Intermediate
@@ -16,24 +16,30 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '251'
-ht-degree: 36%
+source-wordcount: '285'
+ht-degree: 16%
 ---
-# Besucherprofil
+# Besucherprofil {#visitor-profile}
 
-Erstellen Sie Zielgruppen in [!DNL Adobe Target], um Besuchende anzusprechen, die bestimmte Profilparameter erfüllen.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Zielgruppen erstellen, die Besuchende ansprechen, die bestimmte Profilparameter erfüllen.
+
+>[!ENDSHADEBOX]
+
+Die Kategorie [!UICONTROL Besucherprofil] des Audience Builders in [!DNL Adobe Target] richtet sich an Besucher, die bestimmte Profilparameter erfüllen, z. B. neue oder wiederkehrende Besucher, Kategorieaffinität und mehr. Die Parameter des Besucherprofils werden über die Mbox (Profil) übergeben.
 
 1. Klicken Sie in der [!DNL Target]-Benutzeroberfläche auf **[!UICONTROL Zielgruppen]** > **[!UICONTROL Zielgruppe erstellen]**.
+
 1. Benennen Sie die Zielgruppe und fügen Sie eine optionale Beschreibung hinzu.
+
 1. Ziehen Sie **[!UICONTROL Besucherprofil]** per Drag-and-Drop in den Audience Builder-Bereich.
 
-1. Klicken Sie auf **[!UICONTROL Auswählen]** und wählen Sie anschließend eine der folgenden Optionen aus:
+   ![Besucherprofilkategorie in Audience Builder](assets/target_visitor_profile.png)
 
-   Bild von ![target_visitor_profile](assets/target_visitor_profile.png)
-
-   Die Parameter des Besucherprofils werden über die Mbox (Profil) übergeben. Sie können neue oder zurückkehrende Besucher als Ziel auswählen oder alle Benutzer einschließen.
+1. Klicken Sie auf **[!UICONTROL Select]** und wählen Sie dann eine der folgenden Optionen aus. Neue oder wiederkehrende Besucher können als Zielgruppe ausgewählt werden oder alle Benutzenden können einbezogen werden.
 
    * **[!UICONTROL Neuer Besucher]**
    * **[!UICONTROL Wiederkehrender Besucher]**
@@ -47,18 +53,24 @@ Erstellen Sie Zielgruppen in [!DNL Adobe Target], um Besuchende anzusprechen, di
 
    Wenn sich ein Site-Besucher während der Sitzung anmeldet und eine `3rdpartyId` erhält, sind alle zuvor geladenen Profilattribute, die mit der `3rdPartyId` verknüpft sind, sofort verfügbar.
 
-   Sie können benutzerdefinierte Profilparameter und `user.`-Parameter als Ziel auswählen. Wählen Sie den Parameter aus, den Sie für das Targeting Ihrer Aktivität verwenden möchten. Wenn der gewünschte Parameter nicht angezeigt wird, wurde der Parameter nicht von einer Mbox ausgelöst.
+   Benutzerdefinierte Profilparameter und `user.` Parameter können ebenfalls als Ziel ausgewählt werden. Wählen Sie den Parameter für die Zielgruppenbestimmung der Aktivität aus. Wenn der gewünschte Parameter nicht angezeigt wird, wurde der Parameter nicht von einer Mbox ausgelöst.
+
+   ![Besucherprofilkategorie in Audience Builder](assets/target_visitor_profile_2.png)
 
 1. (Optional) Richten Sie zusätzliche Regeln für die Zielgruppe ein.
 1. Klicken Sie auf **[!UICONTROL Fertig]**.
 
-## Schulungsvideo: Erstellen von Zielgruppen ![Übersichts-Badge](/help/main/assets/overview.png)
+## Schulungsvideo {#training-video}
 
-Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien.
++++ Erstellen von Zielgruppen
+
+Dieses Video enthält Informationen zur Verwendung von Zielgruppenkategorien:
 
 * Erstellen von Zielgruppen
 * Festlegen von Zielgruppenkategorien
 
->[!VIDEO](https://video.tv.adobe.com/v/3507777?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-visitor-profile.md}}

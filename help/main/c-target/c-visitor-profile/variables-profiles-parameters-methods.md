@@ -27,20 +27,28 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '699'
-ht-degree: 59%
+source-wordcount: '743'
+ht-degree: 42%
 ---
-# Nützliche Variablen, Profile, Parameter und Methoden
+# Nützliche Variablen, Profile, Parameter und Methoden {#profile-variable-glossary}
 
-Diese Seite listet Profile, Variablen und Parameter auf, die in Profilskripten nützlich sind.
+>[!BEGINSHADEBOX]
 
-## Integrierte Profile {#section_2B694370003C4F8E8E29E0B2F6E52045}
+**Auf dieser Seite:** Suchen Sie nach den integrierten Profilen, Variablen und Parametern, die in Profilskripten in [!DNL Adobe Target] nützlich sind.
+
+>[!ENDSHADEBOX]
+
+Auf dieser Seite werden Profile, Variablen und Parameter aufgelistet, die in Profilskripten nützlich sind.
+
+## Integrierte Profile {#built-in-profiles}
+
+### Benutzerprofile {#user-profiles}
 
 | Profil | Hinweise |
 |--- |--- |
-| user.activeActivities<br>user.activeCampaigns | Gibt die Kampagnen-ID für alle Kampagnen/Aktivitäten zurück, in denen sich der Benutzer befindet. Dies passiert auch dann, wenn er in der aktuellen Sitzung nicht mit der Kampagne/Aktivität interagiert hat. |
+| user.activeActivities<br>user.activeCampaigns | Gibt die Kampagnen-ID für alle Kampagnen/Aktivitäten zurück, in denen sich der Benutzer befindet, auch wenn der Benutzer in der aktuellen Sitzung nicht mit der Kampagne/Aktivität interagiert hat. |
 | user.pcId |  |
 | user.sessionId |  |
 | user.categoryAffinity |  |
@@ -50,8 +58,14 @@ Diese Seite listet Profile, Variablen und Parameter auf, die in Profilskripten n
 | user.daysSinceLastVisit |  |
 | user.browser | Der Benutzeragent |
 | user.browserType | Gibt den Browser-Typ zurück, z. B. Safari, Chrome usw. |
+| user.parameter | Aus Profilskripten erstellte beständige Profilattribute. Verweist auch auf „Systemprofile“ wie Geolokalisierung, Besuchsanzahl usw. |
+
+### Header-Profile anfordern {#header-profiles}
+
+| Profil | Hinweise |
+|--- |--- |
 | user.header | Alle `user.header`-Profile werden von den Kopfzeilendaten einer Mbox-Anfrage integriert |
-| user.header(&#39;x-forwarded-for&#39;) | Die öffentliche IP-Adresse der Netzwerkverbindung des Besuchers.<br>Sie können dies auf verschiedene Weise erhalten, z. B. [whatismyip.com](https://www.whatismyip.com/). Die IP-Adresse ist nicht die NAT-Adresse (interne Adresse), beginnend mit 10., 192.168. oder 172.<br>Hinweis: user.header(&#39;x-cluster-client-ip&#39;) wird nicht mehr unterstützt. |
+| user.header(&#39;x-forwarded-for&#39;) | Die öffentliche IP-Adresse der Netzwerkverbindung des Besuchers.<br>Diese Adresse kann auf verschiedene Weise abgerufen werden, z. B. [whatismyip.com](https://www.whatismyip.com/). Die IP-Adresse ist nicht die NAT-Adresse (interne Adresse), beginnend mit 10., 192.168. oder 172.<br>Hinweis: user.header(&#39;x-cluster-client-ip&#39;) wird nicht mehr unterstützt. |
 | user.header(&#39;host&#39;) | Website-Hostname |
 | user.header(&#39;cookie&#39;) | Cookie-Daten des Besuchers |
 | user.header(&#39;user-agent&#39;) | Benutzeragent des Benutzer-Browsers |
@@ -60,13 +74,22 @@ Diese Seite listet Profile, Variablen und Parameter auf, die in Profilskripten n
 | user.header(&#39;accept&#39;) | Besuchersprache und Zeichenkodierung |
 | user.header(&#39;connection&#39;) | Serververbindung. Beispiel: keep-live |
 | user.header(&#39;referrer&#39;) | Website-URL der aktuellen Seite des Besuchers. Funktioniert nicht im Internet Explorer. |
-| user.getLocal(&#39;param_name&#39;); | Rufen Sie den Wert ab, den Sie mithilfe von `user.setLocal` festgelegt haben. |
-| user.setLocal(&#39;param_name&#39;,&#39;value&#39;) | Erstellen persistenter Profilwerte in einem Profilskript. Diese Werte bleiben wie ein Profilskript erhalten, Sie haben jedoch nur Zugriff darauf innerhalb des Skripts, in dem es festgelegt wurde. |
+
+### Methoden {#methods}
+
+| Methode | Hinweise |
+|--- |--- |
+| user.getLocal(&#39;param_name&#39;); | Rufen Sie den Wert ab, der mithilfe von `user.setLocal` festgelegt wurde. |
+| user.setLocal(&#39;param_name&#39;,&#39;value&#39;) | Erstellen persistenter Profilwerte in einem Profilskript. Diese Werte bleiben wie ein Profilskript erhalten, aber auf sie kann nur innerhalb des Skripts zugegriffen werden, in dem sie festgelegt wurden. |
 | user.get(&#39;param_name&#39;) |  |
-| user.parameter | Aus Profilskripten erstellte beständige Profilattribute. Verweist auch auf „System“-Profile wie Geolokalisierung, Anzahl der Besuche usw. |
 | profile.get(&#39;param_name&#39;) | Der richtige Weg, einen Profilparameter für ein Profilskript abzurufen, ist die Methode profile.get(&#39;param_name&#39;). |
 | profile.param(&#39;param_name&#39;); |  |
 | profile.parameter(&#39;parameter_name&#39;); | mbox-Parameter, die aufgrund ihres Profil.  -Präfix als beständig festgelegt wurden. |
+
+### Sonstige Profile {#other-profiles}
+
+| Profil | Hinweise |
+|--- |--- |
 | „profile.browserTime“ | Die lokale Browserzeit des Besuchers. Erstellen Sie für die Systemzeit ein neues Datenobjekt im Profilskript. |
 | profile.averageDaysBetweenVisits |  |
 | profile.sessionCount |  |
@@ -74,7 +97,7 @@ Diese Seite listet Profile, Variablen und Parameter auf, die in Profilskripten n
 | profile.mobile.isMobilePhone | Besuchergerät ist ein Mobiltelefon.<P>**HINWEIS**: Dieses Profil ersetzt den veralteten Browser der Zielgruppenkategorie &quot;iPhone&quot;. Weitere Informationen finden Sie unter [Browser](/help/main/c-target/c-audiences/c-target-rules/browser.md#profile-scripts). |
 | parameter= | Allgemeiner Begriff für zusätzliche Werte, die mit einer Mbox weitergegeben werden, zum Beispiel Namen-/Werte-Paare. Nicht beständig, sofern nicht mit `profile.parameter` oder `user.parameter` so festgelegt. |
 
-## URL-Variablen {#section_8F25958273164EBAA6DC659302993FD3}
+## URL-Variablen {#url-variables}
 
 | `landing` | `referrer` | `page` |
 |---|---|---|
@@ -84,7 +107,9 @@ Diese Seite listet Profile, Variablen und Parameter auf, die in Profilskripten n
 | `landing.param` | `referrer.param` | `page.param` |
 | `landing.query` | `referrer.query` | `page.query` |
 
-## Geo- und Mobilnetzbetreiber-Profile {#section_08441DA42E7346918FBB345818854997}
+## Geografische und mobile Provider-Profile {#geo-profiles}
+
+Die folgenden Profile sind verfügbar. Weitere Informationen finden Sie unter [Geo](/help/main/c-target/c-audiences/c-target-rules/geo.md#profile-scripts-tokens).
 
 * `profile.geolocation.country`
 * `profile.geolocation.state`
@@ -98,7 +123,7 @@ Diese Seite listet Profile, Variablen und Parameter auf, die in Profilskripten n
 * `profile.geolocation.latitude`
 * `profile.geolocation.longitude`
 
-## mbox-Variablen {#section_C42F0D33BD8044BE812FA0B7905CC0ED}
+## Mbox-Variablen {#mbox-variables}
 
 | Variable | Hinweise |
 |--- |--- |
@@ -106,12 +131,16 @@ Diese Seite listet Profile, Variablen und Parameter auf, die in Profilskripten n
 | mbox.param(&#39;param_name&#39;) |  |
 | Automatisch mit jeder Anfrage weitergegebene Parameter:<ul><li>mbox.param(&#39;browserHeight&#39;)</li><li>mbox.param(&#39;browserTimeOffset&#39;)</li><li>mbox.param(&#39;browserWidth&#39;)</li><li>mbox.param(&#39;colorDepth&#39;)</li><li>mbox.param(&#39;mboxXDomain&#39;)</li><li>mbox.param(&#39;mboxTime&#39;)</li><li>mbox.param(&#39;screenHeight&#39;)</li><li>mbox.param(&#39;screenWidth&#39;)</li></ul> |  |
 | Parameter, die mit Bestellaufgabe-Mboxes weitergegeben werden:<ul><li>mbox.param(&#39;orderId&#39;)</li><li>mbox.param(&#39;orderTotal&#39;)</li><li>mbox.param(&#39;productPurchasedId&#39;)</li></ul> |  |
-| mbox3rdPartyId | Ein Parameter „mbox“ zum Synchronisieren einer Kunden-ID mit der mboxPC-ID in Target. Eine Kunden-ID ist eine ID, die Ihr Unternehmen zum Verfolgen von Besuchern verwendet, zum Beispiel eine CRM-ID, eine Mitglieds-ID oder etwas Ähnliches. Mit dieser ID können dann über die Profil-APIs und [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=de){target=_blank} Informationen hinzugefügt werden. |
+| mbox3rdPartyId | Ein Parameter „mbox“ zum Synchronisieren einer Kunden-ID mit der mboxPC-ID in Target. Eine Kunden-ID ist eine ID, mit der ein Unternehmen Besucher verfolgt, z. B. eine CRM-ID, eine Mitgliedschafts-ID oder etwas Ähnliches. Mit dieser ID können dann über die Profil-APIs und [Kundenattribute](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank} Informationen hinzugefügt werden. |
 | mboxPageValue | Bei jeder Mbox-Anfrage wird der Seite ein Wert zugewiesen. |
 | mboxDebug | Wird nur für Debug-Informationen verwendet. Wurde zur Seiten-URL hinzugefügt, wo at.js danach sucht. |
-| mboxOverride.browserIp | Legt eine andere Geografie als den tatsächlichen Speicherort fest, damit Sie testen können, wie etwas an einem anderen Speicherort aussehen würde.<br>**Hinweis:** Die Verwendung von mboxOverride-Parametern sollte nur beim Testen der Aktivität und nicht in der Produktion verwendet werden. Die Verwendung von MboxOverride-Parametern kann bei der Verwendung von [Analytics für Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) zu Berichtsdiskrepanzen führen. Sie sollten während des Testens den [Aktivitäts-QA-Modus](/help/main/c-activities/c-activity-qa/activity-qa.md) verwenden, um sicherzustellen, dass Ihre Aktivität wie erwartet funktioniert, bevor Sie die Aktivität in Ihre Live-Umgebung versetzen. |
+| mboxOverride.browserIp | Legt eine andere Geografie als die tatsächliche Position fest, um zu testen, wie etwas an einer anderen Position aussehen würde. Siehe den Hinweis unten. |
 
-## Kundenattribute {#section_62B4821EB6564FF4A14159A837AD4EDB}
+>[!NOTE]
+>
+>Die Verwendung von `mboxOverride` Parametern sollte nur während des Testens der Aktivität und nicht in der Produktion erfolgen. Die Verwendung von `mboxOverride`-Parametern kann bei der Verwendung von [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) zu Diskrepanzen im Reporting führen. Verwenden Sie den [Aktivitäts-QA-Modus](/help/main/c-activities/c-activity-qa/activity-qa.md) beim Testen, um sicherzustellen, dass die Aktivität wie erwartet funktioniert, bevor Sie sie in die Live-Umgebung verschieben.
+
+## Kundenattribute {#customer-attributes}
 
 Kundenattribute können in Profilskripts referenziert werden, formatiert als `crs.get('<Datasource Name>.<Attribute name>')`.
 
