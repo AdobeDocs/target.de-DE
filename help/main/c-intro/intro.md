@@ -198,6 +198,6 @@ Im folgenden Video wird erklärt, welche Aktivitätstypen in [!DNL Target Standa
 * Select der geeignete Aktivitätstyp zum Erreichen Ihrer Ziele.
 * Beschreiben Sie den angeleiteten dreistufigen Workflow, der für alle Aktivitätstypen gilt.
 
->[!VIDEO](https://video.tv.adobe.com/v/17386)
+>[!VIDEO](https://video.tv.adobe.com/v/29397?captions=ger)
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-intro.md}}
