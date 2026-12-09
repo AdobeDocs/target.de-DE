@@ -195,7 +195,7 @@ Erstellen Sie Ihr Optimierungs- und Personalisierungsprogramm auf [!DNL Adobe Ta
 Im folgenden Video wird erklärt, welche Aktivitätstypen in [!DNL Target Standard/Premium] verfügbar sind und wie der angeleitete dreistufige Workflow von [!DNL Target] dazu beiträgt, dass Sie Ihre Ziele für Ihre Site erreichen. Nachdem Sie das Video angesehen haben, können Sie:
 
 * Beschreiben Sie die in [!DNL Adobe Target] enthaltenen Aktivitätstypen.
-* Wählen Sie den entsprechenden Aktivitätstyp aus, um Ihre Ziele zu erreichen.
+* Select der geeignete Aktivitätstyp zum Erreichen Ihrer Ziele.
 * Beschreiben Sie den angeleiteten dreistufigen Workflow, der für alle Aktivitätstypen gilt.
 
 >[!VIDEO](https://video.tv.adobe.com/v/29397?captions=ger)

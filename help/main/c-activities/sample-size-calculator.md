@@ -27,7 +27,7 @@ ht-degree: 37%
 >[!CONTEXTUALHELP]
 >id="target_sample_size_confidence_level"
 >title="Konfidenzniveau"
->abstract="Wie zuversichtlich Sie sein müssen, dass ein Ergebnis nicht bloß Zufall ist, bevor es als signifikant angesehen wird. Ein Konfidenzniveau von 95 % bedeutet, dass höchstens eine Wahrscheinlichkeit von 5 % besteht, dass ein falsch positives Ergebnis vorliegt. Höhere Werte verringern die Anzahl falsch positiver Ergebnisse, erfordern jedoch auch mehr Daten."
+>abstract="Wie zuversichtlich Sie sein müssen, dass ein Ergebnis nicht bloß Zufall ist, bevor es als signifikant angesehen wird. Ein Konfidenzniveau von 95 % bedeutet, dass eine Wahrscheinlichkeit von maximal 5 % besteht, dass ein falsch positives Ergebnis vorliegt. Höhere Werte verringern die Anzahl falsch positiver Ergebnisse, erfordern jedoch auch mehr Daten."
 
 >[!CONTEXTUALHELP]
 >id="target_sample_size_statistical_power"
