@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
+source-git-commit: d2246e4786da71ba6369bdc07fc90ea9d9361ea3
 workflow-type: tm+mt
-source-wordcount: '1996'
-ht-degree: 24%
+source-wordcount: '2141'
+ht-degree: 23%
 ---
 # Feeds {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, wie Feeds Entitäten in [!DNL Adobe Target Recommendations] importieren, welche Quelltypen verfügbar sind und wie Sie einen Feed erstellen und testen.
+**Auf dieser Seite:** Erfahren Sie, wie Feeds Entitäten in [!DNL Adobe Target Recommendations] importieren, welche Quelltypen verfügbar sind und wie Sie die Feeds erstellen, testen und diagnostizieren oder Fehler beheben können.
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ Die Liste **[!UICONTROL Feeds]** (**[!UICONTROL Recommendations]** > **[!UICONTR
 | Spalte | Beschreibung |
 |---|---|
 | **Name** | Der Name des Feeds, der bei der Erstellung angegeben wurde. Um den Namen eines Feeds zu bearbeiten, müssen Sie den Feed bearbeiten. Wenn Sie den Feed unter dem neuen Namen speichern, wird der Feed aktualisiert. |
-| **Status** | Der aktuelle Status des Feeds. Feeds mit einer problematischen Anzeige **[!UICONTROL Fehler beim Hochladen]** oder **[!UICONTROL Teilweise importiert]**. Select den Feed, um sein Detaildialogfeld zu öffnen. <!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
+| **Status** | Der aktuelle [Status](/help/main/c-recommendations/c-products/feed-statuses.md) des Feeds. Feeds mit einer problematischen Anzeige **[!UICONTROL Fehler beim Hochladen]** oder **[!UICONTROL Teilweise importiert]**. Select den Feed, um sein Detaildialogfeld zu öffnen. Siehe [Gründe für den Fehler bei einem Feed finden](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors). |
 | **Typ** | Zu den Typen gehören [CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF) und [Analytics Classifications](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A). |
 | **Elemente** | Zeigt die Anzahl der Elemente im Feed an. |
 | **Zeitplan** | Zeigt den Aktualisierungsplan für den Feed an: **[!UICONTROL Täglich]**, **[!UICONTROL Wöchentlich]**, **[!DNL Every 2 Weeks]** oder **[!UICONTROL Nie]**. |
@@ -256,7 +256,7 @@ Die Quelle bestimmt, wo [!DNL Recommendations] die Entitätsdaten abruft, die Ih
 
 1. Geben Sie einen beschreibenden Namen für Ihren Feed an.
 
-1. Wählen Sie einen **[!UICONTROL Source-Typ]**.
+1. Select a **[!UICONTROL Source-Typ]**.
 
    * **[!UICONTROL CSV]**
    * **[!UICONTROL Google-Produkt-Feed]**
@@ -297,13 +297,11 @@ Die Quelle bestimmt, wo [!DNL Recommendations] die Entitätsdaten abruft, die Ih
 
 1. (Bedingt) Wenn Sie **[!UICONTROL Analytics Classifications]** ausgewählt haben, wählen Sie die Report Suite aus der Dropdown-Liste aus.
 
-<!--
-1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+1. Testen Sie die Verbindung zu Ihrem Feed. Standardmäßig testet [!DNL Target] die Verbindung zu Ihrem Feed über URL, FTP oder SFTP, bevor Sie fortfahren können. Wenn die Feed-Konfiguration ungültig ist, können Sie nicht mit dem nächsten Schritt fortfahren, was verhindert, dass Sie einen fehlerhaften Feed erstellen. Sie können auch auf **[!UICONTROL Verbindung testen]** klicken, um den Test selbst auszuführen.
 
-    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+   Beachten Sie, dass der Test den Feed nicht speichert, sodass Sie Probleme mit der URL oder den Anmeldeinformationen finden und beheben können, bevor der Feed fehlschlägt.
 
-    ![Create Feed page](../assets/feeds_9.png)
--->
+   ![Feed-Seite erstellen](../assets/feeds_9.png)
 
 1. Klicken Sie auf den Pfeil **[!UICONTROL Weiter]**, um die **[!UICONTROL Zeitplan]**-Optionen anzuzeigen und eine Aktualisierungsoption auszuwählen:
 
@@ -328,9 +326,7 @@ Die Quelle bestimmt, wo [!DNL Recommendations] die Entitätsdaten abruft, die Ih
 
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
 
-<!--
-After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
--->
+Nachdem Sie einen Feed erstellt oder bearbeitet haben, wird er sofort ausgeführt und dann entsprechend Ihren Einstellungen aktualisiert. Der Feed muss synchronisiert, verarbeitet und indiziert werden, bevor seine Daten verfügbar sind. Die Verarbeitung wird auch dann fortgesetzt, wenn [!DNL Target] geschlossen wird, und Sie können den Fortschritt in der Liste **[!UICONTROL Feeds]** mit dem Status [Feed](/help/main/c-recommendations/c-products/feed-statuses.md#status) verfolgen.
 
 Während der Indizierung werden Produkte und Feed-Kopfzeilen vor den einzelnen Werten angezeigt, sodass Sie bereits nach Produkten suchen und Sammlungen, Ausschlüsse, Designs und Aktivitäten erstellen können.
 
