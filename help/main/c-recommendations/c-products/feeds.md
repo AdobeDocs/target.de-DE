@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
 workflow-type: tm+mt
-source-wordcount: '2805'
-ht-degree: 25%
+source-wordcount: '1996'
+ht-degree: 24%
 ---
 # Feeds {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**Auf dieser Seite:** Erfahren Sie, wie Feeds Entitäten in [!DNL Adobe Target Recommendations] importieren, welche Quelltypen verfügbar sind und wie Sie einen Feed erstellen und überwachen.
+**Auf dieser Seite:** Erfahren Sie, wie Feeds Entitäten in [!DNL Adobe Target Recommendations] importieren, welche Quelltypen verfügbar sind und wie Sie einen Feed erstellen und testen.
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ Die Liste **[!UICONTROL Feeds]** (**[!UICONTROL Recommendations]** > **[!UICONTR
 | Spalte | Beschreibung |
 |---|---|
 | **Name** | Der Name des Feeds, der bei der Erstellung angegeben wurde. Um den Namen eines Feeds zu bearbeiten, müssen Sie den Feed bearbeiten. Wenn Sie den Feed unter dem neuen Namen speichern, wird der Feed aktualisiert. |
-| **Status** | Der aktuelle [Status](/help/main/c-recommendations/c-products/feeds.md#concept_E475986720D1400999868B3DFD14A7A0) des Feeds. |
+| **Status** | Der aktuelle Status des Feeds. Feeds mit einer problematischen Anzeige **[!UICONTROL Fehler beim Hochladen]** oder **[!UICONTROL Teilweise importiert]**. Select den Feed, um sein Detaildialogfeld zu öffnen. <!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
 | **Typ** | Zu den Typen gehören [CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF) und [Analytics Classifications](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A). |
 | **Elemente** | Zeigt die Anzahl der Elemente im Feed an. |
 | **Zeitplan** | Zeigt den Aktualisierungsplan für den Feed an: **[!UICONTROL Täglich]**, **[!UICONTROL Wöchentlich]**, **[!DNL Every 2 Weeks]** oder **[!UICONTROL Nie]**. |
@@ -77,7 +77,7 @@ Die Liste **[!UICONTROL Feeds]** (**[!UICONTROL Recommendations]** > **[!UICONTR
 
 * Klicken Sie auf das Symbol **[!UICONTROL Tabelle anpassen]** ( ![Symbol zum Anpassen der Tabelle](/help/main/assets/icons/ColumnSetting.svg) ), um die Spalten, die angezeigt werden sollen, auszuwählen oder deren Auswahl aufzuheben.
 * Klicken Sie auf das Symbol **[!UICONTROL Informationen]** ( ![Informationssymbol](/help/main/assets/icons/InfoOutline.svg) ), um eine Karte anzuzeigen, die das Datum des letzten Uploads und die URL des Feeds anzeigt.
-* Klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** ( ![Symbol für weitere Aktionen](/help/main/assets/icons/MoreSmallList.svg) ), um auf die folgenden Aktionen zuzugreifen: **[!UICONTROL Deaktivieren]**, **[!DNL Edit]**, **[!UICONTROL Kopieren]** und **[!UICONTROL Löschen]**.
+* Klicken Sie auf das Symbol **[!UICONTROL Weitere Aktionen]** ( ![Symbol für weitere Aktionen](/help/main/assets/icons/MoreSmallList.svg) ), um auf die folgenden Aktionen zuzugreifen: **[!UICONTROL Deaktivieren]**, **[!DNL Edit]**, **[!UICONTROL Upload-Verlauf anzeigen]**, **[!UICONTROL Kopieren]** und **[!UICONTROL Löschen]**.
 
 ## Source-Typen {#source-types}
 
@@ -297,6 +297,14 @@ Die Quelle bestimmt, wo [!DNL Recommendations] die Entitätsdaten abruft, die Ih
 
 1. (Bedingt) Wenn Sie **[!UICONTROL Analytics Classifications]** ausgewählt haben, wählen Sie die Report Suite aus der Dropdown-Liste aus.
 
+<!--
+1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+
+    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+
+    ![Create Feed page](../assets/feeds_9.png)
+-->
+
 1. Klicken Sie auf den Pfeil **[!UICONTROL Weiter]**, um die **[!UICONTROL Zeitplan]**-Optionen anzuzeigen und eine Aktualisierungsoption auszuwählen:
 
    * **[!UICONTROL Täglich]**
@@ -320,74 +328,13 @@ Die Quelle bestimmt, wo [!DNL Recommendations] die Entitätsdaten abruft, die Ih
 
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
 
-Nachdem Sie einen Feed erstellt oder bearbeitet haben, wird er sofort ausgeführt und dann entsprechend Ihren Einstellungen aktualisiert. Der Feed muss synchronisiert, verarbeitet und indiziert werden, bevor seine Daten verfügbar sind. Die Verarbeitung wird auch dann fortgesetzt, wenn [!DNL Target] geschlossen wird, und Sie können den Fortschritt in der Liste **[!UICONTROL Feeds]** mit dem Status [Feed](/help/main/c-recommendations/c-products/feeds.md#status) verfolgen.
+<!--
+After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
+-->
 
 Während der Indizierung werden Produkte und Feed-Kopfzeilen vor den einzelnen Werten angezeigt, sodass Sie bereits nach Produkten suchen und Sammlungen, Ausschlüsse, Designs und Aktivitäten erstellen können.
 
 Der Status „Erfolg“ bedeutet, dass die Datei gefunden und korrekt geparst wurde. Die zugehörigen Daten sind nur nach der Indizierung verfügbar, die bei größeren Dateien länger dauert. Ein Fehler kann durch eine falsche URL- oder FTP-Information, eine fehlende Datei oder einen Parsing-Fehler verursacht werden.
-
-## Status und Indikatoren des Feeds {#concept_E475986720D1400999868B3DFD14A7A0}
-
-In diesem Abschnitt werden die möglichen Feed-Status und deren Indikatoren beschrieben.
-
-### Feed-Status {#status}
-
-Folgende Statusoptionen stehen für Feeds zur Verfügung:
-
-| Status | Beschreibung |
-|--- |--- |
-| **[!UICONTROL Synchronisierung]** | Feed-Setup-Details werden in [!DNL Target] gespeichert. |
-| **[!UICONTROL Synchronisierung fehlgeschlagen]** | Feed-Setup-Details konnten nicht in [!DNL Target] gespeichert werden. Erneut versuchen. |
-| **[!UICONTROL Keine Feed-Ausführung]** | Sie haben einen Feed erstellt, aber er wurde nicht geplant (die Häufigkeit ist auf „Niemals“ festgelegt). |
-| Geplant am *Tag und Uhrzeit* | Der Feed wurde nicht ausgeführt, jedoch für eine bestimmte Uhrzeit an einem bestimmten Tag geplant. |
-| **[!UICONTROL Warten auf Download]** | [!DNL Target] bereitet den Download der Feed-Datei vor. |
-| **[!UICONTROL Feed-Datei wird heruntergeladen]** | [!DNL Target] lädt die Feeddatei herunter. |
-| **[!UICONTROL Elemente importieren]** | [!DNL Target] importiert Elemente aus der Feed-Datei. |
-| Feed erfolgreich importiert um *Zeit* | [!DNL Target] hat die Feed-Datei in sein Inhaltsbereitstellungssystem importiert. Änderungen an Elementattributen wurden im Inhaltsbereitstellungssystem vorgenommen und werden in Kürze in den bereitgestellten Empfehlungen berücksichtigt. Wenn die erwarteten Änderungen nicht angezeigt werden, versuchen Sie es erneut und aktualisieren Sie die Seite mit den Empfehlungen.<br>Hinweise:<ul><li>Wenn Änderungen an den Attributen eines Elements dazu führen, dass ein Element aus den Empfehlungen ausgeschlossen wird, wird der Ausschluss sofort angezeigt. Wenn ein Element neu hinzugefügt wird oder Änderungen an Attributen dazu führen, dass ein Element nicht mehr ** von den Empfehlungen ausgeschlossen wird, wird es erst bei der nächsten Algorithmusaktualisierung angezeigt, die innerhalb von 24 Stunden erfolgt.</li><li>Wenn dieser Status angezeigt wird, werden Aktualisierungen möglicherweise noch nicht in der Benutzeroberfläche der **[!UICONTROL Katalogsuche]** angezeigt. In **[!UICONTROL Katalogsuche]** wird ein separater Status aufgeführt, der angibt, wann der durchsuchbare Katalog zuletzt aktualisiert wurde.</li></ul> |
-| Partieller Import fehlgeschlagen | Nicht alle Zeilen der Feed-Datei wurden hochgeladen. Siehe [Partieller Import fehlgeschlagen](#partial-import-failed). |
-| **[!UICONTROL Fehler beim Indizieren]** | Die Index-Operation ist fehlgeschlagen. Erneut versuchen. |
-| **[!UICONTROL Server nicht gefunden]** | FTP-, SFTP- oder URL-Speicherorte sind ungültig oder anderweitig nicht erreichbar. |
-
-#### Partieller Import fehlgeschlagen {#partial-import-failed}
-
-Zuvor war der Feed, wenn nicht alle Zeilen hochgeladen wurden, noch als erfolgreich markiert. Dadurch wurde der falsche Eindruck erweckt, dass alle Zeilen hochgeladen wurden. Die Meldung gibt nun an, was passiert ist: Der Feed wird als Teilimport fehlgeschlagen anstelle von Erfolg markiert.
-
-Das folgende Szenario zeigt, warum ein partieller Feed-Import auftreten kann:
-
-* Sie haben eine Feed-Datei für die Produktionsumgebung hochgeladen, z. B. 100 Zeilen.
-* Der Feed wurde ausgeführt, 80 dieser Zeilen wurden hochgeladen und 20 Zeilen wurden aufgrund falscher Formatierung, Feldüberschreibungen usw. entfernt.
-* Der Feed wurde in der Benutzeroberfläche als erfolgreich markiert, sodass der Eindruck entsteht, dass alle 100 Zeilen hochgeladen wurden.
-* Sie erwarten einige dieser 20 Produkte bei der Lieferung einer Aktivität, aber es passiert nicht.
-* Der Feed, den Sie hochgeladen haben, enthält die Produktdetails für die betreffenden Produkte, sie werden jedoch nicht im Backend angezeigt, wenn Sie die Abfrage über die Entitäts-API durchführen. Dies zeigt, dass sie sich nicht im Backend befinden.
-
-Möchten Sie einen Feed aktualisieren (beispielsweise, um Änderungen an der Feedkonfigurierung oder -datei vorzunehmen), öffnen Sie den Feed, nehmen Sie die gewünschten Änderungen vor und klicken Sie auf **[!UICONTROL Speichern]**. Hochgeladene Entitäten laufen nach 61 Tagen ab. Siehe den Hinweis in der [Übersicht über Feeds](#concept_D1E9C7347C5D4583AA69B02E79607890) für die Upload-Häufigkeit.
-
-### Feed-Statusindikatoren {#section_3C8A236C5CB84C769A9E9E36B8BFABA4}
-
-Die folgenden Feedstatus-Indikatoren werden in der Spalte **[!UICONTROL Status]** angezeigt:
-
-| Statusindikator | Beschreibung |
-|--- |--- |
-| Grüner Statusindikator | Wenn die Indexierung eines Feeds erfolgreich abgeschlossen wurde, zeigt ein grüner Statuspunkt an, dass der Feed einen erfolgreichen Status hat. |
-| Gelber Statusindikator | Wenn ein Feed oder Feed-Index um 25 % der Feed-Frequenz verzögert wird, wird ein gelber Punkt für den Status angezeigt. Beispielsweise wird ein gelber Punkt angezeigt, damit ein Feed-Set täglich ausgeführt wird, wenn der Index sechs Stunden nach der geplanten Zeit nicht abgeschlossen wurde. Hinweis: Sobald der Feed-Status „Warten auf Index-Warteschlange“ lautet, sind die neu aktualisierten Werte in den Versand- und Verarbeitungskriterien verfügbar. |
-| Weißer Statusindikator | Wenn ein Feed nicht geplant ist, gibt ein weißer Punkt für den Status an, dass der Feed noch nicht ausgeführt wurde. |
-| Roter Statusindikator | Wenn der Feed keine Daten auf den Server hochladen kann, wird eine rote Statusanzeige angezeigt. |
-
-Sehen Sie sich folgende Beispiele an:
-
-**Beispiel 1:**
-
-* Tag 1: Tägliche Zufuhr um 9:00 Uhr PST.
-* Tag 2: Es ist 15:30 Uhr und der Feed läuft seit gestern um 9:00 Uhr nicht mehr.
-
-Der Status ist gelb, da der Index vor rund 6,5 Stunden erstellt werden sollte. 6,5 Stunden + 24 ergibt 127 % des Feed-Zeitfensters.
-
-**Beispiel 2:**
-
-* &#x200B;1. Januar: monatliche Zufuhrvorgänge um 9:00 Uhr PST.
-* &#x200B;3. Februar: Es ist 10:00 Uhr und der Feed läuft seit einem Monat, einem Tag und einer Stunde nicht mehr.
-
-Der Status ist gelb, da der Index vor rund einem Tag und einer Stunde hätte ausgeführt werden müssen. Auch wenn dies nur (31 + (1 / 25)) / 30 = 1,03 % der Häufigkeitseinstellung ergibt, wurde der Höchstwert von einem Tag für die Verzögerung überschritten.
 
 ## Schulungsvideos
 
