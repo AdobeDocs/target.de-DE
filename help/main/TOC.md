@@ -3,10 +3,10 @@ user-guide-title: Handbuch für Business-Anwender*innen von Adobe Target
 breadcrumb-title: Target-Anleitung
 user-guide-description: Erfahren Sie, wie Sie Kundenerlebnisse über Websites, Apps und soziale Kanäle hinweg personalisieren können, um den Umsatz zu steigern.
 feature-set: Target
-source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
+source-git-commit: ca9a0f01ffff5c8a32c2a9d8d36c18042587c3fa
 workflow-type: tm+mt
-source-wordcount: '1321'
-ht-degree: 70%
+source-wordcount: '1328'
+ht-degree: 69%
 ---
 
 # Handbuch für Business-Anwender*innen von Adobe Target {#using}
@@ -29,7 +29,7 @@ ht-degree: 70%
     + [Wichtige Target-Konzepte](c-intro/target-key-concepts.md)
     + [Funktionsweise von Target](c-intro/how-target-works.md)
     + [Erläuterung der Target-Benutzeroberfläche](/help/main/c-intro/understand-the-target-ui.md)
-    + {hide-from-toc}[Häufig gestellte Fragen zur Aktualisierung der Target-Benutzeroberfläche](/help/main/c-intro/updated-ui-faq.md)
+    + Häufig gestellte Fragen zur Aktualisierung der {hide-from-toc}[Target-Benutzeroberfläche](/help/main/c-intro/updated-ui-faq.md)
     + [Glossar](c-intro/glossary.md)
   + Erste Schritte {#get-started}
     + [Zugriff auf Target über Adobe Experience Cloud](c-intro/target-access-from-mac.md)
@@ -289,7 +289,9 @@ ht-degree: 70%
     + [Erste Schritte mit Entitäten](c-recommendations/c-products/products.md)
     + [Entitätsattribute](c-recommendations/c-products/entity-attributes.md)
     + [Benutzerdefinierte Entitätsattribute](c-recommendations/c-products/custom-entity-attributes.md)
-    + [Feeds](c-recommendations/c-products/feeds.md)
+    + Feeds {#feeds}
+      + [Erstellen von Feeds](c-recommendations/c-products/feeds.md)
+      + {hide-from-toc}[Feed-Status und Upload-Fehler](c-recommendations/c-products/feed-statuses.md)
     + [Katalogsuche](c-recommendations/c-products/catalog-search.md)
     + [Sammlungen](c-recommendations/c-products/collections.md)
     + [Ausnahmen](c-recommendations/c-products/exclusions.md)
@@ -331,4 +333,4 @@ ht-degree: 70%
   + [Beschränkungen](r-troubleshooting-target/target-limits.md)
 + Target-APIs {#apis}
   + [Erste Schritte mit den Adobe Target SDKs und APIs](/help/main/api/api-overview.md)
-+ [Ressourcen und Kontaktinformationen &#x200B;](cmp-resources-and-contact-information.md)
++ [Ressourcen und Kontaktinformationen ](cmp-resources-and-contact-information.md)
