@@ -29,7 +29,7 @@ ht-degree: 69%
     + [Wichtige Target-Konzepte](c-intro/target-key-concepts.md)
     + [Funktionsweise von Target](c-intro/how-target-works.md)
     + [Erläuterung der Target-Benutzeroberfläche](/help/main/c-intro/understand-the-target-ui.md)
-    + Häufig gestellte Fragen zur Aktualisierung der {hide-from-toc}[Target-Benutzeroberfläche](/help/main/c-intro/updated-ui-faq.md)
+    + {hide-from-toc}[Häufig gestellte Fragen zur Aktualisierung der Target-Benutzeroberfläche](/help/main/c-intro/updated-ui-faq.md)
     + [Glossar](c-intro/glossary.md)
   + Erste Schritte {#get-started}
     + [Zugriff auf Target über Adobe Experience Cloud](c-intro/target-access-from-mac.md)
@@ -333,4 +333,4 @@ ht-degree: 69%
   + [Beschränkungen](r-troubleshooting-target/target-limits.md)
 + Target-APIs {#apis}
   + [Erste Schritte mit den Adobe Target SDKs und APIs](/help/main/api/api-overview.md)
-+ [Ressourcen und Kontaktinformationen ](cmp-resources-and-contact-information.md)
++ [Ressourcen und Kontaktinformationen &#x200B;](cmp-resources-and-contact-information.md)
