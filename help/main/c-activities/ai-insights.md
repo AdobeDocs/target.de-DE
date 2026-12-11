@@ -6,10 +6,10 @@ feature: Activities
 role: User
 level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '788'
-ht-degree: 35%
+source-wordcount: '881'
+ht-degree: 31%
 ---
 # KI-Erkenntnisse {#ai-insights}
 
@@ -26,6 +26,16 @@ ht-degree: 35%
 >Der Abschnitt **[!UICONTROL KI-Einblicke]** ist nur für **[!UICONTROL A/B-Test]**-Aktivitäten mit **[!UICONTROL manueller]** Traffic-Zuordnung verfügbar.
 
 Das Menü **[!UICONTROL KI-Einblicke]** in Ihrer **[!UICONTROL Aktivitätsübersicht]** bietet Zugriff auf Einblicke und Optimierungsmöglichkeiten. Verwenden Sie diese Registerkarte, um das Experiment zu überprüfen, Abwandlungen zu vergleichen und Änderungen zu identifizieren, die die Konversionsraten verbessern könnten.
+
+Das Banner **[!UICONTROL Aktivitätsstatus]** der Registerkarte **[!UICONTROL KI-Einblicke]** zeigt den Status der Aktivität, Empfehlungen und Warnungen an, um Sie bei der Entscheidung über den nächsten Schritt zu unterstützen:
+
+* **Status**: Die statistische Signifikanz, das führende Erlebnis und die geschätzte Zeit bis zur Signifikanz.
+* **[!UICONTROL Empfehlung]**: Der vorgeschlagene nächste Schritt, z. B. das Beenden der Aktivität und die Bereitstellung des erfolgreichsten Erlebnisses oder das Beenden einer Aktivität, die wahrscheinlich keine Bedeutung erreicht.
+* **Warnungen**: Probleme wie fehlende Ansichten oder Ergebnisse, verlangsamter Traffic oder eine hohe negative Steigerung.
+
+Die Empfehlungen dienen nur zu Informationszwecken. [!DNL Target] beendet keine Aktivität und stellt auch kein Erlebnis nicht automatisch bereit.
+
+![](assets/ai-insights-activity-status.png)
 
 ## Setup für KI-Erkenntnisse und Möglichkeiten
 
@@ -75,7 +85,7 @@ Die primäre Metrik wird automatisch aus den Reporting-Einstellungen abgerufen u
 
 1. Öffnen Sie Ihre Aktivität in [!DNL Adobe Target].
 
-1. Wählen Sie das Menü **[!UICONTROL KI-Einblicke]** aus, um den Konfigurationsbereich zu öffnen.
+1. Select verwendet das Menü **[!UICONTROL KI-Einblicke]**, um den Konfigurationsbereich zu öffnen.
 
 1. Klicken Sie auf ![](assets/do-not-localize/Smock_Edit_18_N.svg), um eine Hypothese für Ihr Experiment zu erstellen.
 
@@ -92,7 +102,7 @@ Die primäre Metrik wird automatisch aus den Reporting-Einstellungen abgerufen u
 
    ![](assets/ai-insights-1.png)
 
-1. Wählen Sie **[!UICONTROL Bild hochladen]**, um für jedes Erlebnis einen bevorzugten Screenshot aus Ihren lokalen Dateien hochzuladen.
+1. Select **[!UICONTROL Bild hochladen]**, um für jedes Erlebnis einen bevorzugten Screenshot aus Ihren lokalen Dateien hochzuladen.
 
    ![](assets/ai-insights-2.png)
 
@@ -134,7 +144,7 @@ Das Bedienfeld **[!UICONTROL Opportunities]** zeigt KI-generierte Empfehlungen a
 
    ![](assets/ai-insights-5.png)
 
-1. Wählen Sie eine Opportunity aus, um das Fenster Opportunity-Details zu öffnen, in dem ein bestimmtes Erlebnis oder eine bestimmte Variante beschrieben wird. Diese Ansicht enthält:
+1. Select bietet die Möglichkeit, das Fenster „Opportunity-Details“ zu öffnen, in dem ein bestimmtes Erlebnis oder eine bestimmte Variante beschrieben wird. Diese Ansicht enthält:
 
    * Das aktuelle Erlebnisbild, das zum Generieren der Opportunity verwendet wird.
 

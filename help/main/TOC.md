@@ -3,9 +3,9 @@ user-guide-title: Handbuch für Business-Anwender*innen von Adobe Target
 breadcrumb-title: Target-Anleitung
 user-guide-description: Erfahren Sie, wie Sie Kundenerlebnisse über Websites, Apps und soziale Kanäle hinweg personalisieren können, um den Umsatz zu steigern.
 feature-set: Target
-source-git-commit: 2f17b1fc725015754ad1b9eb07e5b9afc98c1fbe
+source-git-commit: 1c078ae7ebfac713ecc79579b93a468b00f9c888
 workflow-type: tm+mt
-source-wordcount: '1328'
+source-wordcount: '1330'
 ht-degree: 69%
 ---
 
@@ -117,6 +117,7 @@ ht-degree: 69%
 + Aktivitäten {#activities}
   + [Erste Schritte mit Aktivitäten](c-activities/activities.md)
   + [Insights-Dashboard](c-activities/insights-dashboard.md)
+  + [Umsetzbare Prioritäten](c-activities/actionable-priorities.md)
   + [Stichprobengrößenrechner](c-activities/sample-size-calculator.md)
   + [Target-Aktivitätstypen](c-activities/target-activities-guide.md)
   + [Bearbeiten einer Aktivität](c-activities/edit-activity.md)
