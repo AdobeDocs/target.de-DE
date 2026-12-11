@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
+source-git-commit: 7e6fdc08939caf6dfa19d5d414bfa555ac56749c
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 20%
+source-wordcount: '1165'
+ht-degree: 14%
 ---
 # [!DNL Target] Versionshinweise (aktuell)
 
@@ -40,7 +40,84 @@ Erkunden Sie die neuesten Funktionen, Verbesserungen und Fehlerbehebungen in [!D
 
 Die Problemnummern, z. B. TGT-12345, dienen internen [!DNL Adobe]-Zwecken.
 
-## [!DNL Target Standard/Premium] 26.12.1 (10. Dezember 2026)
+## [!DNL Target Standard/Premium] 26.12.2 (11. Dezember 2026)
+
+<table>
+<thead>
+<tr>
+<th><strong>Umsetzbare Prioritäten zum Menü „Aktivitäten“ hinzugefügt</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>Die neue Seite <strong>Umsetzbare Prioritäten</strong> zentralisiert die Situationen in Ihrem [!DNL Target]-Konto, die eine Entscheidung oder Aktion erfordern, wodurch die Notwendigkeit entfällt, jede Aktivität einzeln zu überprüfen. [!DNL Target] analysiert die Daten Ihres Kontos täglich und zeigt jede erkannte Situation als Karte an, die sie beschreibt und den nächsten Schritt empfiehlt.</p>
+<ul>
+<li>Die Registerkarte <strong>Aufmerksamkeit erforderlich</strong> identifiziert die Live-Tests, die für eine Entscheidung bereit sind, die zu einem Gewinner tendieren oder die wahrscheinlich kein eindeutiges Ergebnis liefern.</li>
+<li>Die Registerkarte <strong>Testkandidaten</strong> kennzeichnet Orte mit hohem Traffic, die keine Aktivität verwendet, sowie Personalisierungsfunktionen, die Ihr Konto noch nicht verwendet.</li>
+<li>Auf der Registerkarte <strong>Bereinigung</strong> werden die gespeicherten Zielgruppen aufgelistet, die nicht mehr geändert oder verwendet werden, sodass Sie sie wiederverwenden oder löschen können.</li>
+<li>Mit [!DNL Coworker] können Sie auf den Karten einen Test diagnostizieren, einen Test entwerfen oder die nicht verwendeten Zielgruppen überprüfen.</li>
+</ul>
+<p>Um auf diese Seite zuzugreifen, wählen Sie <strong>Aktivitäten</strong> &gt; <strong>Umsetzbare Prioritäten</strong> aus.</p>
+<p>Weitere Informationen finden Sie auf der Seite <a href="../c-activities/actionable-priorities.md">Umsetzbare Prioritäten</a>.</p>
+<p>Anfrage-Referenz: TGT-56868</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<!--
+<table>
+<thead>
+<tr>
+<th><strong>Recommendations added to the Experiment Status Banner</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>The Experiment Status Banner on the <strong>AI Insights</strong> tab of eligible manual A/B activities now shows the status of the activity, recommendations, and warnings to help you decide what to do next. It replaces the previous conclusiveness and estimated time banner.</p>
+<ul>
+<li>The status shows the statistical significance, the leading experience, and the estimated time to significance.</li>
+<li>Recommendations suggest, for example, deploying the winning experience or stopping an activity that is unlikely to reach significance.</li>
+<li>Warnings flag issues such as missing views or outcomes, slowed traffic, or high negative lift.</li>
+</ul>
+<p>The advice is informational only. [!DNL Target] does not stop an activity or deploy an experience automatically.</p>
+<p>Issue reference: TOP-6063</p>
+</td>
+</tr>
+</tbody>
+</table>
+-->
+
+<table>
+<thead>
+<tr>
+<th><strong>Testen der Verbindung und Hochladen von Fehlermeldungen zu Recommendations-Feeds hinzugefügt</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot of the Test Connection button and the feed details panel here -->
+<p>[!DNL Target] Gibt jetzt detaillierteres Feedback zu [!DNL Recommendations] Feed-Uploads. Wenn ein Upload fehlschlägt oder nur teilweise importiert wird, zeigt die Benutzeroberfläche von [!DNL Target] die Ursache des Problems und den empfohlenen nächsten Schritt an, wodurch Sie Feed-Probleme beheben können, bevor sie sich auf Ihre Empfehlungen auswirken.</p>
+<ul>
+<li>Eine Schaltfläche <strong>Verbindung testen</strong> prüft, ob [!DNL Target] den Feed erreichen kann, bevor er gespeichert wird.</li>
+<li>Die Feed-Details zeigen den letzten Upload-Versuch, die fehlgeschlagenen Elemente eines partiellen Imports mit dem Grund für jeden Fehler und den Upload-Verlauf des Feeds an.</li>
+<li>Wenn Ihre Organisation Zugriff auf [!DNL Coworker] hat, hilft Ihnen <strong>Mitarbeiter um Hilfe bitten</strong>, den Fehler zu beheben.</li>
+</ul>
+<p>Weitere Informationen finden Sie unter <a href="../c-recommendations/c-products/feed-statuses.md#upload-errors">Gründe für den Fehler eines Feeds finden</a>.</p>
+<p>Problem-Referenz: TAPER-8762</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+| Bereich | Ändern | Fehler |
+|---|---|---|
+| [!UICONTROL Berichte] | **Segmente überschneiden sich im seitlichen Bedienfeld automatisierter Segmentberichte**<br> Es wurde ein Problem behoben, bei dem sich die Segmentdetails im seitlichen Bedienfeld des automatisierten Segmentberichts überschnitten und dadurch unlesbar wurden. | TGT-56780 |
+
+## [!DNL Target Standard/Premium] 26.12.1 (3. Dezember 2026)
 
 <table>
 <thead>
@@ -142,5 +219,5 @@ Mit den folgenden Ressourcen können Sie sehen, was in der nächsten [!DNL Targe
 
 | Ressource | Details |
 |---|---|
-| [Adobe Priority-Produktaktualisierung](https://www.adobe.com/de/subscription/priority-product-update.html){target=_blank} | Empfangen Sie vorab Benachrichtigungen über bevorstehende Produktverbesserungen an [!DNL Target] und anderen [!DNL Adobe Experience Cloud]-Lösungen. |
+| [Adobe Priority-Produktaktualisierung](https://www.adobe.com/subscription/priority-product-update.html){target=_blank} | Empfangen Sie vorab Benachrichtigungen über bevorstehende Produktverbesserungen an [!DNL Target] und anderen [!DNL Adobe Experience Cloud]-Lösungen. |
 | [Target-Versionshinweise – Vorabversion](/help/main/r-release-notes/target-release-notes.md){target=_blank} | Informationen zu den [!DNL Target]-Versionen des aktuellen Monats, einschließlich Informationen zur Vorabversion. |

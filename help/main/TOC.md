@@ -3,9 +3,9 @@ user-guide-title: Handbuch für Business-Anwender*innen von Adobe Target
 breadcrumb-title: Target-Anleitung
 user-guide-description: Erfahren Sie, wie Sie Kundenerlebnisse über Websites, Apps und soziale Kanäle hinweg personalisieren können, um den Umsatz zu steigern.
 feature-set: Target
-source-git-commit: 2f17b1fc725015754ad1b9eb07e5b9afc98c1fbe
+source-git-commit: 1c078ae7ebfac713ecc79579b93a468b00f9c888
 workflow-type: tm+mt
-source-wordcount: '1328'
+source-wordcount: '1330'
 ht-degree: 69%
 ---
 
@@ -29,7 +29,7 @@ ht-degree: 69%
     + [Wichtige Target-Konzepte](c-intro/target-key-concepts.md)
     + [Funktionsweise von Target](c-intro/how-target-works.md)
     + [Erläuterung der Target-Benutzeroberfläche](/help/main/c-intro/understand-the-target-ui.md)
-    + {hide-from-toc}[Häufig gestellte Fragen zur Aktualisierung der Target-Benutzeroberfläche](/help/main/c-intro/updated-ui-faq.md)
+    + Häufig gestellte Fragen zur Aktualisierung der {hide-from-toc}[Target-Benutzeroberfläche](/help/main/c-intro/updated-ui-faq.md)
     + [Glossar](c-intro/glossary.md)
   + Erste Schritte {#get-started}
     + [Zugriff auf Target über Adobe Experience Cloud](c-intro/target-access-from-mac.md)
@@ -117,6 +117,7 @@ ht-degree: 69%
 + Aktivitäten {#activities}
   + [Erste Schritte mit Aktivitäten](c-activities/activities.md)
   + [Insights-Dashboard](c-activities/insights-dashboard.md)
+  + [Umsetzbare Prioritäten](c-activities/actionable-priorities.md)
   + [Stichprobengrößenrechner](c-activities/sample-size-calculator.md)
   + [Target-Aktivitätstypen](c-activities/target-activities-guide.md)
   + [Bearbeiten einer Aktivität](c-activities/edit-activity.md)
@@ -333,4 +334,4 @@ ht-degree: 69%
   + [Beschränkungen](r-troubleshooting-target/target-limits.md)
 + Target-APIs {#apis}
   + [Erste Schritte mit den Adobe Target SDKs und APIs](/help/main/api/api-overview.md)
-+ [Ressourcen und Kontaktinformationen &#x200B;](cmp-resources-and-contact-information.md)
++ [Ressourcen und Kontaktinformationen ](cmp-resources-and-contact-information.md)
