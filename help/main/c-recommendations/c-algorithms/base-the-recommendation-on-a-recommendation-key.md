@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 9278d86974eaa7ae441b4a2f8da62d22f93f1e39
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%
@@ -51,7 +51,7 @@ Verschiedene Algorithmen eignen sich für verschiedene Seitentypen. In den folge
 
 ## Warenkorb-basiert {#cart-based}
 
-Der Algorithmustyp **[!UICONTROL Warenkorb-basiert]** empfiehlt Elemente basierend auf dem Inhalt des aktuellen Warenkorbs des Besuchers. Die Empfehlungsschlüssel werden im [mbox-Parameter `cartIds`](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=de){target=_blank} als kommagetrennte Werte bereitgestellt. Nur die ersten 10 Werte werden berücksichtigt.
+Der Algorithmustyp **[!UICONTROL Warenkorb-basiert]** empfiehlt Elemente basierend auf dem Inhalt des aktuellen Warenkorbs des Besuchers. Die Empfehlungsschlüssel werden im [mbox-Parameter `cartIds`](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} als kommagetrennte Werte bereitgestellt. Nur die ersten 10 Werte werden berücksichtigt.
 
 Die auf dem Warenkorb basierende Empfehlungslogik ähnelt der Logik des benutzerbasierten Algorithmus &quot;**[!UICONTROL Für Sie empfohlen]**&quot; und der Algorithmen &quot;**[!UICONTROL Personen, die dies angesehen, gekauft haben]**&quot; und &quot;**[!UICONTROL Personen, die dies gekauft haben, kauften dieses]**&quot;.
 
@@ -123,20 +123,26 @@ Wenn Sie beispielsweise Kategorie A und dann Kategorie B in einer Sitzung anzeig
 >title="Profilattribut"
 >abstract="Sie können ein Profilattribut mithilfe von Profilskripts erstellen. Nachdem ein Profilskript erstellt und aktiviert wurde, kann das entsprechende Profilattribut mit diesem Algorithmus verwendet werden."
 
-**[!UICONTROL Am häufigsten angezeigt nach Profilattribut]** und **[!UICONTROL Topverkäufe nach Profilattribut]** hängen von einem Profilskript zum Ausfüllen des Attributs ab. Der Skriptname muss mit dem Präfix `recsAttribute` beginnen, sodass [!DNL Target] ihn als `user.recsAttribute<Name>` speichert. Ein Skript kann für jedes Besuchermerkmal geschrieben werden, das für den Anwendungsfall relevant ist. Weitere Informationen zum Festlegen von Profilattributen mit Profilskripten finden Sie unter [Profilparameter](https://experienceleague.adobe.com/de/docs/target/using/audiences/visitor-profiles/profile-parameters).
+**[!UICONTROL Am häufigsten angezeigt nach Profilattribut]** und **[!UICONTROL Topverkäufe nach Profilattribut]** hängen von einem Profilskript zum Ausfüllen des Attributs ab. Der Skriptname muss mit dem Präfix `recsAttribute` beginnen, sodass [!DNL Target] ihn als `user.recsAttribute<Name>` speichert. Ein Skript kann für jedes Besuchermerkmal geschrieben werden, das für den Anwendungsfall relevant ist. Weitere Informationen zum Festlegen von Profilattributen mit Profilskripten finden Sie unter [Profilparameter](https://experienceleague.adobe.com/en/docs/target/using/audiences/visitor-profiles/profile-parameters).
 
 Das folgende Skript mit dem Namen `recsAttributeRegion` basiert beispielsweise Empfehlungen auf der Region des Besuchers:
 
 ```
-var region = mbox.param('userRegion');
-if (region) return region;
+var region = user.get('recsAttributeRegion');
+if (!region) {
+    region = mbox.param('userRegion');
+}
+return region;
 ```
 
 Ebenso stützt das folgende Skript mit dem Namen `recsAttributeLoyaltyTier` Empfehlungen auf der Treuestufe des Besuchers:
 
 ```
-var tier = mbox.param('visitorLoyaltyTier');
-if (tier) return tier;
+var tier = user.get('recsAttributeLoyaltyTier');
+if (!tier) {
+    tier = mbox.param('visitorLoyaltyTier');
+}
+return tier;
 ```
 
 Nachdem das Skript erstellt und aktiviert wurde, wird der entsprechende Eintrag für **[!UICONTROL Region]** oder **[!UICONTROL Treuestufe]** in der Dropdown-Liste der Profilattribute im Fenster „Kriterien erstellen“ verfügbar. Das Präfix `recsAttribute` selbst wird nicht in der Dropdown-Liste angezeigt.
@@ -218,19 +224,19 @@ Die folgenden Empfehlungsschlüssel sind in der Dropdown-Liste **[!UICONTROL Emp
 
 Empfehlungen können auf dem Wert eines benutzerdefinierten Profilattributs basieren. Beispielsweise können empfohlene Filme basierend auf dem Film angezeigt werden, den ein Besucher der Warteschlange zuletzt hinzugefügt hat.
 
-1. Wählen Sie das benutzerdefinierte Profilattribut aus der Dropdown-Liste **[!UICONTROL Empfehlungsschlüssel]** aus (z. B. &quot;**[!UICONTROL Zuletzt angezeigt zur Watchlist hinzugefügt]**„).
+1. Select verwendet das benutzerdefinierte Profilattribut aus der Dropdownliste **[!UICONTROL Empfehlungsschlüssel]** (z. B. &quot;**[!UICONTROL Zuletzt angezeigt zur Watchlist hinzugefügt]**„).
 
-1. Wählen Sie die **[!UICONTROL Empfehlungslogik]** aus (z. B. &quot;**[!UICONTROL Personen, die dies angesehen haben, haben dies angesehen]**„).
+1. Select die **[!UICONTROL Empfehlungslogik]** (z. B. &quot;**[!UICONTROL Personen, die dies angezeigt haben, haben dies angesehen]**„).
 
 Wenn das benutzerdefinierte Profilattribut nicht direkt mit einer einzelnen Entitäts-ID übereinstimmt, geben Sie an, wie [!DNL Recommendations] mit einer Entität übereinstimmt. So zeigen Sie beispielsweise die meistverkauften Artikel der Lieblingsmarke eines Besuchers an:
 
-1. Wählen Sie das benutzerdefinierte Profilattribut aus der Dropdown-Liste **[!UICONTROL Empfehlungsschlüssel]** aus (z. B. „Lieblingsmarke„).
+1. Select verwendet das benutzerdefinierte Profilattribut aus der Dropdown-Liste **[!UICONTROL Empfehlungsschlüssel]** (z. B. „Lieblingsmarke„).
 
-1. Wählen Sie die **[!UICONTROL Empfehlungslogik]** aus, die mit diesem Schlüssel verwendet werden soll (z. B. &quot;**[!UICONTROL Topverkäufe]**„).
+1. Select die **[!UICONTROL Empfehlungslogik]**, die mit diesem Schlüssel verwendet werden soll (z. B. &quot;**[!UICONTROL Topverkäufe]**„).
 
    Die Option **[!UICONTROL Nach eindeutigem Wert gruppieren von]** wird angezeigt.
 
-1. Wählen Sie das Entitätsattribut aus, das dem ausgewählten Schlüssel entspricht. In diesem Fall entspricht &quot;**[!UICONTROL Lieblingsmarke]**&quot; `entity.brand`.
+1. Select : Das Entitätsattribut, das dem ausgewählten Schlüssel entspricht. In diesem Fall entspricht &quot;**[!UICONTROL Lieblingsmarke]**&quot; `entity.brand`.
 
    [!DNL Recommendations] erstellt jetzt für jede Marke eine Liste &quot;**[!UICONTROL Topverkäufe]**&quot; und zeigt dem Besucher die entsprechende Liste &quot;**[!UICONTROL Topverkäufe]**&quot; an, basierend auf dem Wert, der im Profilattribut **[!UICONTROL Lieblingsmarke]** des Besuchers gespeichert ist.
 
