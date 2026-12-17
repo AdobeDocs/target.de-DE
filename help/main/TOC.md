@@ -3,10 +3,10 @@ user-guide-title: Handbuch für Business-Anwender*innen von Adobe Target
 breadcrumb-title: Target-Anleitung
 user-guide-description: Erfahren Sie, wie Sie Kundenerlebnisse über Websites, Apps und soziale Kanäle hinweg personalisieren können, um den Umsatz zu steigern.
 feature-set: Target
-source-git-commit: 1c078ae7ebfac713ecc79579b93a468b00f9c888
+source-git-commit: 4aa71bce89324a399e57298fc8362a3792ba1fb2
 workflow-type: tm+mt
-source-wordcount: '1330'
-ht-degree: 69%
+source-wordcount: '1348'
+ht-degree: 68%
 ---
 
 # Handbuch für Business-Anwender*innen von Adobe Target {#using}
@@ -33,7 +33,11 @@ ht-degree: 69%
     + [Glossar](c-intro/glossary.md)
   + Erste Schritte {#get-started}
     + [Zugriff auf Target über Adobe Experience Cloud](c-intro/target-access-from-mac.md)
-    + [Mitarbeiterqualifikationen für Adobe Target](c-intro/coworker-skills.md)
+    + Coworker {#coworker}
+      + [Verwenden von Kollegen in Adobe Target](c-intro/coworker-skills.md)
+      + {hide-from-toc}[Kollegen in Adobe Target verwenden](c-intro/coworker-skills-gs.md)
+      + {hide-from-toc}[Mitarbeiter für Adobe Target](c-intro/coworker-target-plugin-skills.md)
+      + {hide-from-toc}[Mitarbeiter für Erlebnisoptimierung](c-intro/coworker-experience-optimization-skills.md)
     + Adobe Target Welcome Kit {#welcome}
       + [Erste Schritte mit dem Target Welcome Kit](/help/main/c-intro/target-welcome-kit.md)
       + [Kapitel 1: Einführung](/help/main/c-intro/target-welcome-kit-1.md)
@@ -323,6 +327,7 @@ ht-degree: 69%
     + [Einstellungen für Recommendations-Aktivitäten](c-recommendations/t-create-recs-activity/recs-activity-settings.md)
     + {hide-from-toc}[Vorschau und Starten Ihrer Recommendations-Aktivität](/help/main/c-recommendations/t-create-recs-activity/previewing-and-launching-your-recommendations-activity.md)
   + [Empfehlungen als Angebot](c-recommendations/recommendations-as-an-offer.md)
+  + {hide-from-toc}[Marktspezifische Empfehlungen abgeben](c-recommendations/deliver-market-specific-recommendations.md)
   + Häufig gestellte Fragen {#recommendations-faq}
     + [Recommendations-FAQs](c-recommendations/c-recommendations-faq/recommendations-faq.md)
     + [Integration von Recommendations in E-Mail](c-recommendations/c-recommendations-faq/integrating-recs-email.md)

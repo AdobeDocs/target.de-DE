@@ -5,9 +5,9 @@ title: Umsetzbare Prioritäten
 feature: Activities
 role: User
 level: Beginner
-source-git-commit: 91c48fd0d121dae107bf3e278118363cfc9be304
+source-git-commit: 1380dfccf4f09fe66e5ff00072d43a6cc24cf69f
 workflow-type: tm+mt
-source-wordcount: '1801'
+source-wordcount: '1803'
 ht-degree: 0%
 ---
 # Umsetzbare Prioritäten {#actionable-priorities}
@@ -43,7 +43,8 @@ Die Signale auf dieser Registerkarte gelten nur für die folgenden A/B-Tests:
 * Manuelle A/B-Tests, die live sind, die vor mindestens 14 Tagen zum ersten Mal aktiviert wurden und die kein Enddatum oder Enddatum in der Zukunft haben.
 * Tests, die die statistische Standardmethode [!DNL Target] verwenden. Tests, die Bayes&#39;sche Berichte verwenden, sind ausgeschlossen.
 * Tests mit einer Konversions- oder Umsatzzielmetrik.
-* Tests, die [[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) als Berichtsquelle verwenden, werden anhand von [!DNL Analytics]-Daten ausgewertet. Tests, die [!DNL Customer Journey Analytics] als Berichtsquelle verwenden, werden ausgeschlossen.
+* Tests, die [[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) als Berichtsquelle verwenden, werden anhand von [!DNL Analytics]-Daten ausgewertet.
+* Tests, die [[!DNL Customer Journey Analytics]](../c-integrating-target-with-mac/cja/target-reporting-in-cja.md) als Berichtsquelle verwenden, werden anhand von [!DNL Customer Journey Analytics]-Daten ausgewertet.
 
 Ein Erlebnis wird erst dann mit dem Kontrollerlebnis verglichen, wenn es mindestens 1.000 Besucher empfangen hat.
 
