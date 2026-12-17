@@ -2,7 +2,7 @@
 keywords: Recommendations;Markt;Multi-Markt;Region;regional;Umgebung;Sammlung;Elementattribut;Profilattribut;Backup
 description: Erfahren Sie, wie Sie in Adobe Target Recommendations Besucherempfehlungen anzeigen, die ihrem Markt entsprechen.
 title: Bereitstellung marktspezifischer Empfehlungen
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 hide: hide-from-toc
 feature: Recommendations
 product_v2:
@@ -146,7 +146,7 @@ Beachten Sie diese Punkte:
 
 * Wenn Ihre Site die Umgebung mit einer ID im Bereitstellungs-API-Aufruf anstelle des Hosts auswählt, validieren Sie dieses Routing eigenständig.
 
-Informationen zum Katalog- und Vorschauverhalten finden Sie unter [Konfigurieren von Einstellungen für Recommendations](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations#configure-recommendations-settings).
+Informationen zum Katalog- und Vorschauverhalten finden Sie unter [Konfigurieren von Einstellungen für Recommendations](https://experienceleague.adobe.com/de/docs/target-dev/developer/recommendations#configure-recommendations-settings).
 
 ## Option 3: Verwenden von Sammlungen mit Audiences {#collections}
 

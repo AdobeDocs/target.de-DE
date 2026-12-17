@@ -51,7 +51,7 @@ Verschiedene Algorithmen eignen sich für verschiedene Seitentypen. In den folge
 
 ## Warenkorb-basiert {#cart-based}
 
-Der Algorithmustyp **[!UICONTROL Warenkorb-basiert]** empfiehlt Elemente basierend auf dem Inhalt des aktuellen Warenkorbs des Besuchers. Die Empfehlungsschlüssel werden im [mbox-Parameter `cartIds`](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} als kommagetrennte Werte bereitgestellt. Nur die ersten 10 Werte werden berücksichtigt.
+Der Algorithmustyp **[!UICONTROL Warenkorb-basiert]** empfiehlt Elemente basierend auf dem Inhalt des aktuellen Warenkorbs des Besuchers. Die Empfehlungsschlüssel werden im [mbox-Parameter `cartIds`](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=de){target=_blank} als kommagetrennte Werte bereitgestellt. Nur die ersten 10 Werte werden berücksichtigt.
 
 Die auf dem Warenkorb basierende Empfehlungslogik ähnelt der Logik des benutzerbasierten Algorithmus &quot;**[!UICONTROL Für Sie empfohlen]**&quot; und der Algorithmen &quot;**[!UICONTROL Personen, die dies angesehen, gekauft haben]**&quot; und &quot;**[!UICONTROL Personen, die dies gekauft haben, kauften dieses]**&quot;.
 
@@ -123,7 +123,7 @@ Wenn Sie beispielsweise Kategorie A und dann Kategorie B in einer Sitzung anzeig
 >title="Profilattribut"
 >abstract="Sie können ein Profilattribut mithilfe von Profilskripts erstellen. Nachdem ein Profilskript erstellt und aktiviert wurde, kann das entsprechende Profilattribut mit diesem Algorithmus verwendet werden."
 
-**[!UICONTROL Am häufigsten angezeigt nach Profilattribut]** und **[!UICONTROL Topverkäufe nach Profilattribut]** hängen von einem Profilskript zum Ausfüllen des Attributs ab. Der Skriptname muss mit dem Präfix `recsAttribute` beginnen, sodass [!DNL Target] ihn als `user.recsAttribute<Name>` speichert. Ein Skript kann für jedes Besuchermerkmal geschrieben werden, das für den Anwendungsfall relevant ist. Weitere Informationen zum Festlegen von Profilattributen mit Profilskripten finden Sie unter [Profilparameter](https://experienceleague.adobe.com/en/docs/target/using/audiences/visitor-profiles/profile-parameters).
+**[!UICONTROL Am häufigsten angezeigt nach Profilattribut]** und **[!UICONTROL Topverkäufe nach Profilattribut]** hängen von einem Profilskript zum Ausfüllen des Attributs ab. Der Skriptname muss mit dem Präfix `recsAttribute` beginnen, sodass [!DNL Target] ihn als `user.recsAttribute<Name>` speichert. Ein Skript kann für jedes Besuchermerkmal geschrieben werden, das für den Anwendungsfall relevant ist. Weitere Informationen zum Festlegen von Profilattributen mit Profilskripten finden Sie unter [Profilparameter](https://experienceleague.adobe.com/de/docs/target/using/audiences/visitor-profiles/profile-parameters).
 
 Das folgende Skript mit dem Namen `recsAttributeRegion` basiert beispielsweise Empfehlungen auf der Region des Besuchers:
 
