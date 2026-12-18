@@ -6,7 +6,7 @@ feature: Overview
 role: User
 level: Beginner, Intermediate
 hide: true
-source-git-commit: 654832fddd8037b8d0cab5e275a40aceec5d8ef8
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
 source-wordcount: '2361'
 ht-degree: 0%
@@ -28,7 +28,7 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
->Mehrere Qualifikationen wurden umbenannt, zusammengeführt oder aufgeteilt. Die Qualifikation, die eine frühere ersetzen soll, finden Sie unter [Vorherige Qualifikationen und ihre Ersetzungen](/help/main/c-intro/coworker-skills.md#previous-skills).
+>Mehrere Qualifikationen wurden umbenannt, zusammengeführt oder aufgeteilt. Die Qualifikation, die eine frühere ersetzen soll, finden Sie unter [Vorherige Qualifikationen und ihre Ersetzungen](/help/main/c-intro/coworker-skills-gs.md#previous-skills).
 
 Nutzen Sie die Fähigkeiten des Plug-ins **Erlebnisoptimierung**, um Ihre Tests in Adobe Target und Experimentation Accelerator (Adobe Journey Optimizer-Experimente) zu planen, auszuwerten und zu verbessern. Beschreiben Sie Ihre Aufgabe im Kollegen-Chat und überprüfen Sie dann die zurückgegebenen Empfehlungen oder Analysen, bevor Sie Maßnahmen ergreifen.
 
