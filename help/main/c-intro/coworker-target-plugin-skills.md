@@ -6,7 +6,7 @@ feature: Overview
 role: User
 level: Beginner, Intermediate
 hide: true
-source-git-commit: 654832fddd8037b8d0cab5e275a40aceec5d8ef8
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
 source-wordcount: '1848'
 ht-degree: 2%
@@ -26,7 +26,7 @@ ht-degree: 2%
 * [Mitarbeiter für Erlebnisoptimierung](/help/main/c-intro/coworker-experience-optimization-skills.md)
 * **Mitarbeiter für Adobe Target**
 
-Verwenden Sie die Kenntnisse des Plug-ins **Adobe Target**, um Ihre Target-Ressourcen zu durchsuchen, Aktivitätsberichte abzurufen und Ihre Aktivitäten, Audiences, Angebote und Empfehlungen zu verwalten. Beschreiben Sie Ihre Aufgabe im Kollegen-Chat und überprüfen Sie dann die zurückgegebenen Empfehlungen, Konfigurationen oder Analysen, bevor Sie Maßnahmen ergreifen. Die Qualifikation, die eine frühere ersetzen soll, finden Sie unter [Vorherige Qualifikationen und ihre Ersetzungen](/help/main/c-intro/coworker-skills.md#previous-skills).
+Verwenden Sie die Kenntnisse des Plug-ins **Adobe Target**, um Ihre Target-Ressourcen zu durchsuchen, Aktivitätsberichte abzurufen und Ihre Aktivitäten, Audiences, Angebote und Empfehlungen zu verwalten. Beschreiben Sie Ihre Aufgabe im Kollegen-Chat und überprüfen Sie dann die zurückgegebenen Empfehlungen, Konfigurationen oder Analysen, bevor Sie Maßnahmen ergreifen. Die Qualifikation, die eine frühere ersetzen soll, finden Sie unter [Vorherige Qualifikationen und ihre Ersetzungen](/help/main/c-intro/coworker-skills-gs.md#previous-skills).
 
 | Skill | Funktion |
 | --- | --- |
