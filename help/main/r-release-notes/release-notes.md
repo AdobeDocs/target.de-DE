@@ -29,9 +29,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
+source-git-commit: e528afd968224c17c21d4f45d7ace4e726ba89eb
 workflow-type: tm+mt
-source-wordcount: '1231'
+source-wordcount: '1267'
 ht-degree: 13%
 ---
 # [!DNL Target] Versionshinweise (aktuell)
@@ -157,8 +157,6 @@ Die Problemnummern, z. B. TGT-12345, dienen internen [!DNL Adobe]-Zwecken.
 </tbody>
 </table>
 
-## [!DNL Target Standard/Premium] 26.10.2 (15. Oktober 2026)
-
 <table>
 <thead>
 <tr>
@@ -196,9 +194,25 @@ Die Problemnummern, z. B. TGT-12345, dienen internen [!DNL Adobe]-Zwecken.
 >
 >Für zeitkritische Updates im Zusammenhang mit [!DNL Adobe Target] und Ihrer Implementierung bietet [!DNL Adobe] detaillierte Versionshinweise und Dokumentation über [!UICONTROL Experience League]. Sehen Sie sich die folgenden wichtigen Highlights an, die für Ihre Implementierung relevant sind.
 
-### Veraltungs-Umschalter für Benutzeroberflächenversion von [!DNL Target]
+Neue Funktionen und Verbesserungen der neuesten Versionen.
 
-Weitere Informationen finden Sie unter Häufig gestellte Fragen zur Aktualisierung der [[!DNL Target] Benutzeroberfläche](/help/main/c-intro/updated-ui-faq.md).
+<table>
+<thead>
+<tr>
+<th>[!BADGE New]{type=Positive} <strong>Safari-Unterstützung zu Adobe Target hinzugefügt</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot or GIF of the Safari overlay in the VEC here, for example <p><img src="assets/do-not-localize/safari-support.gif"></p> -->
+<p>[!DNL Target] im Browser [!DNL Safari] verwenden. Visual Experience Composer und [!DNL Enhanced Experience Composer] erfordern weiterhin [!DNL Chrome], und eine Überlagerung in der [!DNL VEC] führt Benutzer jetzt zum Umschalten.</p>
+<p>Weitere Informationen finden Sie in den <a href="../c-experiences/c-visual-experience-composer/visual-experience-composer.md#browser-requirements">Browser-Anforderungen</a>.</p>
+<p>Version 26.10.2 | 15. Oktober 2026</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## Zusätzliche Ressourcen
 
