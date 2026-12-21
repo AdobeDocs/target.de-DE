@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: ca39f9c6b1010e60ea19d084fff8e066729ba383
 workflow-type: tm+mt
-source-wordcount: '2194'
+source-wordcount: '2228'
 ht-degree: 22%
 ---
 # Erste Schritte mit Änderungen {#vec-code-editor}
@@ -85,7 +85,7 @@ Die Seite **[!UICONTROL Änderungen]** kann verwendet werden, um:
    | Art der Änderung | Details |
    |--- |--- |
    | CSS-Selektor | Geben Sie im Feld **[!UICONTROL CSS-Elementauswahl]** das zu ändernde CSS-Element an, wählen Sie einen Aktionstyp aus (**[!UICONTROL Inhalt festlegen]** oder **[!UICONTROL Attribut festlegen]**) und geben Sie dann die erforderlichen Informationen und den gewünschten Inhalt ein. |
-   | mbox | Geben Sie den Mbox-Namen und den gewünschten Inhalt an. |
+   | mbox | Geben Sie den Mbox-Namen und den gewünschten Inhalt an.<br>Der Selektor unterscheidet sich zwischen zwei Optionen des Menüs **[!UICONTROL Mehr Aktionen]** ( Symbol ![Mehr Aktionen](/help/main/assets/icons/MoreSmallList.svg) ). **[!UICONTROL Info]** zeigt den gespeicherten Selektor (den automatisch generierten DOM-Pfad) an, während **[!UICONTROL Bearbeiten]** den Mbox-Namen anzeigt. Dieser Unterschied ist zu erwarten. |
    | Benutzerspezifischer Code | Geben Sie einen optionalen Namen an, aktivieren oder deaktivieren Sie bei Bedarf das Kontrollkästchen **[!UICONTROL Code im Abschnitt `<HEAD>` hinzufügen]** und fügen Sie dann den benutzerdefinierten Code hinzu. Weitere Informationen finden Sie unter [Benutzerdefinierter Code](#custom-code). |
 
    >[!NOTE]
